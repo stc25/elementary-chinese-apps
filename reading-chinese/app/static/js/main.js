@@ -273,3 +273,28 @@ function rcShowsTraditional(node) {
     });
   };
 })();
+
+
+/* Back to top: a floating button that appears once the reader has scrolled down. It scrolls smoothly
+   unless the reader prefers reduced motion, then returns keyboard focus to the top of the page. */
+(function () {
+  const button = document.querySelector("[data-back-to-top]");
+  if (!button) return;
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let queued = false;
+
+  function update() {
+    queued = false;
+    button.classList.toggle("is-visible", window.scrollY > 400);
+  }
+  window.addEventListener("scroll", function () {
+    if (!queued) { queued = true; window.requestAnimationFrame(update); }
+  }, { passive: true });
+
+  button.addEventListener("click", function () {
+    window.scrollTo({ top: 0, left: 0, behavior: reduceMotion.matches ? "auto" : "smooth" });
+    const home = document.querySelector(".site-header a");
+    if (home) home.focus({ preventScroll: true });
+  });
+  update();
+})();

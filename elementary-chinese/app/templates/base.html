@@ -50,11 +50,65 @@
     {% block content %}{% endblock %}
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <img src="{{ url_for('static', filename='img/lc-mark.png') }}" alt="" width="36" height="50">
-      <p>© {{ copyright_year }} Language Centre, University of Cambridge. All rights reserved.</p>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-identity">
+        <a class="footer-lockup" href="https://www.langcen.cam.ac.uk/" target="_blank" rel="noopener noreferrer">
+          <img class="footer-lockup-image" src="{{ url_for('static', filename='img/footer/ucam-lockup-light.png') }}"
+               alt="University of Cambridge Language Centre" width="1200" height="173" loading="lazy">
+          <span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <p class="footer-copyright">© {{ copyright_year }} Language Centre, University of Cambridge. All rights reserved.</p>
+      </div>
+
+      <div class="footer-cluster">
+        <ul class="footer-mark-row">
+          <li>
+            <a class="footer-mark" href="https://www.langcen.cam.ac.uk/" target="_blank" rel="noopener noreferrer">
+              <img class="footer-mark-image" src="{{ url_for('static', filename='img/footer/lc-logo-black.svg') }}"
+                   alt="Language Centre" width="595" height="831" loading="lazy">
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <a class="footer-mark" href="https://www.langcen.cam.ac.uk/opencourseware" target="_blank" rel="noopener noreferrer">
+              <img class="footer-mark-image" src="{{ url_for('static', filename='img/footer/elearning-logo-black.svg') }}"
+                   alt="Language Centre eLearning" width="385" height="394" loading="lazy">
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </li>
+        </ul>
+        <div class="footer-social" role="group" aria-label="Follow us">
+          <a class="footer-social-link" href="https://www.facebook.com/uclangcen/" target="_blank" rel="noopener noreferrer">
+            <svg class="footer-social-icon" aria-hidden="true" focusable="false"><use href="{{ url_for('static', filename='img/footer/icons.svg') }}#brand-facebook"></use></svg>
+            <span class="visually-hidden">Facebook (opens in a new tab)</span>
+          </a>
+          <a class="footer-social-link" href="https://x.com/uclangcen" target="_blank" rel="noopener noreferrer">
+            <svg class="footer-social-icon" aria-hidden="true" focusable="false"><use href="{{ url_for('static', filename='img/footer/icons.svg') }}#brand-x"></use></svg>
+            <span class="visually-hidden">X (opens in a new tab)</span>
+          </a>
+          <a class="footer-social-link" href="https://www.youtube.com/cambridgeuniversity" target="_blank" rel="noopener noreferrer">
+            <svg class="footer-social-icon" aria-hidden="true" focusable="false"><use href="{{ url_for('static', filename='img/footer/icons.svg') }}#brand-youtube"></use></svg>
+            <span class="visually-hidden">YouTube (University of Cambridge) (opens in a new tab)</span>
+          </a>
+          <a class="footer-social-link" href="https://www.linkedin.com/school/university-of-cambridge/" target="_blank" rel="noopener noreferrer">
+            <svg class="footer-social-icon" aria-hidden="true" focusable="false"><use href="{{ url_for('static', filename='img/footer/icons.svg') }}#brand-linkedin"></use></svg>
+            <span class="visually-hidden">LinkedIn (University of Cambridge) (opens in a new tab)</span>
+          </a>
+          <a class="footer-social-link" href="https://www.instagram.com/camb_uni_language_programmes/" target="_blank" rel="noopener noreferrer">
+            <svg class="footer-social-icon" aria-hidden="true" focusable="false"><use href="{{ url_for('static', filename='img/footer/icons.svg') }}#brand-instagram"></use></svg>
+            <span class="visually-hidden">Instagram (opens in a new tab)</span>
+          </a>
+        </div>
+      </div>
     </div>
   </footer>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">
+    <svg class="back-to-top-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>
+    </svg>
+  </button>
 </body>
 </html>
