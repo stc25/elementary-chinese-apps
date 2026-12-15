@@ -1,0 +1,144 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 汇报和提问, en: "The presentation and questions"}
+    lines:
+      - {speaker: alex, zh: ……总之，依据我们的调查，居民是改造的主体，关键在于建立一个大家都能参与的机制。我的汇报就到这里，谢谢各位领导！请大家批评指正。}
+      - {speaker: zheng, zh: 谢谢莫博士！讲得很清楚，数据也很扎实。大家有什么问题，可以提一提。刘科长，你先说？}
+      - {speaker: liu, zh: 好。莫博士，我有一个问题。你们只调查了运北一个小区，样本似乎少了一点。这个结论，未必能代表全区吧？}
+      - {speaker: alex, zh: 谢谢刘科长，这个问题很重要。您说得对，毕竟这只是一个案例研究。不过，运北是一个很典型的老小区，而且依据我们看过的文献，杭州和其他城市的老小区也有类似的情况。说不定今年试点的时候，我们可以多调查几个小区，对结论加以证实。}
+      - {speaker: liu, zh: 嗯，那样会更有说服力。}
+      - {speaker: he, zh: 我也说两句。晚上和周末开议事会，这个想法很好，居民肯定欢迎。然而，我们居委会一共只有六个人，哪怕大家天天加班，也忙不过来啊。}
+      - {speaker: alex, zh: 何主任，您提的问题很实际。我们的想法是，不一定每次都由居委会组织。比如，可以请每栋楼选一个居民代表，帮忙组织小范围的协商。另外，有些通知可以在微信群里发，这样也能减轻居委会的负担。}
+      - {speaker: chen, zh: 这一点我补充一下。我们课题组的研究生也可以参与，帮助记录和整理居民的意见。}
+      - {speaker: liu, zh: 还有一个比较敏感的问题：租房的居民不是业主，让他们参加协商，业主们未必同意。}
+      - {speaker: alex, zh: 是的，这个问题我们也考虑过。我们的建议是，涉及房子产权的事，当然由业主决定；至于小区环境、公共空间这些大家都用的东西，租户也可以发表意见。}
+      - {speaker: zheng, zh: 好，我看今天的讨论很有收获。课题组的建议很有针对性。至于具体怎么实施，我们区里还要研究。我的意见是，今年先在运北小区做个试点。陈教授，能不能请你们在三月以前交一份建议书？}
+      - {speaker: chen, zh: 没问题，郑局长。谢谢区里的支持！}
+    glosses:
+      - [依据, yījù, on the basis of]
+      - [各位, gèwèi, all of you (polite)]
+      - [领导, lǐngdǎo, officials]
+      - [批评指正, pīpíng zhǐzhèng, to criticise and correct (polite formula)]
+      - [扎实, zhāshi, solid]
+      - [样本, yàngběn, sample]
+      - [结论, jiélùn, conclusion]
+      - [代表, dàibiǎo, to represent; representative]
+      - [典型, diǎnxíng, typical]
+      - [类似, lèisì, similar]
+      - [说服力, shuōfúlì, persuasiveness]
+      - [肯定, kěndìng, certainly]
+      - [加班, jiābān, to work overtime]
+      - [忙不过来, máng bu guòlái, to have more than one can handle]
+      - [实际, shíjì, practical]
+      - [组织, zǔzhī, to organise]
+      - [栋, dòng, (measure word for buildings)]
+      - [小范围, xiǎo fànwéi, small-scale]
+      - [通知, tōngzhī, notice]
+      - [补充, bǔchōng, to add]
+      - [研究生, yánjiūshēng, postgraduate student]
+      - [涉及, shèjí, to involve]
+      - [产权, chǎnquán, property rights]
+      - [公共空间, gōnggòng kōngjiān, public space]
+      - [租户, zūhù, tenant]
+      - [发表, fābiǎo, to express]
+      - [收获, shōuhuò, gain; something learned]
+      - [具体, jùtǐ, specific]
+      - [支持, zhīchí, support]
+    checked: [嗯]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "What is Section Chief Liu's first concern?"}
+        options: [只调查了一个小区，结论未必能代表全区, 数据不准确, 汇报太长]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "How does Alex respond to Liu's first question?"}
+        options: [说这是案例研究，建议试点时多调查几个小区, 说他的问题不对, 说她没有时间回答]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 何主任反对晚上开议事会。}
+        answer: false
+        explanation: {en: "She likes the idea but worries that the residents' committee doesn't have enough staff."}
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "What does Alex suggest to lighten the residents' committee's load?"}
+        options: [每栋楼选一个居民代表，并用微信群发通知, 不开议事会了, 请区里派人]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "According to Alex, what can tenants give their views on?"}
+        options: [小区环境和公共空间, 房子的产权, 加装电梯的费用]
+        answer: 0
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {en: "What does Director Zheng decide?"}
+        options: [今年先在运北小区做试点，三月以前交建议书, 马上在全区推广, 明年再讨论]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 会后认识新朋友, en: "Making a contact after the meeting"}
+    lines:
+      - {speaker: fang, zh: 莫博士，您好！我是规划设计院的方工，这是我的名片。}
+      - {speaker: alex, zh: 方工您好！谢谢。不好意思，我今天没带名片，我加您微信吧？}
+      - {speaker: fang, zh: 好啊，我扫您。您刚才的汇报讲得真好，特别是关于租户参与的那部分，对我们很有启发。}
+      - {speaker: alex, zh: 您过奖了。请问您在设计院主要负责什么？}
+      - {speaker: fang, zh: 我是做老小区改造设计的，也是区里改造项目的顾问。运北小区3号楼的电梯方案，就是我们院设计的。}
+      - {speaker: alex, zh: 原来是您！我参加过3号楼的议事会，一楼的马师傅对电梯的位置有一些顾虑。}
+      - {speaker: fang, zh: 是的，我们听说了。现在正在改方案，打算把电梯移到楼的侧面，少挡一点阳光。说不定下个月可以拿出新方案。}
+      - {speaker: alex, zh: 太好了！要是方便的话，我想了解一下你们是怎么听取居民意见的，这对我们的研究很有帮助。}
+      - {speaker: fang, zh: 没问题。我们下个月要在运北开一次方案说明会，到时候您可以来看看。另外，我们院和英国的几个大学也有合作，以后说不定可以一起做点事。}
+      - {speaker: alex, zh: 那太好了！我回去以后给您发个邮件，把我们的初步报告发给您，请您多指教。}
+      - {speaker: fang, zh: 好的，保持联系！}
+    glosses:
+      - [规划设计院, guīhuà shèjìyuàn, planning and design institute]
+      - [名片, míngpiàn, business card]
+      - [扫, sǎo, to scan]
+      - [租户, zūhù, tenant]
+      - [过奖, guòjiǎng, to overpraise (modest reply)]
+      - [负责, fùzé, to be responsible for]
+      - [方案, fāng'àn, plan; design]
+      - [院, yuàn, institute]
+      - [原来, yuánlái, so (it's you)]
+      - [移, yí, to move]
+      - [位置, wèizhi, position]
+      - [下个月, xià ge yuè, next month]
+      - [侧面, cèmiàn, side]
+      - [挡, dǎng, to block]
+      - [阳光, yángguāng, sunlight]
+      - [了解, liǎojiě, to find out]
+      - [听取, tīngqǔ, to listen to]
+      - [说明会, shuōmínghuì, briefing meeting]
+      - [合作, hézuò, cooperation]
+      - [指教, zhǐjiào, to give advice (polite)]
+      - [保持联系, bǎochí liánxì, to keep in touch]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: true_false
+        statement: {zh: Alex今天带了名片。}
+        answer: false
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "What part of the presentation did Engineer Fang find most useful?"}
+        options: [租户参与的部分, 老龄化的数据, 费用的部分]
+        answer: 0
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "What is Engineer Fang's institute doing about the Building 3 lift?"}
+        options: [把电梯移到楼的侧面, 不装电梯了, 让一楼出钱]
+        answer: 0
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "What does Engineer Fang invite Alex to?"}
+        options: [二月在运北的方案说明会, 设计院的新年晚会, 去英国开会]
+        answer: 0
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {en: "What will Alex do next?"}
+        options: [给方工发邮件，把初步报告发给她, 给郑局长打电话, 去设计院上班]
+        answer: 0

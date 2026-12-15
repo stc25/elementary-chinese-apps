@@ -1,0 +1,228 @@
+texts:
+  - id: e1
+    kind: article
+    genre: "Encyclopedia entry"
+    title: {zh: 大运河, en: "The Grand Canal"}
+    checked: [上楼, 梯]      # 上楼梯 is split as 上楼 + 梯
+    source: "Written for the course in the style of an encyclopedia entry; facts checked against Chinese Wikipedia and the UNESCO World Heritage listing (2014)."
+    before: |
+      A long entry. Read the first paragraph and the section headings first, then read the history in one
+      go, following the dates. Don't stop for names: they are explained when you tap them.
+    lines:
+      - {zh: 大运河, heading: true}
+      - zh: 中国大运河是世界上开凿最早、规模最大、里程最长的古代运河，由隋唐大运河、京杭大运河和浙东运河三部分组成。大运河始建于公元前486年，至今已有两千五百多年的历史，2014年被列入《世界遗产名录》。今天人们说的“大运河”，常常指京杭大运河。
+      - figure:
+          type: table
+          title: 京杭大运河
+          columns: [项目, 内容]
+          rows:
+            - [起点, 北京]
+            - [终点, 杭州]
+            - [全长, 约1797公里]
+            - [经过地区, 北京、天津、河北、山东、江苏、浙江]
+            - [连接河流, 海河、黄河、淮河、长江、钱塘江]
+            - [世界文化遗产, 2014年列入]
+      - {zh: 地理, heading: true}
+      - zh: 京杭大运河北起北京，南到杭州，全长约1797公里，经过北京、天津两个直辖市和河北、山东、江苏、浙江四个省。中国的大河多为东西方向，而运河是南北方向的，因此它把海河、黄河、淮河、长江和钱塘江五大流域连接了起来。
+      - zh: 运河沿线的地形并不是一样高的。山东境内的一段地势最高，海拔比长江边高出三十多米，船很难通过。明朝时，人们在这里修建了一套分水工程，又建造了很多船闸，让船像上楼梯一样一级一级地通过。这套工程被誉为古代水利工程的杰作。
+      - {zh: 历史, heading: true}
+      - zh: 根据记载，公元前486年，吴王夫差为了向北方运送军队和粮食，开凿了一条连接长江和淮河的运河，这是大运河最早的一段。此后，各个朝代都对运河进行过修建，但这些运河都比较短，彼此也不相连。
+      - zh: 公元605年起，隋炀帝在原有河道的基础上，先后开凿和修建了多段运河，以洛阳为中心，北到今天的北京，南到杭州，形成了一个南北相连的水运系统。这项工程只用了六年左右，但花费了大量的人力和财力，给百姓带来了很重的负担，隋朝不久就灭亡了。不过，后代的学者也公认，运河对此后一千多年的中国作出了巨大的贡献。唐朝诗人皮日休就写过诗，认为如果不算隋炀帝的奢侈享乐，他修运河的功劳几乎可以和古代治水的大禹相比。
+      - zh: 唐宋时期，运河是国家的经济命脉。南方的粮食通过运河运到都城，这种运输方式史称“漕运”。元朝定都北京以后，在山东修建了新的河道，运船从此不再经过洛阳，而是直接从杭州到北京，路程缩短了九百多公里。这就是今天京杭大运河的基本样子。明清两代，运河一直是南北交通的主要道路，扬州、苏州、杭州等运河城市也因此繁荣起来。
+      - zh: 19世纪中期，黄河改道，运河的山东段受到很大影响；后来，海运和铁路也逐渐代替了运河，北方的很多河段慢慢干了。
+      - {zh: 当代, heading: true}
+      - zh: 今天，大运河江苏和浙江段仍然是重要的水运通道，每天都有很多货船经过。从长江向北方送水的“南水北调”东线工程，也利用了运河的河道。2022年，京杭大运河在断流多年以后实现了全线通水。
+      - zh: 运河沿线有很多遗址和文物，比如洛阳的隋唐粮仓遗址。在运河的最南端，杭州的拱宸桥已经有将近四百年的历史，附近的中国京杭大运河博物馆收藏和介绍了大量与运河有关的文物。近年来，杭州把运河边的老街区改造成了步行街和小型博物馆，很多老居民也参与了改造的讨论。对于运河边长大的人来说，运河不只是一处名胜，更是他们日常生活的一部分。
+    glosses:
+      - [历史, lìshǐ, "history"]
+      - [地理, dìlǐ, "geography"]
+      - [以, yǐ, "(written) with, by"]
+      - [而, ér, "but, whereas"]
+      - [南北, nánběi, "north and south"]
+      - [项, xiàng, "(measure word for projects)"]
+      - [多年, duō nián, "many years"]
+      - [不再, bú zài, "no longer"]
+      - [而是, ér shì, "but rather"]
+      - [隋唐, Suí-Táng, "the Sui and Tang dynasties"]
+      - [最南端, zuì nánduān, "the southernmost end"]
+      - [端, duān, "end"]
+      - [对于, duìyú, "for, to"]
+      - [更是, gèng shì, "is even more"]
+      - [开凿, kāizáo, "to dig (a canal)"]
+      - [规模, guīmó, scale]
+      - [里程, lǐchéng, "length, distance"]
+      - [古代, gǔdài, ancient]
+      - [隋唐大运河, Suí-Táng Dà Yùnhé, "the Sui–Tang Grand Canal"]
+      - [浙东运河, Zhèdōng Yùnhé, "the East Zhejiang Canal"]
+      - [至今, zhìjīn, "to this day"]
+      - [列入, lièrù, "to be put on (a list)"]
+      - [世界遗产名录, Shìjiè Yíchǎn Mínglù, "the World Heritage List"]
+      - [指, zhǐ, "to refer to"]
+      - [项目, xiàngmù, item]
+      - [内容, nèiróng, "content, details"]
+      - [起点, qǐdiǎn, "starting point"]
+      - [终点, zhōngdiǎn, "end point"]
+      - [经过, jīngguò, "to pass through"]
+      - [地区, dìqū, "areas, regions"]
+      - [连接, liánjiē, "to connect"]
+      - [河流, héliú, rivers]
+      - [北起, běi qǐ, "starting in the north at"]
+      - [多为, duō wéi, "are mostly"]
+      - [方向, fāngxiàng, direction]
+      - [沿线, yánxiàn, "along the line (of a canal, road)"]
+      - [并不是, bìng bú shì, "is not at all"]
+      - [境内, jìngnèi, "within (a region's) borders"]
+      - [段, duàn, "section"]
+      - [地势, dìshì, "elevation, lie of the land"]
+      - [长江边, Cháng Jiāng biān, "the banks of the Yangtze"]
+      - [高出, gāochū, "to be higher by"]
+      - [通过, tōngguò, "to pass through"]
+      - [套, tào, "(measure word for systems)"]
+      - [分水, fēnshuǐ, "dividing the water"]
+      - [工程, gōngchéng, "engineering project, works"]
+      - [船闸, chuánzhá, "(canal) lock"]
+      - [楼梯, lóutī, stairs]
+      - [一级一级, yì jí yì jí, "step by step"]
+      - [水利, shuǐlì, "water management"]
+      - [杰作, jiézuò, masterpiece]
+      - [根据, gēnjù, "according to"]
+      - [吴王, Wú wáng, "the King of Wu"]
+      - [北方, běifāng, "the north"]
+      - [运送, yùnsòng, "to transport"]
+      - [军队, jūnduì, army]
+      - [粮食, liángshi, grain]
+      - [各个, gègè, "each, every"]
+      - [进行, jìnxíng, "to carry out"]
+      - [彼此, bǐcǐ, "each other"]
+      - [相连, xiānglián, "to be linked"]
+      - [起, qǐ, "from (a time) on"]
+      - [原有, yuányǒu, "existing"]
+      - [河道, hédào, "river course, waterway"]
+      - [基础, jīchǔ, basis]
+      - [以⋯⋯为中心, yǐ … wéi zhōngxīn, "with … as the centre"]
+      - [形成, xíngchéng, "to form"]
+      - [水运, shuǐyùn, "water transport"]
+      - [系统, xìtǒng, system]
+      - [左右, zuǒyòu, about]
+      - [花费, huāfèi, "to cost, to spend"]
+      - [人力, rénlì, "manpower, labour"]
+      - [财力, cáilì, "money, financial resources"]
+      - [百姓, bǎixìng, "ordinary people"]
+      - [负担, fùdān, burden]
+      - [不久, bùjiǔ, "soon after"]
+      - [灭亡, mièwáng, "to fall, to perish"]
+      - [后代, hòudài, "later ages"]
+      - [作出, zuòchū, "to make"]
+      - [巨大, jùdà, huge]
+      - [诗人, shīrén, poet]
+      - [皮日休, Pí Rìxiū, "Pi Rixiu (c. 834–883), a Tang poet"]
+      - [诗, shī, poem]
+      - [功劳, gōngláo, "merit, achievement"]
+      - [治水, zhìshuǐ, "to tame the floods"]
+      - [大禹, Dà Yǔ, "Yu the Great, legendary tamer of floods"]
+      - [相比, xiāngbǐ, "to compare"]
+      - [奢侈享乐, shēchǐ xiǎnglè, "extravagance and pleasure-seeking"]
+      - [不算, bú suàn, "leaving aside"]
+      - [几乎, jīhū, almost]
+      - [唐宋, Táng-Sòng, "the Tang and Song dynasties"]
+      - [国家, guójiā, "the state"]
+      - [命脉, mìngmài, lifeline]
+      - [南方, nánfāng, "the south"]
+      - [运, yùn, "to transport"]
+      - [都城, dūchéng, "capital city"]
+      - [运输, yùnshū, transport]
+      - [方式, fāngshì, way]
+      - [漕运, cáoyùn, "transporting grain by water to the capital"]
+      - [定都, dìngdū, "to make (a city) the capital"]
+      - [运船, yùnchuán, "cargo boats"]
+      - [从此, cóngcǐ, "from then on"]
+      - [直接, zhíjiē, directly]
+      - [路程, lùchéng, "distance, journey"]
+      - [缩短, suōduǎn, "to shorten"]
+      - [基本, jīběn, basic]
+      - [样子, yàngzi, "shape, form"]
+      - [明清, Míng-Qīng, "the Ming and Qing dynasties"]
+      - [两代, liǎng dài, "two dynasties"]
+      - [交通, jiāotōng, transport]
+      - [主要, zhǔyào, main]
+      - [道路, dàolù, "route, road"]
+      - [繁荣, fánróng, "to prosper"]
+      - [中期, zhōngqī, "middle period"]
+      - [改道, gǎidào, "to change course"]
+      - [受到, shòudào, "to suffer"]
+      - [影响, yǐngxiǎng, effect]
+      - [后来, hòulái, later]
+      - [海运, hǎiyùn, "sea transport"]
+      - [铁路, tiělù, railway]
+      - [逐渐, zhújiàn, gradually]
+      - [代替, dàitì, "to replace"]
+      - [河段, héduàn, "stretch of river or canal"]
+      - [干, gān, "to dry up"]
+      - [仍然, réngrán, still]
+      - [通道, tōngdào, "channel, route"]
+      - [货船, huòchuán, "cargo boat"]
+      - [南水北调, Nán Shuǐ Běi Diào, "the South–North Water Transfer Project"]
+      - [东线, dōngxiàn, "eastern route"]
+      - [利用, lìyòng, "to use, to make use of"]
+      - [断流, duànliú, "to stop flowing, to dry up"]
+      - [实现, shíxiàn, "to achieve"]
+      - [全线, quánxiàn, "along the whole line"]
+      - [通水, tōngshuǐ, "to have water flowing (again)"]
+      - [粮仓, liángcāng, granary]
+      - [拱宸桥, Gǒngchén Qiáo, "Gongchen Bridge (Hangzhou, 1631)"]
+      - [将近, jiāngjìn, "nearly"]
+      - [附近, fùjìn, nearby]
+      - [中国京杭大运河博物馆, Zhōngguó Jīng-Háng Dà Yùnhé Bówùguǎn, "the China Grand Canal Museum"]
+      - [介绍, jièshào, "to present, to introduce"]
+      - [大量, dàliàng, "a large number of"]
+      - [与⋯⋯有关, yǔ … yǒuguān, "related to …"]
+      - [近年来, jìnnián lái, "in recent years"]
+      - [街区, jiēqū, "neighbourhood, block"]
+      - [改造, gǎizào, "to renovate; renovation"]
+      - [步行街, bùxíngjiē, "pedestrian street"]
+      - [小型, xiǎoxíng, "small"]
+      - [居民, jūmín, residents]
+      - [参与, cānyù, "to take part in"]
+      - [讨论, tǎolùn, discussion]
+      - [对于⋯⋯来说, duìyú … lái shuō, "for …"]
+      - [处, chù, "(measure word for places)"]
+      - [日常, rìcháng, everyday]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "What three parts make up the Grand Canal, according to the first paragraph?"}
+        options: ["the Sui–Tang canal, the Beijing–Hangzhou canal and the East Zhejiang canal",
+                  "the northern, middle and southern sections", "the Yellow River, the Huai River and the Yangtze"]
+        answer: 0
+      - id: e1-q2
+        type: multiple_choice
+        prompt: {en: "Why is the canal so important for China's geography?"}
+        options: ["China's big rivers run east–west; the canal runs north–south and links them.",
+                  "It is the only river in northern China.", "It carries water to the sea."]
+        answer: 0
+      - id: e1-q3
+        type: sentence_order
+        prompt: {en: "Put the events in order."}
+        sentences: ["The King of Wu digs a canal between the Yangtze and the Huai.",
+                    "The Sui link the canals into one system centred on Luoyang.",
+                    "Grain is shipped north to the capital under the Tang and Song.",
+                    "The Yuan build a new route through Shandong, no longer via Luoyang.",
+                    "The Yellow River changes course and railways replace the canal in the north.",
+                    "The canal is listed as World Heritage."]
+      - id: e1-q4
+        type: true_false
+        statement: {en: "The entry says that the Sui canal project was a burden on ordinary people."}
+        answer: true
+        explanation: {en: "「花费了大量的人力和财力，给百姓带来了很重的负担」. The entry also says later scholars agree it was of great benefit."}
+      - id: e1-q5
+        type: multiple_choice
+        prompt: {en: "What problem did the locks in Shandong solve?"}
+        options: ["That section is higher than both ends of the canal.", "The water there is too deep.",
+                  "The river there flows too fast."]
+        answer: 0
+      - id: e1-q6
+        type: multiple_choice
+        prompt: {en: "How is the canal used today, according to the text?"}
+        options: ["for shipping in Jiangsu and Zhejiang, and to carry water north",
+                  "only as a tourist sight", "for shipping along its whole length"]
+        answer: 0

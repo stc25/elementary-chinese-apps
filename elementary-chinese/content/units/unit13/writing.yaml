@@ -1,0 +1,24 @@
+tasks:
+  - id: w1
+    title: {en: "Follow-up email to a new contact"}
+    situation: {en: "After the meeting you met Engineer Fang, an urban planner who advises the district (story and Listening 2). You promised to send her your preliminary report."}
+    task:
+      en: >-
+        Write an email to Engineer Fang. Remind her briefly who you are and where you met, thank her for
+        her interest, attach the preliminary report, say what you found most interesting in what she told
+        you, and propose a concrete next step (attending her briefing meeting at Yunbei, a call, or a visit
+        to her institute). Keep it polite and professional but warm.
+      zh: 给方工写一封邮件：简单介绍自己，说明在哪儿认识的；感谢她的关心，附上初步报告；说说她讲的哪一点你最感兴趣；最后提出一个具体的下一步（参加她在运北的方案说明会、打电话或者去设计院拜访）。语气要礼貌、专业，也要热情。
+    length: {min: 120, max: 220}
+    rubric: email
+    target_language: [依据, 说不定, 毕竟, 至于, 期望, 保持联系, 请多指教]
+    model_answer:
+      zh: |-
+        方工：
+        您好！我是运河大学课题组的莫安。上周五在区住建局开会的时候，很高兴认识您。
+        非常感谢您对我们研究的关心。附件是我们的初步报告，依据的是运北小区三百多份问卷和十八位居民的访谈，毕竟还只是初步的结果，请您多指教。
+        您说设计院打算把3号楼的电梯移到楼的侧面，我觉得这个办法很好，说不定能解决一楼居民的顾虑。至于你们怎么听取居民的意见，我也非常感兴趣。
+        听说二月你们要在运北开方案说明会，不知道我能不能参加？如果方便的话，我也很期望有机会去设计院拜访您。
+        期待您的回复，保持联系！
+        莫安
+        运河大学“老旧小区改造中的居民参与”课题组

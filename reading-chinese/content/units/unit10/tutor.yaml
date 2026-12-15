@@ -1,0 +1,23 @@
+sessions:
+  - id: tu1
+    title: {en: "A research collaboration agreement: who must do what?"}
+    text: r3
+    focus: {en: "Reading an agreement clause by clause: the parties, their duties, data and intellectual property, confidentiality, changes and disputes."}
+    opening:
+      en: "Let's read the collaboration agreement together. First, who are 甲方 and 乙方, and what will each of them do in the project (Article 1)?"
+    questions:
+      - "Who are the parties, and what does each do (Article 1)? How long does the agreement run, and can it be renewed (Article 2)?"
+      - "Who pays for what (Article 3)?"
+      - "What does Article 4 require before raw data can be used or published? What must be done before personal information is collected?"
+      - "Who owns joint results? What must a party do before publishing a paper or applying for a patent on its own (Article 5)?"
+      - "How long does the duty of confidentiality last (Article 6)?"
+      - "How can the agreement be changed or terminated? What does 「视为同意」 mean in Article 7?"
+      - "How are disputes settled, and when does the agreement take effect (Articles 8 and 9)?"
+    goals:
+      - {id: g1, en: "Parties and roles: Party A (Linjiang University's school of architecture and urban planning) contacts communities and organises the survey; Party B (a British geography department) does research design and data analysis; three years from 1 January 2027 to 31 December 2029, renewable by agreement three months before it ends; each side pays its own costs."}
+      - {id: g2, en: "Data: jointly owned and stored on Party A's server; interviewees must be told in advance and give written consent, and may withdraw at any time; raw data must be anonymised before analysis or publication and may not be given to third parties; transfers abroad must follow Chinese law."}
+      - {id: g3, en: "Intellectual property: joint results belong to both; papers must acknowledge the other side; a patent applied for by one side alone needs the other's prior written consent; earlier results stay with their owner."}
+      - {id: g4, en: "Confidentiality: neither side may disclose the other's unpublished information without consent; the duty lasts until five years after the agreement ends."}
+      - {id: g5, en: "Changes need written agreement, but silence for 30 days after a written proposal counts as agreement (视为同意); serious breach not corrected 30 days after written notice allows the other side to terminate; disputes go first to negotiation, then to a competent court where Party A is located; the agreement takes effect when signed."}
+    rubric: tutor
+    max_turns: 10

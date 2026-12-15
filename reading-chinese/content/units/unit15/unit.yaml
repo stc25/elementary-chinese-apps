@@ -1,0 +1,37 @@
+unit: 15
+title: {zh: 我的研究领域, en: "Reading in your field"}
+hero:
+  image: unit15.jpg
+  alt: "A researcher marks a printed Chinese article, with her word list in a notebook beside her and a laptop showing the original and a machine translation side by side."
+
+can_do:
+  - {id: cd1, en: "I can read an extract from an academic article in my broad field (humanities, social sciences or sciences) and report its question, method and findings."}
+  - {id: cd2, en: "I can build and use a personal word list of the technical terms in my field."}
+  - {id: cd3, en: "I can use machine translation critically: find where it goes wrong with Chinese and check it against the original."}
+  - {id: cd4, en: "I can decide what to read closely and what to skim in a long text."}
+
+intro:
+  id: in
+  genre: "Article extracts in three field tracks; machine translation"
+  theme: "Humanities, social sciences and sciences"
+  skill: "Building your own reading workflow: word lists, field terms, machine translation, close reading and skimming"
+  overview: |
+    This is the last teaching unit, and it hands the course over to you. From now on you will read texts
+    that no course has prepared: articles in your own field. This unit gives you three **tracks**, one
+    article extract each:
+
+    - **Humanities:** what a famous Song-dynasty scroll painting tells historians about city life.
+    - **Social sciences:** how cities co-operate across borders: "city diplomacy".
+    - **Sciences:** a clinical trial of community-based rehabilitation for older patients.
+
+    Read the extract in your own broad field closely, and at least skim the other two: research is
+    increasingly interdisciplinary (跨学科), and every field in Chinese shares the academic language you
+    have learnt in Units 10–14. The extensive reading offers one longer text per track.
+
+    The reading skill is your own **workflow**: how to collect the terms of your field, how to use a
+    machine translation without being misled by it, and how to decide what to read closely. The language
+    section reviews the main structures of the whole course.
+  questions:
+    - {en: "Which Chinese texts would you like to read in your field after this course? Where do you find them?"}
+    - {en: "Do you use machine translation? When has it misled you?"}
+    - {en: "How do you read a long article in English: from start to finish, or selectively?"}

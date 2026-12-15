@@ -1,0 +1,123 @@
+points:
+  - code: 四30
+    title: {zh: （自）⋯⋯以来, en: "(自)⋯⋯以来: 'since…'"}
+    structure: （自 / 自从）+ time / event + 以来，⋯⋯
+    explanation: |
+      「以来」 marks a period from a point in the past up to now: "since…". The starting point can be a time
+      or an event; 「自」 or 「自从」 in front is optional and makes it more formal:
+
+      「1978年以来」, 「改革开放以来」, 「自五四运动以来」.
+
+      The main clause describes what has continued or changed over the whole period, often with
+      「一直」 or 「越来越」. 「以来」 cannot be used for a future period.
+
+      Compare 「以后」, which only says "after" and does not reach up to the present: 「1978年以后」 can
+      refer to any time after 1978.
+    examples:
+      - {zh: 改革开放以来，中国的经济发展得非常快。, en: "Since reform and opening began, China's economy has grown very fast."}
+      - {zh: 自五四运动以来，人们一直用白话写文章。, en: "Since the May Fourth Movement, people have written in the vernacular."}
+      - {zh: 上大学以来，他一直在学中文。, en: "He has been learning Chinese ever since he started university."}
+    exercises:
+      - id: g-四30-p1
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "{1}1978年{2}，小岗村的生活发生了很大的变化。"
+        answers: {1: [自], 2: [以来]}
+        word_bank: [自, 以来, 以前]
+      - id: g-四30-p2
+        type: multiple_choice
+        prompt: {zh: 哪个句子是对的？}
+        options: [上大学以来，他一直在学中文。, 明年以来，我要去中国。, 以来上大学，他一直在学中文。]
+        answer: 0
+
+  - code: 四33
+    title: {zh: 在⋯⋯下, en: "在⋯⋯下: 'under (conditions, influence)'"}
+    structure: 在 + （noun 的）+ 影响 / 帮助 / 领导 / 情况 / 压力 + 下，⋯⋯
+    explanation: |
+      「在⋯⋯下」 frames the conditions or influence under which something happens. Typical nouns are 「影响」,
+      「帮助」, 「领导」, 「支持」, 「压力」, 「情况」 and 「条件」:
+
+      「在全国群众的压力下，政府释放了被捕的学生。」
+      「在这样的情况下，⋯⋯」
+
+      「在⋯⋯上」 means "in the area of, as regards" (「在这个问题上」), and 「在⋯⋯中」 means "in, during"
+      (「在战争中」). Choose by meaning: 「下」 for influence and conditions.
+    examples:
+      - {zh: 在全国群众的支持下，学生们的运动成功了。, en: "With the support of the public across the country, the students' movement succeeded."}
+      - {zh: 在非常艰苦的条件下，这所大学培养出了很多科学家。, en: "In very hard conditions, this university educated many scientists."}
+      - {zh: 在老师的帮助下，我读懂了这本小说。, en: "With my teacher's help, I understood this novel."}
+    exercises:
+      - id: g-四33-p1
+        type: multiple_choice
+        prompt: {zh: 哪个词是对的？“在父亲的影响____，他也喜欢上了中国文学。”}
+        options: [下, 上, 里]
+        answer: 0
+      - id: g-四33-p2
+        type: word_order
+        prompt: {zh: 把词语排成句子。}
+        tokens: [在, 朋友的, 帮助下, 他, 找到了, 工作]
+        translation: {en: "With his friends' help, he found a job."}
+
+  - code: 五05
+    title: {zh: 一向、依旧、仍旧, en: "一向 (always), 依旧 and 仍旧 (still)"}
+    structure: 一向 + verb / adj. ｜ 依旧 / 仍旧 + verb / adj.
+    explanation: |
+      Three time adverbs that are common in narrative.
+
+      **一向** means "always, all along": something has been true consistently, often a habit or a quality.
+      「他一向不爱说话。」 「我一向觉得，教书是我最喜欢的事。」
+
+      **依旧** and **仍旧** both mean "still, as before": something has not changed although time has passed
+      or circumstances have changed. They are more written than 「还是」: 「到七十年代末，很多农民仍旧吃
+      不饱饭。」 「十年过去了，他依旧住在那里。」 「依旧」 is a little more literary.
+    examples:
+      - {zh: 高老师一向喜欢教书，所以一直教到退休。, en: "Mr Gao had always loved teaching, so he taught until he retired."}
+      - {zh: 到了1978年，很多农民仍旧吃不饱饭。, en: "By 1978, many farmers still didn't have enough to eat."}
+      - {zh: 几十年过去了，这条老街依旧很安静。, en: "Decades have passed, and this old street is as quiet as ever."}
+    exercises:
+      - id: g-五05-p1
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "奶奶{1}很节约。虽然生活好了，她{2}喜欢穿旧衣服。"
+        answers: {1: [一向], 2: [仍旧, 依旧]}
+        word_bank: [一向, 仍旧, 以来]
+      - id: g-五05-p2
+        type: multiple_choice
+        prompt: {zh: “他一向很认真”是什么意思？}
+        options: [他一直都很认真, 他今天很认真, 他以后会很认真]
+        answer: 0
+
+  - code: 五46
+    title: {zh: 一旦⋯⋯，就⋯⋯, en: "一旦⋯⋯，就⋯⋯: 'once…, then…'"}
+    structure: 一旦 + condition / event，（subject）+ 就 + result
+    explanation: |
+      「一旦」 introduces something that may happen, or did happen, at some point, and 「就」 the result
+      that follows: "once…, (then)…". It often suggests the change is sudden or hard to undo:
+
+      「一旦战争爆发，老百姓就会遭受很大的灾难。」
+      「中文一旦学起来，就再也放不下了。」
+
+      Compare 「如果」, a neutral "if": 「一旦」 stresses the moment something happens.
+    examples:
+      - {zh: 一旦战争爆发，老百姓就会遭受很大的灾难。, en: "Once war breaks out, ordinary people suffer terribly."}
+      - {zh: 这种习惯一旦有了，就很难改。, en: "Once you have this habit, it's hard to change."}
+      - {zh: 一旦新办法确定了，就要在全国推行。, en: "Once a new method is settled, it has to be carried out nationwide."}
+    exercises:
+      - id: g-五46-p1
+        type: sentence_order
+        prompt: {zh: 把句子排成一段话。}
+        sentences: [这些老人的记忆很重要，, 一旦他们不在了，, 很多故事就没有人知道了。]
+      - id: g-五46-p2
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "{1}有了读书的习惯，{2}很难改了。"
+        answers: {1: [一旦], 2: [就]}
+        word_bank: [一旦, 就, 才]
+
+reviews:
+  - code: 三21
+    note: |
+      「自从」 (since) marks the starting point of a situation that has continued, and goes with 「以来」
+      above or with 「就」: 「自从修了公路，这儿的交通就方便多了。」
+    examples:
+      - {zh: 自从恢复了高考，不少年轻人有了上大学的机会。, en: "Since the university entrance exam was restored, many young people have had the chance to go to university."}

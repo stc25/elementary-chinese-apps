@@ -1,0 +1,51 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {en: "Match the terms with their meanings."}
+    pairs:
+      - [对照组, "control group"]
+      - [样本量, "sample size"]
+      - [偏差, "bias"]
+      - [跨学科, "interdisciplinary"]
+  - id: s-q2
+    type: multiple_choice
+    prompt: {en: "A machine translation renders 「差异无统计学意义」 as 'the difference is meaningless'. What does it mean?"}
+    options: ["The difference was not statistically significant.", "The difference has no meaning at all.", "There was no difference."]
+    answer: 0
+    checked: [差异, 无统计学意义]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「多中心研究」 What is it?"}
+    options: ["a multicentre study", "a study of many city centres", "a study with many questions"]
+    answer: 0
+    checked: [多中心, 研究]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "You have five minutes to decide whether a Chinese article is relevant to your research. What do you read?"}
+    options: ["the title, abstract, keywords and headings", "the whole introduction closely", "the references"]
+    answer: 0
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "「所谓城市外交，是指城市政府以城市的名义与外国城市开展的交往与合作。」 What is the head noun of the definition?"}
+    options: ["交往与合作 (exchange and co-operation)", "城市政府", "名义"]
+    answer: 0
+    checked: [所谓, 城市外交, 是指, 城市政府, 以, 名义, 外国, 开展, 交往, 合作]
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the prefixes with their English equivalents."}
+    pairs:
+      - [超-, "super-"]
+      - [反-, "anti-, counter-"]
+      - [亚-, "sub-"]
+      - [准-, "quasi-"]
+    checked: [超, 反, 亚]
+  - id: s-q7
+    type: true_false
+    statement: {en: "The humanities article argues that the scroll 'Along the River' is a reliable photograph of life in the Song capital."}
+    answer: false
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "What is the best use of machine translation for academic reading?"}
+    options: ["a first draft for gist; check every sentence you quote against the original", "a final translation you can quote directly", "never use it"]
+    answer: 0

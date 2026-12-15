@@ -1,0 +1,13 @@
+# Production image: the web app only (no course tools, no tests). Dev: requirements.txt.
+flask
+flask-sqlalchemy
+flask-login
+flask-wtf          # CSRF protection only; forms are plain HTML
+python-dotenv      # loads .env in development
+authlib            # University sign-in (Microsoft Entra ID, OpenID Connect)
+requests           # Ollama HTTP API
+pypinyin           # pinyin above Chinese text
+markdown           # grammar explanations and culture notes
+opencc             # traditional characters (the dictionary is in data/cedict/)
+gunicorn
+pyyaml

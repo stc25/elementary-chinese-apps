@@ -1,0 +1,120 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 旅行博客：乌镇的一天一夜, en: "Travel blog: a day and a night in Wuzhen"}
+    lines:
+      - zh: 早就听说乌镇很美，这个周末，我终于去了。
+      - zh: 早上八点，我从杭州出发，一路上都在看外面的风景，一个多小时就到了。为了不跟旅游团挤，我先去了比较安静的西栅。只见小河弯弯，两边都是白墙黑瓦的老房子，河上一条条小船慢慢地开过来，船上的人在跟桥上的朋友打招呼。那个情景，就像电影里似的。
+      - zh: 中午我去了东栅。东栅比西栅热闹得多，老街上人山人海，卖纪念品的、卖小吃的，一家挨着一家。说实话，有些商店卖的东西，在别的古镇也能买到，没什么特色。物价也比外面贵不少，一份小吃要四十块。
+      - zh: 不过，有两个地方让我印象很深：一个是染坊，院子里挂着的蓝花布又高又长，我拍来拍去，拍了几十张照片；还有一个是一个老人开的竹子手工店，他一边做，一边给我们讲这门手艺是怎么流传下来的。
+      - zh: 晚上我住在西栅的一家民宿。天黑以后，五颜六色的灯都亮了，小河、石桥和老房子都映在水里，美得不得了。我坐在河边，一直坐到十点多，才回去休息。
+      - zh: 我的感想：乌镇确实有点商业化，但是它的风景和文化依旧很迷人。建议大家住一晚，早上和晚上人少的时候，才能欣赏到真正的水乡。
+    glosses:
+      - [博客, bókè, blog]
+      - [出发, chūfā, to set off]
+      - [旅游团, lǚyóutuán, tour group]
+      - [白墙黑瓦, bái qiáng hēi wǎ, white walls and black tiles]
+      - [打招呼, dǎ zhāohu, to greet]
+      - [说实话, shuō shíhuà, to be honest]
+      - [特色, tèsè, special character]
+      - [挨着, āizhe, next to]
+      - [印象很深, yìnxiàng hěn shēn, to make a deep impression]
+      - [染坊, rǎnfáng, dye workshop]
+      - [院子, yuànzi, courtyard]
+      - [蓝花布, lánhuābù, blue-and-white printed cloth]
+      - [手工, shǒugōng, handmade]
+      - [手艺, shǒuyì, craft]
+      - [映, yìng, to be reflected]
+      - [石桥, shíqiáo, stone bridge]
+      - [真正, zhēnzhèng, real]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "Why did the blogger go to Xizha first?"}
+        options: [为了不跟旅游团挤, 因为西栅的东西便宜, 因为民宿在西栅]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 作者觉得东栅比西栅安静。}
+        answer: false
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "What did the blogger criticise about Dongzha?"}
+        options: [有些纪念品没特色，物价也贵, 风景不好看, 导游讲得不好]
+        answer: 0
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "What did the old man in the bamboo shop do?"}
+        options: [一边做东西，一边讲手艺的故事, 给大家拍照, 卖三白酒]
+        answer: 0
+      - id: r1-q5
+        type: true_false
+        statement: {zh: 作者建议大家在乌镇住一晚。}
+        answer: true
+
+  - id: r2
+    kind: notice
+    title: {zh: 景区游客须知, en: "Visitor information board"}
+    lines:
+      - zh: 乌镇景区游客须知
+      - zh: 开放时间：东栅　7:00—18:00　西栅　9:00—22:00（晚上景色最美，欢迎夜游）
+      - zh: 门票：请提前在网上买票，进景区时请带好身份证或护照。住在景区内民宿的游客，凭房卡免费进出。
+      - zh: 游船：东栅、西栅都有游船，每条船最多坐六人，请穿好救生衣，不要在船上站起来拍照。
+      - zh: 保护古镇，人人有责：
+      - zh: 一、景区内的老房子很多是文物，请不要在墙上写字、刻字。
+      - zh: 二、请把垃圾放进垃圾桶，不要往河里扔东西。
+      - zh: 三、景区内禁止吸烟，禁止放无人机。
+      - zh: 四、请尊重当地居民的生活，进入私人住宅前请先问一下。
+      - zh: 节假日游客较多，请注意安全，照顾好老人和孩子。
+      - zh: 服务电话：0573-XXXXXXXX
+    glosses:
+      - [景区, jǐngqū, scenic area]
+      - [须知, xūzhī, notice; things to know]
+      - [开放, kāifàng, to be open]
+      - [景色, jǐngsè, scenery]
+      - [夜游, yèyóu, night visit]
+      - [门票, ménpiào, entrance ticket]
+      - [提前, tíqián, in advance]
+      - [身份证, shēnfènzhèng, ID card]
+      - [内, nèi, inside]
+      - [凭, píng, on the strength of]
+      - [房卡, fángkǎ, room card]
+      - [免费, miǎnfèi, free of charge]
+      - [游船, yóuchuán, tourist boat]
+      - [救生衣, jiùshēngyī, life jacket]
+      - [人人有责, rén rén yǒu zé, it's everyone's responsibility]
+      - [刻字, kè zì, to carve characters]
+      - [垃圾桶, lājītǒng, rubbish bin]
+      - [扔, rēng, to throw]
+      - [禁止, jìnzhǐ, to forbid]
+      - [吸烟, xīyān, to smoke]
+      - [无人机, wúrénjī, drone]
+      - [当地, dāngdì, local]
+      - [私人住宅, sīrén zhùzhái, private house]
+      - [较, jiào, relatively]
+      - [安全, ānquán, safety]
+    checked: [XXXXXXXX]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "Which scenic zone is open in the evening?"}
+        options: [西栅, 东栅, 两个都是]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 住在西栅民宿的游客，进出景区要另外买票。}
+        answer: false
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "What should you NOT do on a tourist boat?"}
+        options: [站起来拍照, 穿救生衣, 六个人坐一条船]
+        answer: 0
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "Why must you not write on the walls?"}
+        options: [很多老房子是文物, 墙很干净, 警察会来]
+        answer: 0
+      - id: r2-q5
+        type: true_false
+        statement: {zh: 进别人的家以前，应该先问一下。}
+        answer: true

@@ -1,0 +1,69 @@
+texts:
+  - id: x1
+    kind: narrative
+    title: {zh: 范进中举, en: "Fan Jin passes the exam"}
+    lines:
+      - zh: 这个故事来自清朝吴敬梓的小说《儒林外史》。范进是一个穷读书人，他从二十岁开始参加科举，一直考到五十四岁，才考上了秀才。他家里很穷，跟老母亲和妻子住在一间小破房子里，常常吃不饱饭。
+      - zh: 范进的岳父姓胡，是个卖猪肉的，大家叫他胡屠户。他听说女婿考上了秀才，就拿着一块猪肉和一瓶酒来看他。可是他一进门就教训范进：“我把女儿嫁给你这个穷鬼，这么多年，不知道吃了多少苦！现在你中了秀才，以后做事要小心，别让人看不起。”
+      - zh: 不久，范进想去省城参加举人的考试，可是没有路费，就去跟岳父借钱。胡屠户一听，就骂起来：“你别做梦了！那些中举人的，都是天上的星星。你这个样子，还想中举人？”范进没办法，只好偷偷地去考了。考完回家，家里已经两三天没吃饭了。
+      - zh: 发榜那天早上，家里一点儿吃的都没有了。母亲让范进把家里唯一的一只母鸡拿到集市上去卖，换一点儿米回来煮粥。范进刚走，报喜的人就到了：“范进老爷中了举人！”邻居们赶紧跑到集市上，把他找了回来。
+      - zh: 范进看了报喜的帖子，拍了拍手，笑着说：“噫！好了！我中了！”说完，就往后一倒，晕了过去。大家用水把他弄醒，他又爬起来，一边拍手一边笑：“噫！好了！我中了！”一直跑到街上，头发也乱了，鞋也跑丢了。原来，他高兴得疯了。
+      - zh: 一个邻居出主意说：“他平时最怕谁？让那个人打他一个耳光，说‘你没中’，他一害怕，病就好了。”大家都说，他最怕的就是胡屠户。可是胡屠户不敢打：“他现在是举人老爷了，是天上的星星。打了天上的星星，我会倒霉的！”大家劝了半天，他喝了两碗酒，才打了范进一个耳光。范进果然清醒过来了。
+      - zh: 从那以后，胡屠户见人就说：“我这个女婿，学问又高，人又长得好，城里那么多有钱人家，谁比得上他！”当地一位姓张的有钱人也来拜访，送给范进银子和房子。没过几天，范进家就有了田地、房子和仆人。为了这个功名，范进几乎用了一辈子的时间。
+    checked: [不知道, 丢, 有钱人家, 一点儿, 几乎, 城里, 这么多年, 妻子, 往后, 穷, 弄醒, 看不起]
+    pinyin_overrides: {中举: zhòng jǔ, 中了: zhòng le, 没中: méi zhòng, 中举人: zhòng jǔ rén, 一倒: yì dǎo}
+    glosses:
+      - [破, pò, "broken-down; shabby"]
+      - [屠户, túhù, "butcher"]
+      - [嫁, jià, "(of a woman) to marry"]
+      - [穷鬼, qióngguǐ, "(insult) pauper, poor wretch"]
+      - [中, zhòng, "to pass (an exam); to hit the target"]
+      - [看不起, kànbuqǐ, "to look down on"]
+      - [省城, shěngchéng, "provincial capital"]
+      - [路费, lùfèi, "travel money"]
+      - [骂, mà, "to curse; to scold"]
+      - [做梦, zuòmèng, "to dream"]
+      - [偷偷, tōutōu, "secretly"]
+      - [发榜, fābǎng, "to publish the list of successful candidates"]
+      - [唯一, wéiyī, "only; sole"]
+      - [母鸡, mǔjī, "hen"]
+      - [集市, jíshì, "market"]
+      - [报喜, bàoxǐ, "to bring good news"]
+      - [老爷, lǎoye, "(old-fashioned) master; sir"]
+      - [赶紧, gǎnjǐn, "hurriedly; at once"]
+      - [帖子, tiězi, "notice; card"]
+      - [拍, pāi, "to clap; to pat"]
+      - [噫, yī, "(exclamation) ah!"]
+      - [晕, yūn, "to faint"]
+      - [爬, pá, "to climb; to crawl"]
+      - [疯, fēng, "mad; insane"]
+      - [出主意, chū zhǔyi, "to make a suggestion"]
+      - [耳光, ěrguāng, "slap in the face"]
+      - [倒霉, dǎoméi, "to have bad luck"]
+      - [劝, quàn, "to urge; to persuade"]
+      - [果然, guǒrán, "sure enough"]
+      - [清醒, qīngxǐng, "clear-headed; to come to one's senses"]
+      - [学问, xuéwen, "learning; scholarship"]
+      - [拜访, bàifǎng, "to pay a visit"]
+      - [银子, yínzi, "silver (money)"]
+      - [田地, tiándì, "farmland"]
+      - [仆人, púrén, "servant"]
+    exercises:
+      - id: x1-q1
+        type: multiple_choice
+        prompt: {en: "How old was Fan Jin when he passed the first level (秀才)?"}
+        options: [五十四岁, 二十岁, 三十岁]
+        answer: 0
+      - id: x1-q2
+        type: sentence_order
+        prompt: {en: "Put the events of the story in order."}
+        sentences: [胡屠户不借钱给范进, 范进去集市卖母鸡, 范进听说自己中了举人，高兴得疯了, 胡屠户打了范进一个耳光]
+      - id: x1-q3
+        type: true_false
+        statement: {zh: 范进中举以前，胡屠户就很尊敬他。}
+        answer: false
+      - id: x1-q4
+        type: multiple_choice
+        prompt: {en: "What does the author criticise in this story?"}
+        options: [人们为了考试和功名，把一切都看得太重, 学生不够勤奋, 胡屠户家里太穷了]
+        answer: 0

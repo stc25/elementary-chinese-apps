@@ -1,0 +1,38 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[想念, "to miss"], [悲伤, sad], [明亮, bright], [远方, "far away"]]
+  - id: s-q2
+    type: matching
+    prompt: {zh: 把诗人和作品连起来。}
+    pairs: [[李白, 静夜思], [杜甫, 春望], [苏轼, 水调歌头]]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "In Chinese poetry, what do willows usually suggest?"}
+    options: [送别, 春节, 战争]
+    answer: 0
+  - id: s-q4
+    type: gap_fill
+    text: "这首诗简单{1}优美。李白和杜甫{2}欣赏。"
+    answers: {1: [而], 2: [彼此]}
+    word_bank: [而, 彼此, 如此]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Which modern word is closest to 矣 at the end of a classical sentence?"}
+    options: [了, 吗, 的]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {zh: 把古诗里的字和现代汉语的词连起来。}
+    pairs: [[望, 看着], [思, 想念], [归, 回去]]
+  - id: s-q7
+    type: true_false
+    statement: {zh: 律诗一般有四句，绝句一般有八句。}
+    answer: false
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "What does 但愿人长久，千里共婵娟 wish for?"}
+    options: [大家都平安，虽然很远，也能一起看月亮, 早点回家看家人, 明年去月亮上旅行]
+    answer: 0

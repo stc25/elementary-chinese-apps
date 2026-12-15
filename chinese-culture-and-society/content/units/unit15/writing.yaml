@@ -1,0 +1,24 @@
+tasks:
+  - id: w1
+    title: {zh: 回顾：这门课让我感到意外的是⋯⋯, en: "Looking back: what surprised me in this course"}
+    situation:
+      zh: 这门课快结束了。请你写一段简短的反思，发在学习小组的网上论坛里，跟其他同学分享。
+      en: >-
+        The course is nearly over. Write a short reflection to share with other learners on your study group's
+        online forum.
+    task:
+      zh: 写一段反思：这门课里，关于中国的哪些内容让你感到意外或者改变了你的看法？举一两个具体的例子（比如某个单元、某篇文章、某首诗），说说为什么。最后总结你的收获，说说以后还想了解什么。至少用三个下面的词语或句型：此外、总之、拿⋯⋯来说、是⋯⋯的、随着、看待、误解、差异、借鉴、融合。
+      en: >-
+        Write a reflection: what about China surprised you or changed your view during this course? Give one
+        or two specific examples (a unit, a text, a poem) and say why. End by summing up what you gained and
+        what you'd like to explore next. Use at least three of 此外, 总之, 拿⋯⋯来说, 是⋯⋯的, 随着, 看待,
+        误解, 差异, 借鉴, 融合.
+    length: {min: 150, max: 250}
+    rubric: response
+    target_language: [此外, 总之, 拿⋯⋯来说, 是⋯⋯的, 随着, 看待, 误解, 差异, 借鉴, 融合]
+    model_answer:
+      zh: |-
+        上这门课以前，我对中国的了解主要来自英国的新闻，所以有不少误解。
+        这门课让我感到最意外的，是中国文化的多样。拿饮食来说，南方和北方的差异非常大；此外，每个地方的方言、戏曲和节日也都不一样。另一个让我意外的，是剑桥跟中国的联系：我每天都从国王学院前面走过，却不知道那里有一块刻着中文诗的石头。
+        随着学习的深入，我开始用不同的角度看待中国，也更理解了中国人的一些想法。
+        总之，这门课是很有收获的。以后，我还想多读一些中国现代文学，也希望有机会去杭州看看。

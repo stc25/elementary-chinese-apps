@@ -1,0 +1,188 @@
+points:
+  - code: 四62
+    title: {zh: 分数、百分数、倍数, en: "Fractions, percentages and multiples"}
+    structure: A分之B; 百分之X; X倍
+    checked: [分之, 百分之, 零点, 千分之, 是, 倍, 原来, 率]
+    explanation: |
+
+      - **Fractions:** 「A分之B」 = B/A. The whole comes first: 「三分之二」 = 2/3, literally "of three
+        parts, two".
+      - **Percentages:** 「百分之五十」 = 50%. Written texts use the % sign, but you still read it aloud as
+        百分之….
+      - **Decimals:** 「零点三」 = 0.3; 「十二点五」 = 12.5.
+      - **Multiples:** 「A是B的X倍」 = A is X times B. Be careful with 「增加了X倍」, which in careful
+        writing means "increased **by** X times" (so 增加了一倍 = doubled), and 「增加到X倍」 = increased
+        **to** X times.
+      - **Percentage points:** 「百分点」 is the difference between two percentages: from 20% to 25% is
+        「提高了5个百分点」, but 「提高了25%」 (a quarter higher).
+    examples:
+      - {zh: 这一百个汉字，我认识三分之二。, en: "Of these hundred characters, I know two thirds."}
+      - {zh: 今年的乘客人数是去年的三倍。, en: "There are three times as many passengers this year as last year."}
+      - {zh: 城镇化率从77.8%提高到78.4%，提高了0.6个百分点。, en: "The urbanisation rate rose from 77.8% to 78.4%, up 0.6 percentage points."}
+    exercises:
+      - id: l1-q1
+        type: matching
+        prompt: {en: "Match the Chinese with the figures."}
+        pairs:
+          - [三分之二, "2/3"]
+          - [四分之一, "1/4"]
+          - [百分之五, "5%"]
+          - [零点二五, "0.25"]
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "The unemployment rate goes from 4% to 5%. Which is correct?"}
+        options: ["提高了1个百分点", "提高了1%", "提高了5个百分点"]
+        answer: 0
+        explanation: {en: "The difference between two percentages is in 百分点. (In percent, the rise is 25%.)"}
+        checked: [失业率]
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "「A市的人口是B市的两倍。」 What does this mean?"}
+        options: ["City A has twice as many people as city B.", "City A has two more people than city B.", "City B has twice as many people as city A."]
+        answer: 0
+
+  - code: 四61
+    title: {zh: 概数, en: "Approximate numbers: 来, 多, 左右, 约, 近"}
+    structure: 数词 + 来 + 量词; 数词 + 多 + 量词; 约 / 近 + 数; 数 + 左右
+    checked: [来, 斤, 辆, 余, 近, 左右, 约, 本, 多, 个]
+    explanation: |
+      Statistics are exact, but texts about them are full of approximations:
+
+      | Form | Meaning | Example |
+      |---|---|---|
+      | 「十来个」 | ten or so (a little more or less) | 「十来本书」 |
+      | 「十多个」 / 「十余个」 | more than ten (11–19) | 「二十多万人」 |
+      | 「十个左右」 | about ten | 「1.3左右」 |
+      | 「约十个」 | about ten (written) | 「约3.5万人」 |
+      | 「近十个」 | nearly ten | 「近一半」 |
+      | 「上万」, 「上百万」 | tens of thousands, a million or more | 「花费上百万元」 |
+
+      「来」 and 「多」 go between the number and the measure word: 「五十来斤」, 「一百多辆」. With 万 and
+      亿 they come after the unit: 「三万多人」.
+    examples:
+      - {zh: 会议室里坐了五十来个人。, en: "There were fifty or so people in the meeting room."}
+      - {zh: 全市约有三百多所学校。, en: "The city has about three hundred-odd schools."}
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "「二十来个学生」 How many students?"}
+        options: ["about twenty", "more than twenty-two", "exactly twenty"]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "「近一半的居民」 How many residents?"}
+        options: ["nearly half", "over half", "exactly half"]
+        answer: 0
+      - id: l2-q3
+        type: word_order
+        prompt: {en: "\"more than 30,000 people\""}
+        tokens: [三, 万, 多, 人]
+
+  - beyond: "同比 / 环比; 占 / 达 / 约 / 较"
+    title: {zh: 数据用语, en: "The language of data: 同比, 环比, 占, 达, 约, 较"}
+    checked: [同比, 环比, 占, 达, 约, 较, 上月, 上年, 本月, 收入, 居住]
+    explanation: |
+      A few short written words appear in almost every sentence of a statistical text:
+
+      | Word | Meaning | Example |
+      |---|---|---|
+      | 「同比」 | compared with the same period last year | 「12月同比下降2.4%」 |
+      | 「环比」 | compared with the previous period | 「12月环比增长3.1%」 (on November) |
+      | 「占」 | to make up, to account for | 「占常住人口的26.1%」 |
+      | 「达」 | to reach (a high figure) | 「毛入学率达68.5%」 |
+      | 「约」 | about | 「约3.5万人」 |
+      | 「较」 | compared with; rather (written 比 / 比较) | 「较上年增长」, 「较高」 |
+
+      「同比」 and 「环比」 come directly before the verb of change: 「同比增长」, 「环比下降」. When you
+      see a percentage, always look for the word that says what it is compared with.
+    examples:
+      - {zh: 本月房价环比上涨0.3%，同比下降1.2%。, en: "House prices this month rose 0.3% on last month and fell 1.2% year on year."}
+      - {zh: 居住支出占消费支出的22.4%。, en: "Housing accounts for 22.4% of consumer spending."}
+      - {zh: 收入较上年增长4.8%。, en: "Incomes rose 4.8% compared with the previous year."}
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {en: "「3月房价环比上涨0.2%」 What is March compared with?"}
+        options: ["February", "March last year", "the average for last year"]
+        answer: 0
+      - id: l3-q2
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [同比, "year on year"]
+          - [环比, "on the previous period"]
+          - [占, "to account for"]
+          - [达, "to reach"]
+          - [较, "compared with"]
+      - id: l3-q3
+        type: select_word
+        prompt: {en: "「60岁及以上人口占常住人口的26.1%。」 Select the verb."}
+        tokens: [60岁及以上人口, 占, 常住人口的, 26.1%。]
+        answer: 1
+
+  - beyond: "增长了 / 增长到 / 翻了一番"
+    title: {zh: 增长了和增长到, en: "Changed by or changed to: 增长了, 增长到, 翻了一番"}
+    checked: [增长, 降到, 翻, 一番, 到, 两番, 增至, 降至, 至, 为, 减少, 降]
+    explanation: |
+      Chinese marks clearly whether a figure is the **amount of change** or the **new level**:
+
+      | Form | Meaning | Example |
+      |---|---|---|
+      | verb + 了 + figure | changed **by** | 「增长了5%」 (grew by 5%) |
+      | verb + 到 / 至 + figure | changed **to** | 「增长到5万人」 (grew to 50,000) |
+      | 「为」 + figure | was (the new level) | 「出生率为6.57‰」 |
+      | 「翻了一番」 | doubled (×2) | 「收入翻了一番」 |
+      | 「翻了两番」 | quadrupled (×4: doubled twice) | 「产量翻了两番」 |
+
+      「降到」, 「降至」 (fell to) and 「增至」 (rose to) are common in news. Read the small word before the
+      number every time: it changes the meaning completely.
+    examples:
+      - {zh: 出生人口从10.2万人降到6.8万人，减少了3.4万人。, en: "Births fell from 102,000 to 68,000, a fall of 34,000."}
+      - {zh: 十年来，人均收入翻了一番。, en: "Income per person has doubled in ten years."}
+    exercises:
+      - id: l4-q1
+        type: multiple_choice
+        prompt: {en: "「学生人数增长到1200人」 What do you know?"}
+        options: ["There are now 1,200 students.", "There are 1,200 more students.", "The number grew by 12%."]
+        answer: 0
+      - id: l4-q2
+        type: multiple_choice
+        prompt: {en: "「产量翻了两番」 Output was 100. What is it now?"}
+        options: ["400", "200", "300"]
+        answer: 0
+        explanation: {en: "Doubled twice: 100 → 200 → 400."}
+      - id: l4-q3
+        type: gap_fill
+        prompt: {en: "Births fell from 10.2万 to 6.8万. Fill in the gaps."}
+        text: "出生人口降{1}6.8万人，减少{2}3.4万人。"
+        answers: {1: [到, 至], 2: [了]}
+        word_bank: [到, 了, 为]
+
+  - code: 五43
+    title: {zh: 与⋯⋯相比, en: "Comparing in writing: 与……相比, 比……高出, 高于"}
+    structure: 与 / 跟 + A + 相比，B …; A 比 B 高出 + amount; A 高于 B
+    checked: [相比, 高出, 高于, 低于, 跟, 与, 收入, 农村, 跟上, 减少, 之一]
+    explanation: |
+      Written comparisons put the point of comparison first with 「与……相比」 (spoken 跟……相比):
+      「与上年相比，出生人口减少了0.2万人」.
+
+      Two other written patterns:
+
+      - 「A比B高出 + amount」: A is (amount) higher than B: 「农村居民收入增幅比城镇居民高出1.9个百分点」.
+      - 「A高于 / 低于B」: A is higher / lower than B, often with an amount after it:
+        「增幅高于城镇居民1.9个百分点」.
+    examples:
+      - {zh: 跟上次考试相比，这次没有那么难。, en: "Compared with the last exam, this one wasn't so hard."}
+      - {zh: 与2019年相比，2026年的出生人口减少了三分之一。, en: "Compared with 2019, births in 2026 were down by a third."}
+      - {zh: 城镇居民的收入比农村居民高出八成多。, en: "Urban residents' incomes are over 80% higher than rural residents'."}
+    exercises:
+      - id: l5-q1
+        type: multiple_choice
+        prompt: {en: "「与去年相比，今年的乘客增加了两成。」 What is compared with what?"}
+        options: ["this year's passengers with last year's", "last year's passengers with this year's goal", "two kinds of passengers"]
+        answer: 0
+      - id: l5-q2
+        type: select_word
+        prompt: {en: "「农村居民收入的增幅高于城镇居民1.9个百分点。」 Which word compares?"}
+        tokens: [农村居民收入的, 增幅, 高于, 城镇居民, 1.9个百分点。]
+        answer: 2

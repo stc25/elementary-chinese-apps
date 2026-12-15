@@ -1,0 +1,40 @@
+tasks:
+  - id: t1
+    title: {en: "Explaining a quotation: its source, meaning and use"}
+    text: r1
+    task:
+      en: |
+        The essay 「“和而不同”：一种古老智慧的现代意义」 quotes 《论语·学而》:
+
+        > 「礼之用，和为贵。」⋯⋯「知和而和，不以礼节之，亦不可行也。」
+
+        Write a short note in English for a colleague who reads no Chinese:
+
+        1. **Source and meaning.** Say where the quotation comes from and what it means in the original,
+           including the second sentence.
+        2. **Use.** Explain how the essay uses it and why the writer insists on quoting both sentences.
+        3. **Today.** In one or two sentences, say how 「和为贵」 is often used today, and whether you think
+           that use is faithful to the original.
+    length: {min: 120, max: 220}
+    rubric: analysis
+    key_points:
+      - {id: k1, en: "Source: the Analects (论语), chapter 学而 (the first chapter); the words of Confucius's school (a disciple, 有子, in the original)."}
+      - {id: k2, en: "Meaning: in the use of ritual/propriety (礼), harmony is the most valuable thing; but harmony pursued for its own sake, without being regulated by ritual, will not work."}
+      - {id: k3, en: "Use in the essay: to show that Confucian harmony is conditional, tied to 礼 (shared norms and order), and to warn against quoting only the first half and so simplifying Confucius."}
+      - {id: k4, en: "Links to the essay's argument: harmony is not 'muddling through' (和稀泥) or agreeing with everyone (乡原); it presupposes principles."}
+      - {id: k5, en: "Today: 和为贵 is often used to mean 'avoid conflict, keep the peace'; a reasoned view on whether this loses the condition of 礼 in the original."}
+    model_answer:
+      en: |
+        The quotation comes from the first chapter (学而) of the Analects, the sayings of Confucius and his
+        school. The first sentence says that in the practice of ritual propriety (礼), harmony is what
+        matters most. The second adds a condition: if you pursue harmony simply for its own sake and do not
+        regulate it by 礼, it will not work either.
+
+        The essay quotes both sentences because its argument is that Confucian harmony has conditions. The
+        writer points out that many people quote only 「和为贵」 and so simplify Confucius: harmony in the
+        Analects depends on 礼, the norms and order a society shares. This supports the essay's main claim
+        that 「和而不同」 is not "muddling through" or agreeing with everyone, but presupposes principles.
+
+        Today 「和为贵」 is often used to mean "let's avoid a quarrel", in business or in families. That is
+        close to the first sentence but drops the second: in the original, peace without shared rules is
+        not real harmony, so the everyday use is only half faithful.

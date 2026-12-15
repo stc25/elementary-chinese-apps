@@ -1,0 +1,19 @@
+texts:
+  - id: r1
+    kind: email
+    title: {zh: 一封邮件, en: "An email"}
+    lines:
+      - zh: 作为项目负责人，陈教授非常忙。
+    exercises:
+      - id: r1-q1
+        type: true_false
+        statement: {zh: 陈教授很忙。}
+        answer: true
+        units: [1]
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "Who leads the project?"}
+        options: [陈教授, 林晓]
+        answer: 0
+        units: [1]
+        grammar: [四18]

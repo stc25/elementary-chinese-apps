@@ -1,0 +1,26 @@
+unit: 2
+title: {zh: 出发之前, en: "Before departure"}
+hero: {image: unit02.jpg, alt: "Alex packs a suitcase in her Cambridge flat while Lena chats on the sofa and Professor Chen smiles from a video call on a laptop."}
+
+can_do:
+  - {id: cd1, en: "I can talk about plans and arrangements, with dates and times."}
+  - {id: cd2, en: "I can ask for and give practical advice."}
+  - {id: cd3, en: "I can understand a checklist and informal messages with practical tips."}
+  - {id: cd4, en: "I can write an email confirming arrangements and asking questions."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 要准备的事情真多, en: "So much to prepare"}
+  lines:
+    - {speaker: narrator, zh: 七月初，运河大学给Alex寄来了邀请函。她将作为访问学者，在杭州工作一年。}
+    - {speaker: narrator, zh: 国际处的赵老师在邮件里提醒她：申请签证需要体检证书，最好尽快去体检，晚了可能来不及。}
+    - {speaker: narrator, zh: Alex马上预订了体检时间。医生说，去中国以前不用打针。}
+    - {speaker: narrator, zh: 下个星期，她和陈教授开了一次视频会议，讨论到杭州以后的安排。陈教授说，学校可以先给她一个临时宿舍，好让她有时间慢慢找房子。}
+    - {speaker: narrator, zh: 林晓把他的朋友莉娜介绍给了Alex。莉娜是德国人，在运河大学做博士后，已经在杭州住了两年。}
+    - {speaker: narrator, zh: 莉娜在微信上给了她很多建议：“出发前一定要下载几个软件。在中国，买东西、坐车都要用手机。”}
+    - {speaker: narrator, zh: 八月中，签证终于办好了。Alex买了八月二十八号的机票，在北京转机，晚上到杭州。}
+    - {speaker: narrator, zh: 她看着空空的箱子想：要带的东西太多了，从哪儿开始收拾呢？}
+  glosses:
+    - [国际处, guójìchù, international office]
+  audio: ep.mp3

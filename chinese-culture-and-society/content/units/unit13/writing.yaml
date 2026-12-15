@@ -1,0 +1,29 @@
+tasks:
+  - id: w1
+    title: {zh: 总结一份经济报告, en: "Summarise an economic report"}
+    situation:
+      zh: 你们系要和杭州的一所大学合作，需要一份关于杭州经济的背景材料。老师请你根据下面的数字，用中文写一段简短的总结。
+      en: >-
+        Your department is starting a collaboration with a university in Hangzhou and needs background material on Hangzhou's economy. Your tutor asks you to
+        write a short summary in Chinese based on the figures below.
+    task:
+      zh: |-
+        根据下面的数字（虚构的数据，仅供练习），写一段经济总结：说明总体情况，介绍两三个最重要的变化，分析可能的原因，最后简单说说前景。至少用三个下面的词语或句型：由于、因而、从而、加上、一年比一年、占、达到、同比增长、总体。
+        · 全市生产总值：两万一千亿元，同比增长百分之五点五
+        · 网上零售额：一万二千亿元，同比增长百分之八，占全市零售总额的百分之四十五
+        · 快递业务量：五十亿件，同比增长百分之十五
+        · 新招聘的大学毕业生：比去年减少百分之三
+        · 房价：同比下跌百分之四
+      en: >-
+        Using the figures (fictional, for practice only), write a short economic summary: the overall picture,
+        the two or three most important changes, possible reasons, and a brief word on the outlook. Use at
+        least three of 由于, 因而, 从而, 加上, 一年比一年, 占, 达到, 同比增长, 总体.
+    length: {min: 150, max: 250}
+    rubric: response
+    target_language: [由于, 因而, 从而, 加上, 一年比一年, 占, 达到, 同比增长, 总体, 前景, 消费者, 行业]
+    model_answer:
+      zh: |-
+        去年，杭州的经济总体比较平稳，全市生产总值达到两万一千亿元，同比增长百分之五点五。
+        增长最快的是电子商务。网上零售额同比增长百分之八，已经占全市零售总额的百分之四十五。快递行业也发展得很快，业务量同比增长了百分之十五。由于阿里巴巴等企业在杭州，加上网上购物越来越方便，网购的人一年比一年多，从而带动了物流等相关行业。
+        不过，也有一些问题。新招聘的大学毕业生比去年少了百分之三，房价也下跌了百分之四，消费者因而不太敢花钱。
+        总的来看，杭州经济的前景还是比较好，可是要注意就业和房地产的问题。

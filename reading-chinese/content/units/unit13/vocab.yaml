@@ -1,0 +1,311 @@
+# Unit 13 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 国家和政治, en: "State and politics"}
+    words:
+      - {word: 帝国, pinyin: dìguó, pos: n., en: "empire",
+         example: {zh: 当时的日本人把中国叫作“老大帝国”。, en: "The Japanese at the time called China an 'aged empire'."}, checked: [当时, 老大, 本人]}
+      - {word: 政权, pinyin: zhèngquán, pos: n., en: "political power; regime",
+         example: {zh: 各地军阀互相争夺政权。, en: "Warlords everywhere fought each other for power."}, checked: [军阀, 争夺]}
+      - {word: 国会, pinyin: guóhuì, pos: n., en: "parliament",
+         example: {zh: 1913年，中华民国第一届国会在北京开会。, en: "In 1913 the first parliament of the Republic of China met in Beijing."}, checked: [中华民国, 届]}
+      - {word: 国民, pinyin: guómín, pos: n., en: "citizen(s), the people of a nation",
+         example: {zh: 梁启超认为，要救国，先要改变国民的思想。, en: "Liang Qichao believed that to save the nation, people's ideas had to change first."}, checked: [梁启超, 救国]}
+      - {word: 民族, pinyin: mínzú, pos: n., en: "nation, people; ethnic group",
+         example: {zh: 鲁迅问：现在没有声音的民族是哪几种？, en: "Lu Xun asked which peoples now had no voice."}, checked: [鲁迅]}
+      - {word: 祖国, pinyin: zǔguó, pos: n., en: "motherland, one's country",
+         example: {zh: 他在国外生活了二十年，一直想回祖国。, en: "He lived abroad for twenty years and always wanted to return to his country."}}
+      - {word: 领袖, pinyin: lǐngxiù, pos: n., en: "leader",
+         example: {zh: 他是当时学生运动的领袖之一。, en: "He was one of the leaders of the student movement of the time."}, checked: [当时, 之一]}
+      - {word: 危机, pinyin: wēijī, pos: n., en: "crisis",
+         example: {zh: 1900年前后，清朝面临严重的危机。, en: "Around 1900 the Qing dynasty faced a serious crisis."}, checked: [前后, 清朝, 严重, 年前]}
+      - {word: 威胁, pinyin: wēixié, pos: "v./n.", en: "to threaten; threat",
+         example: {zh: 战争威胁着人们的生活。, en: "War threatened people's lives."}}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [帝国, "empire"]
+          - [政权, "political power"]
+          - [国会, "parliament"]
+          - [民族, "nation, people"]
+          - [领袖, "leader"]
+          - [危机, "crisis"]
+
+  - id: v2
+    title: {zh: 战争和军队, en: "War and the army"}
+    words:
+      - {word: 战争, pinyin: zhànzhēng, pos: n., en: "war",
+         example: {zh: 战争结束以后，很多人回到了家乡。, en: "After the war many people went back to their home towns."}, checked: [家乡]}
+      - {word: 战场, pinyin: zhànchǎng, pos: n., en: "battlefield",
+         example: {zh: 这个小镇曾经是战场。, en: "This small town was once a battlefield."}, checked: [小镇, 曾经]}
+      - {word: 战斗, pinyin: zhàndòu, pos: "n./v.", en: "battle, fighting; to fight",
+         example: {zh: 战斗进行了三天三夜。, en: "The fighting went on for three days and nights."}}
+      - {word: 军队, pinyin: jūnduì, pos: n., en: "army, armed forces",
+         example: {zh: 那时候各地都有自己的军队。, en: "In those days every region had its own army."}}
+      - {word: 部队, pinyin: bùduì, pos: n., en: "(army) unit, troops",
+         example: {zh: 部队在城外停了下来。, en: "The troops stopped outside the city."}}
+      - {word: 将军, pinyin: jiāngjūn, pos: n., en: "general",
+         example: {zh: 这位将军年轻时读过很多书。, en: "This general read widely when he was young."}}
+      - {word: 士兵, pinyin: shìbīng, pos: n., en: "soldier",
+         example: {zh: 很多士兵是农村来的年轻人。, en: "Many of the soldiers were young men from the countryside."}}
+      - {word: 敌人, pinyin: dírén, pos: n., en: "enemy",
+         example: {zh: 他们把旧思想看作最大的敌人。, en: "They saw old ideas as their greatest enemy."}, checked: [看作]}
+      - {word: 进攻, pinyin: jìngōng, pos: "v./n.", en: "to attack, to advance; offensive",
+         example: {zh: 敌人从北面进攻。, en: "The enemy attacked from the north."}, checked: [北面]}
+      - {word: 攻击, pinyin: gōngjī, pos: "v./n.", en: "to attack (also in words); attack",
+         example: {zh: 新派学者常常受到旧派的攻击。, en: "Scholars of the new school were often attacked by the old school."}, checked: [学者, 派]}
+      - {word: 占领, pinyin: zhànlǐng, pos: v., en: "to occupy, to capture",
+         example: {zh: 1937年底，南京被日本军队占领。, en: "At the end of 1937 Nanjing was occupied by the Japanese army."}, checked: [底]}
+      - {word: 夺取, pinyin: duóqǔ, pos: v., en: "to seize, to capture",
+         example: {zh: 他们想用武力夺取政权。, en: "They wanted to seize power by force."}, checked: [武力]}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [战场, "battlefield"]
+          - [将军, "general"]
+          - [士兵, "soldier"]
+          - [敌人, "enemy"]
+          - [占领, "to occupy"]
+          - [夺取, "to seize"]
+
+  - id: v3
+    title: {zh: 反抗和斗争, en: "Resistance and struggle"}
+    words:
+      - {word: 抵抗, pinyin: dǐkàng, pos: v., en: "to resist (an attack)",
+         example: {zh: 当地人民抵抗了三个月。, en: "The local people held out for three months."}, checked: [当地]}
+      - {word: 反抗, pinyin: fǎnkàng, pos: v., en: "to revolt, to resist (oppression)",
+         example: {zh: 小说里的年轻人反抗旧家庭。, en: "The young people in the novel rebel against the old family."}}
+      - {word: 斗争, pinyin: dòuzhēng, pos: "n./v.", en: "struggle; to struggle, to fight",
+         example: {zh: 新旧思想的斗争持续了很多年。, en: "The struggle between new and old ideas went on for many years."}, checked: [持续, 多年]}
+      - {word: 压迫, pinyin: yāpò, pos: "v./n.", en: "to oppress; oppression",
+         example: {zh: 他们认为，旧礼教压迫了妇女。, en: "They argued that the old moral code oppressed women."}, checked: [礼教, 妇女]}
+      - {word: 解放, pinyin: jiěfàng, pos: "v./n.", en: "to liberate; liberation",
+         example: {zh: 新文化运动提倡个人的解放。, en: "The New Culture Movement called for the liberation of the individual."}, checked: [新文化运动, 个人]}
+      - {word: 抗议, pinyin: kàngyì, pos: "v./n.", en: "to protest; protest",
+         example: {zh: 学生们上街抗议政府的决定。, en: "Students took to the streets to protest against the government's decision."}, checked: [上街, 决定]}
+      - {word: 游行, pinyin: yóuxíng, pos: "v./n.", en: "to march, to demonstrate; demonstration, parade",
+         example: {zh: 1919年5月4日，北京的学生举行游行。, en: "On 4 May 1919 students in Beijing held a demonstration."}, checked: [举行]}
+      - {word: 罢工, pinyin: bàgōng, pos: "v./n.", en: "to go on strike; strike",
+         example: {zh: 上海的工人罢工，支持学生。, en: "Workers in Shanghai went on strike in support of the students."}}
+      - {word: 牺牲, pinyin: xīshēng, pos: "v./n.", en: "to sacrifice; to die (for a cause); sacrifice",
+         example: {zh: 很多年轻人在战争中牺牲了。, en: "Many young people died in the war."}, checked: [多年]}
+      - {word: 奋斗, pinyin: fèndòu, pos: "v./n.", en: "to strive, to work hard (for a goal); struggle",
+         example: {zh: 他为教育事业奋斗了一生。, en: "He devoted his whole life to education."}, checked: [事业, 一生]}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [抵抗, "to resist (an attack)"]
+          - [压迫, "to oppress"]
+          - [解放, "to liberate"]
+          - [抗议, "to protest"]
+          - [罢工, "to go on strike"]
+          - [牺牲, "to sacrifice"]
+      - id: v3-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "学生上街{1}，工人{2}，支持学生。"
+        answers: {1: [游行, 抗议], 2: [罢工]}
+        word_bank: [游行, 罢工, 占领]
+        checked: [上街]
+
+  - id: v4
+    title: {zh: 思想和精神, en: "Ideas and spirit"}
+    words:
+      - {word: 思想, pinyin: sīxiǎng, pos: n., en: "thought, ideas, ideology",
+         example: {zh: 蔡元培主张思想自由。, en: "Cai Yuanpei stood for freedom of thought."}, checked: [蔡元培, 主张]}
+      - {word: 精神, pinyin: jīngshén, pos: n., en: "spirit, mind",
+         example: {zh: “五四”精神对后来影响很大。, en: "The spirit of May Fourth had a great influence on later times."}}
+      - {word: 信仰, pinyin: xìnyǎng, pos: "n./v.", en: "belief, faith; to believe in",
+         example: {zh: 每个人都有信仰的自由。, en: "Everyone has freedom of belief."}}
+      - {word: 真理, pinyin: zhēnlǐ, pos: n., en: "truth",
+         example: {zh: 大学是追求真理的地方。, en: "A university is a place for seeking the truth."}, checked: [追求]}
+      - {word: 觉悟, pinyin: juéwù, pos: "v./n.", en: "to come to understand; awareness, consciousness",
+         example: {zh: 他们希望唤起国民的觉悟。, en: "They hoped to awaken the people's awareness."}, checked: [唤起]}
+      - {word: 意志, pinyin: yìzhì, pos: n., en: "will, willpower",
+         example: {zh: 意志薄弱的人容易放弃。, en: "People with a weak will give up easily."}, checked: [薄弱, 放弃]}
+      - {word: 革新, pinyin: géxīn, pos: "v./n.", en: "to reform, to innovate; reform",
+         example: {zh: 鲁迅把“文学革命”叫作“文学革新”。, en: "Lu Xun called the 'literary revolution' a 'literary reform'."}, checked: [鲁迅, 文学]}
+      - {word: 进步, pinyin: jìnbù, pos: "v./n./adj.", en: "to progress; progress; progressive",
+         example: {zh: 少年进步，则国进步。, en: "If the young progress, the nation progresses."}, checked: [则]}
+      - {word: 落后, pinyin: luòhòu, pos: "adj./v.", en: "backward; to fall behind",
+         example: {zh: 他们常常问：中国为什么这样落后？, en: "They often asked: why is China so backward?"}}
+      - {word: 继承, pinyin: jìchéng, pos: v., en: "to inherit, to carry on",
+         example: {zh: 我们要继承前人留下的文化。, en: "We should carry on the culture left by those before us."}, checked: [前人]}
+      - {word: 先锋, pinyin: xiānfēng, pos: n., en: "vanguard, pioneer",
+         example: {zh: 青年是新文化运动的先锋。, en: "Young people were the vanguard of the New Culture Movement."}, checked: [新文化运动]}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [信仰, "belief, faith"]
+          - [真理, "truth"]
+          - [觉悟, "awareness"]
+          - [意志, "willpower"]
+          - [继承, "to carry on"]
+          - [先锋, "vanguard"]
+      - id: v4-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "他们认为，中国{1}的原因在于国民的{2}。"
+        answers: {1: [落后], 2: [思想]}
+        word_bank: [落后, 思想, 进攻]
+        checked: [在于]
+
+  - id: v5
+    title: {zh: 文学和艺术, en: "Literature and the arts"}
+    words:
+      - {word: 散文, pinyin: sǎnwén, pos: n., en: "prose; essay",
+         example: {zh: 鲁迅写了很多散文和杂文。, en: "Lu Xun wrote many essays and short polemical pieces."}, checked: [鲁迅, 杂文]}
+      - {word: 诗歌, pinyin: shīgē, pos: n., en: "poetry, poems",
+         example: {zh: 胡适是最早用白话写诗歌的人之一。, en: "Hu Shi was one of the first to write poetry in the vernacular."}, checked: [胡适, 白话, 之一]}
+      - {word: 文艺, pinyin: wényì, pos: n., en: "literature and the arts",
+         example: {zh: 这本杂志主要发表文艺作品。, en: "The magazine mainly publishes literary and artistic works."}, checked: [杂志, 作品]}
+      - {word: 悲剧, pinyin: bēijù, pos: n., en: "tragedy",
+         example: {zh: 这个故事是一个家庭的悲剧。, en: "The story is the tragedy of a family."}}
+      - {word: 戏曲, pinyin: xìqǔ, pos: n., en: "traditional Chinese opera",
+         example: {zh: 京剧是中国戏曲的一种。, en: "Peking opera is one kind of traditional Chinese opera."}, checked: [京剧]}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [散文, "prose, essay"]
+          - [诗歌, "poetry"]
+          - [文艺, "literature and the arts"]
+          - [悲剧, "tragedy"]
+          - [戏曲, "traditional opera"]
+
+  - id: v6
+    title: {zh: 感情和评价, en: "Feelings and judgements"}
+    words:
+      - {word: 英雄, pinyin: yīngxióng, pos: n., en: "hero",
+         example: {zh: 在孩子眼里，闰土是一个小英雄。, en: "In the child's eyes, Runtu was a little hero."}, checked: [闰土, 眼里]}
+      - {word: 英勇, pinyin: yīngyǒng, pos: adj., en: "brave, heroic",
+         example: {zh: 士兵们英勇地抵抗。, en: "The soldiers resisted bravely."}}
+      - {word: 光荣, pinyin: guāngróng, pos: "adj./n.", en: "glorious, honourable; glory",
+         example: {zh: 他觉得当老师是一件光荣的事。, en: "He felt that being a teacher was an honour."}}
+      - {word: 光辉, pinyin: guānghuī, pos: "n./adj.", en: "radiance, brilliance; brilliant",
+         example: {zh: 太阳的光辉照着大地。, en: "The sun's light shone on the land."}, checked: [大地]}
+      - {word: 愤怒, pinyin: fènnù, pos: "adj./n.", en: "angry, indignant; anger",
+         example: {zh: 消息传来，人们非常愤怒。, en: "When the news arrived, people were furious."}, checked: [传来]}
+      - {word: 悲惨, pinyin: bēicǎn, pos: adj., en: "tragic, miserable",
+         example: {zh: 小说写了农民悲惨的生活。, en: "The story describes the miserable life of the peasants."}, checked: [农民]}
+      - {word: 毁, pinyin: huǐ, pos: v., en: "to destroy, to ruin",
+         example: {zh: 这座老房子在战争中被毁了。, en: "The old house was destroyed in the war."}}
+      - {word: 灭, pinyin: miè, pos: v., en: "to destroy, to wipe out; to put out (a fire)",
+         example: {zh: 有人担心，不读古书，中国的文化就会灭亡。, en: "Some feared that if old books were not read, Chinese culture would die out."}, checked: [古书, 灭亡, 担心]}
+    exercises:
+      - id: v6-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [英雄, "hero"]
+          - [光荣, "honour, glory"]
+          - [愤怒, "anger"]
+          - [悲惨, "miserable"]
+          - [毁, "to destroy"]
+          - [灭, "to wipe out"]
+
+theme:
+  - {word: 革命, pinyin: gémìng, en: "revolution"}
+  - {word: 启蒙, pinyin: qǐméng, en: "enlightenment"}
+  - {word: 侵略, pinyin: qīnlüè, en: "aggression, invasion"}
+  - {word: 封建, pinyin: fēngjiàn, en: "feudal"}
+  - {word: 推翻, pinyin: tuīfān, en: "to overthrow"}
+  - {word: 宪法, pinyin: xiànfǎ, en: "constitution"}
+  - {word: 知识分子, pinyin: zhīshi fènzǐ, en: "intellectual(s)"}
+  - {word: 亦, pinyin: yì, en: "also (classical: = 也)"}
+  - {word: 盖, pinyin: gài, en: "for, because; probably (classical, at the start of a sentence)"}
+  - {word: 乃, pinyin: nǎi, en: "to be; then; only then (classical)"}
+  - {word: 白话, pinyin: báihuà, en: "vernacular Chinese"}
+  - {word: 文言, pinyin: wényán, en: "Classical Chinese"}
+  - {word: 白话文, pinyin: báihuàwén, en: "writing in the vernacular"}
+  - {word: 文言文, pinyin: wényánwén, en: "writing in Classical Chinese"}
+  - {word: 列强, pinyin: lièqiáng, en: "the (foreign) powers"}
+  - {word: 军阀, pinyin: jūnfá, en: "warlord"}
+  - {word: 共和, pinyin: gònghé, en: "republic; republicanism"}
+  - {word: 民国, pinyin: Mínguó, en: "the Republic of China (1912–49 on the mainland)"}
+  - {word: 救国, pinyin: jiùguó, en: "to save the nation"}
+  - {word: 竖排, pinyin: shùpái, en: "vertical layout"}
+  - {word: 句读, pinyin: jùdòu, en: "pauses in classical texts (traditional punctuation)"}
+  - {word: 标点, pinyin: biāodiǎn, en: "punctuation"}
+  - {word: 文白夹杂, pinyin: wén bái jiāzá, en: "a mix of classical and vernacular"}
+  - {word: 吾, pinyin: wú, en: "I; my (classical)"}
+  - {word: 汝, pinyin: rǔ, en: "you (classical)"}
+  - {word: 尔, pinyin: ěr, en: "you; thus (classical)"}
+  - {word: 惟, pinyin: wéi, en: "only (classical)"}
+  - {word: 焉, pinyin: yān, en: "classical final particle; how?"}
+  - {word: 辛亥革命, pinyin: Xīnhài Gémìng, en: "the 1911 Revolution"}
+  - {word: 五四运动, pinyin: Wǔsì Yùndòng, en: "the May Fourth Movement (1919)"}
+  - {word: 新文化运动, pinyin: Xīn Wénhuà Yùndòng, en: "the New Culture Movement"}
+  - {word: 德先生, pinyin: Dé xiānsheng, en: "'Mr Democracy'"}
+  - {word: 赛先生, pinyin: Sài xiānsheng, en: "'Mr Science'"}
+  - {word: 国民性, pinyin: guómínxìng, en: "national character"}
+  - {word: 抗日战争, pinyin: Kàngrì Zhànzhēng, en: "the War of Resistance against Japan (1937–45)"}
+
+word_building:
+  intro: |
+    Three elements built much of the political vocabulary of the early twentieth century, often through
+    Japanese: 「主义」 (-ism), 「民」 (people) and 「国」 (country, nation).
+  morphemes:
+    - morpheme: 主义
+      pinyin: zhǔyì
+      meaning: "-ism, doctrine"
+      explanation: |
+        「主义」 after a noun or adjective makes an -ism: 「民族主义」 (nationalism), 「个人主义」
+        (individualism). In 蔡元培's phrase 「兼容并包主义」 it means a principle or policy. Many of these words
+        came into Chinese from Japanese around 1900.
+      examples:
+        - [民族主义, mínzú zhǔyì, "nationalism"]
+        - [个人主义, gèrén zhǔyì, "individualism"]
+        - [帝国主义, dìguó zhǔyì, "imperialism"]
+        - [现实主义, xiànshí zhǔyì, "realism"]
+        - [浪漫主义, làngmàn zhǔyì, "romanticism"]
+    - morpheme: 民
+      pinyin: mín
+      meaning: "the people, citizens"
+      explanation: |
+        「民」 is the people as opposed to the rulers: 「国民」 (citizens), 「人民」 (the people), 「民主」
+        (democracy: the people as master), 「民国」 (the Republic), 「农民」 (peasants). 梁启超's 「新民」
+        means "renewing the people".
+      examples:
+        - [国民, guómín, "citizens"]
+        - [民主, mínzhǔ, "democracy"]
+        - [民国, Mínguó, "the Republic of China"]
+        - [农民, nóngmín, "peasant, farmer"]
+        - [民间, mínjiān, "among the people; popular, folk"]
+    - morpheme: 国
+      pinyin: guó
+      meaning: "country, nation, state"
+      explanation: |
+        「国」 is the nation or the state. At the start of a word it means "national": 「国语」 (the national
+        language, used for 白话 in schools from 1920), 「国民」, 「国会」. At the end it names a kind of state:
+        「帝国」 (empire), 「祖国」 (motherland). 「救国」 (saving the nation) was the great theme of the age.
+      examples:
+        - [国语, guóyǔ, "national language"]
+        - [国会, guóhuì, "parliament"]
+        - [帝国, dìguó, "empire"]
+        - [救国, jiùguó, "to save the nation"]
+        - [爱国, àiguó, "patriotic"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "「1920年，小学的“国文”改为“国语”。」 What changed?"}
+      options: ["Primary schools began to teach the national (vernacular) language instead of classical writing.", "Primary schools stopped teaching Chinese.", "Primary schools began to teach foreign languages."]
+      answer: 0
+      checked: [国文, 国语, 改为]
+    - id: wb-q2
+      type: matching
+      prompt: {en: "Match the words with their meanings."}
+      pairs:
+        - [民族主义, "nationalism"]
+        - [民主, "democracy"]
+        - [救国, "to save the nation"]

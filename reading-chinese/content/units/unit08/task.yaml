@@ -1,0 +1,43 @@
+tasks:
+  - id: t1
+    title: {en: "Comparing two reports of the same study"}
+    text: r4
+    task:
+      en: |
+        Texts 3 and 4 report the same study, one in the style of a mainland news site and one in the style
+        of a Taiwan news site. A colleague who doesn't read Chinese asks you whether they say the same
+        thing. Write a short comparison in English:
+
+        - **the study and its main finding**, in two or three sentences (the same in both);
+        - **how the reports differ in form**: script, punctuation, and at least three words that differ;
+        - **how they differ in content**: whose voice each report adds, what each stresses, and what one
+          says that the other does not;
+        - **your view**: which report gives a reader a fairer picture of what the study shows, and why?
+    length: {min: 100, max: 250}
+    rubric: analysis
+    key_points:
+      - {id: k1, en: "The study: researchers surveyed over 5,000 undergraduates at five Asian universities, 300 wore wristbands for two weeks; those who watched short videos for over two hours before bed fell asleep about 40 minutes later, slept less deeply and were about twice as likely to feel tired and unable to concentrate."}
+      - {id: k2, en: "Form: simplified vs traditional characters; “ ” vs 「」; e.g. 短视频/短影音, 质量/品質, 屏幕/螢幕, 算法/演算法, 智能手环/智慧手環, 数据/資料, 软件/軟體, 刷/滑."}
+      - {id: k3, en: "Voices: the mainland report quotes a psychology professor in Beijing and links to a Ministry of Education notice on phones in schools; the Taiwan report interviews a student and the head of a Taipei sleep centre."}
+      - {id: k4, en: "Stress: the mainland report adds universities teaching sleep and time management (policy, self-management); the Taiwan report opens with a question to the reader and is more personal and practical (rely on the environment, not willpower)."}
+      - {id: k5, en: "Both mention the limits: the study shows a link, not cause and effect; people who can't sleep may reach for their phones. A fair view weighs how prominently each report puts this."}
+    model_answer:
+      en: |
+        **The study:** Researchers surveyed over 5,000 undergraduates at five Asian universities, and 300
+        of them wore smart wristbands for two weeks. Students who watched short videos for more than two
+        hours before bed fell asleep about 40 minutes later, slept less deeply, and were about twice as
+        likely to feel tired and unable to concentrate during the day.
+
+        **Form:** Text 3 is in simplified characters with “ ” quotation marks; Text 4 is in traditional
+        characters with 「」. The words differ too: short videos are 短视频 vs 短影音, quality 质量 vs 品質,
+        screen 屏幕 vs 螢幕, algorithm 算法 vs 演算法, and you 刷 videos on the mainland but 滑 them in Taiwan.
+
+        **Content:** The mainland report quotes a Beijing psychology professor and ends with a Ministry of
+        Education notice on phones in schools and with universities adding sleep to induction courses; its
+        angle is guidance and self-management. The Taiwan report opens with a question to the reader,
+        interviews a student who tried leaving her phone outside her room, and quotes the head of a Taipei
+        sleep clinic; it is more personal and practical.
+
+        **My view:** Both mention that the study shows a link, not a cause. The two are about equally fair;
+        the Taiwan report's student story is vivid but is one person's experience, while the mainland
+        report's policy context goes slightly beyond the study itself.

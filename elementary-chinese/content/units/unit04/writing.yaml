@@ -1,0 +1,20 @@
+tasks:
+  - id: w1
+    title: {en: "Message to Mr Sun: reporting a problem"}
+    situation: {en: "You have lived in your new flat for less than a week. The water heater has broken and the kitchen pipe is leaking. Mr Sun said on the phone that he has no time until the weekend."}
+    task:
+      en: >-
+        Write a WeChat message to your landlord, Mr Sun. Describe the two problems and when they started,
+        explain politely why they can't wait until the weekend, and ask him to arrange a repair sooner,
+        suggesting a day and time when you can be at home. You can also ask who pays if the property
+        management does the repair.
+      zh: 给房东孙先生发一条微信：说说房子有什么问题、什么时候开始的，客气地说明为什么不能等到周末，请他早一点安排人来修理，并建议一个你在家的时间。你也可以问问，如果请物业来修，修理费由谁付。
+    length: {min: 80, max: 150}
+    rubric: email
+    target_language: [要是……就……, 一天比一天, 格外, 把……修好, 维修 / 修理, 跟……相比]
+    model_answer:
+      zh: |-
+        孙先生，您好！我是602的莫安。
+        有两个问题想麻烦您：一是热水器坏了，从前天早上开始就没有热水了；二是厨房的水管漏水，地上每天都是水。
+        天气一天比一天冷，没有热水洗澡格外不方便。您说周末才有时间，能不能早一点找人来修理？要是明天下午有人来，我就可以在家等。
+        另外，要是请物业来修，修理费应该怎么付？请您告诉我。谢谢您！

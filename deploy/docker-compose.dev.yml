@@ -1,0 +1,54 @@
+# Local dev stack: the three apps with the Flask debug server (code and content mounted, so edits show
+# on reload) behind a local Caddy that applies the same path prefixes as lcapps.
+#   docker compose -f docker-compose.dev.yml up -d --build
+#   http://localhost:8080/elementary-chinese/   /reading-chinese/   /chinese-culture-and-society/
+# Or each app at a site root, without a prefix: http://localhost:5050 (elementary), :5051 (culture),
+# :5052 (reading). Put OLLAMA_API_KEY in the shell or a .env here to try LLM feedback.
+name: lcapps-dev
+
+x-dev: &dev
+  restart: unless-stopped
+  command: ["flask", "--app", "wsgi", "run", "--debug", "--host", "0.0.0.0", "--port", "8000"]
+  environment: &dev-env
+    APP_ENV: development
+    SECRET_KEY: dev-only-not-secret
+    OLLAMA_URL: ${OLLAMA_URL:-https://ollama.com}
+    OLLAMA_MODEL: ${OLLAMA_MODEL:-kimi-k3}
+    OLLAMA_API_KEY: ${OLLAMA_API_KEY:-}
+
+services:
+  elementary-chinese:
+    <<: *dev
+    build: ../elementary-chinese
+    ports: ["127.0.0.1:5050:8000"]
+    environment: {<<: *dev-env, COOKIE_PATH: /elementary-chinese}
+    volumes: ["../elementary-chinese/app:/app/app:ro", "../elementary-chinese/content:/app/content:ro",
+              "elementary-instance:/app/instance"]
+
+  chinese-culture-and-society:
+    <<: *dev
+    build: ../chinese-culture-and-society
+    ports: ["127.0.0.1:5051:8000"]
+    environment: {<<: *dev-env, COOKIE_PATH: /chinese-culture-and-society}
+    volumes: ["../chinese-culture-and-society/app:/app/app:ro", "../chinese-culture-and-society/content:/app/content:ro",
+              "culture-instance:/app/instance"]
+
+  reading-chinese:
+    <<: *dev
+    build: ../reading-chinese
+    ports: ["127.0.0.1:5052:8000"]
+    environment: {<<: *dev-env, COOKIE_PATH: /reading-chinese}
+    volumes: ["../reading-chinese/app:/app/app:ro", "../reading-chinese/content:/app/content:ro",
+              "reading-instance:/app/instance"]
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports: ["127.0.0.1:8080:8080"]
+    volumes: ["./Caddyfile.dev:/etc/caddy/Caddyfile:ro"]
+    depends_on: [elementary-chinese, reading-chinese, chinese-culture-and-society]
+
+volumes:
+  elementary-instance:
+  reading-instance:
+  culture-instance:

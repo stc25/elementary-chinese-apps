@@ -1,0 +1,225 @@
+points:
+  - code: 六20
+    focus: 而
+    title: {zh: 连词“而”, en: "而: and, but, whereas"}
+    structure: A，而B (contrast); A而B (and; and yet)
+    checked: [学界, 后者, 即, 新市民, 归属感, 研究, 相对, 而是, 务, 近年来, 从不]
+    explanation: |
+      「而」 is the most common connective of written Chinese. It joins two clauses or two adjectives, and
+      the relation between them comes from the meaning:
+
+      | Use | Example | Meaning |
+      |---|---|---|
+      | **contrast** (whereas, but) | 学界对前几类问题讨论较多，而对后者关注相对较少。 | … whereas the latter has had little attention |
+      | **not A but B** | 融入不是单方面的适应，而是双向的互动。 | not … but … |
+      | **and, and yet** (two adjectives) | 简单而有效 | simple and (yet) effective |
+      | **purpose, manner** (verb 而 verb) | 因工作而来 | came because of work |
+
+      In academic writing the contrast use is the one to watch: a sentence of the form 「A⋯⋯，而B⋯⋯」 often
+      states the gap that an article fills. The second half, after 「而」, usually carries the point.
+    examples:
+      - {zh: 过去，许多外来务工人员只在城市工作几年；而近年来，越来越多的人在城市长期居住。, en: "In the past, many migrant workers worked in the city for only a few years, whereas in recent years more and more people have settled there."}
+      - {zh: 经常参加的新市民，归属感为3.85分；而从不参加的，只有2.64分。, en: "New residents who often take part score 3.85 for belonging, whereas those who never do score only 2.64."}
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "「学界对就业问题讨论较多，而对归属感关注较少。」 What does 而 do here?"}
+        options: ["It contrasts two topics: one well studied, one neglected.", "It adds a second reason.", "It gives a result."]
+        answer: 0
+        checked: [学界, 归属感, 就业]
+      - id: l1-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gap."}
+        text: "社区融入不是新市民单方面的适应，{1}是新老居民之间的互动。"
+        answers: {1: [而]}
+        word_bank: [而, 则, 且]
+        checked: [新市民, 单方面, 之间, 且]
+
+  - beyond: "则 in contrast"
+    focus: 则
+    title: {zh: 对比的“则”, en: "则 in contrast: A ⋯⋯，B 则 ⋯⋯"}
+    structure: A + 谓语，B + 则 + 谓语
+    checked: [桥西, 景苑, 前者, 后者, 新市民, 心理, 融入, 维度, 食堂, 提供]
+    explanation: |
+      「则」 comes **after the subject** of the second clause and sets it against the first: "A does this,
+      **while B** does that". The two subjects are what is being compared.
+
+      | Example | Meaning |
+      |---|---|
+      | 经济融入是前提，心理融入**则**是最后的阶段。 | economic integration comes first, while psychological integration is the last stage |
+      | 前者是“进入”一个已有的社区，后者**则**是“共同建立”一个新的社区。 | the former …, while the latter … |
+      | 以往研究多从就业出发，刘文**则**把目光放在社区生活上。 | earlier research …, whereas Liu's article … |
+
+      Compare 「而」: 「而」 comes at the start of the clause, before the subject; 「则」 comes after it.
+      The two are often used together: 「⋯⋯，而B则⋯⋯」. (「则」 also means "then" in conditions, as in
+      「否则」 (otherwise); that use returns in Unit 13.)
+    examples:
+      - {zh: 在桥西社区，食堂提供了见面的理由；在景苑社区，共同的生活问题则把居民联系在一起。, en: "In Qiaoxi, the canteen gives people a reason to meet; in Jingyuan, it is shared problems that bring residents together."}
+    exercises:
+      - id: l2-q1
+        type: select_word
+        prompt: {en: "Which is the second thing being compared? Select it."}
+        tokens: [经济融入, 是, 前提，, 心理融入, 则, 是, 最后的阶段]
+        answer: 3
+        checked: [经济, 心理, 融入, 前提]
+      - id: l2-q2
+        type: word_order
+        tokens: [本地居民, 多为老年人，, 景苑社区的居民, 则, 大多是年轻人]
+        translation: {en: "The local residents are mostly old, while the residents of Jingyuan are mostly young."}
+        checked: [景苑, 多为, 大多]
+
+  - beyond: "hedging and stance"
+    title: {zh: 学术语言的分寸, en: "Hedging and stance: how sure is the writer?"}
+    checked: [笔者, 一般认为, 在一定程度上, 有待, 不无道理, 值得注意的是, 显然, 似乎, 未必, 研究, 学界, 结论, 房, 忽视]
+    explanation: |
+      Academic Chinese shows how sure the writer is, and how far they agree with others, with a set of
+      fixed phrases. Learn them as signals: they tell you how much weight a sentence carries.
+
+      | Phrase | Meaning | Strength |
+      |---|---|---|
+      | 显然, 无疑 | clearly, without doubt | strong |
+      | 研究发现, 本文认为, 笔者认为 | the study finds; I argue | the author's own claim |
+      | 一般认为, 学界普遍认为 | it is generally held | the common view (often about to be questioned) |
+      | 在一定程度上 | to a certain extent | limited |
+      | 可能, 似乎, 未必 | may, seems, not necessarily | tentative |
+      | 不无道理 | not without reason | partial agreement (usually followed by 但) |
+      | 值得注意的是 | it is worth noting that | draws attention to a point |
+      | 有待进一步研究 | needs further research | the question is open |
+
+      「笔者」 ("the present writer") is how an author says "I". 「一般认为」 often opens a sentence whose
+      view the author is about to challenge: watch for 「然而」 or 「但」 after it.
+    examples:
+      - {zh: 一般认为，经济融入是心理融入的前提。然而，从访谈资料来看，一些仍在租房的新市民同样表现出较强的归属感。, en: "It is generally held that economic integration is a precondition of psychological integration. However, the interviews show that some new residents who still rent also have a strong sense of belonging."}
+      - {zh: 这种看法不无道理，但它在一定程度上忽视了城市社区本身的变化。, en: "This view is not without reason, but to some extent it overlooks the changes in city neighbourhoods themselves."}
+    exercises:
+      - id: l3-q1
+        type: matching
+        prompt: {en: "Match each phrase with what it signals."}
+        pairs:
+          - [一般认为, "the common view in the field"]
+          - [不无道理, "partial agreement"]
+          - [在一定程度上, "a limited claim"]
+          - [有待进一步研究, "an open question"]
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {en: "「一般认为，户籍制度是主要障碍。然而⋯⋯」 What is the writer probably about to do?"}
+        options: ["question the common view", "agree with the common view", "give a definition"]
+        answer: 0
+        checked: [户籍, 障碍]
+      - id: l3-q3
+        type: multiple_choice
+        prompt: {en: "Which sentence makes the most cautious claim?"}
+        options: ["参加活动可能在一定程度上提高了归属感。", "显然，参加活动提高了归属感。", "研究发现，参加活动提高了归属感。"]
+        answer: 0
+        checked: [归属感, 研究发现]
+
+  - beyond: "reporting others: 指出 / 认为 / 提出 / 强调"
+    title: {zh: 转述他人观点, en: "Reporting others: 指出, 认为, 提出, 强调"}
+    structure: 某人 + 指出 / 认为 / 提出 / 强调 + ⋯⋯
+    checked: [帕克, 杨帆, 帕特南, 有学者, 学界, 同化, 阶段, 维度, 社会资本, 观点, 质疑, 反驳, 指出, 强调, 包括, 依次, 而是]
+    explanation: |
+      In a literature review, every sentence reports **someone**. Find the subject and the reporting verb,
+      and the rest of the sentence is that person's view, not necessarily the author's.
+
+      | Verb | Meaning | What it tells you |
+      |---|---|---|
+      | 认为 | holds, thinks | a view or interpretation |
+      | 指出 | points out | the author accepts it as true |
+      | 提出 | puts forward | a new idea, model or concept |
+      | 强调 | stresses | what the scholar thinks most important |
+      | 发现 | finds | a research result |
+      | 质疑 | questions | doubts someone else's view |
+      | 反驳 | refutes | argues against it |
+
+      The choice of verb shows the author's stance: 「指出」 suggests agreement ("rightly points out"),
+      「认为」 is neutral, and a view introduced by 「有学者认为」 is often about to be criticised.
+      The subject may be a name, 「有学者」 (some scholars), 「学界」 (the field) or 「本文」 (this
+      article). A footnote number after the clause (①) tells you where the view comes from.
+    examples:
+      - {zh: 杨帆提出，城市融入包括经济、社会、文化和心理四个维度。, en: "Yang Fan proposes that integration into the city has four dimensions: economic, social, cultural and psychological."}
+      - {zh: 但也有学者指出，四个维度并不是依次发展的，而是相互影响的。, en: "But some scholars point out that the four dimensions do not develop one after another but influence each other."}
+    exercises:
+      - id: l4-q1
+        type: matching
+        prompt: {en: "Match the verbs with their meanings."}
+        pairs:
+          - [指出, "to point out"]
+          - [提出, "to put forward"]
+          - [强调, "to stress"]
+          - [质疑, "to question"]
+      - id: l4-q2
+        type: select_word
+        prompt: {en: "Whose view is reported here? Select the subject of the reporting verb."}
+        tokens: [帕特南, 认为，, 人们在邻里交往中, 形成的, 信任和关系网络, 是一种, “社会资本”]
+        answer: 0
+        checked: [帕特南, 邻里, 交往, 信任, 社会资本]
+      - id: l4-q3
+        type: multiple_choice
+        prompt: {en: "「有学者认为，新市民依然依赖老乡网络。」 Is this the author's own view?"}
+        options: ["No: it is another scholar's view, which the author may go on to question.", "Yes: it is the author's main claim.", "It is a finding of this study."]
+        answer: 0
+        checked: [老乡]
+
+  - code: 五26
+    title: {zh: 从⋯⋯来看, en: "从⋯⋯来看: judging from …, in terms of …"}
+    structure: 从 + 名词 + 来看 / 看，⋯⋯
+    checked: [研究, 问卷, 访谈, 资料, 方法, 台湾, 经验]
+    explanation: |
+      「从⋯⋯来看」 gives the basis or the point of view of a judgement: "judging from …", "from the point
+      of view of …". In academic writing it introduces the evidence that follows:
+
+      - 「从问卷结果来看」: judging from the questionnaire results
+      - 「从访谈资料来看」: judging from the interviews
+      - 「从已有研究来看」: judging from existing research
+      - 「从方法上看」: in terms of method
+      - 「从实践的角度来看」: from a practical point of view
+
+      The noun in the middle tells you what kind of evidence or which angle the sentence uses: a quick
+      way to see whether a claim rests on figures, interviews or earlier work.
+    examples:
+      - {zh: 从问卷结果来看，新市民的归属感低于本地居民。, en: "Judging from the questionnaire results, new residents feel less sense of belonging than local residents."}
+    exercises:
+      - id: l5-q1
+        type: matching
+        prompt: {en: "What kind of evidence or angle does each phrase introduce?"}
+        pairs:
+          - [从问卷结果来看, "survey figures"]
+          - [从访谈资料来看, "what interviewees said"]
+          - [从已有研究来看, "earlier research"]
+          - [从方法上看, "the method"]
+        checked: [问卷, 访谈, 资料]
+      - id: l5-q2
+        type: word_order
+        tokens: [从访谈资料来看，, 互动, 主要发生在, 三类场景中]
+        translation: {en: "Judging from the interviews, interaction mainly takes place in three kinds of setting."}
+        checked: [访谈, 资料, 互动, 场景]
+
+  - code: 四30
+    title: {zh: （自）⋯⋯以来, en: "（自）⋯⋯以来: since …"}
+    structure: （自 / 自从）+ 时间 / 事件 + 以来，⋯⋯
+    checked: [改革开放, 世纪, 年代, 户籍, 研究, 自, 转向]
+    explanation: |
+      「⋯⋯以来」 means "since …", up to now. The starting point can be a date, a period or an event:
+      「2015年以来」, 「21世纪以来」, 「改革开放以来」 (since reform and opening up, i.e. since 1978).
+      Formal writing often adds 「自」 in front: 「自改革开放以来」. 「近年来」 (in recent years) and
+      「长期以来」 (for a long time) are fixed phrases of the same kind.
+
+      The verb that follows usually describes a change that is still going on: 「研究的重点逐步从经济层面
+      转向社会和文化层面」. Compare 「⋯⋯以后」 (after …), which does not imply "up to now".
+    examples:
+      - {zh: 自改革开放以来，中国经历了规模最大的人口流动。, en: "Since reform and opening up, China has seen the largest movement of people in history."}
+      - {zh: 21世纪以来，研究的重点逐步从经济层面转向社会和文化层面。, en: "Since the start of the 21st century, the focus of research has shifted step by step from the economic to the social and cultural."}
+    exercises:
+      - id: l6-q1
+        type: multiple_choice
+        prompt: {en: "「2015年以来建成的商品房小区」 When were the compounds built?"}
+        options: ["from 2015 up to now", "before 2015", "in 2015 only"]
+        answer: 0
+        checked: [商品房]
+      - id: l6-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gap."}
+        text: "{1}改革开放以来，大批外来人口进入城市。"
+        answers: {1: [自, 自从]}
+        word_bank: [自, 从而, 由于]
+        checked: [改革开放, 外来, 人口, 大批, 自]

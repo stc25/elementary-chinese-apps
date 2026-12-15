@@ -1,0 +1,30 @@
+tasks:
+  - id: t1
+    title: {en: "Summarise a news item in three sentences"}
+    text: r2
+    task:
+      en: |
+        Your research group follows news about care for older people in China. Summarise the **third**
+        news item in Text 2 (「本市出台措施关爱独居老人」) in **three sentences** of English:
+
+        1. what has happened, who did it and when;
+        2. the main measures;
+        3. when they start.
+
+        Give the figures accurately.
+    length: {min: 40, max: 120}
+    rubric: summary
+    key_points:
+      - {id: k1, en: "The city's civil affairs bureau has recently issued guidelines (an implementation plan) on caring for older people who live alone."}
+      - {id: k2, en: "About 35,000 older people in the city live alone, many of them 'empty-nesters' whose children work elsewhere."}
+      - {id: k3, en: "Neighbourhood staff will visit them regularly at home, and people over 80 will get an emergency call device free of charge."}
+      - {id: k4, en: "50 new canteens will offer cheaper lunches and dinners for older people."}
+      - {id: k5, en: "The services will be introduced gradually from January next year."}
+    model_answer:
+      en: |
+        The city's civil affairs bureau has recently issued guidelines on caring for older people who live
+        alone, of whom there are about 35,000 in the city, many with children working elsewhere ("empty
+        nesters", 「空巢老人」). Under the guidelines, neighbourhood staff will visit them at home
+        regularly, people over 80 will get an emergency call device free of charge, and 50 new canteens will
+        serve them cheaper lunches and dinners. The services will be introduced gradually from January next
+        year (「将于明年1月起陆续实施」).

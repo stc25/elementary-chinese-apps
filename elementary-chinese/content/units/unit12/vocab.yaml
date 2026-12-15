@@ -1,0 +1,321 @@
+# Unit 12 vocabulary: 60 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 做报告, en: "Giving a talk"}
+    words:
+      - word: 演讲
+        pinyin: yǎnjiǎng
+        pos: v./n.
+        en: to give a speech; speech, talk
+        example: {zh: 她的演讲很精彩，大家都很喜欢。, en: "Her talk was excellent; everyone loved it."}
+      - word: 讲座
+        pinyin: jiǎngzuò
+        pos: n.
+        en: lecture, talk (series)
+        example: {zh: 明天下午有一个关于老小区改造的讲座。, en: "There's a lecture on renovating old estates tomorrow afternoon."}
+      - word: 大纲
+        pinyin: dàgāng
+        pos: n.
+        en: outline
+        example: {zh: 先写一个大纲，再写报告。, en: "Write an outline first, then the report."}
+      - word: 结构
+        pinyin: jiégòu
+        pos: n.
+        en: structure
+        example: {zh: 这个报告的结构很清楚。, en: "This report has a very clear structure."}
+      - word: 逻辑
+        pinyin: luójí
+        pos: n.
+        en: logic
+        example: {zh: 你这几段话之间的逻辑不太清楚。, en: "The logic linking these paragraphs isn't very clear."}
+      - word: 幻灯片
+        pinyin: huàndēngpiàn
+        pos: n.
+        en: slide(s)
+        example: {zh: 每张幻灯片上的字不要太多。, en: "Don't put too many words on each slide."}
+      - word: 展示
+        pinyin: zhǎnshì
+        pos: v.
+        en: to show, to display, to present
+        example: {zh: 下面我给大家展示一下调查的结果。, en: "Next I'll show you the results of the survey."}
+      - word: 呈现
+        pinyin: chéngxiàn
+        pos: v.
+        en: to present, to appear
+        example: {zh: 数据用图表呈现，大家一看就懂。, en: "If the data is presented in charts, everyone understands it at a glance."}
+      - word: 展现
+        pinyin: zhǎnxiàn
+        pos: v.
+        en: to show, to reveal
+        example: {zh: 这些照片展现了小区四十年的变化。, en: "These photos show forty years of change on the estate."}
+      - word: 示范
+        pinyin: shìfàn
+        pos: v./n.
+        en: to demonstrate; model, example
+        example: {zh: 林晓先示范了一下，然后让Alex试试。, en: "Lin Xiao demonstrated first, then let Alex have a try."}
+      - word: 反馈
+        pinyin: fǎnkuì
+        pos: n./v.
+        en: feedback; to give feedback
+        example: {zh: 谢谢您的反馈，我马上改。, en: "Thank you for your feedback; I'll make the changes straight away."}
+      - word: 启发
+        pinyin: qǐfā
+        pos: v./n.
+        en: to inspire; inspiration
+        example: {zh: 您的意见对我很有启发。, en: "Your comments have given me a lot to think about."}
+
+  - id: v2
+    title: {zh: 数据和变化, en: "Data and trends"}
+    words:
+      - word: 图表
+        pinyin: túbiǎo
+        pos: n.
+        en: chart, graph, table
+        example: {zh: 这个图表说明了居民人数的变化。, en: "This chart shows the change in the number of residents."}
+      - word: 比例
+        pinyin: bǐlì
+        pos: n.
+        en: proportion, ratio
+        example: {zh: 小区里老人的比例越来越高。, en: "The proportion of older people on the estate is getting higher and higher."}
+      - word: 比重
+        pinyin: bǐzhòng
+        pos: n.
+        en: proportion, share (of a total)
+        example: {zh: 租房的居民在小区人口中占的比重不小。, en: "Tenants make up a considerable share of the estate's population."}
+      - word: 上升
+        pinyin: shàngshēng
+        pos: v.
+        en: to rise, to go up
+        example: {zh: 愿意参加议事会的居民比例上升了。, en: "The proportion of residents willing to attend council meetings has risen."}
+      - word: 上涨
+        pinyin: shàngzhǎng
+        pos: v.
+        en: to rise (prices, water level)
+        example: {zh: 这几年房租上涨了不少。, en: "Rents have gone up quite a lot in recent years."}
+      - word: 增强
+        pinyin: zēngqiáng
+        pos: v.
+        en: to strengthen, to increase
+        example: {zh: 居民参与的意识增强了。, en: "Residents' awareness of taking part has grown stronger."}
+      - word: 减轻
+        pinyin: jiǎnqīng
+        pos: v.
+        en: to lighten, to reduce
+        example: {zh: 区里的补贴可以减轻居民的负担。, en: "District subsidies can ease the burden on residents."}
+      - word: 幅度
+        pinyin: fúdù
+        pos: n.
+        en: range, extent (of change)
+        example: {zh: 比例有所上升，但是幅度不大。, en: "The proportion has risen somewhat, but not by much."}
+      - word: 对比
+        pinyin: duìbǐ
+        pos: v./n.
+        en: to compare, to contrast; contrast
+        example: {zh: 我们把两个小区的数据做了一个对比。, en: "We compared the data from the two estates."}
+      - word: 差距
+        pinyin: chājù
+        pos: n.
+        en: gap, disparity
+        example: {zh: 愿意参与和真正参与之间，还有很大的差距。, en: "There's still a big gap between being willing to take part and actually taking part."}
+      - word: 差别
+        pinyin: chābié
+        pos: n.
+        en: difference
+        example: {zh: 业主和租房的人看法差别很大。, en: "The views of owners and tenants differ greatly."}
+      - word: 相等
+        pinyin: xiāngděng
+        pos: v.
+        en: to be equal
+        example: {zh: 男的和女的人数差不多相等。, en: "The numbers of men and women are roughly equal."}
+
+  - id: v3
+    title: {zh: 做研究, en: "Doing research"}
+    words:
+      - word: 文献
+        pinyin: wénxiàn
+        pos: n.
+        en: (academic) literature, documents
+        example: {zh: 写报告以前，要先看相关的文献。, en: "Before writing the report, you need to read the relevant literature."}
+      - word: 案例研究
+        pinyin: ànlì yánjiū
+        pos: n.
+        en: case study
+        example: {zh: 我们选了运北小区做案例研究。, en: "We chose the Yunbei estate as a case study."}
+      - word: 论点
+        pinyin: lùndiǎn
+        pos: n.
+        en: argument, main point
+        example: {zh: 你的论点是什么？用一个句子说清楚。, en: "What's your argument? Put it in one sentence."}
+      - word: 来源
+        pinyin: láiyuán
+        pos: n.
+        en: source
+        example: {zh: 每张图表都要写清楚数据来源。, en: "Each chart needs a clear data source."}
+      - word: 参考
+        pinyin: cānkǎo
+        pos: v.
+        en: to consult, to refer to
+        example: {zh: 这些材料可以给你参考。, en: "You can use these materials for reference."}
+      - word: 证实
+        pinyin: zhèngshí
+        pos: v.
+        en: to confirm, to verify
+        example: {zh: 问卷的结果证实了我们访谈时的发现。, en: "The questionnaire results confirmed what we found in the interviews."}
+      - word: 原理
+        pinyin: yuánlǐ
+        pos: n.
+        en: principle (how something works)
+        example: {zh: 这个方法的原理其实很简单。, en: "The principle behind this method is actually very simple."}
+      - word: 模式
+        pinyin: móshì
+        pos: n.
+        en: model, pattern, mode
+        example: {zh: 每个城市的改造模式都不一样。, en: "Every city has its own model of renovation."}
+      - word: 机制
+        pinyin: jīzhì
+        pos: n.
+        en: mechanism, system
+        example: {zh: 小区需要一个让大家都能说话的机制。, en: "The estate needs a system that lets everyone have a say."}
+      - word: 成效
+        pinyin: chéngxiào
+        pos: n.
+        en: effect, results
+        example: {zh: 这个办法已经有了一些成效。, en: "This approach is already showing some results."}
+      - word: 初步
+        pinyin: chūbù
+        pos: adj.
+        en: initial, preliminary
+        example: {zh: 这只是初步的结果，还要再分析。, en: "This is only a preliminary result; it needs further analysis."}
+      - word: 题材
+        pinyin: tícái
+        pos: n.
+        en: subject matter, theme
+        example: {zh: 老小区是很多纪录片的题材。, en: "Old estates are the subject of many documentaries."}
+
+  - id: v4
+    title: {zh: 分析和描写, en: "Analysing and describing"}
+    words:
+      - word: 概括
+        pinyin: gàikuò
+        pos: v.
+        en: to summarise, to sum up
+        example: {zh: 请你用三句话概括一下主要的发现。, en: "Please sum up the main findings in three sentences."}
+      - word: 详细
+        pinyin: xiángxì
+        pos: adj.
+        en: detailed
+        example: {zh: 详细的数据可以放在附件里。, en: "The detailed data can go in an appendix."}
+      - word: 仔细
+        pinyin: zǐxì
+        pos: adj.
+        en: careful, thorough
+        example: {zh: 陈教授仔细地看了她的报告。, en: "Professor Chen read her report carefully."}
+      - word: 思考
+        pinyin: sīkǎo
+        pos: v.
+        en: to think deeply, to reflect
+        example: {zh: 这个问题值得我们好好思考。, en: "This question deserves careful thought."}
+      - word: 思维
+        pinyin: sīwéi
+        pos: n.
+        en: thinking, way of thinking
+        example: {zh: 中西方的思维方式有一些不同。, en: "There are some differences between Chinese and Western ways of thinking."}
+      - word: 材料
+        pinyin: cáiliào
+        pos: n.
+        en: material(s), data
+        example: {zh: 汇报的材料要提前发给区里。, en: "The presentation materials must be sent to the district in advance."}
+      - word: 系列
+        pinyin: xìliè
+        pos: n.
+        en: series
+        example: {zh: 区里做了一系列的改造工作。, en: "The district has carried out a series of renovation projects."}
+      - word: 类型
+        pinyin: lèixíng
+        pos: n.
+        en: type, kind
+        example: {zh: 我们把居民分成了三个类型。, en: "We divided the residents into three types."}
+      - word: 特征
+        pinyin: tèzhēng
+        pos: n.
+        en: characteristic, feature
+        example: {zh: 老龄化是这个小区最明显的特征。, en: "Ageing is this estate's most obvious feature."}
+      - word: 性质
+        pinyin: xìngzhì
+        pos: n.
+        en: nature, character (of something)
+        example: {zh: 这两个问题的性质不一样。, en: "These two problems are different in nature."}
+      - word: 层次
+        pinyin: céngcì
+        pos: n.
+        en: level, layer; arrangement (of ideas)
+        example: {zh: 你的报告层次很清楚。, en: "Your report is very clearly laid out."}
+      - word: 形容
+        pinyin: xíngróng
+        pos: v.
+        en: to describe
+        example: {zh: 周大爷用“一家人”来形容以前的邻居。, en: "Old Mr Zhou describes his old neighbours as \"one family\"."}
+
+  - id: v5
+    title: {zh: 学术表达, en: "Academic phrases"}
+    words:
+      - word: 此外
+        pinyin: cǐwài
+        pos: conj.
+        en: in addition, besides
+        example: {zh: 此外，我们还访谈了十八位居民。, en: "In addition, we interviewed eighteen residents."}
+      - word: 总之
+        pinyin: zǒngzhī
+        pos: conj.
+        en: in short, in a word
+        example: {zh: 总之，居民愿意参与，但是缺少机会。, en: "In short, residents are willing to take part but lack the opportunity."}
+      - word: 可见
+        pinyin: kějiàn
+        pos: conj.
+        en: it can be seen that, so
+        example: {zh: 只有两成的人参加过议事会，可见参与的比例还很低。, en: "Only 20% have attended a council meeting, which shows participation is still low."}
+      - word: 即使
+        pinyin: jíshǐ
+        pos: conj.
+        en: even if
+        example: {zh: 即使时间不多，也要把主要的发现讲清楚。, en: "Even if time is short, the main findings must be made clear."}
+      - word: 在于
+        pinyin: zàiyú
+        pos: v.
+        en: to lie in, to consist in
+        example: {zh: 问题的关键在于信息不够公开。, en: "The crux of the problem lies in information not being open enough."}
+      - word: 之一
+        pinyin: zhī yī
+        pos: n.
+        en: one of
+        example: {zh: 电梯是居民最关心的问题之一。, en: "Lifts are one of the issues residents care about most."}
+      - word: 之间
+        pinyin: zhī jiān
+        pos: n.
+        en: between, among
+        example: {zh: 业主和租房的人之间的沟通不多。, en: "There is little communication between owners and tenants."}
+      - word: 主体
+        pinyin: zhǔtǐ
+        pos: n.
+        en: main body; main actor
+        example: {zh: 居民应该是小区改造的主体。, en: "Residents should be the main actors in estate renovation."}
+      - word: 总体
+        pinyin: zǒngtǐ
+        pos: n./adj.
+        en: overall, as a whole
+        example: {zh: 总体来看，居民对改造是支持的。, en: "Overall, residents support the renovation."}
+      - word: 加以
+        pinyin: jiāyǐ
+        pos: v.
+        en: (formal) to apply (an action to something), e.g. 加以分析
+        example: {zh: 这些数据还需要加以分析。, en: "This data still needs to be analysed."}
+      - word: 参与
+        pinyin: cānyù
+        pos: v.
+        en: to participate, to take part in
+        example: {zh: 我们的课题研究的是居民怎么参与小区改造。, en: "Our project studies how residents take part in renovating their estate."}
+      - word: 列入
+        pinyin: lièrù
+        pos: v.
+        en: to include in, to put on (a list)
+        example: {zh: 这个小区已经列入明年的改造计划。, en: "This estate has been included in next year's renovation plan."}

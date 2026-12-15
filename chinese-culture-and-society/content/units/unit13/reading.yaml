@@ -1,0 +1,311 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 从小渔村到大城市：深圳和经济特区, en: "From fishing village to megacity: Shenzhen and the special economic zones"}
+    lines:
+      - zh: 1979年以前，深圳只是广东宝安县的一个小镇，人口三万左右，大部分人靠种地和打鱼生活。对面的香港，却已经是一个繁华的国际城市。由于两边的收入差距非常大，每年都有很多年轻人冒着生命危险，偷偷地游过海去香港。
+      - zh: 1980年8月，国家决定在深圳、珠海、汕头和厦门设立经济特区。所谓“特区”，就是可以实行特殊政策的地区：外资企业可以来这里办工厂，进口机器和原料的关税比较低；企业可以自己决定招聘多少工人、给多少工资；土地也可以有偿使用。简单地说，特区就是在计划经济的大环境里，先试一试市场经济的办法。
+      - zh: 深圳的蛇口工业区是第一个“试验田”。工业区的负责人袁庚在路边立了一块牌子，上面写着：“时间就是金钱，效率就是生命。”今天看来，这句话很平常，可是在当时，却引起了很大的争论：有人认为它宣扬的是资本主义思想。1984年，邓小平第一次到深圳视察，肯定了特区的做法。也是在那几年，深圳国际贸易中心大厦施工的时候，最快三天就盖好一层楼，“深圳速度”从此出了名。
+      - zh: 特区的很多做法，后来都推广到了全国。1987年，深圳第一次公开拍卖土地的使用权；1990年，深圳证券交易所开始营业，跟上海证券交易所一起，标志着中国有了自己的股市。私营企业也在这里一年比一年多。
+      - zh: 四十多年过去了，深圳的变化让人吃惊。现在，深圳的常住人口达到了一千七百多万，国内生产总值超过了三万亿元，在中国的城市里排在前几名。这里诞生了华为、腾讯、比亚迪、大疆等很多有名的企业，民营企业在全市经济中占了很大的比例。深圳的街上总是熙熙攘攘，可是走在路上的人，大部分都不是本地人，而是从全国各地来的年轻人。人们常说：“来了就是深圳人。”
+      - zh: 深圳也是一座非常年轻的城市，常住人口的平均年龄只有三十多岁。在深圳的华强北，有几千家卖电子产品的小商店，被称为“中国电子第一街”。很多年轻人从这里开始创业：先在柜台卖手机配件，后来自己设计产品，再开工厂。今天，深圳每年的研发投入占国内生产总值的比例超过百分之五，在全国城市中排在前面。从“世界工厂”到“创新之城”，深圳用了大约四十年。
+      - zh: 深圳的成功，有几个原因。第一，它离香港很近，可以利用香港的资本、技术和管理经验。第二，政策灵活，敢于试验。第三，大量年轻的外来人口带来了活力。当然，深圳的发展也有代价。早期的很多工厂工作时间长、工资低，工人的权利得不到很好的保护；今天，房价高、生活成本高，也让很多年轻人感到压力很大。有人说，深圳是年轻人的城市，可是不少人在这里奋斗了十几年，还是买不起房子，最后只好回到老家去。
+      - zh: 回顾经济特区的历史，大部分经济学家认为，这是改革开放中最成功的政策之一。它证明了“先试点、后推广”的办法是有效的。从而，中国走出了一条从计划经济到市场经济的渐进式道路。不过，也有学者提醒，今天的情况跟四十年前不同了，过去的经验不一定都适合今天。
+    pinyin_overrides: {宝安县: Bǎo ān xiàn, 打鱼: dǎ yú, 冒着: mào zhe, 设立: shè lì, 所谓: suǒ wèi, 有偿: yǒu cháng, 蛇口: Shé kǒu, 试验田: shì yàn tián, 袁庚: Yuán Gēng, 宣扬: xuān yáng, 大厦: dà shà, 施工: shī gōng, 三天就盖好一层楼: sān tiān jiù gài hǎo yì céng lóu, 证券交易所: zhèng quàn jiāo yì suǒ, 常住人口: cháng zhù rén kǒu, 诞生: dàn shēng, 华为: Huá wéi, 腾讯: Téng xùn, 比亚迪: Bǐ yà dí, 大疆: Dà jiāng, 占了: zhàn le, 渐进式: jiàn jìn shì, 试点: shì diǎn, 汕头: Shàn tóu, 厦门: Xià mén, 珠海: Zhū hǎi}
+    glosses:
+      - [渔村, yúcūn, "fishing village"]
+      - [宝安县, Bǎo'ān xiàn, "Bao'an County"]
+      - [打鱼, dǎ yú, "to fish"]
+      - [繁华, fánhuá, "bustling; prosperous"]
+      - [国际, guójì, international]
+      - [冒着生命危险, mào zhe shēngmìng wēixiǎn, "risking their lives"]
+      - [珠海, Zhūhǎi, Zhuhai]
+      - [汕头, Shàntóu, Shantou]
+      - [厦门, Xiàmén, Xiamen]
+      - [设立, shèlì, "to set up"]
+      - [经济特区, jīngjì tèqū, "special economic zone"]
+      - [所谓, suǒwèi, "what is called"]
+      - [实行, shíxíng, "to implement"]
+      - [特殊, tèshū, special]
+      - [政策, zhèngcè, policy]
+      - [原料, yuánliào, "raw materials"]
+      - [有偿, yǒucháng, "for payment"]
+      - [蛇口工业区, Shékǒu Gōngyèqū, "Shekou Industrial Zone"]
+      - [试验田, shìyàntián, "experimental plot; testing ground"]
+      - [负责人, fùzérén, "person in charge"]
+      - [袁庚, Yuán Gēng, "Yuan Geng (1917–2016)"]
+      - [牌子, páizi, sign]
+      - [效率, xiàolǜ, efficiency]
+      - [宣扬, xuānyáng, "to promote; to advocate"]
+      - [资本主义, zīběn zhǔyì, capitalism]
+      - [视察, shìchá, "to inspect"]
+      - [肯定, kěndìng, "to approve; to affirm"]
+      - [国际贸易中心大厦, Guójì Màoyì Zhōngxīn Dàshà, "International Trade Centre building"]
+      - [施工, shīgōng, "construction"]
+      - [推广, tuīguǎng, "to spread; to extend"]
+      - [公开, gōngkāi, "public; openly"]
+      - [拍卖, pāimài, "to auction"]
+      - [使用权, shǐyòngquán, "right to use"]
+      - [证券交易所, zhèngquàn jiāoyìsuǒ, "stock exchange"]
+      - [营业, yíngyè, "to open for business"]
+      - [标志, biāozhì, "to mark; to signal"]
+      - [常住人口, chángzhù rénkǒu, "resident population"]
+      - [诞生, dànshēng, "to be born"]
+      - [华为, Huáwéi, Huawei]
+      - [腾讯, Téngxùn, Tencent]
+      - [比亚迪, Bǐyàdí, BYD]
+      - [大疆, Dàjiāng, DJI]
+      - [比例, bǐlì, proportion]
+      - [本地人, běndìrén, "locals"]
+      - [利用, lìyòng, "to make use of"]
+      - [技术, jìshù, technology]
+      - [灵活, línghuó, flexible]
+      - [敢于, gǎnyú, "to dare to"]
+      - [试验, shìyàn, "to experiment"]
+      - [外来人口, wàilái rénkǒu, "migrant population"]
+      - [活力, huólì, vitality]
+      - [代价, dàijià, "cost; price"]
+      - [权利, quánlì, rights]
+      - [压力, yālì, pressure]
+      - [经济学家, jīngjìxuéjiā, economist]
+      - [试点, shìdiǎn, "to pilot; pilot scheme"]
+      - [有效, yǒuxiào, effective]
+      - [渐进式, jiànjìnshì, gradual]
+      - [学者, xuézhě, scholar]
+      - [提醒, tíxǐng, "to remind; to warn"]
+    checked: [的华, 产品, 柜台, 配件, 开工, 研发, 投入, 奋斗, 买不起, 老家, 小镇, 两边, 多年, 特区, 路边立, 金钱, 看来, 引起, 争论, 了特, 就盖, 跟上, 历史, 年前, 赞同, 包括, 个特]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {zh: 1979年以前，为什么很多年轻人冒着生命危险去香港？}
+        options: [两边的收入差距非常大, 香港的大学很好, 他们要去香港旅游]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {zh: “经济特区”是什么意思？}
+        options: [可以实行特殊政策、先试市场经济办法的地区, 只有外国人能去的地区, 不用交税的城市]
+        answer: 0
+      - id: r1-q3
+        type: true_false
+        statement: {zh: “时间就是金钱，效率就是生命”这句话一出现，大家都很赞同。}
+        answer: false
+      - id: r1-q4
+        type: matching
+        prompt: {zh: 把年份和事情连起来。}
+        pairs: [[1980年, 设立经济特区], [1987年, 第一次公开拍卖土地], [1990年, 深圳证券交易所开始营业]]
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {zh: 文章认为深圳成功的原因不包括哪一个？}
+        options: [本地人口特别多, 离香港很近, 政策灵活，敢于试验]
+        answer: 0
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {zh: 有的学者提醒什么？}
+        options: [过去的经验不一定都适合今天, 应该再设立一百个特区, 深圳的发展已经结束了]
+        answer: 0
+
+  - id: r2
+    kind: article
+    title: {zh: 杭州、电子商务和“双十一”, en: "Hangzhou, e-commerce and Singles' Day"}
+    lines:
+      - zh: 1999年，在杭州的一套普通公寓里，十八个年轻人凑了五十万元，成立了一家公司，帮助中国的中小企业在网上做外贸生意。这家公司就是阿里巴巴。当时，中国的网民只有几百万，很少有人相信，中国人会在网上买东西。
+      - zh: 二十多年以后，阿里巴巴已经成为世界上最大的电子商务企业之一，网购也成了中国人生活的一部分。2003年，阿里巴巴推出了购物网站“淘宝”；第二年，又推出了网上支付工具“支付宝”，解决了买家和卖家互相不信任的问题。今天，在中国的城市里，很多人出门不带钱包，用手机就可以付钱；在农村，人们也可以在网上把自己种的东西卖到全国。
+      - zh: 说到网购，就不能不说“双十一”。11月11日这一天有四个“1”，被年轻人叫作“光棍节”。2009年，淘宝在这一天第一次搞了一个促销活动，只有二十几个商家参加，一天的销售额是五千多万元。谁也没想到，这个活动后来成了全世界最大的购物节。2019年，“双十一”一天的成交额达到了两千六百多亿元；到了2021年，按照“双十一”期间的总成交额计算，达到了五千多亿元。此后，阿里巴巴不再公布这个数字。
+      - zh: “双十一”的背后，是一个巨大的物流系统。每年这几天，快递公司要处理几十亿个包裹，很多快递员每天要工作十几个小时。快递行业的发展速度十分惊人：2024年，全国快递业务量超过了一千七百亿件，同比增长百分之二十左右，连续十多年是世界第一。在很多大学和小区门口，每天都能看到一堆一堆的快递。
+      - zh: 电子商务也给杭州带来了很大的变化。由于阿里巴巴等企业在这里，大量年轻人才来到杭州，带动了相关的产业：网店设计、直播带货、物流、网上支付等等。杭州的经济增速多年来在大城市中名列前茅，被一些媒体称为“电商之都”。
+      - zh: “双十一”的玩法也越来越复杂。几个星期以前，平台就开始“预售”：消费者先付一部分定金，到了11月11日再付剩下的钱。商家还推出了各种优惠，比如“满三百减五十”。其他电商平台也不甘落后：京东把每年的6月18日叫作“618”，搞了另一个购物节；后来，拼多多、抖音等平台也参加进来，竞争越来越激烈。“双十一”也不再只是一天，而是变成了从十月下旬到十一月中旬的“购物季”。
+      - zh: 不过，网购的快速发展也带来了一些问题。第一，有的消费者在促销的时候买了很多用不着的东西，有人把这叫作“剁手”。第二，各种优惠规则越来越复杂，要算半天才能知道到底便宜了多少。第三，快递包装产生了大量垃圾，对环境造成了压力。第四，很多街上的小商店因为竞争不过网店，只好关门。
+      - zh: 另外，大型网络平台的力量越来越大，也引起了政府的注意。2020年，阿里巴巴旗下的蚂蚁集团原定在上海和香港上市，在上市前几天被叫停；2021年，阿里巴巴又因为违反反垄断的规定被罚了一百八十多亿元。政府认为，这是为了保护公平竞争和消费者的利益；也有人担心，这会影响民营企业投资的信心。近几年，消费者也越来越理性，“双十一”的热度不如从前了。不过，网购已经成了中国人日常生活的一部分，这一点恐怕不会改变。
+    pinyin_overrides: {一套: yí tào, 凑了: còu le, 阿里巴巴: Ā lǐ bā bā, 网民: wǎng mín, 淘宝: Táo bǎo, 支付宝: Zhī fù bǎo, 光棍节: Guāng gùn Jié, 促销: cù xiāo, 成交额: chéng jiāo é, 期间: qī jiān, 处理: chǔ lǐ, 包裹: bāo guǒ, 快递员: kuài dì yuán, 业务量: yè wù liàng, 一堆一堆: yì duī yì duī, 名列前茅: míng liè qián máo, 电商之都: diàn shāng zhī dū, 剁手: duò shǒu, 用不着: yòng bu zháo, 算半天: suàn bàn tiān, 旗下: qí xià, 蚂蚁集团: Mǎ yǐ Jí tuán, 叫停: jiào tíng, 反垄断: fǎn lǒng duàn, 罚了: fá le, 恐怕: kǒng pà, 竞争不过: jìng zhēng bu guò}
+    glosses:
+      - [公寓, gōngyù, "flat; apartment"]
+      - [凑, còu, "to pool (money)"]
+      - [中小企业, zhōngxiǎo qǐyè, "small and medium-sized enterprises"]
+      - [阿里巴巴, Ālǐbābā, Alibaba]
+      - [网民, wǎngmín, "internet users"]
+      - [推出, tuīchū, "to launch"]
+      - [网站, wǎngzhàn, website]
+      - [淘宝, Táobǎo, "Taobao"]
+      - [支付, zhīfù, "to pay; payment"]
+      - [工具, gōngjù, tool]
+      - [支付宝, Zhīfùbǎo, Alipay]
+      - [信任, xìnrèn, "to trust"]
+      - [钱包, qiánbāo, wallet]
+      - [光棍, guānggùn, "single man; bachelor"]
+      - [促销, cùxiāo, "sales promotion"]
+      - [商家, shāngjiā, "sellers; businesses"]
+      - [销售额, xiāoshòu'é, "sales (figure)"]
+      - [成交额, chéngjiāo'é, "transaction volume; sales"]
+      - [计算, jìsuàn, "to calculate"]
+      - [公布, gōngbù, "to publish; to announce"]
+      - [巨大, jùdà, huge]
+      - [系统, xìtǒng, system]
+      - [处理, chǔlǐ, "to handle"]
+      - [包裹, bāoguǒ, parcel]
+      - [快递员, kuàidìyuán, courier]
+      - [业务量, yèwùliàng, "volume of business"]
+      - [件, jiàn, "(measure word for items)"]
+      - [增长, zēngzhǎng, "to grow"]
+      - [连续, liánxù, "consecutively"]
+      - [小区, xiǎoqū, "housing estate"]
+      - [堆, duī, pile]
+      - [人才, réncái, "talented people"]
+      - [带动, dàidòng, "to drive; to stimulate"]
+      - [相关, xiāngguān, related]
+      - [直播带货, zhíbō dàihuò, "live-stream selling"]
+      - [名列前茅, míng liè qián máo, "to be among the best"]
+      - [媒体, méitǐ, media]
+      - [电商, diànshāng, "e-commerce (short form)"]
+      - [之都, zhī dū, "capital of"]
+      - [剁手, duòshǒu, "'chop off one's hands' (to stop oneself shopping)"]
+      - [优惠, yōuhuì, discount]
+      - [规则, guīzé, rules]
+      - [包装, bāozhuāng, packaging]
+      - [垃圾, lājī, rubbish]
+      - [造成, zàochéng, "to cause"]
+      - [竞争, jìngzhēng, "to compete; competition"]
+      - [大型, dàxíng, "large-scale"]
+      - [平台, píngtái, platform]
+      - [注意, zhùyì, attention]
+      - [旗下, qíxià, "owned by; under"]
+      - [蚂蚁集团, Mǎyǐ Jítuán, "Ant Group"]
+      - [原定, yuándìng, "originally planned"]
+      - [叫停, jiàotíng, "to call a halt to"]
+      - [违反, wéifǎn, "to violate"]
+      - [反垄断, fǎn lǒngduàn, "anti-monopoly"]
+      - [罚, fá, "to fine"]
+      - [公平, gōngpíng, fair]
+      - [信心, xìnxīn, confidence]
+      - [理性, lǐxìng, rational]
+      - [热度, rèdù, "popularity; buzz"]
+      - [恐怕, kǒngpà, "I'm afraid; probably"]
+    checked: [的玩法, 搞了另, 的玩, 玩法, 预售, 定金, 剩下, 百减, 不甘, 京东, 搞了, 了另, 拼多, 下旬, 中旬, 购物季, 少有, 多年, 购物, 不能不, 次搞, 没想到, 全世界, 期间, 不再, 惊人, 多年来, 用不着, 网络, 引起, 政府, 担心]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {zh: 阿里巴巴刚成立的时候，主要做什么？}
+        options: [帮助中小企业在网上做外贸生意, 开快递公司, 在杭州开商店]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {zh: “支付宝”解决了什么问题？}
+        options: [买家和卖家互相不信任的问题, 快递太慢的问题, 商品太贵的问题]
+        answer: 0
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 2009年第一次“双十一”的时候，就有几千个商家参加。}
+        answer: false
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {zh: 2024年全国的快递业务量是多少？}
+        options: [超过一千七百亿件, 五千多万件, 二十几亿件]
+        answer: 0
+      - id: r2-q5
+        type: matching
+        prompt: {zh: 把问题和例子连起来。}
+        pairs: [[剁手, "buying things you don't need"], [包装, "too much rubbish"], [竞争, "small shops closing"]]
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {zh: 对政府2020—2021年对大型平台的做法，文章介绍了哪些看法？}
+        options: [政府认为是为了保护公平竞争，也有人担心影响投资信心, 大家都认为完全没有必要, 大家都认为应该再罚得更多]
+        answer: 0
+
+  - id: r3
+    kind: article
+    title: {zh: 内卷、躺平和打工人：年轻人怎么看工作, en: "Involution, lying flat and 'workers': how young people see work"}
+    lines:
+      - zh: 如果你在中国的社交媒体上看年轻人讨论工作，很快就会遇到几个新词：“内卷”“躺平”“打工人”。这些词的流行，反映了很多年轻人对工作和生活的看法。
+      - zh: “内卷”本来是一个学术词，大概在2020年开始在网上流行。它指的是：大家为了有限的机会互相竞争，每个人都付出越来越多的努力，可是总体的收益并没有增加，反而让每个人都更累了。比如，一个岗位本来只要求本科学历，因为求职的人太多，最后只招硕士；同事们都加班，你不加班就显得不努力，于是大家都越来越晚下班。
+      - zh: 说到加班，就不能不提“九九六”：早上九点上班，晚上九点下班，一周工作六天。这种工作时间在一些互联网公司和创业公司里曾经很常见。2019年，一些程序员在网上发起了反对“九九六”的活动，引起了全国的讨论。有的企业家公开说，年轻时能“九九六”是一种福气；可是更多的人认为，雇主不能这样要求雇员，这违反了劳动法，也侵犯了员工休息的权利。此后，一些大公司宣布取消了强制加班的规定。
+      - zh: 2021年，一位年轻人在网上发了一篇帖子，说自己辞了工作，不买房，不买车，只做最少的工作，过简单的生活，他把这叫作“躺平”。这篇帖子很快就传开了，“躺平”成了一个流行词。有人认为，“躺平”是年轻人对过度竞争的一种无声的抗议；也有人认为，这是一种消极的态度，年轻人应该努力奋斗。官方媒体也发表过文章，批评“躺平”，号召年轻人不要放弃奋斗。实际上，真正完全“躺平”的人并不多，更多的人只是用这个词来开玩笑，表达自己的疲劳和无奈。
+      - zh: “打工人”是另一个流行词，带着一点儿自嘲。不管你是在工厂工作的工人，还是在写字楼里工作的白领，都可以说自己是“打工人”。早上上班的时候，朋友之间会互相发一句：“早安，打工人！”
+      - zh: 其实，类似的现象不只出现在中国。2022年前后，美国和欧洲的网上流行起“安静辞职”的说法，意思是不真的辞职，可是只做工作要求的事，一分钟也不多做；在日本和韩国，也有越来越多的年轻人选择不结婚、不买房，过简单的生活。有学者认为，这反映了全世界年轻人在经济增长放慢的时候共同的焦虑。
+      - zh: 这些词的背后，是年轻人面对的真实压力。每年的高校毕业生越来越多，2024年已经超过了一千一百七十万人。由于经济增速放慢，加上一些行业在调整，就业行情不太好，好的岗位竞争非常激烈。很多年轻人因而选择报考公务员，因为公务员的工作稳定，福利也好。2024年，国家公务员考试有三百多万人报名，平均七十多个人竞争一个岗位。青年的失业率也一直受到关注。2023年6月，十六到二十四岁的城镇青年失业率达到了百分之二十一点三，此后国家统计局暂停发布了这个数字几个月，后来改变了统计方法，不再把在校学生算进去。
+      - zh: 当然，年轻人的选择也越来越多样。有的人去小城市生活，薪水低一些，可是房价低、压力小；有的人回到农村，用网络开网店、做直播；也有人先不急着找工作，给自己一段时间想清楚自己想做什么，这被叫作“慢就业”。在不少年轻人看来，工作只是生活的一部分，赚钱多少不是唯一的标准。
+    pinyin_overrides: {内卷: nèi juǎn, 躺平: tǎng píng, 学术: xué shù, 本科: běn kē, 学历: xué lì, 硕士: shuò shì, 加班: jiā bān, 九九六: jiǔ jiǔ liù, 程序员: chéng xù yuán, 福气: fú qi, 劳动法: láo dòng fǎ, 强制: qiáng zhì, 帖子: tiě zi, 传开: chuán kāi, 过度: guò dù, 消极: xiāo jí, 奋斗: fèn dòu, 疲劳: pí láo, 无奈: wú nài, 自嘲: zì cháo, 写字楼: xiě zì lóu, 早安: zǎo ān, 放慢: fàng màn, 激烈: jī liè, 报考: bào kǎo, 公务员: gōng wù yuán, 失业率: shī yè lǜ, 暂停: zàn tíng, 慢就业: màn jiù yè, 因而: yīn ér, 发了一篇: fā le yì piān}
+    glosses:
+      - [社交媒体, shèjiāo méitǐ, "social media"]
+      - [内卷, nèijuǎn, "'involution' (pointless competition)"]
+      - [学术, xuéshù, academic]
+      - [有限, yǒuxiàn, limited]
+      - [付出, fùchū, "to put in; to give"]
+      - [本科, běnkē, "undergraduate (degree)"]
+      - [学历, xuélì, "educational qualifications"]
+      - [硕士, shuòshì, "master's degree"]
+      - [加班, jiābān, "to work overtime"]
+      - [互联网, hùliánwǎng, internet]
+      - [创业, chuàngyè, "to start a business"]
+      - [程序员, chéngxùyuán, programmer]
+      - [发起, fāqǐ, "to launch"]
+      - [企业家, qǐyèjiā, entrepreneur]
+      - [福气, fúqi, "good fortune; blessing"]
+      - [劳动法, láodòngfǎ, "labour law"]
+      - [员工, yuángōng, "employee; staff"]
+      - [取消, qǔxiāo, "to cancel; to abolish"]
+      - [强制, qiángzhì, compulsory]
+      - [帖子, tiězi, "(online) post"]
+      - [辞, cí, "to resign (from)"]
+      - [传开, chuánkāi, "to spread"]
+      - [过度, guòdù, excessive]
+      - [消极, xiāojí, "negative; passive"]
+      - [态度, tàidu, attitude]
+      - [奋斗, fèndòu, "to strive"]
+      - [官方, guānfāng, official]
+      - [媒体, méitǐ, media]
+      - [实际上, shíjìshang, "in fact"]
+      - [疲劳, píláo, tiredness]
+      - [无奈, wúnài, helplessness]
+      - [自嘲, zìcháo, "self-mockery"]
+      - [写字楼, xiězìlóu, "office building"]
+      - [早安, zǎo'ān, "good morning"]
+      - [面对, miànduì, "to face"]
+      - [高校, gāoxiào, "universities and colleges"]
+      - [毕业生, bìyèshēng, graduate]
+      - [放慢, fàngmàn, "to slow down"]
+      - [调整, tiáozhěng, "to adjust; to restructure"]
+      - [激烈, jīliè, fierce]
+      - [报考, bàokǎo, "to apply to sit (an exam)"]
+      - [公务员, gōngwùyuán, "civil servant"]
+      - [稳定, wěndìng, "stable; secure"]
+      - [报名, bàomíng, "to sign up"]
+      - [失业率, shīyèlǜ, "unemployment rate"]
+      - [城镇, chéngzhèn, "urban"]
+      - [国家统计局, Guójiā Tǒngjìjú, "the National Bureau of Statistics"]
+      - [暂停, zàntíng, "to suspend"]
+      - [统计, tǒngjì, statistics]
+      - [多样, duōyàng, varied]
+      - [网店, wǎngdiàn, "online shop"]
+      - [直播, zhíbō, "live-streaming"]
+      - [慢就业, màn jiùyè, "'slow employment' (taking time before starting work)"]
+      - [唯一, wéiyī, only]
+      - [标准, biāozhǔn, standard]
+    checked: [年前, 辞职, 说法, 和韩, 全世界, 焦虑, 种无声, 遇到, 多年, 只招, 不能不, 引起, 违反, 权利, 买房, 种无, 无声, 放弃, 是另, 不管, 之间, 因而, 选择, 也好, 不再, 在校, 网络, 看来, 根据, 人选, 人选择]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {zh: 根据文章，“内卷”是什么意思？}
+        options: [大家互相竞争，越来越累，总体收益却没有增加, 大家都不工作了, 公司的收入越来越高]
+        answer: 0
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {zh: “九九六”指的是什么？}
+        options: [早上九点到晚上九点，一周工作六天, 一年工作九十六天, 九点上班，六点下班]
+        answer: 0
+      - id: r3-q3
+        type: true_false
+        statement: {zh: 文章说，真正完全“躺平”的人很多。}
+        answer: false
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {zh: 为什么很多年轻人选择报考公务员？}
+        options: [工作稳定，福利也好, 薪水是最高的, 不用考试]
+        answer: 0
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {zh: 2023年以后，青年失业率的统计有什么变化？}
+        options: [暂停发布了几个月，后来不再把在校学生算进去, 每天都发布, 不再统计了]
+        answer: 0
+      - id: r3-q6
+        type: matching
+        prompt: {zh: 把流行词和意思连起来。}
+        pairs: [[内卷, "pointless competition"], [躺平, "doing the minimum"], [打工人, "(self-mocking) worker"], [慢就业, "taking time before starting work"]]

@@ -1,0 +1,51 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: multiple_choice
+    prompt: {en: "「2.3亿」 How much is that?"}
+    options: ["230 million", "23 million", "2.3 billion"]
+    answer: 0
+    checked: [亿]
+  - id: s-q2
+    type: multiple_choice
+    prompt: {en: "「人口增长到50万」 What do you know?"}
+    options: ["The population is now 500,000.", "The population grew by 500,000.", "The population grew by 50%."]
+    answer: 0
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「失业率从5%降到4%」 How should you describe the change?"}
+    options: ["down 1 percentage point", "down 1%", "down 4%"]
+    answer: 0
+    checked: [失业率, 降到]
+  - id: s-q4
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [同比, "year on year"]
+      - [环比, "on the previous period"]
+      - [占, "to account for"]
+      - [翻一番, "to double"]
+      - [不足, "less than"]
+    checked: [翻一番]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "「三成」 is …"}
+    options: ["30%", "3%", "1/3"]
+    answer: 0
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "Before you read the text that describes a chart, what should you check first?"}
+    options: ["the title, units and source", "the last sentence of the text", "the colours"]
+    answer: 0
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "「年_」 (end of the year). Which character fits?"}
+    options: [末, 未]
+    answer: 0
+    checked: [末, 未]
+  - id: s-q8
+    type: select_word
+    prompt: {en: "「与上年相比，城镇化率提高了0.6个百分点。」 Select the word that says what is being compared with."}
+    tokens: [与, 上年, 相比，, 城镇化率, 提高了, 0.6个百分点。]
+    answer: 1
+    checked: [城镇化率]

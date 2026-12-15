@@ -1,0 +1,23 @@
+sessions:
+  - id: tu1
+    title: {en: "The library notice"}
+    text: r2
+    focus: {en: "Scan the library notice for dates, opening hours and what readers have to do."}
+    opening:
+      en: "Let's read the library notice together. Start with the heading 「关于寒假期间图书馆开放时间调整的通知」: what is the notice about, and who is it for?"
+    questions:
+      - "What is the notice about, and who is it for? (heading, 各位读者)"
+      - "Which dates does the vacation period cover? (2027年1月16日至2月20日)"
+      - "When are the first and second floors open, and what about the third floor and above? (一、)"
+      - "When is the library closed completely, and why then? (二、春节期间)"
+      - "What happens to the return date of books borrowed before the vacation? (所借图书……一律延长至3月1日)"
+      - "What can't readers use from 20 to 24 January, and what should they do instead?"
+      - "What must readers do if they damage books or facilities? (须按规定赔偿)"
+    goals:
+      - {id: g1, en: "The notice changes the library's opening hours during the winter vacation (16 January – 20 February 2027)."}
+      - {id: g2, en: "Floors 1–2 are open 9:00–17:00 until 5 February; floors 3 and above are closed; the library is closed 6–12 February for the Spring Festival."}
+      - {id: g3, en: "Return dates for books borrowed before the vacation are extended to 1 March."}
+      - {id: g4, en: "The self-service machines are out of use 20–24 January; use the service desk on the first floor."}
+      - {id: g5, en: "Readers who damage books or facilities must pay for them according to the rules."}
+    rubric: tutor
+    max_turns: 10

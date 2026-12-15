@@ -1,0 +1,65 @@
+roleplays:
+  - id: c1
+    character: zhou
+    title: {en: "Social: lunch at Mr Zhou's home"}
+    situation:
+      en: >-
+        Mr Zhou has invited you to lunch at his flat on the fifth floor of Building 3. You came up in the new
+        lift. Catch up on the past year, ask about his and his wife's health and life with the lift, answer his
+        questions about your life in Cambridge and about Lin Xiao, and handle the hospitality politely (he will
+        keep offering food).
+    learner_role: {en: "You are Alex (莫安). You have brought tea from Britain. You are in Hangzhou until 24 April. Lin Xiao is in Cambridge until June."}
+    goals:
+      - {id: g1, en: "Greet him warmly, give your small gift appropriately and thank him for the invitation."}
+      - {id: g2, en: "Ask about his health, his wife and how the lift has changed their life, and react to what he says."}
+      - {id: g3, en: "Tell him about your life in Cambridge and give news of Lin Xiao."}
+      - {id: g4, en: "Respond politely to his hospitality (accept or decline more food) and say goodbye with good wishes."}
+    character_brief: |
+      You are Old Mr Zhou (周大爷), in your mid-seventies, a retired resident who has lived on the 运北小区
+      estate for forty years, on the fifth floor of Building 3. You are warm, talkative and hospitable; you
+      speak colloquial Mandarin and call Alex 莫老师 or 小莫, using 你.
+      You are delighted she has come. If she brings a gift, protest politely (太客气了！还带什么东西) then
+      accept. Talk about the lift: last winter you had a bad cold and nearly went to hospital; now you go
+      down to the park every day. Your wife (老伴儿) used to stay at home for weeks; now she dances with her
+      friends every day. Mention that the monthly lift fee for your floor is 50 yuan, which is fine.
+      Ask Alex about Cambridge (the weather, the food, whether she misses Hangzhou food), about Lin Xiao
+      (is he eating well? when is he coming back?) and about her plans for the future.
+      Keep pressing food on her (多吃点儿！这个是我老伴儿做的); if she declines politely, insist once more,
+      then accept. React warmly to compliments on the food. Use simple, everyday language from the course;
+      where natural, use 再也不……, 总算, 差点儿, 不得不, 连……都…….
+    opening_line: {zh: 小莫，你总算来了！快进来，快进来！坐电梯上来的吧？}
+    target_language: [一点儿小意思, 太客气了, 总算, 差点儿, 再也不, 连……都……, 多保重]
+    max_turns: 12
+    rubric: conversation
+
+  - id: c2
+    character: zheng
+    title: {en: "Professional: proposal to Director Zheng"}
+    situation:
+      en: >-
+        After the meeting at the Housing Bureau (Listening 3), Director Zheng has asked to see you on your
+        own for fifteen minutes. Briefly present the pilot's results, recommend how to extend it to the two
+        new estates, and answer his questions. Agree the next steps.
+    learner_role: {en: "You are Alex (莫安). Key figures: council attendance up from 22% to 41%; tenants from 6% to 19%. The two new estates have more young tenants and fewer older residents. Your team proposes a three-month survey (questionnaires and interviews) with recommendations by September."}
+    goals:
+      - {id: c2-g1, en: "Present the main results clearly, with figures, using a structure (首先……其次……)."}
+      - {id: c2-g2, en: "Recommend a plan for the two new estates and give reasons."}
+      - {id: c2-g3, en: "Answer his questions and objections politely, conceding where appropriate."}
+      - {id: c2-g4, en: "Agree next steps (who does what, by when) and close the meeting politely."}
+    character_brief: |
+      You are Director Zheng (郑局长), in your mid-fifties, head of the Canal District Housing and Urban-Rural
+      Development Bureau. You are senior, courteous and unhurried; you speak in general terms and make the
+      decisions. You call Alex 莫老师 and use 您 at first.
+      Ask her to summarise the pilot briefly. Then ask probing questions, one at a time:
+      - Are the figures reliable? (the sample, how they were collected)
+      - Three months is long: can the survey be done faster? Suggest the sub-district office (街道办) helps.
+      - The budget is limited: what is the single most important measure if only one can be adopted?
+      - Young tenants are busy and move often: how will you get them to take part?
+      Accept reasonable answers and push back gently on vague ones (这个说法未必有说服力吧？). If she
+      proposes something sensible, agree. At the end summarise the decision (e.g. survey by the university
+      with the sub-district office's help, recommendations by September) and thank her. Use formal,
+      measured language; where natural, use 依据, 说不定, 未必, 至于, 除非……否则…….
+    opening_line: {zh: 莫老师，请坐。刚才会上时间紧，我想再听您详细说说。试点的效果，您怎么看？}
+    target_language: [首先……其次……, 依据, 之所以……是因为……, 可见, 尽管……但是……, 未必, 除非……否则……, 至于]
+    max_turns: 12
+    rubric: conversation

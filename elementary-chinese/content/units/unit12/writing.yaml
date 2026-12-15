@@ -1,0 +1,22 @@
+tasks:
+  - id: w1
+    title: {en: "Script for the opening of the presentation"}
+    situation: {en: "You are preparing the interim report to the Canal District Housing Bureau on 8 January (story, Reading 2 and Listening 1). Prof. Chen has asked you to keep the opening short and get to the main findings quickly."}
+    task:
+      en: >-
+        Write the script for the first two minutes of the presentation (about 300 characters). Greet and
+        thank the officials, introduce yourself and the project briefly, give an overview of the structure
+        of the talk, and state the main finding in one or two sentences with a key figure. Use signposting
+        (首先、其次、此外、总之) and a polite, formal register.
+      zh: 写汇报开头两分钟的讲稿（三百字左右）：先问候、感谢各位领导，简单介绍自己和课题，说明汇报的结构，再用一两句话和一个关键的数据说出主要的发现。要用“首先、其次、此外、总之”等词，语气要正式、有礼貌。
+    length: {min: 240, max: 380}
+    rubric: presentation
+    target_language: [首先……其次……, 此外, 总之, 可见, 在……中, 之所以……是因为……, 进行 / 加以]
+    model_answer:
+      zh: |-
+        尊敬的各位领导，大家上午好！
+        我是运河大学课题组的莫安，来自英国剑桥大学。首先，非常感谢区住建局给我们这个机会，向各位汇报运北小区的中期调查结果。
+        去年十月到十一月，我们在运北小区进行了问卷调查，一共得到三百二十六份问卷。此外，我们还访谈了十八位居民，参加了两次居民议事会。
+        今天我想讲三个方面：首先，介绍居民参与的现状；其次，展示居民最关心的几个问题；最后，提出几点初步的建议。
+        先说主要的发现：七成以上的居民愿意参与小区改造，但是参加过议事会的只有百分之二十二，可见，愿意参与和实际参与之间还有很大的差距。这个差距之所以存在，是因为很多居民缺少合适的参与机会。
+        总之，居民是改造的主体，关键在于建立一个大家都能参与的机制。下面，我请大家看第一张图表。

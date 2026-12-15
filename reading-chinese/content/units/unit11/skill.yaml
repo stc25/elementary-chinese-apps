@@ -1,0 +1,113 @@
+points:
+  - title: {zh: 摘要的四个部分, en: "The four parts of an abstract"}
+    checked: [以, 沿线, 例, 及其, 研究]
+    explanation: |
+      Most Chinese abstracts have four parts, in this order. Each part has its own signal phrases, so you
+      can find it without reading every word.
+
+      | Part | Signals | What to note |
+      |---|---|---|
+      | **Purpose** (目的) | 「本文旨在⋯⋯」, 「本文探讨⋯⋯」, 「已有研究⋯⋯，但⋯⋯」 | the question, and the gap it fills |
+      | **Method** (方法) | 「本文采用⋯⋯」, 「通过⋯⋯」, 「基于⋯⋯」, 「以⋯⋯为例 / 为对象」 | data, sample, cases, theory |
+      | **Results** (结果) | 「研究发现」, 「研究表明」, 「结果显示」, 「第一⋯⋯第二⋯⋯」 | the main findings, with figures |
+      | **Conclusion** (结论) | 「本文认为」, 「建议⋯⋯」, 「对⋯⋯具有启示意义」 | what the author claims, and recommends |
+
+      Many science and medical journals use a **structured abstract** with the four headings written
+      out: 「［目的］⋯⋯［方法］⋯⋯［结果］⋯⋯［结论］⋯⋯」. Taiwan theses often give each part its own
+      paragraph.
+
+      Read the purpose and the results first: they tell you whether the article is relevant. Then read
+      the method, which decides **how far** the results can be trusted and how widely they apply.
+    examples:
+      - {zh: 本文以运河沿线的三个市镇为例，考察市镇商业网络的形成及其对居民日常生活的影响。, en: "Taking three towns along the canal as examples, this article examines how the towns' commercial networks formed and how they affected residents' daily lives. (method + purpose)"}
+    exercises:
+      - id: sk-q1
+        type: matching
+        prompt: {en: "Which part of an abstract does each phrase usually begin?"}
+        pairs:
+          - [本文旨在, "purpose"]
+          - [本文采用, "method"]
+          - [研究表明, "results"]
+          - [本文认为, "conclusion"]
+        checked: [旨在, 采用]
+      - id: sk-q2
+        type: select_word
+        prompt: {en: "Which part of this sentence describes the method?"}
+        tokens: [本研究旨在探讨绿地与健康之关联，, 研究采用问卷调查，, 结果显示二者显著相关。]
+        answer: 1
+        checked: [旨在, 探讨, 绿地, 之, 关联, 采用, 问卷, 显示, 二者, 显著, 相关]
+
+  - title: {zh: 题名、关键词和目录, en: "Titles, keywords and tables of contents"}
+    checked: [参与, 基于, 研究]
+    explanation: |
+      Before the abstract, the **title** already tells you a lot. Chinese academic titles follow a few
+      patterns:
+
+      | Pattern | Example | Tells you |
+      |---|---|---|
+      | 主标题——副标题 / 主标题：副标题 | 「明清江南运河市镇的商业网络与日常生活——以地方志和文人笔记为中心」 | topic — sources or scope |
+      | 以⋯⋯为例 | 「⋯⋯：以南溪县为例」 | the case studied |
+      | 基于⋯⋯的⋯⋯ | 「基于语料库的⋯⋯研究」 | the data or method |
+      | ⋯⋯研究综述 | 「阅读策略研究综述」 | a review of earlier research |
+
+      Around the abstract you will find: the **author's institution** (作者单位), **keywords** (关键词,
+      separated by ；), the **Chinese Library Classification number** (中图分类号: K = history, C =
+      social sciences, X = environmental science …), the **document code** (文献标识码: A = research
+      article) and the **funding project** (基金项目), which tells you who paid for the research.
+
+      A journal's **table of contents** groups articles under sections (栏目) in 【】, with the page
+      number in brackets. A library catalogue record gives the title and author (题名/责任者), the
+      publisher (出版发行项), the call number (索书号) and whether a copy can be borrowed.
+    examples:
+      - {zh: 老旧小区改造中的居民参与：基于临江市三个社区的案例研究, en: "Resident participation in the renovation of old residential compounds: a case study of three communities in Linjiang (topic: data and method)"}
+    exercises:
+      - id: sk-q3
+        type: multiple_choice
+        prompt: {en: "「城市绿地与老年人健康研究综述」 What kind of article is this?"}
+        options: ["a review of earlier research", "a case study", "a book review"]
+        answer: 0
+        checked: [绿地, 老年人, 综述]
+      - id: sk-q4
+        type: multiple_choice
+        prompt: {en: "「⋯⋯：以上海市为例」 What does the subtitle tell you?"}
+        options: ["the case the study looks at", "the author's home town", "where the journal is published"]
+        answer: 0
+
+  - title: {zh: 检索中文数据库, en: "Searching Chinese databases"}
+    checked: [主题, 参与]
+    explanation: |
+      Chinese databases such as CNKI (知网) let you search by **field**. The field you choose changes
+      the results a great deal:
+
+      | Field | Searches | Results |
+      |---|---|---|
+      | 篇名 | the title | few, precise |
+      | 关键词 | the keywords | precise |
+      | 主题 | title, keywords and abstract | more |
+      | 全文 | the whole text | many, often irrelevant |
+      | 作者 / 作者单位 / 文献来源 | author / institution / journal | — |
+
+      Three tips. First, try **several terms** for one concept: 城市更新, 旧城改造, 有机更新. Second,
+      for Taiwan sources, change to **traditional characters and Taiwan usage**: 变量 → 變項, 信息 →
+      資訊, 软件 → 軟體. Third, sort the results by **citations** (被引) to find the most influential
+      work, and by **date** to find the newest.
+
+      Combine conditions in the advanced search (高级检索): 「并且」 (AND), 「或者」 (OR), 「不含」
+      (NOT).
+    examples:
+      - {zh: 检索条件：主题＝“居民参与”并且关键词＝“老旧小区”。, en: "Search: subject = 'resident participation' AND keyword = 'old residential compounds'."}
+    exercises:
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "You get 30,000 results for a full-text (全文) search. What should you try next?"}
+        options: ["search by title (篇名) or keyword (关键词)", "search by full text again", "read the first hundred results"]
+        answer: 0
+        checked: [篇名]
+      - id: sk-q6
+        type: matching
+        prompt: {en: "Match the mainland terms with the Taiwan terms to use in a Taiwan database."}
+        pairs:
+          - [变量, 變項]
+          - [信息, 資訊]
+          - [软件, 軟體]
+        checked: [变量, 變項, 资讯, 資訊, 软件, 軟體, 项, 項, 体, 體]

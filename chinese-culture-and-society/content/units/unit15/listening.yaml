@@ -1,0 +1,234 @@
+texts:
+  - id: l1
+    kind: lecture
+    title: {zh: 讲座：李约瑟和《中国科学技术史》, en: "Lecture: Joseph Needham and Science and Civilisation in China"}
+    audio: l1.mp3
+    lines:
+      - {speaker: wenboshi, zh: 大家好，欢迎来到李约瑟研究所。我们今天所在的这座楼，是1987年建成的，楼里的图书馆收藏着李约瑟一生收集的中文书和资料。今天我想跟大家谈谈李约瑟和他的那部巨著：《中国科学技术史》。}
+      - {speaker: wenboshi, zh: 李约瑟本来是一位生物化学家，三十多岁的时候，已经是英国很有名的科学家了。他是怎么开始研究中国的呢？1937年，几位中国研究生来到剑桥，其中有一位叫鲁桂珍。李约瑟发现，这些年轻的中国学者非常优秀，于是他开始问自己：中国古代有没有科学？如果有，为什么西方很少有人知道？为了找到答案，他开始学中文。拿学汉字来说，他每天早上都花时间练习，还给自己起了一个中文名字：李约瑟。}
+      - {speaker: wenboshi, zh: 战争期间，李约瑟在中国住了四年。他到过很多偏远的地方，在山洞里、寺庙里，见到了在战火中坚持上课的大学和研究所。他收集了大量的古书，这些书后来都运回了剑桥。}
+      - {speaker: wenboshi, zh: 1948年，他向剑桥大学出版社提出，要写一部关于中国科学技术史的书。他原来计划写七卷，可是写着写着，内容越来越多。第一卷1954年出版，到今天，这部书已经出版了二十多册，其中很多册是他和合作者一起完成的，比如鲁桂珍和王铃。李约瑟1995年去世以后，研究所的学者们仍然在继续这项工作。}
+      - {speaker: wenboshi, zh: 这部书讲了什么呢？简单地说，它证明了中国古代在很多方面都是很先进的。比如，大家都知道造纸、印刷、火药和指南针，可是书里还介绍了很多别的发明：比如十一世纪苏颂设计的水运仪象台，用水推动，可以准确地报时，是世界上最早的天文钟之一；还有中国古代的铸铁、算盘、地震仪等等。此外，书里还讨论了中医、炼丹术和中国的哲学思想。}
+      - {speaker: wenboshi, zh: 当然，李约瑟最有名的，是他提出的那个问题：既然中国古代的科学技术这么发达，为什么近代科学是在欧洲产生的，而不是在中国？这就是所谓的“李约瑟难题”。学者们给出了很多不同的答案：有人认为是因为科举制度让聪明人都去读书做官；有人认为是中国统一的官僚体制不鼓励冒险；也有人认为跟商人的地位、语言或者哲学有关系。还有一些历史学家认为，这个问题本身就有问题，因为科学的发展是全世界交流的结果，不应该只看一个国家。}
+      - {speaker: wenboshi, zh: 总之，不管大家同意不同意李约瑟的观点，有一点是肯定的：他让西方第一次系统地了解了中国的科学传统，也让很多中国人对自己的历史有了新的认识。今天，在中国，李约瑟的名字几乎家喻户晓。好，下面我们去图书馆看看他的手稿。}
+    pinyin_overrides: {还给自己: hái gěi zì jǐ, 收藏着: shōu cáng zhe, 巨著: jù zhù, 鲁桂珍: Lǔ Guì zhēn, 李约瑟: Lǐ Yuē sè, 山洞: shān dòng, 战火: zhàn huǒ, 七卷: qī juàn, 写着写着: xiě zhe xiě zhe, 第一卷: dì yī juàn, 二十多册: èr shí duō cè, 很多册: hěn duō cè, 王铃: Wáng Líng, 印刷: yìn shuā, 火药: huǒ yào, 指南针: zhǐ nán zhēn, 苏颂: Sū Sòng, 水运仪象台: shuǐ yùn yí xiàng tái, 报时: bào shí, 天文钟: tiān wén zhōng, 铸铁: zhù tiě, 算盘: suàn pán, 地震仪: dì zhèn yí, 炼丹术: liàn dān shù, 所谓: suǒ wèi, 科举: kē jǔ, 做官: zuò guān, 官僚: guān liáo, 冒险: mào xiǎn, 系统地: xì tǒng de, 家喻户晓: jiā yù hù xiǎo, 手稿: shǒu gǎo, 一项: yí xiàng}
+    glosses:
+      - [研究所, yánjiūsuǒ, institute]
+      - [收藏, shōucáng, "to hold (in a collection)"]
+      - [收集, shōují, "to collect"]
+      - [资料, zīliào, "materials; sources"]
+      - [巨著, jùzhù, "monumental work"]
+      - [中国科学技术史, Zhōngguó Kēxué Jìshù Shǐ, "Science and Civilisation in China"]
+      - [生物化学家, shēngwù huàxuéjiā, biochemist]
+      - [研究生, yánjiūshēng, "research student"]
+      - [学者, xuézhě, scholar]
+      - [优秀, yōuxiù, outstanding]
+      - [西方, Xīfāng, "the West"]
+      - [战争, zhànzhēng, war]
+      - [期间, qījiān, "during"]
+      - [偏远, piānyuǎn, remote]
+      - [山洞, shāndòng, cave]
+      - [寺庙, sìmiào, temple]
+      - [战火, zhànhuǒ, "the flames of war"]
+      - [坚持, jiānchí, "to keep on"]
+      - [运, yùn, "to ship"]
+      - [出版社, chūbǎnshè, publisher]
+      - [卷, juàn, volume]
+      - [出版, chūbǎn, "to publish"]
+      - [册, cè, volume]
+      - [合作者, hézuòzhě, collaborator]
+      - [王铃, Wáng Líng, "Wang Ling (1917–1994)"]
+      - [去世, qùshì, "to die"]
+      - [证明, zhèngmíng, "to show"]
+      - [先进, xiānjìn, advanced]
+      - [造纸, zàozhǐ, papermaking]
+      - [印刷, yìnshuā, printing]
+      - [火药, huǒyào, gunpowder]
+      - [指南针, zhǐnánzhēn, compass]
+      - [发明, fāmíng, invention]
+      - [世纪, shìjì, century]
+      - [苏颂, Sū Sòng, "Su Song (1020–1101)"]
+      - [设计, shèjì, "to design"]
+      - [水运仪象台, shuǐyùn yíxiàngtái, "water-powered astronomical clock tower"]
+      - [推动, tuīdòng, "to drive"]
+      - [准确, zhǔnquè, accurately]
+      - [报时, bàoshí, "to tell the time"]
+      - [天文钟, tiānwénzhōng, "astronomical clock"]
+      - [铸铁, zhùtiě, "cast iron"]
+      - [算盘, suànpán, abacus]
+      - [地震仪, dìzhènyí, seismograph]
+      - [中医, zhōngyī, "Chinese medicine"]
+      - [炼丹术, liàndānshù, alchemy]
+      - [哲学, zhéxué, philosophy]
+      - [发达, fādá, advanced]
+      - [近代科学, jìndài kēxué, "modern science"]
+      - [产生, chǎnshēng, "to arise"]
+      - [所谓, suǒwèi, "so-called"]
+      - [难题, nántí, puzzle]
+      - [科举制度, kējǔ zhìdù, "the imperial examination system"]
+      - [做官, zuò guān, "to become an official"]
+      - [统一, tǒngyī, unified]
+      - [官僚体制, guānliáo tǐzhì, bureaucracy]
+      - [鼓励, gǔlì, "to encourage"]
+      - [冒险, màoxiǎn, "taking risks"]
+      - [商人, shāngrén, merchant]
+      - [地位, dìwèi, status]
+      - [本身, běnshēn, itself]
+      - [交流, jiāoliú, exchange]
+      - [结果, jiéguǒ, result]
+      - [观点, guāndiǎn, "point of view"]
+      - [系统, xìtǒng, systematic]
+      - [传统, chuántǒng, tradition]
+      - [认识, rènshi, understanding]
+      - [家喻户晓, jiā yù hù xiǎo, "known to every household"]
+      - [手稿, shǒugǎo, manuscript]
+    checked: [所在, 研究, 叫鲁桂珍, 有没有, 少有, 答案, 关于, 比如鲁桂珍, 这项, 多方面, 既然, 聪明, 有关, 历史, 不管, 不同意, 肯定, 了解, 印刷机, 贡献]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: 李约瑟本来是做什么的？}
+        options: [生物化学家, 外交官, 中文老师]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {zh: 李约瑟为什么开始学中文？}
+        options: [想知道中国古代有没有科学, 要去中国当大使, 他的父母是中国人]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 李约瑟原来计划写二十多册，最后只写了七卷。}
+        answer: false
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {zh: 苏颂设计的水运仪象台是什么？}
+        options: [世界上最早的天文钟之一, 一种印刷机, 一种地震仪]
+        answer: 0
+      - id: l1-q5
+        type: matching
+        prompt: {zh: 把对“李约瑟难题”的回答和内容连起来。}
+        pairs: [[科举制度, "clever people all became officials"], [官僚体制, "did not encourage taking risks"], [全世界交流, "science is the result of global exchange"]]
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {zh: 温博士认为，李约瑟最大的贡献是什么？}
+        options: [让西方第一次系统地了解了中国的科学传统, 发明了指南针, 回答了李约瑟难题]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 广播节目：一首诗，两座城, en: "Radio programme: one poem, two places"}
+    audio: l2.mp3
+    lines:
+      - {speaker: yeqing, zh: 听众朋友们，晚上好。今天的节目，我们想跟大家分享一首很多中国人都会背的诗：徐志摩的《再别康桥》。我们请来了北京的高老师。高老师教了四十年语文，这首诗他在课堂上讲过很多遍。高老师，您好！}
+      - {speaker: gao, zh: 你好！说起来，这首诗跟我还真有缘分。我第一次读到它，是在七十年代末，那时候我刚考上师范学院，一个同学从家里找到一本旧诗集，大家一个传一个地抄。那时候，读到“轻轻的我走了”，觉得跟以前读的诗完全不一样，又轻，又美，又有点儿伤感。}
+      - {speaker: yeqing, zh: 您能给大家朗读一下吗？}
+      - {speaker: gao, zh: 好。轻轻的我走了，正如我轻轻的来；我轻轻的招手，作别西天的云彩。那河畔的金柳，是夕阳中的新娘；波光里的艳影，在我的心头荡漾。软泥上的青荇，油油的在水底招摇；在康河的柔波里，我甘心做一条水草！那榆荫下的一潭，不是清泉，是天上虹；揉碎在浮藻间，沉淀着彩虹似的梦。寻梦？撑一支长篙，向青草更青处漫溯；满载一船星辉，在星辉斑斓里放歌。但我不能放歌，悄悄是别离的笙箫；夏虫也为我沉默，沉默是今晚的康桥！悄悄的我走了，正如我悄悄的来；我挥一挥衣袖，不带走一片云彩。}
+      - {speaker: yeqing, zh: 谢谢高老师。您在课堂上是怎么讲这首诗的？}
+      - {speaker: gao, zh: 我常常让学生先闭上眼睛听，然后问他们：你们看到了什么？有的说看到了金色的柳树，有的说看到了河里的水草，还有的说看到了满天的星星。我告诉他们，徐志摩写的不只是剑桥的风景，也是他自己的青春。剑桥是他“寻梦”的地方，离开剑桥，也就是告别自己的一段青春。所以这首诗是很美的，也是很伤感的。}
+      - {speaker: yeqing, zh: 您去过剑桥吗？}
+      - {speaker: gao, zh: 去过一次。2015年，我和老伴儿跟着一个旅行团去英国玩儿，专门去了剑桥。我们找到了国王学院后面的那块诗碑，还坐了小船。撑船的是一个英国小伙子，他听说我们是中国人，就用不太标准的中文说：“轻轻的我走了！”我们都笑了。那一刻我觉得，一首诗真的能把两个国家的人连在一起。}
+      - {speaker: yeqing, zh: 现在很多中国游客去剑桥，好像都是为了徐志摩。您怎么看这种现象？}
+      - {speaker: gao, zh: 我觉得挺好的。当然，也有人开玩笑说，中国人比英国人更熟悉剑桥的康河。不过，文化交流本来就是这样的：一百年前，一个中国青年在剑桥找到了诗；今天，很多人又因为这首诗去认识剑桥。此外，我也希望大家不要只是拍个照就走，可以去博物馆、图书馆看看，多了解一点儿英国的历史和文化。}
+      - {speaker: yeqing, zh: 谢谢高老师！听众朋友们，你们有没有一个像徐志摩的康桥那样，让你难忘的地方？欢迎给我们留言。}
+    pinyin_overrides: {缘分: yuán fèn, 诗集: shī jí, 一个传一个: yí gè chuán yí gè, 抄: chāo, 伤感: shāng gǎn, 朗读: lǎng dú, 轻轻的: qīng qīng de, 正如: zhèng rú, 云彩: yún cai, 一片云彩: yí piàn yún cai, 作别: zuò bié, 河畔: hé pàn, 金柳: jīn liǔ, 夕阳: xī yáng, 新娘: xīn niáng, 艳影: yàn yǐng, 荡漾: dàng yàng, 青荇: qīng xìng, 油油的: yóu yóu de, 招摇: zhāo yáo, 柔波: róu bō, 榆荫: yú yìn, 一潭: yì tán, 天上虹: tiān shàng hóng, 揉碎: róu suì, 浮藻: fú zǎo, 沉淀: chén diàn, 彩虹似的梦: cǎi hóng shì de mèng, 撑一支长篙: chēng yì zhī cháng gāo, 青草更青处: qīng cǎo gèng qīng chù, 漫溯: màn sù, 满载一船星辉: mǎn zài yì chuán xīng huī, 星辉斑斓: xīng huī bān lán, 放歌: fàng gē, 悄悄的: qiāo qiāo de, 悄悄是别离的笙箫: qiāo qiāo shì bié lí de shēng xiāo, 沉默: chén mò, 挥一挥: huī yì huī, 衣袖: yī xiù, 闭上: bì shàng, 青春: qīng chūn, 老伴: lǎo bàn, 诗碑: shī bēi, 撑船: chēng chuán, 小伙子: xiǎo huǒ zi, 那一刻: nà yí kè, 挺好的: tǐng hǎo de, 拍个照: pāi ge zhào}
+    glosses:
+      - [分享, fēnxiǎng, "to share"]
+      - [背, bèi, "to recite from memory"]
+      - [徐志摩, Xú Zhìmó, "Xu Zhimo (1897–1931)"]
+      - [再别康桥, Zài Bié Kāngqiáo, "Saying Goodbye to Cambridge Again"]
+      - [语文, yǔwén, "Chinese (school subject)"]
+      - [课堂, kètáng, classroom]
+      - [缘分, yuánfèn, "fate; connection"]
+      - [师范学院, shīfàn xuéyuàn, "teacher-training college"]
+      - [旅行团, lǚxíngtuán, "tour group"]
+      - [诗集, shījí, "collection of poems"]
+      - [抄, chāo, "to copy by hand"]
+      - [伤感, shānggǎn, sad]
+      - [朗读, lǎngdú, "to read aloud"]
+      - [正如, zhèngrú, "just as"]
+      - [招手, zhāoshǒu, "to wave"]
+      - [作别, zuòbié, "to bid farewell"]
+      - [云彩, yúncai, clouds]
+      - [河畔, hépàn, riverbank]
+      - [柳, liǔ, willow]
+      - [夕阳, xīyáng, "the setting sun"]
+      - [新娘, xīnniáng, bride]
+      - [波光, bōguāng, "light on the waves"]
+      - [艳影, yànyǐng, "bright reflection"]
+      - [心头, xīntóu, heart]
+      - [荡漾, dàngyàng, "to ripple"]
+      - [软泥, ruǎnní, "soft mud"]
+      - [青荇, qīng xìng, "green water plants"]
+      - [油油, yóuyóu, glossy]
+      - [招摇, zhāoyáo, "to sway"]
+      - [康河, Kāng Hé, "the River Cam"]
+      - [柔波, róubō, "gentle waves"]
+      - [甘心, gānxīn, willingly]
+      - [水草, shuǐcǎo, waterweed]
+      - [榆荫, yúyìn, "the shade of an elm"]
+      - [潭, tán, pool]
+      - [清泉, qīngquán, "clear spring"]
+      - [虹, hóng, rainbow]
+      - [揉碎, róusuì, "to break up"]
+      - [浮藻, fúzǎo, "floating weed"]
+      - [沉淀, chéndiàn, "to settle"]
+      - [彩虹, cǎihóng, rainbow]
+      - [似的, shìde, like]
+      - [寻, xún, "to seek"]
+      - [篙, gāo, "punt pole"]
+      - [漫溯, mànsù, "to drift upstream"]
+      - [满载, mǎnzài, "loaded with"]
+      - [星辉, xīnghuī, starlight]
+      - [斑斓, bānlán, "bright and many-coloured"]
+      - [放歌, fànggē, "to sing out loud"]
+      - [悄悄, qiāoqiāo, quietly]
+      - [别离, biélí, parting]
+      - [笙箫, shēngxiāo, "reed pipes and flutes"]
+      - [夏虫, xià chóng, "summer insects"]
+      - [沉默, chénmò, silent]
+      - [挥, huī, "to wave"]
+      - [衣袖, yīxiù, sleeve]
+      - [闭, bì, "to close"]
+      - [风景, fēngjǐng, scenery]
+      - [青春, qīngchūn, youth]
+      - [告别, gàobié, "to say goodbye to"]
+      - [老伴儿, lǎobànr, "(elderly) spouse"]
+      - [国王学院, Guówáng Xuéyuàn, "King's College"]
+      - [诗碑, shībēi, "stone carved with a poem"]
+      - [小伙子, xiǎohuǒzi, "young man"]
+      - [标准, biāozhǔn, standard]
+      - [刻, kè, moment]
+      - [现象, xiànxiàng, phenomenon]
+      - [熟悉, shúxī, "familiar with"]
+      - [交流, jiāoliú, exchange]
+      - [博物馆, bówùguǎn, museum]
+      - [留言, liúyán, "to leave a message"]
+    checked: [更青处, 都会, 说起来, 年代末, 水底, 向青, 更青, 青处, 是今, 金色, 柳树, 年前, 了解, 历史, 有没有, 拍照]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: 高老师第一次读到《再别康桥》是在什么时候？}
+        options: [七十年代末，刚上师范学院的时候, 小学的时候, 2015年去剑桥的时候]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {zh: 高老师觉得这首诗跟以前读的诗有什么不同？}
+        options: [又轻，又美，又有点儿伤感, 很长，很难懂, 讲的是革命]
+        answer: 0
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {zh: 高老师认为，徐志摩写的不只是剑桥的风景，还有什么？}
+        options: [他自己的青春, 英国的历史, 中国的经济]
+        answer: 0
+      - id: l2-q4
+        type: true_false
+        statement: {zh: 高老师去剑桥的时候，撑船的英国小伙子说了一句中文。}
+        answer: true
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {zh: 高老师希望中国游客在剑桥做什么？}
+        options: [不要只拍照，多了解英国的历史和文化, 只看诗碑, 不要去剑桥]
+        answer: 0
+      - id: l2-q6
+        type: true_false
+        statement: {zh: 高老师认为，中国游客为了徐志摩去剑桥，不是一件好事。}
+        answer: false

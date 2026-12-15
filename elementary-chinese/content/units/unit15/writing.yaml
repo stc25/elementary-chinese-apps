@@ -1,0 +1,21 @@
+tasks:
+  - id: w1
+    title: {en: "Looking back on this year"}
+    situation: {en: "At the end of the course, write a reflective piece about what you have learned this year, as Alex does in her blog (Reading 1). Write about yourself, or about Alex if you prefer."}
+    task:
+      en: >-
+        Write about 400 characters. Look back on the year: how things were at the start, two or three
+        important experiences or lessons (with concrete examples), the people you are grateful to and why,
+        and your plans or hopes for the future. Express your feelings, but keep the piece well organised
+        with a clear beginning and end.
+      zh: 写一篇四百字左右的短文，回顾这一年：开始的时候是什么情况，两三个重要的经历或体会（要有具体的例子），你感激哪些人、为什么，以及你对未来的计划或希望。可以表达自己的感情，但是文章要有清楚的开头和结尾。
+    length: {min: 320, max: 500}
+    rubric: report
+    target_language: [回顾, 体会, 积累, 自从……以来, 再也不/没, 没有……就没有……, 再……也……, 感激, 珍惜]
+    model_answer:
+      zh: |-
+        回顾这一年，我觉得自己变化很大。
+        一年以前，我的中文只能用来买东西、问路。自从开始学这门课以来，我每天坚持学习一个小时。刚开始的时候，我常常觉得中文太难了，有时候真想放弃。可是我发现，学习再难，只要每天积累一点儿，就一定会有进步。
+        这一年，我最大的体会有两个。第一，学语言不能怕说错。以前我不敢跟中国同事说中文，现在我们开会的时候，我已经能用中文说出自己的看法了。第二，学语言也是学文化。比如，我知道了为什么中国同事请客的时候总是抢着买单，也学会了怎么礼貌地拒绝别人。
+        我最感激的是我的语言伙伴小李。没有她的耐心帮助，就没有我今天的进步。她不但帮我改作文，还常常带我去吃杭州菜。我会一直珍惜这份友谊。
+        明年我打算去中国参加一个学术会议，希望能用中文跟别的学者交流。我相信，只要不放弃，我的中文会越来越好。

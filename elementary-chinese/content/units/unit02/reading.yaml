@@ -1,0 +1,94 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 出发前准备清单, en: "Checklist before departure"}
+    lines:
+      - zh: 运河大学国际处：访问学者出发前准备清单
+      - zh: 尊敬的各位访问学者：欢迎您即将来运河大学工作！为了让您顺利入境，请在出发前做好下面几件事。
+      - zh: 一、签证：收到邀请函以后，请尽快申请签证。签证办好以后，请拍照发给国际处。
+      - zh: 二、体检：申请签证需要体检证书。请事先预约，起码在出发前一个月完成体检。
+      - zh: 三、航班：订好机票以后，请把航班号和降落时间告诉国际处，好安排人去机场接您。假如航班推迟或者晚点，请及时通知我们。
+      - zh: 四、住宿：学校为每位访问学者准备了临时宿舍，可以免费住一个月。假如需要住得更久，请在月底以前告诉我们。
+      - zh: 五、手机：来中国以前，请先下载微信和支付宝。到杭州以后，国际处会帮您办手机卡。
+      - zh: 有问题请随时联系国际处赵老师。
+    glosses:
+      - [清单, qīngdān, list; checklist]
+      - [顺利, shùnlì, smoothly]
+      - [拍照, pāizhào, to take a photo]
+      - [预约, yùyuē, to make an appointment]
+      - [及时, jíshí, promptly; without delay]
+      - [住宿, zhùsù, accommodation]
+      - [免费, miǎnfèi, free (of charge)]
+      - [手机卡, shǒujīkǎ, SIM card]
+      - [随时, suíshí, at any time]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "When should visiting scholars have their medical check-up?"}
+        options: [起码在出发前一个月, 到杭州以后, 出发前一个星期]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 国际处会安排人去机场接访问学者。}
+        answer: true
+        explanation: {en: "Point 3: 好安排人去机场接您, so that someone can be arranged to meet you at the airport."}
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 临时宿舍可以免费住两个月。}
+        answer: false
+        explanation: {en: "Point 4: it is free for one month (一个月)."}
+      - id: r1-q4
+        type: true_false
+        statement: {zh: 访问学者到杭州以后要打针。}
+        answer: not_mentioned
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "What should you do if your flight is delayed?"}
+        options: [及时通知国际处, 自己打车去宿舍, 重新申请签证]
+        answer: 0
+
+  - id: r2
+    kind: message
+    title: {zh: 莉娜的微信, en: "Lena's WeChat messages"}
+    lines:
+      - {speaker: lena, zh: Alex你好！我是莉娜，林晓的朋友。听说你即将来杭州，欢迎欢迎！}
+      - {speaker: alex, zh: 莉娜你好！谢谢你加我。我正在准备，有好多问题想问你。}
+      - {speaker: lena, zh: 没问题！先说最重要的：在中国，大家买东西、坐车都用手机，很少用现金。你出发前起码要下载微信和支付宝，好在到了以后马上就能用。}
+      - {speaker: lena, zh: 另外，最好带一点人民币现金，假如手机没电了，还可以用。在英国先换一点吧，机场的汇率不太好。}
+      - {speaker: lena, zh: 还有，杭州的夏天特别热，冬天又湿又冷，房间里常常没有暖气。毛衣、外套、围巾、手套都要带，伞也是必需的！}
+      - {speaker: alex, zh: 啊？冬天没有暖气吗？那我得多带几件毛衣了。}
+      - {speaker: lena, zh: 哈哈，是的。别忘了充电器！中国的插座和英国的不一样，最好买一个转换插头。}
+      - {speaker: alex, zh: 太有用了！还有别的吗？}
+      - {speaker: lena, zh: 别担心，到了以后我带你去买东西。刚来的时候可能不太适应，但是一个月以后，你一定会喜欢上杭州的！}
+    glosses:
+      - [现金, xiànjīn, cash]
+      - [人民币, Rénmínbì, renminbi (Chinese currency)]
+      - [湿, shī, damp; wet]
+      - [暖气, nuǎnqì, central heating]
+      - [插座, chāzuò, (electric) socket]
+      - [转换插头, zhuǎnhuàn chātóu, plug adapter]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "Why does Lena say Alex should download the apps before leaving?"}
+        options: [好在到了以后马上就能用, 因为中国的网不好, 因为在中国下载要钱]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 莉娜觉得在机场换钱比较好。}
+        answer: false
+        explanation: {en: "She says 机场的汇率不太好: the rate at the airport isn't very good."}
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 杭州冬天房间里常常没有暖气。}
+        answer: true
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "Which of these does Lena NOT mention?"}
+        options: [耳机, 伞, 围巾]
+        answer: 0
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What does Lena offer to do?"}
+        options: [带Alex去买东西, 去机场接Alex, 帮Alex找房子]
+        answer: 0

@@ -1,0 +1,49 @@
+unit: 14
+title: {zh: 合写论文, en: "Writing it up"}
+hero: {image: unit14.jpg, alt: "Alex and Lin Xiao laugh over coffee and a timeline on paper in a campus café, with cherry blossom outside the window."}
+
+can_do:
+  - {id: cd1, en: "I can negotiate and give reasons for my position."}
+  - {id: cd2, en: "I can write a structured formal text such as an abstract."}
+  - {id: cd3, en: "I can handle a disagreement constructively and apologise where needed."}
+  - {id: cd4, en: "I can understand a call for papers and reviewers' comments."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 一篇论文，两种习惯, en: "One paper, two ways of working"}
+  lines:
+    - {speaker: narrator, zh: 三月初，建议书交上去以后，陈教授收到了一份征稿通知：《城市与社区》期刊要出一期专刊，题目正好是“社区更新中的居民参与”，四月三十号截稿。}
+    - {speaker: narrator, zh: 陈教授说：“这个机会非抓住不可。我们把调研的结果写成一篇论文。”可是谁当第一作者呢？Alex做了大部分的数据分析，林晓则负责了很多访谈和文献。}
+    - {speaker: narrator, zh: 陈教授提出了一个办法：“林晓明年要毕业，除非发表一篇第一作者的论文，否则毕不了业。中文论文就让林晓当第一作者，我当通讯作者。莫老师回英国以后，再写一篇英文的，你当第一作者。”Alex觉得这个办法很公正，马上就同意了。}
+    - {speaker: narrator, zh: 他们商量好了分工：林晓写文献部分，Alex写数据分析，小张负责参考文献。可是三月底，林晓的部分还没写完：区里的试点刚开始，他几乎每天都在运北小区。}
+    - {speaker: narrator, zh: Alex有点着急，于是给林晓发了一封邮件，问他什么时候能交，还顺手抄送给了陈教授。}
+    - {speaker: narrator, zh: 没想到，林晓好几天都没回邮件，在办公室见面也不太说话。Alex这才意识到，自己可能做错了什么。}
+    - {speaker: narrator, zh: 莉娜听了以后说：“你把邮件抄送给他的导师，他会觉得很没面子。在中国，有问题最好先私下说。”}
+    - {speaker: narrator, zh: 第二天，Alex约林晓喝咖啡，真诚地向他道了歉。林晓也说：“其实是我不好，我应该早点告诉你，我忙不过来。”两个人重新安排了时间，一起把论文写好了。}
+    - {speaker: narrator, zh: 四月二十八号，他们按时投稿了。六月中，审稿意见来了：修改以后可以发表！}
+  glosses:
+    - [征稿通知, zhēnggǎo tōngzhī, call for papers]
+    - [专刊, zhuānkān, special issue]
+    - [社区更新, shèqū gēngxīn, community renewal]
+    - [截稿, jiégǎo, submission deadline]
+    - [抓住, zhuāzhù, to seize]
+    - [大部分, dà bùfen, most (of)]
+    - [则, zé, while; on the other hand]
+    - [毕业, bìyè, to graduate]
+    - [发表, fābiǎo, to publish]
+    - [毕不了业, bì bu liǎo yè, cannot graduate]
+    - [分工, fēngōng, division of labour]
+    - [顺手, shùnshǒu, without thinking; while at it]
+    - [抄送, chāosòng, to cc (an email)]
+    - [没想到, méi xiǎngdào, unexpectedly]
+    - [意识到, yìshi dào, to realise]
+    - [导师, dǎoshī, supervisor]
+    - [面子, miànzi, face]
+    - [私下, sīxià, in private]
+    - [道了歉, dào le qiàn, apologised]
+    - [忙不过来, máng bu guòlái, to have more than one can handle]
+    - [重新, chóngxīn, again; anew]
+    - [按时, ànshí, on time]
+    - [审稿意见, shěngǎo yìjiàn, reviewers' comments]
+  audio: ep.mp3

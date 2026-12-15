@@ -1,0 +1,24 @@
+tasks:
+  - id: w1
+    title: {en: "A short book recommendation", zh: 推荐一本书}
+    situation:
+      en: >-
+        Your Chinese class runs a book club. Each member writes a short recommendation for the class
+        noticeboard, in Chinese, of a book they have enjoyed.
+      zh: 你们的中文班有一个读书会。每个人要用中文写一段短短的推荐，介绍一本自己喜欢的书，贴在班上的布告栏里。
+    task:
+      en: >-
+        Recommend a book you have read (Chinese or not, in any language). Say what kind of book it is, who
+        the main characters are and what it is about (without giving away the ending), what moved or
+        surprised you, and who you think would enjoy it. Use at least two of 情节, 人物, 主角, 感人, 打动,
+        仿佛, 不禁, 似的.
+      zh: 推荐一本你读过的书（中国的、外国的都可以）。说说这是一本什么样的书，主角是谁，讲的是什么故事（不要说出结局），什么地方让你感动或者吃惊，你觉得什么人会喜欢它。至少用两个下面的词语：情节、人物、主角、感人、打动、仿佛、不禁、似的。
+    length: {min: 120, max: 200}
+    rubric: response
+    target_language: [情节, 人物, 主角, 主题, 感人, 打动, 仿佛, 不禁, 似的, 竟然, 难忘, 平凡]
+    model_answer:
+      zh: |-
+        我想向大家推荐余华的小说《活着》。这本书不长，一个周末就能读完。
+        主角福贵年轻时是有钱人家的少爷，后来家里的钱都被他输光了。在以后的几十年里，他经历了很多苦难，家人一个一个地离开了他。
+        这本书的情节并不复杂，语言也很平静，可是读着读着，我不禁流下了眼泪。最打动我的是，福贵是一个平凡的人，可是不管遇到什么事，他都没有放弃，好好地活了下去。读完以后，我仿佛也认识了这个老人。
+        如果你想了解普通中国人的生活，这本书一定不会让你失望。

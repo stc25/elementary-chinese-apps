@@ -1,0 +1,311 @@
+# Unit 11 vocabulary: 58 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 出去旅游, en: "Travelling"}
+    words:
+      - word: 导游
+        pinyin: dǎoyóu
+        pos: n.
+        en: tour guide
+        example: {zh: 导游给我们讲了很多古镇的故事。, en: "The guide told us lots of stories about the old town."}
+      - word: 热门
+        pinyin: rèmén
+        pos: adj.
+        en: popular, in demand
+        example: {zh: 乌镇是一个很热门的旅游地方。, en: "Wuzhen is a very popular place to visit."}
+      - word: 一路
+        pinyin: yílù
+        pos: n./adv.
+        en: the whole way; all the way
+        example: {zh: 我们一路上都在说话，一点儿也不觉得远。, en: "We chatted the whole way, so it didn't feel far at all."}
+      - word: 轮船
+        pinyin: lúnchuán
+        pos: n.
+        en: steamer, (motor) boat
+        example: {zh: 以前从杭州到上海，很多人坐轮船。, en: "In the past, many people went from Hangzhou to Shanghai by boat."}
+      - word: 民宿
+        pinyin: mínsù
+        pos: n.
+        en: guesthouse, B&B
+        example: {zh: 这家民宿就在河边，打开窗户就能看到小河。, en: "This guesthouse is right by the river; open the window and you can see it."}
+      - word: 纪念品
+        pinyin: jìniànpǐn
+        pos: n.
+        en: souvenir
+        example: {zh: 我给家里人买了几个小纪念品。, en: "I bought a few small souvenirs for my family."}
+      - word: 拍照
+        pinyin: pāizhào
+        pos: v.
+        en: to take photos
+        example: {zh: 这里可以拍照吗？, en: "Can I take photos here?"}
+      - word: 摄影
+        pinyin: shèyǐng
+        pos: v./n.
+        en: to photograph; photography
+        example: {zh: Alex最近对摄影很感兴趣。, en: "Alex has got very interested in photography recently."}
+      - word: 摄影师
+        pinyin: shèyǐngshī
+        pos: n.
+        en: photographer
+        example: {zh: 很多摄影师早上五点就来拍古镇。, en: "Many photographers come at five in the morning to shoot the old town."}
+      - word: 闲
+        pinyin: xián
+        pos: adj.
+        en: idle, free, not busy
+        example: {zh: 周末我比较闲，我们出去走走吧。, en: "I'm fairly free at the weekend; let's go out somewhere."}
+      - word: 休闲
+        pinyin: xiūxián
+        pos: n./v.
+        en: leisure; to relax
+        example: {zh: 周末去古镇休闲一下，很多城市人都喜欢。, en: "Many city people like to relax in an old town at the weekend."}
+      - word: 出汗
+        pinyin: chūhàn
+        pos: v.
+        en: to sweat
+        example: {zh: 走了一天，虽然是冬天，我也出汗了。, en: "After walking all day I was sweating, even though it was winter."}
+
+  - id: v2
+    title: {zh: 古镇和遗产, en: "Old towns and heritage"}
+    words:
+      - word: 水乡
+        pinyin: shuǐxiāng
+        pos: n.
+        en: water town; region of rivers and lakes
+        example: {zh: 江南水乡的特点是小桥、流水和老房子。, en: "Jiangnan water towns are known for little bridges, flowing water and old houses."}
+      - word: 古镇
+        pinyin: gǔzhèn
+        pos: n.
+        en: ancient town
+        example: {zh: 杭州附近有好几个有名的古镇。, en: "There are several well-known old towns near Hangzhou."}
+      - word: 乌镇
+        pinyin: Wūzhèn
+        pos: n.
+        en: Wuzhen (a water town in northern Zhejiang)
+        example: {zh: 乌镇离杭州只有一个多小时。, en: "Wuzhen is only just over an hour from Hangzhou."}
+      - word: 遗产
+        pinyin: yíchǎn
+        pos: n.
+        en: heritage; inheritance
+        example: {zh: 大运河是世界文化遗产。, en: "The Grand Canal is a World Heritage Site."}
+      - word: 文物
+        pinyin: wénwù
+        pos: n.
+        en: cultural relic, historical object
+        example: {zh: 这座老桥是一个重要的文物。, en: "This old bridge is an important historical monument."}
+      - word: 园林
+        pinyin: yuánlín
+        pos: n.
+        en: (classical Chinese) garden
+        example: {zh: 苏州的园林非常有名。, en: "Suzhou's classical gardens are very famous."}
+      - word: 风格
+        pinyin: fēnggé
+        pos: n.
+        en: style
+        example: {zh: 这里的房子都是江南的风格，又白又干净。, en: "The houses here are all in the Jiangnan style, white and clean."}
+      - word: 特有
+        pinyin: tèyǒu
+        pos: adj.
+        en: peculiar to, unique to
+        example: {zh: 这是乌镇特有的小吃，别的地方吃不到。, en: "This snack is unique to Wuzhen; you can't get it anywhere else."}
+      - word: 独特
+        pinyin: dútè
+        pos: adj.
+        en: unique, distinctive
+        example: {zh: 每个古镇都有自己独特的味道。, en: "Every old town has its own distinctive character."}
+      - word: 流传
+        pinyin: liúchuán
+        pos: v.
+        en: to be handed down, to spread
+        example: {zh: 这个故事已经流传了几百年。, en: "This story has been handed down for several hundred years."}
+      - word: 象征
+        pinyin: xiàngzhēng
+        pos: v./n.
+        en: to symbolise; symbol
+        example: {zh: 小桥是水乡的象征。, en: "Little bridges are a symbol of the water towns."}
+      - word: 宝贵
+        pinyin: bǎoguì
+        pos: adj.
+        en: precious, valuable
+        example: {zh: 这些老房子是非常宝贵的文化遗产。, en: "These old houses are an extremely valuable part of our cultural heritage."}
+
+  - id: v3
+    title: {zh: 风景, en: "Scenery"}
+    words:
+      - word: 风景
+        pinyin: fēngjǐng
+        pos: n.
+        en: scenery, landscape
+        example: {zh: 这里的风景太美了！, en: "The scenery here is gorgeous!"}
+      - word: 风光
+        pinyin: fēngguāng
+        pos: n.
+        en: scenery, view (of a place)
+        example: {zh: 坐船可以看到最美的水乡风光。, en: "From a boat you get the best views of the water town."}
+      - word: 只见
+        pinyin: zhǐ jiàn
+        pos: v.
+        en: (one) sees, all one could see was
+        example: {zh: 打开窗户，只见河上有一条小船慢慢开过来。, en: "I opened the window and saw a little boat slowly coming down the river."}
+      - word: 竹子
+        pinyin: zhúzi
+        pos: n.
+        en: bamboo
+        example: {zh: 院子里种着几棵竹子。, en: "There are a few bamboo plants in the courtyard."}
+      - word: 桃花
+        pinyin: táohuā
+        pos: n.
+        en: peach blossom
+        example: {zh: 春天来的话，可以看到河边的桃花。, en: "If you come in spring, you can see the peach blossom along the river."}
+      - word: 树林
+        pinyin: shùlín
+        pos: n.
+        en: woods, grove
+        example: {zh: 古镇外面有一片小树林。, en: "There's a small wood outside the old town."}
+      - word: 泉
+        pinyin: quán
+        pos: n.
+        en: spring (of water)
+        example: {zh: 用杭州的泉水做的茶特别好喝。, en: "Tea made with Hangzhou spring water is especially good."}
+      - word: 弯
+        pinyin: wān
+        pos: adj./n.
+        en: curved, bent; bend
+        example: {zh: 这条小河弯弯的，非常好看。, en: "This little river winds about and is very pretty."}
+      - word: 宽广
+        pinyin: kuānguǎng
+        pos: adj.
+        en: broad, vast
+        example: {zh: 站在山上，只见西湖又宽广又安静。, en: "From the hill you see West Lake, wide and still."}
+      - word: 雄伟
+        pinyin: xióngwěi
+        pos: adj.
+        en: grand, magnificent
+        example: {zh: 北方的建筑很雄伟，江南的房子却很小巧。, en: "Northern buildings are grand, while Jiangnan houses are small and delicate."}
+      - word: 神话
+        pinyin: shénhuà
+        pos: n.
+        en: myth, legend
+        example: {zh: 关于西湖，有很多美丽的神话。, en: "There are many beautiful legends about West Lake."}
+      - word: 神奇
+        pinyin: shénqí
+        pos: adj.
+        en: magical, amazing
+        example: {zh: 晚上的乌镇像一个神奇的世界。, en: "Wuzhen at night is like a magical world."}
+
+  - id: v4
+    title: {zh: 描写印象, en: "Describing impressions"}
+    words:
+      - word: 迷人
+        pinyin: mírén
+        pos: adj.
+        en: charming, enchanting
+        example: {zh: 晚上的古镇特别迷人。, en: "The old town is especially enchanting at night."}
+      - word: 优美
+        pinyin: yōuměi
+        pos: adj.
+        en: graceful, beautiful
+        example: {zh: 这里环境优美，很适合休闲。, en: "It's a beautiful setting, perfect for relaxing."}
+      - word: 古色古香
+        pinyin: gǔ sè gǔ xiāng
+        pos: idiom
+        en: classical in style, full of old charm
+        example: {zh: 这家民宿古色古香，住着很舒服。, en: "This guesthouse is full of old-world charm and very comfortable."}
+      - word: 鲜艳
+        pinyin: xiānyàn
+        pos: adj.
+        en: bright, colourful
+        example: {zh: 她穿着一件颜色很鲜艳的衣服。, en: "She was wearing very brightly coloured clothes."}
+      - word: 五颜六色
+        pinyin: wǔ yán liù sè
+        pos: idiom
+        en: multicoloured, colourful
+        example: {zh: 晚上，五颜六色的灯都亮了。, en: "At night, all the multicoloured lights came on."}
+      - word: 色彩
+        pinyin: sècǎi
+        pos: n.
+        en: colour, hue
+        example: {zh: 水乡的色彩主要是白色和黑色。, en: "The colours of the water towns are mainly white and black."}
+      - word: 人山人海
+        pinyin: rén shān rén hǎi
+        pos: idiom
+        en: huge crowds
+        example: {zh: 一到节假日，古镇就人山人海。, en: "On public holidays the old towns are packed."}
+      - word: 挤
+        pinyin: jǐ
+        pos: adj./v.
+        en: crowded; to squeeze
+        example: {zh: 老街上太挤了，我们走了半天才走到桥上。, en: "The old street was so crowded it took us ages to reach the bridge."}
+      - word: 场面
+        pinyin: chǎngmiàn
+        pos: n.
+        en: scene, occasion
+        example: {zh: 过年的时候，古镇上的场面非常热闹。, en: "At Chinese New Year the town is a very lively scene."}
+      - word: 情景
+        pinyin: qíngjǐng
+        pos: n.
+        en: scene, sight (one remembers)
+        example: {zh: 我到现在还记得第一次看到西湖的情景。, en: "I still remember the first time I saw West Lake."}
+      - word: 欣赏
+        pinyin: xīnshǎng
+        pos: v.
+        en: to appreciate, to enjoy
+        example: {zh: 我们坐在河边，慢慢欣赏晚上的风景。, en: "We sat by the river, slowly taking in the night view."}
+
+  - id: v5
+    title: {zh: 感想和评价, en: "Reactions and views"}
+    words:
+      - word: 感想
+        pinyin: gǎnxiǎng
+        pos: n.
+        en: impressions, thoughts
+        example: {zh: 你这次去乌镇，有什么感想？, en: "What were your impressions of Wuzhen this time?"}
+      - word: 失望
+        pinyin: shīwàng
+        pos: adj.
+        en: disappointed
+        example: {zh: 人太多了，莉娜有点失望。, en: "There were too many people, and Lena was a bit disappointed."}
+      - word: 吸引
+        pinyin: xīyǐn
+        pos: v.
+        en: to attract
+        example: {zh: 乌镇每年吸引很多国内外的游客。, en: "Wuzhen attracts many visitors from China and abroad every year."}
+      - word: 怪
+        pinyin: guài
+        pos: adj./adv.
+        en: strange; rather, quite (怪……的)
+        example: {zh: 一个人去旅游，怪没意思的。, en: "Travelling alone is rather dull."}
+      - word: 商业化
+        pinyin: shāngyèhuà
+        pos: v./n.
+        en: to commercialise; commercialisation
+        example: {zh: 有人说，这个古镇太商业化了。, en: "Some people say this old town is too commercialised."}
+      - word: 物价
+        pinyin: wùjià
+        pos: n.
+        en: prices (of goods)
+        example: {zh: 古镇里的物价比外面高得多。, en: "Prices inside the old town are much higher than outside."}
+      - word: 消费者
+        pinyin: xiāofèizhě
+        pos: n.
+        en: consumer
+        example: {zh: 现在的消费者更喜欢有特色的小店。, en: "Consumers today prefer small shops with character."}
+      - word: 无限
+        pinyin: wúxiàn
+        pos: adj.
+        en: infinite, boundless
+        example: {zh: 在这个小小的古镇，可以发现无限的故事。, en: "In this little old town there are endless stories to discover."}
+      - word: 先后
+        pinyin: xiānhòu
+        pos: adv.
+        en: one after another, successively
+        example: {zh: 我们先后去了三个古镇。, en: "We visited three old towns, one after another."}
+      - word: 随后
+        pinyin: suíhòu
+        pos: adv.
+        en: soon after, subsequently
+        example: {zh: 莉娜先到了，Alex随后也来了。, en: "Lena arrived first, and Alex came soon after."}
+      - word: 似的
+        pinyin: shìde
+        pos: part.
+        en: as if, like (像……似的)
+        example: {zh: 晚上的古镇美得像画儿似的。, en: "At night the old town is as beautiful as a painting."}

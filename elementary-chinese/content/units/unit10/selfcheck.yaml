@@ -1,0 +1,44 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "{1}马师傅{2}，电梯对一楼没有好处。"
+    answers: {1: [在], 2: [看来]}
+    word_bank: [在, 看来, 拿, 来说]
+  - id: s-q2
+    type: gap_fill
+    text: "{1}要出不少钱，{2}周大爷还是很愿意。"
+    answers: {1: [尽管, 虽然], 2: [但是, 可是]}
+    word_bank: [尽管, 但是, 不管, 甚至]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "Which sentence is correct?"}
+    options: [楼上的人都同意，一楼的人却反对。, 楼上的人都同意，却一楼的人反对。, 却楼上的人都同意，一楼的人反对。]
+    answer: 0
+  - id: s-q4
+    type: word_order
+    tokens: [拿, 周大爷, 来说, 他, 很少, 出门]
+    translation: {en: "Take Old Mr Zhou, for example: he rarely goes out."}
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "What does 看来今天决定不了了 mean?"}
+    options: ["It looks as if nothing can be decided today.", "In my view, we shouldn't decide today.", "We'll look at it today and decide later."]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [业主, "homeowner"]
+      - [分摊, "to share (costs)"]
+      - [顾虑, "misgivings"]
+      - [妥协, "to compromise"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "You are interviewing a resident and want to check that you have understood. Which is best?"}
+    options: [您的意思是，电梯对一楼没有好处，对吗？, 您说得不对。, 电梯对大家都有好处。]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "On Chinese estates, how are the costs of a retrofitted lift usually shared?"}
+    options: ["by floor: the higher you live, the more you pay", "equally between all households", "the ground floor pays the most"]
+    answer: 0

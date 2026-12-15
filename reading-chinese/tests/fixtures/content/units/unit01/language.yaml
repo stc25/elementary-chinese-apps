@@ -1,0 +1,14 @@
+points:
+  - code: 六51
+    title: {zh: 凡是……都……, en: "凡是……，都……: all …, without exception"}
+    structure: 凡是……，都……
+    explanation: |
+      「凡是」 at the start of a rule means "all … without exception".
+    examples:
+      - {zh: 凡是进入图书馆的读者，都要遵守规定。, en: "All readers entering the library must observe the rules."}
+    exercises:
+      - id: l1-q1
+        type: gap_fill
+        text: "{1}进入图书馆的读者，都要遵守规定。"
+        answers: {1: [凡是, 凡]}
+        word_bank: [凡是, 但是, 只是]

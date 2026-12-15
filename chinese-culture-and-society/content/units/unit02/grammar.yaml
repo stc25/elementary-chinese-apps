@@ -1,0 +1,135 @@
+points:
+  - code: 五09
+    title: {zh: 随着, en: "随着: along with, as (something changes)"}
+    structure: 随着 + noun phrase（of change），subject + change
+    explanation: |
+      「随着」 links two changes: as one thing develops, another changes with it. It begins the sentence,
+      and is followed by a noun phrase, often one describing change: 「随着社会的发展」 (as society
+      develops), 「随着年龄的增长」 (as one grows older), 「随着时间的推移」 (as time passes).
+
+      The second half describes the result, often with 「越来越」, 「逐渐」, 「渐渐」 or 「也」:
+
+      - 「随着社会的发展，中国的家庭逐渐变小了。」
+
+      「随着」 is typical of written Chinese and formal speech. In conversation people often say
+      「⋯⋯以后，⋯⋯」 or use 「越来越」 alone.
+    examples:
+      - {zh: 随着城市越来越大，很多人离开了农村。, en: "As cities grow, many people have left the countryside."}
+      - {zh: 随着年龄的增长，他越来越怀念童年。, en: "As he grows older, he misses his childhood more and more."}
+      - {zh: 随着孩子渐渐长大，父母的负担也轻了一些。, en: "As the children grow up, the parents' burden becomes a little lighter."}
+    exercises:
+      - id: g-五09-p1
+        type: word_order
+        tokens: [随着, 社会的发展, 人们的想法, 也, 在变化]
+        translation: {en: "As society develops, people's ideas are changing too."}
+      - id: g-五09-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [随着年龄的增长，她越来越喜欢安静。, 随着她越来越喜欢安静，年龄的增长。, 她随着越来越喜欢年龄的增长。]
+        answer: 0
+      - id: g-五09-p3
+        type: gap_fill
+        text: "{1}出生率越来越低，中国社会的老龄化越来越快。"
+        answers: {1: [随着]}
+        word_bank: [随着, 尽管, 虽然]
+
+  - code: 五45
+    title: {zh: 尽管⋯⋯，但是/可是⋯⋯, en: "尽管⋯⋯，但是⋯⋯: although …, (still) …"}
+    structure: 尽管 + fact，但是 / 可是 / 还是 / 却 + unexpected result
+    explanation: |
+      「尽管」 means "although, even though", like 「虽然」, but it is a little more formal and stresses that
+      the fact is true and still does not change the result. The second half usually has 「但是」,
+      「可是」, 「还是」, 「也」 or 「却」:
+
+      - 「尽管工作很忙，他每天还是给母亲打电话。」
+
+      「尽管如此」 ("even so, despite this") starts a new sentence and refers back to the one before.
+
+      Don't confuse this with 「尽管」 as an adverb in speech: 「有问题尽管问。」 (Feel free to ask if you
+      have questions.) Here it means "freely, without hesitating".
+    examples:
+      - {zh: 尽管父母希望她早一点儿结婚，她还是不想马上结婚。, en: "Although her parents often push her to marry, she still doesn't want to marry yet."}
+      - {zh: 尽管住得很远，他每个月都回家看望父母。, en: "Even though he lives far away, he goes home every month to see his parents."}
+      - {zh: 现在可以生三个孩子了。尽管如此，年轻人还是不想多生。, en: "Couples can now have three children. Even so, many young people don't want more."}
+    exercises:
+      - id: g-五45-p1
+        type: gap_fill
+        text: "{1}我跟父母的想法不一样，{2}我理解他们为什么不放心。"
+        answers: {1: [尽管, 虽然], 2: [但是, 可是]}
+      - id: g-五45-p2
+        type: word_order
+        tokens: [尽管, 奶奶, 舍不得, 离开农村, 她, 还是, 来了杭州]
+        translation: {en: "Although Grandma hated to leave her home town, she still came to Hangzhou."}
+      - id: g-五45-p3
+        type: multiple_choice
+        prompt: {en: "What does 尽管 mean in 「你有什么问题，尽管问我。」?"}
+        options: ["feel free to", "although", "as soon as"]
+        answer: 0
+
+  - code: 六49
+    title: {zh: 虽⋯⋯，但/可/却/也⋯⋯, en: "虽⋯⋯，但⋯⋯: the written form of 虽然⋯⋯但是"}
+    structure: subject + 虽 + verb/adjective，但 / 可 / 却 / 也 + ⋯⋯
+    explanation: |
+      In written Chinese, 「虽然⋯⋯，但是⋯⋯」 is often shortened to 「虽⋯⋯，但⋯⋯」. Note the position of
+      「虽」: it comes **after** the subject, directly before the verb or adjective, while 「虽然」 can come
+      before or after the subject.
+
+      - 「他年纪虽小，但经验不少。」 Although he is young, he has plenty of experience.
+
+      The second half can use 「但」, 「可」, 「却」 or 「也」. 「却」 comes after the subject and stresses
+      the contrast: 「家虽小，心却连在一起。」
+    examples:
+      - {zh: 中国人的家现在虽小，心却还是连在一起的。, en: "Chinese homes may be small now, but people's hearts are still bound together."}
+      - {zh: 他虽工作很忙，但每个周末都回家。, en: "Although he is busy at work, he goes home every weekend."}
+      - {zh: 这个村子虽远，却特别安静。, en: "Although this village is remote, it is especially quiet."}
+    exercises:
+      - id: g-六49-p1
+        type: multiple_choice
+        prompt: {en: "Where does 虽 go? 「我们家____房子____小，但____住得很舒服。」"}
+        options: ["我们家房子虽小，但住得很舒服。", "虽我们家房子小，但住得很舒服。", "我们家房子小，虽但住得很舒服。"]
+        answer: 0
+        explanation: {en: "虽 comes after the subject (我们家房子), directly before the adjective 小."}
+      - id: g-六49-p2
+        type: gap_fill
+        text: "老人的身体虽不太好，心情{1}很好。"
+        answers: {1: [却]}
+        word_bank: [却, 虽, 而且]
+
+  - code: 四19
+    title: {zh: 并、以及, en: "并 and 以及: 'and' in written Chinese"}
+    structure: verb 1 + 并 + verb 2 ｜ noun 1、noun 2 + 以及 + noun 3
+    explanation: |
+      Chinese 「和」 links nouns, not verbs or clauses. Written Chinese has two other words for "and":
+
+      **并** links two verbs or verb phrases that the same subject does one after the other or together:
+      「他们同意并支持这个计划。」 「年轻人到城市去工作，并在那里成家。」
+
+      **以及** links nouns, especially the last item in a list, and often separates the main items from
+      less important ones: 「祖父、祖母以及其他亲属」. It is more formal than 「和」.
+    examples:
+      - {zh: 她看了这些书，并写了一篇文章。, en: "She read these books and wrote an article."}
+      - {zh: 参加婚礼的有新郎、新娘的父母以及亲戚朋友。, en: "The guests at the wedding were the bride's and groom's parents, and relatives and friends."}
+      - {zh: 这篇文章介绍了中国家庭的变化以及带来的问题。, en: "This article describes the changes in Chinese families and the problems they have brought."}
+    exercises:
+      - id: g-四19-p1
+        type: gap_fill
+        text: "他去上海工作，{1}在那里认识了他的太太。"
+        answers: {1: [并]}
+        word_bank: [并, 以及, 和]
+      - id: g-四19-p2
+        type: multiple_choice
+        prompt: {en: "Which word fits? 「来看望老人的有他的儿女、孙子孙女____邻居。」"}
+        options: [以及, 并, 而且]
+        answer: 0
+
+reviews:
+  - code: 二44
+    note: |
+      「越来越 + adjective」 describes a steady change: 「天气越来越冷。」 It often goes with 「随着」.
+    examples:
+      - {zh: 中国人越来越长寿了。, en: "Chinese people are living longer and longer."}
+  - code: 三42
+    note: |
+      「越 A 越 B」 means "the more A, the more B": 「中文越学越有意思。」
+    examples:
+      - {zh: 孩子越大，父母越不放心。, en: "The older the child, the more the parents worry."}

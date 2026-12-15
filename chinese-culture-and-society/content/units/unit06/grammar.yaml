@@ -1,0 +1,152 @@
+points:
+  - beyond: 所谓⋯⋯，就是⋯⋯ ; ⋯⋯，即⋯⋯
+    id: g-dy
+    title: {zh: 所谓⋯⋯，就是⋯⋯；即, en: "Defining a term: 所谓⋯⋯就是⋯⋯ and 即"}
+    structure: 所谓 + term，就是 / 是指 / 指的是 + explanation ｜ term，即 + explanation
+    explanation: |
+      When you introduce or explain a term, written Chinese has several fixed patterns.
+
+      - **所谓 A，就是 B**: "what is called A is B". 「所谓」 picks up a term (often in quotation marks)
+        and 「就是」, 「是指」 or 「指的是」 gives the meaning: 「所谓“无为”，就是不违背自然。」
+      - **A 指的是 B**: "A refers to B": 「“儒释道”里的“释”指的是佛教。」
+      - **A，即 B**: "A, that is, B". 「即」 is the written form of 「就是」 and stands between a term and
+        its explanation: 「孔子提出“有教无类”，即人人都可以受教育。」
+
+      「所谓」 can also be sceptical, "so-called": 「所谓的专家，其实什么都不懂。」 The tone and context
+      tell you which is meant.
+    examples:
+      - {zh: 所谓“孝”，就是尊重和照顾父母。, en: "What is called 'filial piety' means respecting and looking after your parents."}
+      - {zh: “儒释道”指的是儒家、佛教和道教。, en: "'儒释道' refers to Confucianism, Buddhism and Daoism."}
+      - {zh: 孔子重视“中庸”，即做事不要太多，也不要太少。, en: "Confucius valued the 'mean', that is, doing neither too much nor too little."}
+    exercises:
+      - id: g-dy-p1
+        type: gap_fill
+        text: "{1}“君子”，{2}有高尚品质的人。"
+        answers: {1: [所谓], 2: [就是, 是指, 指的是]}
+        word_bank: [所谓, 就是, 虽然, 所以]
+      - id: g-dy-p2
+        type: multiple_choice
+        prompt: {en: "Which word means the same as 就是 in written Chinese?"}
+        options: [即, 却, 也]
+        answer: 0
+      - id: g-dy-p3
+        type: word_order
+        tokens: [所谓, “无为”, 就是, 按照, 自然的规律做事]
+        translation: {en: "What is called 'non-action' means acting in accordance with the laws of nature."}
+
+  - code: 六33
+    title: {zh: 就是说／这就是说／也就是说, en: "就是说: that is to say; in other words"}
+    structure: ⋯⋯。（这 / 也）就是说，⋯⋯
+    explanation: |
+      「就是说」, 「这就是说」 and 「也就是说」 explain, rephrase or draw out the meaning of what has just
+      been said: "that is to say", "in other words", "this means that". They are common in lectures and
+      explanations, and often come after a quotation or a difficult idea:
+
+      「孔子说：“未知生，焉知死？”也就是说，活着的事还没弄明白，怎么能知道死后的事呢？」
+
+      Compare 「即」, which joins a term and its explanation inside one sentence; 「就是说」 usually starts
+      a new clause or sentence.
+    examples:
+      - {zh: 他是孔子的弟子，也就是说，他的老师是孔子。, en: "He was a disciple of Confucius: in other words, his teacher was Confucius."}
+      - {zh: 这家饭馆只做蔬菜和豆腐，这就是说，这里没有肉。, en: "This restaurant only serves vegetables and tofu, which means there's no meat here."}
+      - {zh: 这本书只有五千多字，就是说，一个下午就能读完。, en: "The book is only about five thousand characters long, which means you can read it in an afternoon."}
+    exercises:
+      - id: g-六33-p1
+        type: multiple_choice
+        prompt: {en: "Which phrase fits? 「孔子说“有教无类”，____，人人都可以受教育。」"}
+        options: [也就是说, 不过, 因为]
+        answer: 0
+      - id: g-六33-p2
+        type: sentence_order
+        prompt: {zh: 把句子排成一段话。}
+        sentences: [老子很少说话。, 也就是说，, 我们对他知道得很少。]
+
+  - code: 六22
+    title: {zh: 结构助词：所, en: "所 + verb: what … ; (为⋯⋯所)"}
+    structure: （subject +）所 + verb（+ 的 + noun）｜ 据我所知
+    explanation: |
+      「所」 before a verb turns it into a noun phrase, "what (someone) does": 「我所知道的」 "what I know".
+      It is written and a little formal; in speech you can usually leave it out with no change of meaning:
+      「你（所）做的每件事」.
+
+      Common fixed phrases:
+      - 「据我所知」 as far as I know
+      - 「众所周知」 as everyone knows
+      - 「所见所闻」 what one sees and hears
+      - 「有所 + verb」 to some extent: 「有所了解」 know a little about, 「有所不同」 differ somewhat
+    examples:
+      - {zh: 据我所知，灵隐寺已经有一千七百年了。, en: "As far as I know, Lingyin Temple is 1,700 years old."}
+      - {zh: 这就是孔子所说的“仁”。, en: "This is what Confucius called 'benevolence'."}
+      - {zh: 每个地方的习俗都有所不同。, en: "Customs differ somewhat from place to place."}
+    exercises:
+      - id: g-六22-p1
+        type: gap_fill
+        text: "这就是老子{1}说的“无为”。"
+        answers: {1: [所]}
+        word_bank: [所, 被, 把]
+      - id: g-六22-p2
+        type: multiple_choice
+        prompt: {en: "What does 有所了解 mean?"}
+        options: ["to know something about", "to know nothing about", "to know everything about"]
+        answer: 0
+      - id: g-六22-p3
+        type: word_order
+        tokens: [这, 就是, 老子, 所说的, “道”]
+        translation: {en: "This is what Laozi called the 'Way'."}
+
+  - code: 六03
+    title: {zh: 指示代词：本、此, en: "本 and 此: this (written)"}
+    structure: 本 + 人 / 市 / 店 / 书⋯⋯ ｜ 此 + 事 / 处 / 时⋯⋯ ｜ 从此、因此、如此
+    explanation: |
+      In written and formal Chinese, 「本」 and 「此」 often replace 「这」.
+
+      - **本** means "this (our own, the present)": 「本人」 I (myself), 「本市」 this city, 「本寺」 this
+        temple, 「本店」 our shop. It is common on notices and in announcements.
+      - **此** means "this (here, now)": 「此事」 this matter, 「此处」 here, 「此时」 at this moment.
+        It is also part of many words: 「因此」 therefore, 「从此」 from then on, 「如此」 like this, so,
+        「此后」 after this.
+    examples:
+      - {zh: 本寺内不能照相。, en: "Photography is not allowed inside this temple."}
+      - {zh: 他去了印度，从此没有回来。, en: "He went to India and from then on never came back."}
+      - {zh: 他三十岁信了佛教，此后没有再吃过肉。, en: "He became a Buddhist at thirty and after that never ate meat again."}
+    exercises:
+      - id: g-六03-p1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[本人, "I myself"], [此处, here], [从此, "from then on"], [如此, "like this; so"]]
+      - id: g-六03-p2
+        type: multiple_choice
+        prompt: {en: "Which word best completes the temple notice? 「____寺开放时间：早上七点到下午五点。」"}
+        options: [本, 那, 每]
+        answer: 0
+
+  - beyond: 之 and 其 in fixed phrases
+    id: g-zq
+    title: {zh: 固定短语里的“之”和“其”, en: "之 and 其 in fixed phrases"}
+    structure: ⋯⋯之一 ｜ 总之 ｜ 其中、其次、其他、其实 ｜ 其 = 他的 / 它的
+    explanation: |
+      Two classical words survive in many everyday phrases.
+
+      **之** is the classical 「的」. You know it from 「之一」 "one of" (「中国最有名的寺庙之一」),
+      fractions such as 「三分之一」, and 「总之」 "in short". It also appears in fixed four-character
+      phrases: 「百分之百」, 「言之有理」 (what you say makes sense).
+
+      **其** means "his, her, its, their" or "that": 「其中」 among them, 「其次」 secondly, 「其他」 other,
+      「其实」 actually. In written texts it can stand alone before a noun: 「顺其自然」 let things follow
+      their nature, 「各有其特点」 each has its own features.
+    examples:
+      - {zh: 《道德经》是世界上最有名的中国书之一。, en: "The Daodejing is one of the best-known Chinese books in the world."}
+      - {zh: 据说孔子有三千个弟子，其中最好的有七十多人。, en: "Confucius is said to have had three thousand disciples, of whom more than seventy were the best."}
+      - {zh: 总之，儒释道三家各有其特点。, en: "In short, the three teachings each have their own features."}
+    exercises:
+      - id: g-zq-p1
+        type: gap_fill
+        text: "灵隐寺是杭州最有名的寺庙{1}一。中国有很多宗教，{2}中佛教的信徒最多。"
+        answers: {1: [之], 2: [其]}
+        word_bank: [之, 其, 所]
+      - id: g-zq-p2
+        type: multiple_choice
+        prompt: {en: "In 顺其自然, what does 其 mean?"}
+        options: ["its; their (own)", "but", "very"]
+        answer: 0
+

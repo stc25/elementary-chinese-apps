@@ -1,0 +1,272 @@
+sets:
+  - id: v1
+    title: {zh: 皇帝和军队, en: "Emperors and armies"}
+    words:
+      - word: 王
+        pinyin: wáng
+        pos: n.
+        en: "king; prince"
+        example: {zh: 秦始皇以前，中国的统治者叫“王”。, en: "Before the First Emperor, China's rulers were called 'kings'."}
+      - word: 皇帝
+        pinyin: huángdì
+        pos: n.
+        en: emperor
+        example: {zh: 秦始皇是中国的第一个皇帝。, en: "The First Emperor of Qin was China's first emperor."}
+      - word: 宫
+        pinyin: gōng
+        pos: n.
+        en: palace
+        example: {zh: 北京的这座宫是明清两代皇帝住的地方。, en: "This palace in Beijing is where the Ming and Qing emperors lived."}
+      - word: 公主
+        pinyin: gōngzhǔ
+        pos: n.
+        en: princess
+        example: {zh: 很多中国古代故事里都有公主。, en: "Many old Chinese stories have a princess in them."}
+      - word: 官
+        pinyin: guān
+        pos: n.
+        en: "official; officer"
+        example: {zh: 古代的读书人都希望考试以后当官。, en: "In ancient times scholars all hoped to become officials after the examinations."}
+      - word: 将军
+        pinyin: jiāngjūn
+        pos: n.
+        en: general
+        example: {zh: 这位将军非常有名。, en: "This general is very famous."}
+      - word: 士兵
+        pinyin: shìbīng
+        pos: n.
+        en: soldier
+        example: {zh: 兵马俑里的每个士兵都不一样。, en: "Every soldier in the Terracotta Army is different."}
+      - word: 军队
+        pinyin: jūnduì
+        pos: n.
+        en: "army; armed forces"
+        example: {zh: 秦国有一支很强大的军队。, en: "The state of Qin had a very powerful army."}
+      - word: 敌人
+        pinyin: dírén
+        pos: n.
+        en: enemy
+        example: {zh: 长城是为了防止北方的敌人进来。, en: "The Great Wall was meant to keep out enemies from the north."}
+      - word: 势力
+        pinyin: shìli
+        pos: n.
+        en: "power; influence; force"
+        example: {zh: 唐朝最后一百年，地方的势力越来越大。, en: "In the last century of the Tang, local powers grew stronger and stronger."}
+      - word: 地位
+        pinyin: dìwèi
+        pos: n.
+        en: "status; position"
+        example: {zh: 在古代，商人的社会地位不高。, en: "In ancient times merchants had low social status."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[皇帝, emperor], [将军, general], [士兵, soldier], [敌人, enemy], [地位, status]]
+
+  - id: v2
+    title: {zh: 战争和统一, en: "War and unification"}
+    words:
+      - word: 战争
+        pinyin: zhànzhēng
+        pos: n.
+        en: war
+        example: {zh: 那个时期，几个国家一直有战争。, en: "In that period the states were constantly at war with one another."}
+      - word: 战场
+        pinyin: zhànchǎng
+        pos: n.
+        en: battlefield
+        example: {zh: 不少年轻人死在了战场上，没有回家。, en: "Quite a few young men died on the battlefield and never came home."}
+      - word: 征服
+        pinyin: zhēngfú
+        pos: v.
+        en: "to conquer"
+        example: {zh: 秦国用了十年时间征服了另外六个国家。, en: "Qin took ten years to conquer the other six states."}
+      - word: 统一
+        pinyin: tǒngyī
+        pos: v./adj.
+        en: "to unify; unified"
+        example: {zh: 公元前221年，秦始皇统一了中国。, en: "In 221 BC the First Emperor unified China."}
+      - word: 占领
+        pinyin: zhànlǐng
+        pos: v.
+        en: "to occupy; to capture"
+        example: {zh: 敌人占领了这座城市。, en: "The enemy captured the city."}
+      - word: 保卫
+        pinyin: bǎowèi
+        pos: v.
+        en: "to defend"
+        example: {zh: 士兵们在边境保卫国家。, en: "Soldiers defend the country at the border."}
+      - word: 率领
+        pinyin: shuàilǐng
+        pos: v.
+        en: "to lead (troops, a group)"
+        example: {zh: 郑和率领一支很大的船队，七次出海。, en: "Zheng He led a huge fleet on seven voyages."}
+      - word: 边境
+        pinyin: biānjìng
+        pos: n.
+        en: "border; frontier"
+        example: {zh: 长城主要修在北方的边境上。, en: "The Great Wall was mainly built along the northern frontier."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[征服, "to conquer"], [统一, "to unify"], [保卫, "to defend"], [率领, "to lead (troops)"], [边境, border]]
+
+  - id: v3
+    title: {zh: 历史和时代, en: "History and periods"}
+    words:
+      - word: 公元
+        pinyin: gōngyuán
+        pos: n.
+        en: "AD; Common Era"
+        example: {zh: 秦始皇生于公元前259年。, en: "The First Emperor was born in 259 BC."}
+      - word: 时期
+        pinyin: shíqī
+        pos: n.
+        en: period
+        example: {zh: 唐朝是中国很繁荣的一个时期。, en: "The Tang was a very prosperous period in China."}
+      - word: 早期
+        pinyin: zǎoqī
+        pos: n.
+        en: "early period; early"
+        example: {zh: 早期的书不是写在纸上的。, en: "Early books were not written on paper."}
+      - word: 近代
+        pinyin: jìndài
+        pos: n.
+        en: "modern times (in China, 1840–1919)"
+        example: {zh: 中国的近代一般从1840年开始。, en: "China's modern period usually begins in 1840."}
+      - word: 当年
+        pinyin: dāngnián
+        pos: n.
+        en: "in those days; that year"
+        example: {zh: 当年这里是一个很大的市场。, en: "In those days this was a very large market."}
+      - word: 岁月
+        pinyin: suìyuè
+        pos: n.
+        en: "years; time (literary)"
+        example: {zh: 经过两千年的岁月，这些士兵的颜色已经没有了。, en: "After two thousand years, the soldiers' colours have gone."}
+      - word: 记载
+        pinyin: jìzǎi
+        pos: v./n.
+        en: "to record; record (in writing)"
+        example: {zh: 史书上记载了这次战争。, en: "The history books record this war."}
+      - word: 流传
+        pinyin: liúchuán
+        pos: v.
+        en: "to spread; to be handed down"
+        example: {zh: 这个故事一直流传到今天。, en: "This story has been handed down to this day."}
+      - word: 继承
+        pinyin: jìchéng
+        pos: v.
+        en: "to inherit; to carry on"
+        example: {zh: 汉朝继承了秦朝的很多制度。, en: "The Han inherited many of the Qin's institutions."}
+      - word: 古老
+        pinyin: gǔlǎo
+        pos: adj.
+        en: "ancient; old"
+        example: {zh: 中国是一个古老的国家。, en: "China is an ancient country."}
+      - word: 中华
+        pinyin: Zhōnghuá
+        pos: n.
+        en: "China; Chinese (cultural, formal)"
+        example: {zh: 中华文化非常古老。, en: "Chinese culture is very ancient."}
+      - word: 繁荣
+        pinyin: fánróng
+        pos: adj.
+        en: "prosperous; flourishing"
+        example: {zh: 唐朝的经济和文化都很繁荣。, en: "The Tang economy and culture both flourished."}
+      - word: 贸易
+        pinyin: màoyì
+        pos: n.
+        en: trade
+        example: {zh: 丝绸之路上的贸易非常发达。, en: "Trade along the Silk Road was highly developed."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[时期, period], [记载, "to record"], [流传, "to be handed down"], [继承, "to inherit"], [繁荣, prosperous]]
+
+  - id: v4
+    title: {zh: 文物和博物馆, en: "Relics and museums"}
+    words:
+      - word: 博物馆
+        pinyin: bówùguǎn
+        pos: n.
+        en: museum
+        example: {zh: 西安有很多有名的博物馆。, en: "Xi'an has many famous museums."}
+      - word: 展览
+        pinyin: zhǎnlǎn
+        pos: n./v.
+        en: "exhibition; to exhibit"
+        example: {zh: 这个博物馆正在举办一个中国文物的展览。, en: "This museum is holding an exhibition of Chinese relics."}
+      - word: 珍贵
+        pinyin: zhēnguì
+        pos: adj.
+        en: "precious; valuable"
+        example: {zh: 这个碗非常珍贵，已经有一千年了。, en: "This bowl is very precious: it is a thousand years old."}
+      - word: 遗产
+        pinyin: yíchǎn
+        pos: n.
+        en: "heritage; legacy; inheritance"
+        example: {zh: 长城是世界文化遗产。, en: "The Great Wall is a World Heritage site."}
+      - word: 墓
+        pinyin: mù
+        pos: n.
+        en: "tomb; grave"
+        example: {zh: 秦始皇的墓到现在还没有被打开。, en: "The First Emperor's tomb has still not been opened."}
+      - word: 建造
+        pinyin: jiànzào
+        pos: v.
+        en: "to build; to construct"
+        example: {zh: 建造这些大船需要很多木头。, en: "Building these huge ships needed a lot of wood."}
+      - word: 修建
+        pinyin: xiūjiàn
+        pos: v.
+        en: "to build (roads, walls, canals)"
+        example: {zh: 隋朝修建了大运河。, en: "The Sui dynasty built the Grand Canal."}
+      - word: 壮观
+        pinyin: zhuàngguān
+        pos: adj.
+        en: "magnificent; spectacular"
+        example: {zh: 这里有几千个士兵，非常壮观。, en: "Thousands of soldiers stand here: it is a spectacular sight."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[博物馆, museum], [展览, exhibition], [珍贵, precious], [遗产, heritage], [壮观, spectacular]]
+
+recognition:
+  - {word: 朝代, pinyin: cháodài, en: "dynasty", text: r1}
+  - {word: 王朝, pinyin: wángcháo, en: "dynasty", text: r1}
+  - {word: 统治, pinyin: tǒngzhì, en: "to rule; rule", text: r1}
+  - {word: 帝国, pinyin: dìguó, en: "empire", text: r1}
+  - {word: 帝王, pinyin: dìwáng, en: "emperor; monarch", text: r1}
+  - {word: 疆域, pinyin: jiāngyù, en: "territory", text: r1}
+  - {word: 都城, pinyin: dūchéng, en: "capital city (historical)", text: r2}
+  - {word: 古都, pinyin: gǔdū, en: "ancient capital", text: r2}
+  - {word: 丝绸之路, pinyin: Sīchóu zhī Lù, en: "Silk Road", text: r2}
+  - {word: 商队, pinyin: shāngduì, en: "caravan", text: r2}
+  - {word: 骆驼, pinyin: luòtuo, en: "camel", text: r2}
+  - {word: 驿站, pinyin: yìzhàn, en: "post station", text: r2}
+  - {word: 使节, pinyin: shǐjié, en: "envoy", text: r2}
+  - {word: 盛世, pinyin: shèngshì, en: "golden age", text: r2}
+  - {word: 宰相, pinyin: zǎixiàng, en: "chancellor; prime minister (imperial)", text: r2}
+  - {word: 四大发明, pinyin: sì dà fāmíng, en: "the Four Great Inventions", text: r3}
+  - {word: 造纸术, pinyin: zàozhǐshù, en: "papermaking", text: r3}
+  - {word: 印刷术, pinyin: yìnshuāshù, en: "printing", text: r3}
+  - {word: 火药, pinyin: huǒyào, en: "gunpowder", text: r3}
+  - {word: 指南针, pinyin: zhǐnánzhēn, en: "compass", text: r3}
+  - {word: 航海, pinyin: hánghǎi, en: "navigation; seafaring", text: r3}
+  - {word: 舰队, pinyin: jiànduì, en: "fleet", text: x1}
+  - {word: 远航, pinyin: yuǎnháng, en: "long voyage", text: x1}
+  - {word: 朝廷, pinyin: cháotíng, en: "imperial court", text: x1}
+  - {word: 朝贡, pinyin: cháogòng, en: "to pay tribute (to the emperor)", text: x1}
+  - {word: 战乱, pinyin: zhànluàn, en: "war and chaos", text: x1}
+  - {word: 兵马俑, pinyin: bīngmǎyǒng, en: "Terracotta Army", text: l1}
+  - {word: 陶俑, pinyin: táoyǒng, en: "pottery figure", text: l1}
+  - {word: 文物, pinyin: wénwù, en: "cultural relic", text: l1}
+  - {word: 皇宫, pinyin: huánggōng, en: "imperial palace", text: l1}
+  - {word: 运河, pinyin: yùnhé, en: "canal", text: l2}
+  - {word: 大运河, pinyin: Dà Yùnhé, en: "the Grand Canal", text: l2}
+  - {word: 史书, pinyin: shǐshū, en: "history book; historical record", text: l2}
+  - {word: 正史, pinyin: zhèngshǐ, en: "official dynastic history", text: l2}

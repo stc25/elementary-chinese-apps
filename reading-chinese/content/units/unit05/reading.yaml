@@ -1,0 +1,345 @@
+texts:
+  - id: r1
+    kind: article
+    genre: "Encyclopedia entry: a place"
+    title: {zh: 杭州, en: "Hangzhou"}
+    source: "Written for the course in the style of an encyclopedia entry; facts checked against Chinese Wikipedia and the Hangzhou government website."
+    before: |
+      An entry on a place starts with one long definition sentence: what kind of place it is, where it is
+      and what it is known for. Read that sentence and the information box first, then the sections.
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Read only the first sentence. What does 「省会」 tell you about Hangzhou?"}
+        options: ["It is the capital of its province.", "It is the largest city in China.", "It is on an island."]
+        answer: 0
+    lines:
+      - {zh: 杭州, heading: true}
+      - zh: 杭州，简称“杭”，是浙江省省会，位于中国东南沿海、钱塘江下游，是京杭大运河的南端。杭州以西湖著称，自古被誉为“人间天堂”。
+      - figure:
+          type: table
+          title: 杭州
+          columns: [项目, 内容]
+          rows:
+            - [简称, 杭]
+            - [别称, 钱塘、临安]
+            - [所属地区, 浙江省]
+            - [面积, 约16850平方公里]
+            - [常住人口, 1200多万（2023年）]
+            - [著名景点, 西湖、京杭大运河、灵隐寺]
+      - {zh: 地理, heading: true}
+      - zh: 杭州的地形西高东低：西部和南部多为山区，东部为平原，河流和湖泊很多。这里气候温和，四季分明。
+      - {zh: 历史, heading: true}
+      - zh: 杭州是一座古老的城市。秦朝时，这里设钱唐县；隋朝时开始称杭州。随后，隋朝修建了大运河，杭州从此成为南方重要的商业城市。五代时期的吴越国和南宋王朝都曾把都城设在杭州。南宋时，杭州称临安，是当时世界上最繁华的城市之一。
+      - {zh: 文化, heading: true}
+      - zh: 杭州的名胜古迹很多。西湖、京杭大运河和良渚古城遗址先后被列入《世界遗产名录》，因此杭州共有三处世界文化遗产。
+      - {zh: 当代, heading: true}
+      - zh: 近年来，杭州的数字经济和电子商务发展很快。2016年和2023年，杭州先后举办了二十国集团（G20）峰会和第19届亚运会。
+    glosses:
+      - [历史, lìshǐ, "history"]
+      - [地理, dìlǐ, "geography"]
+      - [以, yǐ, "(written) with, by"]
+      - [杭, Háng, "Hang (short name for Hangzhou)"]
+      - [下游, xiàyóu, "lower reaches (of a river)"]
+      - [南端, nánduān, "southern end"]
+      - [以⋯⋯著称, yǐ … zhùchēng, "to be known for …"]
+      - [著称, zhùchēng, "to be famous (for)"]
+      - [自古, zìgǔ, "since ancient times"]
+      - [被誉为, bèi yùwéi, "to be hailed as"]
+      - [人间天堂, rénjiān tiāntáng, "paradise on earth"]
+      - [项目, xiàngmù, item]
+      - [内容, nèiróng, "content, details"]
+      - [所属地区, suǒshǔ dìqū, "region it belongs to"]
+      - [常住人口, chángzhù rénkǒu, "resident population"]
+      - [多为, duō wéi, "are mostly"]
+      - [为, wéi, "is, are (written)"]
+      - [河流, héliú, rivers]
+      - [湖泊, húpō, lakes]
+      - [气候, qìhòu, climate]
+      - [温和, wēnhé, mild]
+      - [四季分明, sìjì fēnmíng, "with four distinct seasons"]
+      - [设, shè, "to set up (an administrative unit)"]
+      - [县, xiàn, county]
+      - [称, chēng, "to be called"]
+      - [从此, cóngcǐ, "from then on"]
+      - [成为, chéngwéi, "to become"]
+      - [南方, nánfāng, "the south"]
+      - [商业, shāngyè, commerce]
+      - [五代, Wǔdài, "the Five Dynasties (907–960)"]
+      - [曾, céng, "once, formerly"]
+      - [都城, dūchéng, "capital city"]
+      - [当时, dāngshí, "at that time"]
+      - [繁华, fánhuá, "prosperous and bustling"]
+      - [之一, zhī yī, "one of"]
+      - [名胜古迹, míngshèng gǔjì, "famous sights and historic sites"]
+      - [良渚古城遗址, Liángzhǔ gǔchéng yízhǐ, "the Archaeological Ruins of Liangzhu City"]
+      - [列入, lièrù, "to be included in, to be put on (a list)"]
+      - [世界遗产名录, Shìjiè Yíchǎn Mínglù, "the World Heritage List"]
+      - [共有, gòngyǒu, "to have in total"]
+      - [处, chù, "(measure word for places)"]
+      - [近年来, jìnnián lái, "in recent years"]
+      - [数字经济, shùzì jīngjì, "digital economy"]
+      - [电子商务, diànzǐ shāngwù, "e-commerce"]
+      - [举办, jǔbàn, "to host, to hold"]
+      - [二十国集团, Èrshí Guó Jítuán, "the Group of Twenty (G20)"]
+      - [峰会, fēnghuì, summit]
+      - [届, jiè, "(measure word for regular events) the … edition"]
+      - [亚运会, Yàyùnhuì, "the Asian Games"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What is Hangzhou best known for, according to the first paragraph?"}
+        options: ["West Lake", "its port", "its universities"]
+        answer: 0
+        explanation: {en: "「杭州以西湖著称」: 以 X 著称 = known for X."}
+      - id: r1-q2
+        type: true_false
+        statement: {en: "Most of Hangzhou's mountains are in the east."}
+        answer: false
+        explanation: {en: "「西高东低：西部和南部多为山区，东部为平原」: the mountains are in the west and south."}
+      - id: r1-q3
+        type: sentence_order
+        prompt: {en: "Put the names of the city in the order the text gives them, earliest first."}
+        sentences: ["钱唐 (a county under the Qin)", "杭州 (from the Sui)", "临安 (under the Southern Song)"]
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "Why did Hangzhou become an important commercial city?"}
+        options: ["The Sui built the Grand Canal.", "It became the capital of the Qin.", "It hosted the Asian Games."]
+        answer: 0
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "How many World Cultural Heritage sites does Hangzhou have?"}
+        options: ["three", "one", "two"]
+        answer: 0
+      - id: r1-q6
+        type: select_word
+        prompt: {en: "「东部为平原」 Which word means 'is' here?"}
+        tokens: [东部, 为, 平原]
+        answer: 1
+
+  - id: r2
+    kind: article
+    genre: "Encyclopedia entry: a person"
+    title: {zh: 沈括, en: "Shen Kuo"}
+    source: "Written for the course in the style of an encyclopedia entry; facts checked against Chinese Wikipedia and Joseph Needham, Science and Civilisation in China."
+    before: |
+      An entry on a person opens with the name, the dates of birth and death in brackets, and what the
+      person was. Then comes their life (生平) in order of time, then their work (成就) and how they are
+      seen today (评价).
+    lines:
+      - {zh: 沈括, heading: true}
+      - zh: 沈括（1031—1095），字存中，籍贯钱塘（今浙江杭州），北宋杰出的科学家、政治家。他在天文、数学、地理、医学等很多学科都有贡献，著有《梦溪笔谈》。
+      - {zh: 生平, heading: true}
+      - zh: 沈括1063年考中进士，此后先后担任过多种职务。他曾负责天文工作，主持制定新的历法；1075年出使辽国，把沿途的地形画成了地图。后来，他在西北边境负责军事，1082年因一次战役失败而被降职，这次战役史称永乐城之战。晚年，他住在润州（今江苏镇江）的梦溪园，写成了《梦溪笔谈》。1095年逝世，享年六十五岁。
+      - {zh: 成就, heading: true}
+      - zh: 《梦溪笔谈》共二十六卷，记载了天文、数学、物理、地理、医学等方面的知识，被称为一部“百科全书式”的著作。书中最早记载了毕昇发明的活字印刷术；沈括还发现，指南针所指的方向并不是正南，而是略微偏东。此外，“石油”这个名称也是他第一次使用的。
+      - {zh: 评价, heading: true}
+      - zh: 英国学者李约瑟认为，沈括是中国科学史上最杰出的人物之一，并把《梦溪笔谈》誉为“中国科学史上的里程碑”。今天，镇江的梦溪园作为沈括故居对外开放。
+    glosses:
+      - [地理, dìlǐ, "geography"]
+      - [多种, duō zhǒng, "many kinds of"]
+      - [因, yīn, "because of (written)"]
+      - [而, ér, "and so (written)"]
+      - [共, gòng, "in total"]
+      - [而是, ér shì, "but rather"]
+      - [人物, rénwù, "figure, personality"]
+      - [字, zì, "courtesy name (a second name taken as an adult)"]
+      - [今, jīn, "present-day"]
+      - [政治家, zhèngzhìjiā, statesman]
+      - [天文, tiānwén, astronomy]
+      - [数学, shùxué, mathematics]
+      - [著有, zhù yǒu, "to be the author of"]
+      - [生平, shēngpíng, "life (of a person)"]
+      - [考中, kǎozhòng, "to pass (an exam)"]
+      - [进士, jìnshì, "jinshi (the highest degree in the imperial examinations)"]
+      - [曾, céng, "once, formerly"]
+      - [负责, fùzé, "to be in charge of"]
+      - [主持, zhǔchí, "to direct, to lead"]
+      - [制定, zhìdìng, "to draw up"]
+      - [历法, lìfǎ, calendar]
+      - [出使, chūshǐ, "to go abroad as an envoy"]
+      - [沿途, yántú, "along the way"]
+      - [画成, huàchéng, "to draw into"]
+      - [地图, dìtú, map]
+      - [后来, hòulái, later]
+      - [西北, xīběi, "the north-west"]
+      - [因⋯⋯而⋯⋯, yīn … ér …, "because of … (and so) …"]
+      - [战役, zhànyì, "military campaign, battle"]
+      - [失败, shībài, "to fail; defeat"]
+      - [降职, jiàngzhí, "to be demoted"]
+      - [晚年, wǎnnián, "old age, one's later years"]
+      - [写成, xiěchéng, "to complete (a book)"]
+      - [成就, chéngjiù, achievements]
+      - [卷, juàn, "volume, chapter (of an old book)"]
+      - [物理, wùlǐ, physics]
+      - [方面, fāngmiàn, "area, field"]
+      - [知识, zhīshi, knowledge]
+      - [称为, chēngwéi, "to be called"]
+      - [部, bù, "(measure word for books)"]
+      - [百科全书式, bǎikē quánshū shì, "encyclopedic"]
+      - [最早, zuì zǎo, "earliest, first"]
+      - [发明, fāmíng, "to invent"]
+      - [活字印刷术, huózì yìnshuā shù, "movable-type printing"]
+      - [指南针, zhǐnánzhēn, compass]
+      - [所指, suǒ zhǐ, "that it points to"]
+      - [方向, fāngxiàng, direction]
+      - [并不是⋯⋯而是⋯⋯, bìng bú shì … ér shì …, "is not … but …"]
+      - [正南, zhèngnán, "due south"]
+      - [略微, lüèwēi, slightly]
+      - [偏东, piān dōng, "to lean to the east"]
+      - [此外, cǐwài, "in addition"]
+      - [石油, shíyóu, "oil, petroleum"]
+      - [名称, míngchēng, name]
+      - [评价, píngjià, "assessment, how he is seen"]
+      - [科学史, kēxuéshǐ, "history of science"]
+      - [之一, zhī yī, "one of"]
+      - [里程碑, lǐchéngbēi, milestone]
+      - [作为, zuòwéi, as]
+      - [对外开放, duìwài kāifàng, "to be open to the public"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What do the dates in brackets after his name tell you?"}
+        options: ["the years of his birth and death", "the years he held office", "the years he wrote his book"]
+        answer: 0
+      - id: r2-q2
+        type: matching
+        prompt: {en: "Match the years with the events in his life."}
+        pairs:
+          - ["1063", "passed the highest imperial exam"]
+          - ["1075", "went to the Liao state as an envoy"]
+          - ["1082", "was demoted after a defeat"]
+          - ["1095", "died"]
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Why was he demoted?"}
+        options: ["because a campaign he was responsible for failed", "because he wrote a book",
+                  "because his calendar was wrong"]
+        answer: 0
+        explanation: {en: "「因一次战役失败而被降职」: 因 A 而 B = B because of A."}
+      - id: r2-q4
+        type: true_false
+        statement: {en: "Shen Kuo invented movable-type printing."}
+        answer: false
+        explanation: {en: "He was the first to record it: 「最早记载了毕昇发明的活字印刷术」. Bi Sheng invented it."}
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What did he notice about the compass?"}
+        options: ["It does not point due south, but slightly east of south.", "It points due north.",
+                  "It does not work near the sea."]
+        answer: 0
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {en: "Who called his book a milestone in the history of Chinese science?"}
+        options: ["a British scholar, Joseph Needham", "the emperor", "a Song-dynasty writer"]
+        answer: 0
+
+  - id: r3
+    kind: article
+    genre: "Encyclopedia entry: an institution"
+    title: {zh: 剑桥大学, en: "The University of Cambridge"}
+    source: "Written for the course in the style of an encyclopedia entry; facts checked against the University's website and Chinese Wikipedia."
+    before: |
+      You know this subject well, so read this entry for its **language**: how a Chinese entry describes
+      an institution, and how it writes English names.
+    lines:
+      - {zh: 剑桥大学, heading: true}
+      - zh: 剑桥大学（University of Cambridge）位于英国剑桥，始建于1209年，是英语世界中历史第二悠久的大学，也是世界知名的研究型大学。
+      - figure:
+          type: table
+          title: 剑桥大学
+          columns: [项目, 内容]
+          rows:
+            - [外文名, University of Cambridge]
+            - [创办时间, 1209年]
+            - [所在地, 英国剑桥]
+            - [学院, 31所]
+            - [学生人数, 两万多人]
+      - {zh: 名称, heading: true}
+      - zh: “剑桥”一名一半是音译，一半是意译：“剑”是Cam的音译，Cam是城里的一条河；“桥”是bridge的意译。早期也有人把它译为“康桥”。“牛津”则完全是意译：ox是“牛”，ford是可以走过去的浅水，古代汉语称为“津”。
+      - {zh: 历史与组织, heading: true}
+      - zh: 1209年，一批学者从牛津来到剑桥，此后逐渐形成了这所大学。剑桥大学由31所学院组成。学院负责学生的生活和小组教学，系负责讲课和考试。最古老的学院是1284年创立的彼得学院；三一学院的创始人是英国国王亨利八世。
+      - {zh: 人物与机构, heading: true}
+      - zh: 剑桥的著名校友有物理学家牛顿、生物学家达尔文等。剑桥大学出版社创办于1534年，是世界上历史最悠久的出版社。菲茨威廉博物馆收藏了五十多万件艺术品和文物。李约瑟研究所研究中国科学史，它的名字来自英国学者李约瑟，原名Joseph Needham。大学植物园占地约16公顷，图书馆的书目可以在网上检索。
+    glosses:
+      - [历史, lìshǐ, "history"]
+      - [剑, jiàn, "sword (here for the sound of Cam)"]
+      - [城里, chéng lǐ, "in the town"]
+      - [人物, rénwù, "people, figures"]
+      - [于, yú, "in, at (written)"]
+      - [研究, yánjiū, "to study, research"]
+      - [英语世界, Yīngyǔ shìjiè, "the English-speaking world"]
+      - [悠久, yōujiǔ, "long (of history)"]
+      - [研究型, yánjiūxíng, "research-led"]
+      - [项目, xiàngmù, item]
+      - [内容, nèiróng, "content, details"]
+      - [外文名, wàiwénmíng, "name in a foreign language"]
+      - [所在地, suǒzàidì, location]
+      - [学院, xuéyuàn, "college"]
+      - [人数, rénshù, "number of people"]
+      - [名称, míngchēng, name]
+      - [一名, yì míng, "the name"]
+      - [译为, yìwéi, "to translate as"]
+      - [则, zé, "however, on the other hand (written)"]
+      - [完全, wánquán, completely]
+      - [浅水, qiǎnshuǐ, "shallow water"]
+      - [古代汉语, gǔdài Hànyǔ, "classical Chinese"]
+      - [称为, chēngwéi, "to call"]
+      - [津, jīn, "ford (classical)"]
+      - [与, yǔ, "and (written)"]
+      - [组织, zǔzhī, "organisation"]
+      - [一批, yì pī, "a group of"]
+      - [逐渐, zhújiàn, gradually]
+      - [形成, xíngchéng, "to form"]
+      - [由⋯⋯组成, yóu … zǔchéng, "to be made up of …"]
+      - [负责, fùzé, "to be responsible for"]
+      - [小组教学, xiǎozǔ jiàoxué, "small-group teaching (supervisions)"]
+      - [讲课, jiǎngkè, "to give lectures"]
+      - [彼得学院, Bǐdé Xuéyuàn, "Peterhouse"]
+      - [三一学院, Sānyī Xuéyuàn, "Trinity College"]
+      - [国王, guówáng, king]
+      - [亨利八世, Hēnglì Bāshì, "Henry VIII"]
+      - [机构, jīgòu, institutions]
+      - [校友, xiàoyǒu, "alumni, former students"]
+      - [物理学家, wùlǐxuéjiā, physicist]
+      - [生物学家, shēngwùxuéjiā, biologist]
+      - [出版社, chūbǎnshè, "publisher, press"]
+      - [菲茨威廉博物馆, Fēicíwēilián Bówùguǎn, "the Fitzwilliam Museum"]
+      - [艺术品, yìshùpǐn, "works of art"]
+      - [研究所, yánjiūsuǒ, "research institute"]
+      - [科学史, kēxuéshǐ, "history of science"]
+      - [来自, láizì, "to come from"]
+      - [植物园, zhíwùyuán, "botanic garden"]
+      - [公顷, gōngqǐng, hectare]
+      - [书目, shūmù, "catalogue"]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "「是英语世界中历史第二悠久的大学」 What does this tell you?"}
+        options: ["It is the second-oldest university in the English-speaking world.",
+                  "It is the second-largest university in the English-speaking world.",
+                  "It was the second university to teach English."]
+        answer: 0
+      - id: r3-q2
+        type: matching
+        prompt: {en: "How was each name made?"}
+        pairs:
+          - [剑, "sound: Cam"]
+          - [桥, "meaning: bridge"]
+          - [牛津, "meaning: ox + ford"]
+          - [康桥, "an earlier name: sound + meaning"]
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "According to the text, what are departments (系) responsible for?"}
+        options: ["lectures and exams", "students' daily life", "small-group teaching"]
+        answer: 0
+      - id: r3-q4
+        type: select_word
+        prompt: {en: "「剑桥大学由31所学院组成」 Which word introduces the parts?"}
+        tokens: [剑桥大学, 由, 31所学院, 组成]
+        answer: 1
+      - id: r3-q5
+        type: true_false
+        statement: {en: "The text says Cambridge University Press is the oldest publisher in the world."}
+        answer: true
+        explanation: {en: "「是世界上历史最悠久的出版社」."}

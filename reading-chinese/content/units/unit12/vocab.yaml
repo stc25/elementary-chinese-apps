@@ -1,0 +1,320 @@
+# Unit 12 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 流动和居住, en: "Moving and settling"}
+    words:
+      - {word: 流动, pinyin: liúdòng, pos: "v./adj.", en: "to flow, to move; mobile (流动人口: migrant population)",
+         example: {zh: 很多年轻人在城市之间流动。, en: "Many young people move from city to city."}, checked: [之间, 多年]}
+      - {word: 移民, pinyin: yímín, pos: "n./v.", en: "migrant, immigrant; to migrate",
+         example: {zh: 这座城市有很多来自其他国家的移民。, en: "The city has many immigrants from other countries."}}
+      - {word: 外来, pinyin: wàilái, pos: adj., en: "from outside, non-local (外来人口: people from elsewhere)",
+         example: {zh: 这个社区的外来人口比本地人还多。, en: "This neighbourhood has more people from elsewhere than locals."}, checked: [人口]}
+      - {word: 居住, pinyin: jūzhù, pos: v., en: "to live, to reside",
+         example: {zh: 她在杭州居住了十年。, en: "She has lived in Hangzhou for ten years."}}
+      - {word: 群体, pinyin: qúntǐ, pos: n., en: "group (of people)",
+         example: {zh: 老年人是一个需要关注的群体。, en: "Older people are a group that needs attention."}, checked: [关注]}
+      - {word: 身份, pinyin: shēnfèn, pos: n., en: "identity, status",
+         example: {zh: 他以研究者的身份参加了会议。, en: "He attended the meeting as a researcher."}, checked: [研究, 以]}
+      - {word: 地位, pinyin: dìwèi, pos: n., en: "position, status",
+         example: {zh: 这本书在学界有很高的地位。, en: "This book has a very high standing among scholars."}, checked: [学界]}
+      - {word: 人士, pinyin: rénshì, pos: n., en: "person, figure (in a field) (各界人士: people from all walks of life)",
+         example: {zh: 会上有不少专业人士发言。, en: "Quite a few professionals spoke at the meeting."}, checked: [会上, 专业]}
+      - {word: 背景, pinyin: bèijǐng, pos: n., en: "background",
+         example: {zh: 受访者来自不同的文化背景。, en: "The interviewees come from different cultural backgrounds."}, checked: [受访者]}
+      - {word: 拥有, pinyin: yōngyǒu, pos: v., en: "to have, to own",
+         example: {zh: 只有一半的家庭拥有自己的住房。, en: "Only half of the households own their home."}, checked: [住房]}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [流动, "to move (from place to place)"]
+          - [外来, "from elsewhere"]
+          - [居住, "to reside"]
+          - [群体, "group"]
+          - [身份, "identity"]
+          - [拥有, "to own"]
+
+  - id: v2
+    title: {zh: 融入和互动, en: "Fitting in and interacting"}
+    words:
+      - {word: 融入, pinyin: róngrù, pos: v., en: "to integrate into, to fit in",
+         example: {zh: 孩子们很快就融入了新学校。, en: "The children soon fitted in at their new school."}}
+      - {word: 融合, pinyin: rónghé, pos: "v./n.", en: "to merge, to blend; integration",
+         example: {zh: 这座城市的饮食融合了南北的特点。, en: "The city's food blends features of north and south."}, checked: [饮食, 特点, 南北]}
+      - {word: 互动, pinyin: hùdòng, pos: "v./n.", en: "to interact; interaction",
+         example: {zh: 老师应该多和学生互动。, en: "Teachers should interact more with their students."}}
+      - {word: 交际, pinyin: jiāojì, pos: "n./v.", en: "social contact, communication; to socialise",
+         example: {zh: 他不太喜欢交际，朋友不多。, en: "He doesn't much like socialising and has few friends."}}
+      - {word: 参与, pinyin: cānyù, pos: v., en: "to take part, to participate",
+         example: {zh: 越来越多的居民参与社区活动。, en: "More and more residents take part in community activities."}}
+      - {word: 回应, pinyin: huíyìng, pos: "v./n.", en: "to respond; response",
+         example: {zh: 作者在文章里回应了别人的批评。, en: "In the article the author responds to others' criticism."}, checked: [作者]}
+      - {word: 承认, pinyin: chéngrèn, pos: v., en: "to admit, to acknowledge, to recognise",
+         example: {zh: 作者承认这个研究有一些问题。, en: "The author admits that the study has some problems."}, checked: [作者, 研究]}
+      - {word: 否认, pinyin: fǒurèn, pos: v., en: "to deny",
+         example: {zh: 没有人否认户籍制度的影响。, en: "No one denies the influence of the household registration system."}, checked: [户籍]}
+      - {word: 意愿, pinyin: yìyuàn, pos: n., en: "wish, willingness",
+         example: {zh: 调查了解了居民长期居住的意愿。, en: "The survey asked about residents' wish to stay long-term."}, checked: [了解]}
+      - {word: 动机, pinyin: dòngjī, pos: n., en: "motive, motivation",
+         example: {zh: 人们参加志愿活动的动机各不相同。, en: "People volunteer for different reasons."}}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [融入, "to fit in"]
+          - [互动, "to interact"]
+          - [参与, "to take part"]
+          - [承认, "to acknowledge"]
+          - [否认, "to deny"]
+          - [动机, "motive"]
+      - id: v2-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "新市民{1}社区活动越多，越容易{2}当地生活。"
+        answers: {1: [参与], 2: [融入]}
+        word_bank: [参与, 融入, 否认]
+        checked: [新市民]
+
+  - id: v3
+    title: {zh: 变化和过程, en: "Change and process"}
+    words:
+      - {word: 转化, pinyin: zhuǎnhuà, pos: v., en: "to transform, to turn into",
+         example: {zh: 研究成果要转化为实际的政策。, en: "Research findings should be turned into real policy."}, checked: [研究, 为, 政策]}
+      - {word: 过渡, pinyin: guòdù, pos: "v./n.", en: "to make a transition; transition",
+         example: {zh: 租房只是一个过渡，他们打算以后买房。, en: "Renting is only a transition: they plan to buy later."}, checked: [打算, 房]}
+      - {word: 阶段, pinyin: jiēduàn, pos: n., en: "stage, phase",
+         example: {zh: 这个项目已经进入第二阶段。, en: "The project has entered its second phase."}, checked: [项目]}
+      - {word: 变动, pinyin: biàndòng, pos: "n./v.", en: "change; to change (in numbers, posts, plans)",
+         example: {zh: 近几年人口变动很大。, en: "The population has changed a great deal in recent years."}, checked: [人口]}
+      - {word: 动态, pinyin: dòngtài, pos: "n./adj.", en: "trends, latest developments; dynamic",
+         example: {zh: 融入是一个动态的过程。, en: "Integration is a dynamic process."}}
+      - {word: 逐步, pinyin: zhúbù, pos: adv., en: "step by step",
+         example: {zh: 政府逐步放宽了落户条件。, en: "The government gradually relaxed the conditions for registering residence."}, checked: [放宽, 落户]}
+      - {word: 逐渐, pinyin: zhújiàn, pos: adv., en: "gradually",
+         example: {zh: 天气逐渐冷了。, en: "The weather is gradually getting colder."}}
+      - {word: 依然, pinyin: yīrán, pos: adv., en: "still, as before",
+         example: {zh: 二十年过去了，这条街依然很热闹。, en: "Twenty years on, the street is still lively."}, checked: [热闹]}
+      - {word: 仍旧, pinyin: réngjiù, pos: adv., en: "still, as before",
+         example: {zh: 他搬到了新区，周末仍旧回老街买菜。, en: "He moved to the new district but still goes back to the old street at weekends to buy food."}, checked: [新区, 老街]}
+      - {word: 进一步, pinyin: jìnyíbù, pos: adv., en: "further",
+         example: {zh: 这个问题还需要进一步讨论。, en: "This question needs further discussion."}}
+      - {word: 冲击, pinyin: chōngjī, pos: "v./n.", en: "to hit, to have an impact on; impact, shock",
+         example: {zh: 网上购物对小商店造成了很大的冲击。, en: "Online shopping has hit small shops hard."}, checked: [购物, 造成]}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [过渡, "transition"]
+          - [阶段, "stage"]
+          - [动态, "dynamic"]
+          - [逐步, "step by step"]
+          - [依然, "still"]
+          - [冲击, "impact, shock"]
+      - id: v3-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "他们来了十年，{1}觉得自己是外地人，这个问题还要{2}研究。"
+        answers: {1: [依然, 仍旧], 2: [进一步]}
+        word_bank: [依然, 进一步, 阶段]
+        checked: [外地人, 研究]
+
+  - id: v4
+    title: {zh: 处境, en: "Situations"}
+    words:
+      - {word: 面临, pinyin: miànlín, pos: v., en: "to face, to be confronted with",
+         example: {zh: 刚到城市的人面临很多困难。, en: "People who have just arrived in a city face many difficulties."}}
+      - {word: 处于, pinyin: chǔyú, pos: v., en: "to be in (a state, a position)",
+         example: {zh: 这项研究还处于起步阶段。, en: "This research is still at an early stage."}, checked: [项, 研究, 起步]}
+      - {word: 陷入, pinyin: xiànrù, pos: v., en: "to fall into, to get caught in",
+         example: {zh: 讨论陷入了僵局。, en: "The discussion reached a deadlock."}, checked: [僵局]}
+      - {word: 摆脱, pinyin: bǎituō, pos: v., en: "to get rid of, to break free from",
+         example: {zh: 他想摆脱“外地人”的身份。, en: "He wants to shake off his identity as an outsider."}, checked: [外地人]}
+      - {word: 局面, pinyin: júmiàn, pos: n., en: "situation (as a whole), state of affairs",
+         example: {zh: 新老居民互不来往的局面正在改变。, en: "The situation in which old and new residents have nothing to do with each other is changing."}, checked: [来往, 互]}
+      - {word: 情形, pinyin: qíngxing, pos: n., en: "situation, circumstances",
+         example: {zh: 两个社区的情形很不一样。, en: "The circumstances of the two neighbourhoods are very different."}}
+      - {word: 场景, pinyin: chǎngjǐng, pos: n., en: "scene, setting",
+         example: {zh: 学校门口是家长们认识的重要场景。, en: "The school gate is an important setting where parents get to know each other."}, checked: [门口, 家长]}
+      - {word: 机遇, pinyin: jīyù, pos: n., en: "opportunity",
+         example: {zh: 城市化给农村青年带来了新的机遇。, en: "Urbanisation has brought new opportunities to young people from the countryside."}, checked: [城市化, 青年]}
+      - {word: 挑战, pinyin: tiǎozhàn, pos: "n./v.", en: "challenge; to challenge",
+         example: {zh: 人口老龄化是很多城市面临的挑战。, en: "An ageing population is a challenge many cities face."}, checked: [人口, 老龄化]}
+      - {word: 依赖, pinyin: yīlài, pos: v., en: "to depend on, to rely on",
+         example: {zh: 刚来的时候，他们主要依赖老乡的帮助。, en: "When they first arrived, they relied mainly on help from people from their home town."}, checked: [老乡]}
+      - {word: 前提, pinyin: qiántí, pos: n., en: "precondition, premise",
+         example: {zh: 有稳定的工作是长期居住的前提。, en: "A stable job is a precondition for staying long-term."}, checked: [稳定]}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [面临, "to face"]
+          - [处于, "to be in (a state)"]
+          - [摆脱, "to break free from"]
+          - [机遇, "opportunity"]
+          - [挑战, "challenge"]
+          - [前提, "precondition"]
+      - id: v4-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "新市民{1}的最大困难是什么？他们在城市中{2}什么地位？"
+        answers: {1: [面临], 2: [处于]}
+        word_bank: [面临, 处于, 摆脱]
+        checked: [新市民]
+
+  - id: v5
+    title: {zh: 观念和判断, en: "Ideas and judgements"}
+    words:
+      - {word: 设想, pinyin: shèxiǎng, pos: "n./v.", en: "idea, plan; to imagine, to envisage",
+         example: {zh: 这只是一个初步的设想。, en: "This is only a preliminary idea."}, checked: [初步]}
+      - {word: 猜测, pinyin: cāicè, pos: "v./n.", en: "to guess, to speculate; speculation",
+         example: {zh: 这只是猜测，还没有数据支持。, en: "This is only speculation; there are no data to support it yet."}}
+      - {word: 认定, pinyin: rèndìng, pos: v., en: "to hold firmly, to determine, to recognise (officially)",
+         example: {zh: 不能只根据一次访谈就认定他的态度。, en: "You can't decide what his attitude is from a single interview."}, checked: [访谈, 根据]}
+      - {word: 观念, pinyin: guānniàn, pos: n., en: "idea, concept, way of thinking",
+         example: {zh: 年轻人的家庭观念正在改变。, en: "Young people's ideas about the family are changing."}}
+      - {word: 现象, pinyin: xiànxiàng, pos: n., en: "phenomenon",
+         example: {zh: 这种现象在大城市很常见。, en: "This phenomenon is common in big cities."}}
+      - {word: 普遍, pinyin: pǔbiàn, pos: adj., en: "widespread, general, universal",
+         example: {zh: 受访者普遍认为房租太高。, en: "Interviewees generally felt that rents were too high."}, checked: [受访者]}
+      - {word: 显然, pinyin: xiǎnrán, pos: adv., en: "obviously, clearly",
+         example: {zh: 显然，两个社区的情况不同。, en: "Clearly, the two neighbourhoods are in different situations."}}
+      - {word: 缺陷, pinyin: quēxiàn, pos: n., en: "defect, flaw, shortcoming",
+         example: {zh: 这个研究设计有一个明显的缺陷。, en: "The research design has an obvious flaw."}, checked: [研究, 设计]}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [设想, "idea, plan"]
+          - [猜测, "speculation"]
+          - [观念, "way of thinking"]
+          - [现象, "phenomenon"]
+          - [普遍, "widespread"]
+          - [缺陷, "flaw"]
+
+  - id: v6
+    title: {zh: 联系和程度, en: "Connections and degree"}
+    words:
+      - {word: 实践, pinyin: shíjiàn, pos: "n./v.", en: "practice; to put into practice",
+         example: {zh: 理论要和实践结合起来。, en: "Theory must be combined with practice."}, checked: [理论]}
+      - {word: 关联, pinyin: guānlián, pos: "n./v.", en: "connection, link; to be connected",
+         example: {zh: 归属感和居住时间有一定的关联。, en: "A sense of belonging is linked to some extent to how long people have lived somewhere."}, checked: [归属感]}
+      - {word: 联想, pinyin: liánxiǎng, pos: "v./n.", en: "to associate (in the mind); association",
+         example: {zh: 看到运河，人们会联想到这座城市的历史。, en: "When people see the canal, they think of the city's history."}, checked: [运河, 历史]}
+      - {word: 内在, pinyin: nèizài, pos: adj., en: "inner, internal, intrinsic",
+         example: {zh: 这两个现象之间有内在的联系。, en: "There is an intrinsic connection between the two phenomena."}, checked: [之间]}
+      - {word: 外界, pinyin: wàijiè, pos: n., en: "the outside world",
+         example: {zh: 这个村子以前很少和外界来往。, en: "The village used to have little contact with the outside world."}, checked: [来往]}
+      - {word: 相对, pinyin: xiāngduì, pos: "adj./adv.", en: "relative(ly)",
+         example: {zh: 老城区的房租相对较低。, en: "Rents in the old town are relatively low."}, checked: [城区]}
+      - {word: 程度, pinyin: chéngdù, pos: n., en: "degree, extent (在一定程度上: to a certain extent)",
+         example: {zh: 居民参与的程度各不相同。, en: "Residents take part to different degrees."}}
+    exercises:
+      - id: v6-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [实践, "practice"]
+          - [关联, "connection"]
+          - [联想, "to associate"]
+          - [内在, "intrinsic"]
+          - [外界, "the outside world"]
+          - [相对, "relatively"]
+
+theme:
+  - {word: 质疑, pinyin: zhìyí, en: "to call into question; doubt, challenge"}
+  - {word: 反驳, pinyin: fǎnbó, en: "to refute, to rebut"}
+  - {word: 批判, pinyin: pīpàn, en: "to criticise; critique"}
+  - {word: 阶层, pinyin: jiēcéng, en: "(social) class, stratum"}
+  - {word: 变迁, pinyin: biànqiān, en: "change (over a long period)"}
+  - {word: 演变, pinyin: yǎnbiàn, en: "to evolve; evolution"}
+  - {word: 问卷, pinyin: wènjuàn, en: "questionnaire"}
+  - {word: 访谈, pinyin: fǎngtán, en: "interview (in research)"}
+  - {word: 有待, pinyin: yǒudài, en: "to remain (to be done) (有待进一步研究: needs further research)"}
+  - {word: 学界, pinyin: xuéjiè, en: "academic circles, scholars"}
+  - {word: 前人, pinyin: qiánrén, en: "earlier scholars; predecessors"}
+  - {word: 田野调查, pinyin: tiányě diàochá, en: "fieldwork"}
+  - {word: 受访者, pinyin: shòufǎngzhě, en: "interviewee, respondent"}
+  - {word: 定性, pinyin: dìngxìng, en: "qualitative"}
+  - {word: 定量, pinyin: dìngliàng, en: "quantitative"}
+  - {word: 参考文献, pinyin: cānkǎo wénxiàn, en: "references"}
+  - {word: 注释, pinyin: zhùshì, en: "note; annotation"}
+  - {word: 引文, pinyin: yǐnwén, en: "quotation"}
+  - {word: 转引自, pinyin: zhuǎnyǐn zì, en: "quoted in (cited second-hand from)"}
+  - {word: 同上, pinyin: tóngshàng, en: "ibid."}
+  - {word: 脚注, pinyin: jiǎozhù, en: "footnote"}
+  - {word: 城市化, pinyin: chéngshìhuà, en: "urbanisation"}
+  - {word: 一般认为, pinyin: yìbān rènwéi, en: "it is generally held that"}
+  - {word: 在一定程度上, pinyin: zài yídìng chéngdù shang, en: "to a certain extent"}
+  - {word: 新市民, pinyin: xīn shìmín, en: "'new urban residents' (migrants who have settled in a city)"}
+  - {word: 邻里, pinyin: línlǐ, en: "neighbours; neighbourhood"}
+  - {word: 社会资本, pinyin: shèhuì zīběn, en: "social capital"}
+  - {word: 归属感, pinyin: guīshǔgǎn, en: "sense of belonging"}
+  - {word: 研究发现, pinyin: yánjiū fāxiàn, en: "the study finds"}
+  - {word: 不无道理, pinyin: bù wú dàolǐ, en: "not without reason"}
+  - {word: 值得注意的是, pinyin: zhíde zhùyì de shì, en: "it is worth noting that"}
+  - {word: 结语, pinyin: jiéyǔ, en: "concluding remarks"}
+  - {word: 引言, pinyin: yǐnyán, en: "introduction"}
+
+word_building:
+  intro: |
+    Three characters in this unit build many words about people and groups: 「感」 (feeling, sense),
+    「界」 (circle, world, boundary) and 「群」 (group, crowd).
+  morphemes:
+    - morpheme: 感
+      pinyin: gǎn
+      meaning: "feeling, sense"
+      explanation: |
+        「感」 at the end of a word makes a feeling or a sense of something: 「归属感」 (sense of belonging),
+        「安全感」 (sense of security), 「认同感」 (sense of identification). Social surveys often measure
+        these: 「幸福感」 (happiness, well-being), 「获得感」 (a sense of benefiting, a word from policy
+        documents).
+      examples:
+        - [归属感, guīshǔgǎn, "sense of belonging"]
+        - [安全感, ānquángǎn, "sense of security"]
+        - [认同感, rèntónggǎn, "sense of identification"]
+        - [幸福感, xìngfúgǎn, "happiness, well-being"]
+        - [责任感, zérèngǎn, "sense of responsibility"]
+    - morpheme: 界
+      pinyin: jiè
+      meaning: "circle, world (of a profession); boundary"
+      explanation: |
+        「界」 after a field means the people in it: 「学界」 (scholars), 「商界」 (business),
+        「新闻界」 (the press), 「各界」 (all walks of life). After a direction it means the world around:
+        「外界」 (the outside world). On its own it is a boundary: 「边界」, 「界限」.
+      examples:
+        - [学界, xuéjiè, "academic circles"]
+        - [外界, wàijiè, "the outside world"]
+        - [各界, gèjiè, "all walks of life"]
+        - [商界, shāngjiè, "business circles"]
+        - [边界, biānjiè, "border, boundary"]
+    - morpheme: 群
+      pinyin: qún
+      meaning: "group, crowd"
+      explanation: |
+        「群」 is a group of people: 「群体」 (a group, in research), 「人群」 (a crowd; a group of people),
+        「社群」 (community). In daily life it is a chat group: 「微信群」, 「家长群」 (parents' group).
+      examples:
+        - [群体, qúntǐ, "group"]
+        - [人群, rénqún, "crowd; group of people"]
+        - [社群, shèqún, "community"]
+        - [微信群, Wēixìn qún, "WeChat group"]
+        - [家长群, jiāzhǎng qún, "parents' group (online)"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "「各界人士都参加了会议。」 Who came to the meeting?"}
+      options: ["people from all walks of life", "people from every country", "people from every university"]
+      answer: 0
+    - id: wb-q2
+      type: gap_fill
+      prompt: {en: "Fill in the gaps."}
+      text: "在这里住了五年，她对社区有了{1}；孩子上学以后，她还加入了{2}。"
+      answers: {1: [归属感], 2: [家长群]}
+      word_bank: [归属感, 家长群, 学界]
+      checked: [加入]

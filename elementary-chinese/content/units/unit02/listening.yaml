@@ -1,0 +1,92 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 和陈教授开视频会议, en: "A video call with Prof. Chen"}
+    lines:
+      - {speaker: chen, zh: Alex，你好！听得清楚吗？}
+      - {speaker: alex, zh: 很清楚。陈老师好！谢谢您抽时间跟我开会。}
+      - {speaker: chen, zh: 不客气。今天我们主要讨论一下你到杭州以后的安排。你的签证办好了吗？}
+      - {speaker: alex, zh: 还没有。体检证书下个星期才能拿到，拿到以后我就尽快去申请签证。}
+      - {speaker: chen, zh: 好。机票呢？}
+      - {speaker: alex, zh: 我想订八月二十八号的航班，在北京转机，晚上九点左右降落。}
+      - {speaker: chen, zh: 晚上九点……那么晚，坐地铁可能来不及。我让林晓去机场接你吧。}
+      - {speaker: alex, zh: 太麻烦他了！我可以打车。}
+      - {speaker: chen, zh: 不麻烦，他也想早一点见到你。到了以后，你先在学校的临时宿舍住一个月，好慢慢找房子。}
+      - {speaker: alex, zh: 太好了。第一个星期有什么安排吗？}
+      - {speaker: chen, zh: 二十九号你先休息，倒倒时差。三十号上午去国际处找赵老师办手续，下午林晓带你去看看办公室。}
+      - {speaker: alex, zh: 那项目的第一次会议是什么时候？}
+      - {speaker: chen, zh: 九月二号上午。我们将在会上讨论调查的计划。你也可以准备一个简单的报告，介绍一下你在剑桥的研究。}
+      - {speaker: alex, zh: 好的，我一定准备。}
+      - {speaker: chen, zh: 假如航班有什么变化，记得告诉林晓。我们杭州见！}
+    glosses:
+      - [抽时间, chōu shíjiān, to find time]
+      - [打车, dǎchē, to take a taxi]
+      - [倒时差, dǎo shíchā, to get over jet lag]
+      - [手续, shǒuxù, formalities; paperwork]
+      - [调查, diàochá, survey]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "When will Alex get her medical certificate?"}
+        options: [下个星期, 明天, 已经拿到了]
+        answer: 0
+      - id: l1-q2
+        type: true_false
+        statement: {zh: Alex要在北京转机。}
+        answer: true
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "Who will meet Alex at the airport?"}
+        options: [林晓, 陈教授, 赵老师]
+        answer: 0
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "What will Alex do on the morning of the 30th?"}
+        options: [去国际处办手续, 在宿舍休息, 去看办公室]
+        answer: 0
+      - id: l1-q5
+        type: true_false
+        statement: {zh: Alex会在临时宿舍住两个月。}
+        answer: false
+        explanation: {en: "Prof. Chen says 先在学校的临时宿舍住一个月: one month."}
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {en: "When is the first project meeting?"}
+        options: [九月二号上午, 八月三十号下午, 八月二十九号]
+        answer: 0
+
+  - id: l2
+    kind: message
+    title: {zh: 赵老师的语音留言, en: "A voice message from Ms Zhao"}
+    lines:
+      - {speaker: zhao, zh: 莫安博士，您好！我是运河大学国际处的赵老师。邀请函已经寄出去了，是用快递寄的，大概一个星期就能到。}
+      - {speaker: zhao, zh: 收到以后，请在最后一页签字，然后拍照发给我。}
+      - {speaker: zhao, zh: 另外，请您尽快把航班信息发给我，好安排人去机场接您。}
+      - {speaker: zhao, zh: 还有一件事：九月学校旁边的宾馆都订满了，所以请您月底以前告诉我，要不要住临时宿舍。}
+      - {speaker: zhao, zh: 有问题可以随时给我发邮件或者发微信。谢谢！}
+    glosses:
+      - [语音留言, yǔyīn liúyán, voice message]
+      - [拍照, pāizhào, to take a photo]
+      - [订满, dìngmǎn, fully booked]
+      - [随时, suíshí, at any time]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "How was the letter of invitation sent?"}
+        options: [用快递寄的, 用邮件发的, 林晓带来的]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 收到邀请函以后，Alex要在上面签字。}
+        answer: true
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 九月学校旁边的宾馆还有很多房间。}
+        answer: false
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "By when should Alex say whether she wants the temporary accommodation?"}
+        options: [这个月底, 下个星期, 九月]
+        answer: 0

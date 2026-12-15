@@ -1,0 +1,25 @@
+# Add these routes inside the existing lcapps.langcen.cam.ac.uk site block of
+# /var/www/caddy-reverse-proxy/Caddyfile (next to the academic-reading and german-intermediate routes;
+# the block already has `tls internal`, see README). handle_path strips the prefix; the app learns it
+# from X-Forwarded-Prefix. Caddy sets X-Forwarded-For/-Proto/-Host itself.
+
+	redir /elementary-chinese /elementary-chinese/
+	handle_path /elementary-chinese/* {
+		reverse_proxy elementary-chinese:8000 {
+			header_up X-Forwarded-Prefix /elementary-chinese
+		}
+	}
+
+	redir /reading-chinese /reading-chinese/
+	handle_path /reading-chinese/* {
+		reverse_proxy reading-chinese:8000 {
+			header_up X-Forwarded-Prefix /reading-chinese
+		}
+	}
+
+	redir /chinese-culture-and-society /chinese-culture-and-society/
+	handle_path /chinese-culture-and-society/* {
+		reverse_proxy chinese-culture-and-society:8000 {
+			header_up X-Forwarded-Prefix /chinese-culture-and-society
+		}
+	}

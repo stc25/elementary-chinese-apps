@@ -1,0 +1,7 @@
+unit: 16
+assessment: true
+title: {zh: 回顾, en: "Review (formative assessment)"}
+intro: {en: "Test fixture: a short formative assessment."}
+can_do:
+  - {id: ca1, en: "I can understand short public notices.", units: [1], skills: [gist, detail]}
+  - {id: ca2, en: "I can summarise a short text in English.", units: [1], skills: [english]}

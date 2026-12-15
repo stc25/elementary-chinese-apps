@@ -1,0 +1,256 @@
+# Recurring voices. There is no story: these characters host the listening and act as conversation
+# partners, so learners get used to their voices and styles. Two women and two men.
+#
+# Audio: until the recordings are made, the app plays a short placeholder sound for every recording.
+# Each voice should be recorded by the same speaker throughout the course.
+# Unit-specific speakers (a chef, a museum guide, a calligrapher) are added below as units need them.
+
+characters:
+  suwen:
+    name_zh: 苏文
+    pinyin: Sū Wén
+    name_en: Su Wen
+    role: PhD student in history at Cambridge, from Chengdu
+    gender: female
+    age: late 20s
+    register: informal but polite; compares China and the UK; curious about the learner's views
+    used_for: main discussion partner
+
+  gao:
+    name_zh: 高老师
+    pinyin: Gāo lǎoshī
+    name_en: Mr Gao
+    role: Retired secondary-school literature teacher in Beijing
+    gender: male
+    age: about 70
+    register: formal, warm; fond of poems and sayings; memories of the 1960s to 1980s
+    used_for: poetry, literature, oral history; discussion partner
+
+  yeqing:
+    name_zh: 叶晴
+    pinyin: Yè Qíng
+    name_en: Ye Qing
+    role: Presenter of a culture podcast and radio features
+    gender: female
+    age: mid 30s
+    register: lively, clear presenter style; asks guests good questions
+    used_for: "listening: features, interviews, discussions"
+
+  fang:
+    name_zh: 方博士
+    pinyin: Fāng bóshì
+    name_en: Dr Fang
+    role: University lecturer in Chinese history
+    gender: male
+    age: mid 40s
+    register: clear lecture style; explains terms; signposts (首先、其次、总之)
+    used_for: "listening: short lectures"
+
+  narrator:
+    name_zh: 旁白
+    pinyin: pángbái
+    name_en: Narrator
+    role: Narration in listening texts
+    gender: any
+    used_for: narration
+
+  # Unit-specific speakers
+  chef:
+    name_zh: 胡师傅
+    pinyin: Hú shīfu
+    name_en: Master Hu
+    role: Head chef of a traditional Hangzhou restaurant (Unit 1)
+    gender: male
+    age: about 55
+    register: plain, warm and practical; explains cooking in simple steps
+    used_for: "Unit 1 listening: podcast interview"
+
+  teamaster:
+    name_zh: 沈老师
+    pinyin: Shěn lǎoshī
+    name_en: Ms Shen
+    role: Tea teacher who runs a teahouse in Hangzhou (Unit 1)
+    gender: female
+    age: about 45
+    register: calm, precise; likes to explain customs and their origins
+    used_for: "Unit 1 listening: radio feature on tea"
+
+  zhangayi:
+    name_zh: 张阿姨
+    pinyin: Zhāng āyí
+    name_en: Mrs Zhang
+    role: Caller to a radio phone-in, a retired accountant whose daughter is unmarried (Unit 2)
+    gender: female
+    age: about 60
+    register: lively, worried, speaks quickly; everyday Hangzhou Mandarin
+    used_for: "Unit 2 listening: radio phone-in"
+
+  xiaozhou:
+    name_zh: 小周
+    pinyin: Xiǎo Zhōu
+    name_en: Xiao Zhou
+    role: Caller to a radio phone-in, an IT engineer in his early thirties (Unit 2)
+    gender: male
+    age: about 31
+    register: calm, a little ironic; plain colloquial Mandarin
+    used_for: "Unit 2 listening: radio phone-in"
+
+  linjia:
+    name_zh: 林佳
+    pinyin: Lín Jiā
+    name_en: Lin Jia
+    role: School leaver in Hangzhou who has just taken the gaokao (Unit 3)
+    gender: female
+    age: 18
+    register: quick, cheerful, honest; young people's colloquial Mandarin
+    used_for: "Unit 3 listening: podcast interview about the gaokao year"
+
+  zhaogong:
+    name_zh: 赵工
+    pinyin: Zhào gōng
+    name_en: Engineer Zhao
+    role: Railway engineer who has worked on high-speed lines since 2008 (Unit 4)
+    gender: male
+    age: about 50
+    register: precise and proud of his work; uses figures; plain standard Mandarin
+    used_for: "Unit 4 listening: radio feature on high-speed rail"
+
+  meng:
+    name_zh: 孟老师
+    pinyin: Mèng lǎoshī
+    name_en: Mr Meng
+    role: Psychology lecturer who researches attention and digital media (Unit 5)
+    gender: male
+    age: about 40
+    register: relaxed, clear explanations with everyday examples; a little humorous
+    used_for: "Unit 5 listening: podcast discussion on short videos"
+
+  xiaomei:
+    name_zh: 小美
+    pinyin: Xiǎo Měi
+    name_en: Xiao Mei
+    role: Young live streamer who sells her village's tea online (Unit 5)
+    gender: female
+    age: about 26
+    register: energetic, chatty; streamers' colloquial style with 啦 and 哦
+    used_for: "Unit 5 listening: news item on live-stream selling"
+
+  templeguide:
+    name_zh: 讲解员
+    pinyin: jiǎngjiěyuán
+    name_en: Temple audio guide
+    role: Recorded audio guide at Lingyin Temple in Hangzhou (Unit 6)
+    gender: female
+    age: about 35
+    register: calm, clear and respectful; formal guide style
+    used_for: "Unit 6 listening: temple audio guide"
+
+  museumguide:
+    name_zh: 唐老师
+    pinyin: Táng lǎoshī
+    name_en: Ms Tang
+    role: Guide at the Museum of the Terracotta Army near Xi'an (Unit 7)
+    gender: female
+    age: about 45
+    register: lively and well informed; likes stories and details; standard Mandarin
+    used_for: "Unit 7 listening: museum audio guide; discussion partner"
+
+  wushifu:
+    name_zh: 吴先生
+    pinyin: Wú xiānsheng
+    name_en: Mr Wu
+    role: Calligrapher in Hangzhou who teaches classes for children and adults (Unit 8)
+    gender: male
+    age: about 60
+    register: unhurried, modest, thoughtful; standard Mandarin with a light southern accent
+    used_for: "Unit 8 listening: interview about calligraphy"
+
+  helaoshi:
+    name_zh: 何老师
+    pinyin: Hé lǎoshī
+    name_en: Mr He
+    role: Curator of Chinese painting at a museum in Hangzhou (Unit 8)
+    gender: male
+    age: about 50
+    register: clear gallery-talk style; points out details; likes a good story
+    used_for: "Unit 8 listening: gallery talk on a landscape painting"
+
+  zhongjiaoshou:
+    name_zh: 钟教授
+    pinyin: Zhōng jiàoshòu
+    name_en: Prof. Zhong
+    role: Professor of classical Chinese literature, guest on a radio poetry programme (Unit 9)
+    gender: female
+    age: about 55
+    register: warm, precise; explains words one by one; recites well
+    used_for: "Unit 9 listening: radio poetry programme"
+
+  qianxiansheng:
+    name_zh: 钱先生
+    pinyin: Qián xiānsheng
+    name_en: Mr Qian
+    role: Storyteller (说书人) who performs in a Hangzhou teahouse and on the radio (Unit 10)
+    gender: male
+    age: about 65
+    register: lively, rhythmic storytelling voice; does voices for the characters; strikes the table at key moments
+    used_for: "Unit 10 listening: a storyteller's episode from Journey to the West"
+
+  liangxiansheng:
+    name_zh: 梁先生
+    pinyin: Liáng xiānsheng
+    name_en: Mr Liang
+    role: Film critic who reviews new releases on Ye Qing's podcast (Unit 12)
+    gender: male
+    age: about 45
+    register: quick, opinionated but fair; film-buff vocabulary; likes a joke
+    used_for: "Unit 12 listening: film-critic podcast"
+
+  lixiansheng:
+    name_zh: 黎先生
+    pinyin: Lí xiānsheng
+    name_en: Mr Lai
+    role: Music journalist from Hong Kong, guest on a radio feature about Mandopop and Cantopop (Unit 12)
+    gender: male
+    age: about 55
+    register: relaxed, nostalgic; standard Mandarin with a light Cantonese accent
+    used_for: "Unit 12 listening: feature on Mandopop and Cantopop"
+
+  zhoujing:
+    name_zh: 周静
+    pinyin: Zhōu Jìng
+    name_en: Zhou Jing
+    role: Presenter of a business news programme on the radio (Unit 13)
+    gender: female
+    age: about 35
+    register: crisp, formal newsreader style; reads figures clearly
+    used_for: "Unit 13 listening: business radio report"
+
+  zhaoming:
+    name_zh: 赵明
+    pinyin: Zhào Míng
+    name_en: Zhao Ming
+    role: Newsreader on a national evening news programme (Unit 14)
+    gender: male
+    age: about 50
+    register: formal broadcast style, official set phrases
+    used_for: news broadcast (Unit 14 l1)
+
+  wenboshi:
+    name_zh: 温博士
+    pinyin: Wēn bóshì
+    name_en: Dr Wen
+    role: Historian of science at a research institute in Cambridge (Unit 15)
+    gender: female
+    age: about 45
+    register: clear lecture style, with examples
+    used_for: lecture on Joseph Needham (Unit 15 l1)
+
+  tangshifu:
+    name_zh: 唐师傅
+    pinyin: Táng shīfu
+    name_en: Master Tang
+    role: Longjing tea roaster in a village near the West Lake (Unit 16)
+    gender: male
+    age: about 60
+    register: plain, warm, a little slow; practical examples from his work
+    used_for: interview on hand-roasting Longjing tea (Unit 16 l2)

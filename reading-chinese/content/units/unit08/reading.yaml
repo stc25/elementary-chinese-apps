@@ -1,0 +1,449 @@
+texts:
+  - id: r1
+    kind: news
+    genre: "Taiwan news item"
+    title: {zh: 大學宿舍一床難求　學生租屋壓力大, en: "University halls full: students under pressure to rent"}
+    script: trad
+    source: "Written for the course in the style of a Taiwan news site. The university, the people and the rents are fictional; the share of students with a place in halls is approximate."
+    before: |
+      Your first text in traditional characters. Don't switch to simplified straight away: most
+      characters are ones you know, and the context will carry you through the rest. Taiwan news items
+      start with the reporter's name and place in brackets; the first paragraph gives the news.
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Read the headline and the first paragraph. What is the problem?"}
+        options: ["There aren't enough places in university halls.", "Universities are too expensive.",
+                  "There aren't enough universities in Taipei."]
+        answer: 0
+    lines:
+      - {zh: 大學宿舍一床難求　學生租屋壓力大, heading: true}
+      - zh: （記者陳怡君／臺北報導）新學年即將開始，不少大學新生卻還在為住的地方發愁。根據教育部的資料，全國大學的宿舍床位大約只夠四分之一的學生居住，在臺北等大都市，宿舍更是「一床難求」。
+      - zh: 來自臺南的小林今年考上北部一所國立大學。學校的宿舍要抽籤，他沒有抽到，只好在學校附近找房子。「一間不到六坪的套房，每個月要一萬兩千元，比我想像的貴很多。」他說。為了省錢，他每天中午在便利商店買便當，晚上儘量在學校吃。
+      - zh: 找房子的過程也不簡單。有的房東不願意簽約，也不開收據；有的房子是在頂樓加蓋的，消防設備不足，安全讓人擔心。小林說，他看的第一間房子，房東一直跟他說臺語，「我只會說國語，很多話聽不懂，最後還是請同學幫忙。」
+      - zh: 也有學生選擇住得遠一點。就讀另一所大學的小王住在新北市，每天騎機車再轉捷運上學，單程要四十分鐘，遇到下雨天更是辛苦。「房租便宜一半，可是時間和交通費也是成本。」他說。如果早上第一節有課，趕不上捷運的時候，他偶爾也會搭計程車。
+      - zh: 記者走訪學校附近的租屋網站發現，離學校走路十分鐘以內的套房，月租大多在一萬元以上，比五年前上漲了一到兩成。有房東坦白說，每年開學前是「旺季」，房子剛貼出去，一兩天就租完了。不少家長只好親自北上，陪孩子一間一間地看房子。
+      - zh: 對此，教育部表示，近年來已經補助多所大學新建或整修宿舍，改善宿舍的硬體設備，未來幾年將再增加數千個床位。教育部也提醒學生，租屋前一定要簽訂書面契約，並注意房子的消防和用電安全。
+      - zh: 學生會的代表則認為，蓋新宿舍需要時間，學校可以先和附近的房東合作，提供經過檢查、價格合理的房子，讓新生「住得安心，讀得放心」。
+    checked: [林, 房, 年前, 完了, 大都, 王, 程]
+    glosses:
+      - [屋, "wū", "house, home (租屋: to rent a place to live)"]
+      - [陳怡君, "Chén Yíjūn", "Chen Yijun (a fictional reporter)"]
+      - [導, "dǎo", "(報導) to report (Taiwan form of 報道)"]
+      - [學年, "xuénián", "school year"]
+      - [即將, "jíjiāng", "about to, soon"]
+      - [新生, "xīnshēng", "new students"]
+      - [卻, "què", "but, yet"]
+      - [發愁, "fāchóu", "to worry"]
+      - [根據, "gēnjù", "according to"]
+      - [資料, "zīliào", "data, information"]
+      - [床位, "chuángwèi", "bed (in a hall, hospital etc.)"]
+      - [之一, "zhī yī", "(四分之一) a quarter"]
+      - [居住, "jūzhù", "to live, to reside"]
+      - [更是, "gèng shì", "even more so"]
+      - [立, "lì", "(國立) national, state-run"]
+      - [抽籤, "chōuqiān", "to draw lots"]
+      - [抽, "chōu", "to draw (lots)"]
+      - [附近, "fùjìn", "nearby"]
+      - [坪, "píng", "ping (Taiwan unit of floor area, about 3.3 m²)"]
+      - [省錢, "shěng qián", "to save money"]
+      - [簽約, "qiānyuē", "to sign a contract"]
+      - [收據, "shōujù", "receipt"]
+      - [頂, "dǐng", "top (頂樓: top floor)"]
+      - [蓋, "gài", "to build"]
+      - [擔心, "dānxīn", "to worry"]
+      - [語, "yǔ", "language (臺語: Taiwanese, Southern Min)"]
+      - [選擇, "xuǎnzé", "to choose"]
+      - [就讀, "jiùdú", "to study (at a school)"]
+      - [另, "lìng", "another"]
+      - [單, "dān", "single (單程: one way)"]
+      - [遇到, "yùdào", "to meet with, to encounter"]
+      - [辛苦, "xīnkǔ", "hard, tiring"]
+      - [趕不上, "gǎn bu shàng", "to be too late for"]
+      - [偶爾, "ǒu'ěr", "occasionally"]
+      - [搭, "dā", "to take (transport)"]
+      - [訪, "fǎng", "(走訪) to visit and look into"]
+      - [以內, "yǐnèi", "within"]
+      - [大多, "dàduō", "mostly"]
+      - [坦白, "tǎnbái", "frankly"]
+      - [旺季, "wàngjì", "peak season"]
+      - [貼, "tiē", "to stick, to put up (an advert)"]
+      - [陪, "péi", "to accompany"]
+      - [此, "cǐ", "this (對此: in response to this)"]
+      - [近年來, "jìnnián lái", "in recent years"]
+      - [補助, "bǔzhù", "to subsidise"]
+      - [未來, "wèilái", "future, coming"]
+      - [提醒, "tíxǐng", "to remind"]
+      - [簽訂, "qiāndìng", "to sign"]
+      - [書面, "shūmiàn", "written"]
+      - [契約, "qìyuē", "contract"]
+      - [則, "zé", "on the other hand"]
+      - [提供, "tígōng", "to provide"]
+      - [安心, "ānxīn", "at ease, without worry"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "Roughly what share of university students can get a bed in halls, according to the Ministry?"}
+        options: ["about a quarter", "about half", "about three quarters"]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "Why did Xiao Lin have to rent a room?"}
+        options: ["He didn't win a place in the hall lottery.", "He didn't like the halls.", "His university has no halls."]
+        answer: 0
+      - id: r1-q3
+        type: matching
+        prompt: {en: "Match the Taiwan words with their meanings."}
+        pairs:
+          - [便當, "lunch box"]
+          - [機車, "motor scooter"]
+          - [捷運, "metro"]
+          - [計程車, "taxi"]
+        checked: [便, 當, 機車, 捷運, 計程車]
+      - id: r1-q4
+        type: true_false
+        statement: {en: "Xiao Wang's rent is lower, but he says the travel time and fares are also a cost."}
+        answer: true
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "What does the students' union propose?"}
+        options: ["The university should work with nearby landlords to offer checked, fairly priced rooms.",
+                  "Students should all live further away.", "The government should cap rents."]
+        answer: 0
+
+  - id: r2
+    kind: notice
+    genre: "Hong Kong building notice and residents' messages"
+    title: {zh: 大廈管理處通告, en: "Notice from the building management office"}
+    script: trad
+    source: "Written for the course in the style of a Hong Kong residential building notice; the building and the residents are fictional."
+    before: |
+      A notice from the management office of a Hong Kong housing estate as a typhoon approaches, followed
+      by messages from the residents' group chat. The notice is in standard written Chinese with Hong
+      Kong vocabulary; the messages are in **written Cantonese**, which you will recognise by characters
+      such as 嘅, 係, 唔 and 咗 (see Language).
+    lines:
+      - {zh: 海景花園管理處通告, heading: true}
+      - zh: 致各位住戶：
+      - zh: 天文台表示，颱風正逐漸接近本港，八號烈風或暴風信號可能於今晚稍後發出。為確保各位住戶安全，管理處謹此提醒：
+      - zh: 一、請將露台及窗台上的花盆、晾衣架等物件移入室內，以免被強風吹落，造成危險。
+      - zh: 二、請關好所有門窗；如窗戶玻璃有裂痕，請貼上膠紙，並盡早安排維修。
+      - zh: 三、八號風球生效期間，會所、泳池及平台花園暫停開放，升降機則照常運作。
+      - zh: 四、港鐵及巴士服務或會受到影響，住戶出門前請留意最新的交通消息。惡劣天氣下，的士或會加收費用，請小心安排行程。
+      - zh: 五、風球期間，垃圾房暫停收集垃圾，請住戶把垃圾暫時存放在家中；停車場地下一層容易水浸，請車主盡量把車輛移到較高的樓層。
+      - zh: 六、如遇緊急情況，請致電管理處二十四小時熱線。
+      - zh: 七、風球除下後，管理處職員會盡快巡查大廈各處，清理倒下的樹木及雜物；住戶如發現家中漏水或窗戶損壞，請通知管理處跟進。
+      - zh: 多謝各位合作。
+      - {zh: 海景花園管理處　九月十日}
+      - {who: 住戶群組　陳太, zh: 各位街坊，聽日好似打八號風球，大家記得收好啲花盆呀！}
+      - {who: 住戶群組　李生, zh: 收到，唔該陳太提醒。我頭先睇咗天文台，話今晚十點前會掛八號。}
+      - {who: 住戶群組　阿明, zh: 超市啲麵包已經賣晒喇。有冇人知樓下嘅便利店幾點關門？}
+      - {who: 住戶群組　陳太, zh: 便利店係二十四小時嘅，唔使擔心。大家注意安全！}
+      - {who: 住戶群組　阿明, zh: 多謝陳太！順便問下，停車場邊一層會水浸？我架車喺地下一層。}
+      - {who: 住戶群組　陳太, zh: 通告話地下一層，你最好今晚移上去啦。上次打風嗰陣，地下一層浸咗好多水。}
+      - {who: 住戶群組　李生, zh: 我屋企個仔問點解要貼膠紙，我同佢講咗，係防止玻璃飛出嚟傷人。}
+      - {who: 住戶群組　陳太, zh: 阿明，你架車搬咗未呀？}
+      - {who: 住戶群組　阿明, zh: 搬咗喇，多謝提醒！我仲買咗兩支水同埋一啲餅乾，聽日唔使出街。}
+      - {who: 住戶群組　李生, zh: 天文台啱啱掛咗八號風球。大家留喺屋企，唔好出去啦。}
+      - {who: 住戶群組　陳太, zh: 好嘢，大家今晚早啲休息，聽朝起身記得睇下天文台嘅消息。}
+    checked: [房, 谢陈, 陈, 企, 咗喇]
+    glosses:
+      - [景, "jǐng", "view (海景: sea view)"]
+      - [處, "chù", "office (管理處: management office)"]
+      - [通告, "tōnggào", "notice"]
+      - [致, "zhì", "to (at the head of a letter)"]
+      - [住戶, "zhùhù", "residents, households"]
+      - [天文, "tiānwén", "(天文台) the Hong Kong Observatory"]
+      - [逐漸, "zhújiàn", "gradually"]
+      - [港, "gǎng", "Hong Kong (本港: Hong Kong itself)"]
+      - [烈, "liè", "strong (烈風: gale)"]
+      - [暴, "bào", "violent (暴風: storm)"]
+      - [於, "yú", "at, in"]
+      - [今, "jīn", "now (今晚: tonight)"]
+      - [稍後, "shāohòu", "later"]
+      - [謹, "jǐn", "respectfully"]
+      - [此, "cǐ", "hereby; this"]
+      - [提醒, "tíxǐng", "to remind"]
+      - [露, "lù", "(露台) balcony"]
+      - [窗台, "chuāngtái", "windowsill"]
+      - [盆, "pén", "pot (花盆: flower pot)"]
+      - [晾, "liàng", "to hang out to dry (晾衣架: clothes-drying rack)"]
+      - [物, "wù", "(物件) object, item"]
+      - [移, "yí", "to move"]
+      - [入, "rù", "into"]
+      - [以免, "yǐmiǎn", "so as not to"]
+      - [落, "luò", "to fall"]
+      - [窗, "chuāng", "window"]
+      - [如, "rú", "if"]
+      - [窗戶, "chuānghu", "window"]
+      - [玻璃, "bōli", "glass"]
+      - [裂痕, "lièhén", "crack"]
+      - [貼, "tiē", "to stick"]
+      - [膠, "jiāo", "(膠紙) sticky tape"]
+      - [盡早, "jǐnzǎo", "as early as possible"]
+      - [生效, "shēngxiào", "to take effect"]
+      - [泳池, "yǒngchí", "swimming pool"]
+      - [降, "jiàng", "(升降機) lift (Hong Kong)"]
+      - [機, "jī", "machine"]
+      - [則, "zé", "however"]
+      - [照常, "zhàocháng", "as usual"]
+      - [巴士, "bāshì", "bus (Hong Kong)"]
+      - [留意, "liúyì", "to pay attention to"]
+      - [惡劣, "èliè", "severe, bad"]
+      - [行程, "xíngchéng", "journey, plans"]
+      - [收集, "shōují", "to collect"]
+      - [暫時, "zànshí", "temporarily"]
+      - [存放, "cúnfàng", "to store"]
+      - [地下, "dìxià", "underground (地下一層: basement level 1)"]
+      - [浸, "jìn", "to soak (水浸: to flood, Hong Kong)"]
+      - [車主, "chēzhǔ", "car owner"]
+      - [遇, "yù", "to meet with"]
+      - [熱線, "rèxiàn", "hotline"]
+      - [除, "chú", "to remove (除下: to lower a signal)"]
+      - [職員, "zhíyuán", "staff"]
+      - [盡快, "jǐnkuài", "as soon as possible"]
+      - [巡, "xún", "(巡查) to inspect"]
+      - [大廈, "dàshà", "building, block"]
+      - [清理, "qīnglǐ", "to clear up"]
+      - [倒下, "dǎoxià", "to fall down"]
+      - [樹木, "shùmù", "trees"]
+      - [雜, "zá", "(雜物) odds and ends"]
+      - [漏, "lòu", "to leak (漏水)"]
+      - [謝, "xiè", "(多謝) thank you"]
+      - [坊, "fāng", "(街坊) neighbours"]
+      - [好似, "hǎosì", "it seems (Cantonese, = 好像)"]
+      - [啲, "dī", "some; a bit (Cantonese, = 些)"]
+      - [呀, "ya", "(particle)"]
+      - [唔, "wú", "not (Cantonese, = 不)"]
+      - [睇咗, "dì zuǒ", "looked at (Cantonese, = 看了)"]
+      - [睇, "dì", "to look (Cantonese, = 看)"]
+      - [晒, "shài", "all, completely (Cantonese: 賣曬 = 賣完了)"]
+      - [喇, "la", "(Cantonese particle, = 了)"]
+      - [冇, "mǎo", "not have (Cantonese, = 沒有)"]
+      - [知, "zhī", "to know (Cantonese, = 知道)"]
+      - [嘅, "kǎi", "(Cantonese, = 的)"]
+      - [便利店, "biànlìdiàn", "convenience store (Hong Kong)"]
+      - [擔心, "dānxīn", "to worry"]
+      - [順便, "shùnbiàn", "by the way"]
+      - [喺, "xì", "in, at (Cantonese, = 在)"]
+      - [啦, "la", "(particle)"]
+      - [陣, "zhèn", "(嗰陣, Cantonese) that time (= 那時候)"]
+      - [咗, "zuǒ", "(Cantonese, = 了)"]
+      - [屋, "wū", "(屋企, Cantonese) home (= 家)"]
+      - [仔, "zǎi", "son (Cantonese: 個仔 = 兒子)"]
+      - [解, "jiě", "(點解, Cantonese) why (= 為什麼)"]
+      - [同, "tóng", "with, to (Cantonese, = 跟)"]
+      - [佢, "qú", "he, she (Cantonese, = 他/她)"]
+      - [嚟, "lí", "(Cantonese, = 來)"]
+      - [阿明, "Ā Míng", "Ah Ming (a name)"]
+      - [未, "wèi", "yet (Cantonese: …咗未? = …了嗎?)"]
+      - [仲, "zhòng", "also, still (Cantonese, = 還)"]
+      - [埋, "mái", "(同埋, Cantonese) and (= 和)"]
+      - [餅乾, "bǐnggān", "biscuits"]
+      - [啱啱, "ānān", "just now (Cantonese, = 剛剛)"]
+      - [嘢, "yě", "(好嘢, Cantonese) great! (嘢 = 東西)"]
+      - [身, "shēn", "(起身) to get up"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "Why has the management office put up this notice?"}
+        options: ["Typhoon Signal No. 8 may be raised tonight.", "The lifts will be repaired.", "The swimming pool is opening."]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "What should residents do with flower pots on their balconies?"}
+        options: ["Bring them inside.", "Tie them down.", "Leave them where they are."]
+        answer: 0
+      - id: r2-q3
+        type: true_false
+        statement: {en: "The lifts will stop running while Signal No. 8 is in force."}
+        answer: false
+        explanation: {en: "「升降機則照常運作」: the lifts will run as usual. 升降機 is the Hong Kong word for 電梯."}
+      - id: r2-q4
+        type: matching
+        prompt: {en: "Match the written Cantonese with standard Chinese."}
+        pairs:
+          - [係, 是]
+          - [唔, 不]
+          - [嘅, 的]
+          - [睇咗, 看了]
+          - [聽日, 明天]
+        checked: [係, 唔, 嘅, 睇咗, 聽日]
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What does 阿明 want to know?"}
+        options: ["what time the convenience store downstairs closes", "whether the bus is running", "where to buy flower pots"]
+        answer: 0
+
+  - id: r3
+    kind: news
+    genre: "Mainland news site"
+    title: {zh: 研究：睡前刷短视频超两小时　大学生入睡平均推迟40分钟, en: "Study: students who watch short videos over two hours before bed fall asleep 40 minutes later"}
+    source: "Written for the course: Texts 3 and 4 report the same fictional study as a mainland and a Taiwan news site might."
+    before: |
+      Texts 3 and 4 report **the same study**. This one is in the style of a mainland news site. Read it
+      first, then read the Taiwan version and look for differences in characters, words, punctuation and
+      what each report chooses to stress.
+    lines:
+      - {zh: 研究：睡前刷短视频超两小时　大学生入睡平均推迟40分钟, heading: true}
+      - zh: 近日，一项发表在国际学术期刊上的研究显示，睡前长时间刷短视频，会明显影响大学生的睡眠质量。
+      - zh: 这项研究由多个国家的研究人员共同完成。研究团队对亚洲五所大学的五千多名本科生进行了问卷调查，并让其中三百名学生佩戴智能手环，连续两周记录睡眠数据。结果显示，每天睡前刷短视频超过两个小时的学生，入睡时间比其他学生平均推迟约40分钟，深度睡眠的时间也更短；他们白天感到疲劳、注意力不集中的比例，是其他学生的两倍左右。
+      - zh: 研究人员分析，短视频内容短、节奏快，平台的算法又会根据用户的兴趣不断推送新的视频，因此用户很难主动停下来。此外，手机屏幕发出的蓝光也会减少褪黑素的分泌。
+      - zh: 研究团队也指出，这项研究有一定的局限：调查对象都是亚洲的大学生，睡眠数据只记录了两周，而且研究只能说明刷短视频和睡得晚“有关”，还不能证明前者一定导致后者。也有可能是本来睡不着的学生，更容易拿起手机。他们计划下一步扩大调查范围，进行更长时间的跟踪研究。
+      - zh: 北京某高校心理学教授在接受记者采访时表示，这项研究的结论与国内的一些调查基本一致。“很多学生把刷视频当作放松的方式，但实际上，大脑在睡前一直处于兴奋状态。”她建议，大学生可以给手机软件设置使用时间，睡前一小时把手机放在床外，并养成规律的作息习惯。
+      - zh: 记者注意到，教育部此前已发布通知，要求加强中小学生手机管理，原则上不得把手机带入课堂。专家认为，对于大学生，更需要的是引导他们提高自我管理能力，而不是简单地禁止。目前，已有一些高校在新生入学教育中加入了睡眠健康和时间管理的内容，帮助学生养成良好的生活习惯。
+    checked: [校, 把手, 机, 作]
+    glosses:
+      - [研究, "yánjiū", "research, study"]
+      - [刷, "shuā", "to scroll through (刷视频: to watch video after video)"]
+      - [视频, "shìpín", "video"]
+      - [超, "chāo", "over, more than"]
+      - [入, "rù", "(入睡) to fall asleep"]
+      - [推迟, "tuīchí", "to delay"]
+      - [项, "xiàng", "(measure word for studies, items)"]
+      - [学术, "xuéshù", "academic"]
+      - [刊, "kān", "(期刊) journal"]
+      - [质量, "zhìliàng", "quality"]
+      - [团队, "tuánduì", "team"]
+      - [亚洲, "Yàzhōu", "Asia"]
+      - [问卷, "wènjuàn", "questionnaire"]
+      - [佩, "pèi", "(佩戴) to wear"]
+      - [戴, "dài", "to wear"]
+      - [疲劳, "píláo", "tired; fatigue"]
+      - [分析, "fēnxī", "to analyse"]
+      - [节奏, "jiézòu", "pace, rhythm"]
+      - [根据, "gēnjù", "according to"]
+      - [兴趣, "xìngqù", "interest"]
+      - [停下, "tíngxià", "to stop"]
+      - [屏幕, "píngmù", "screen"]
+      - [减少, "jiǎnshǎo", "to reduce"]
+      - [分泌, "fēnmì", "secretion"]
+      - [局限, "júxiàn", "limitation"]
+      - [前者, "qiánzhě", "the former"]
+      - [后者, "hòuzhě", "the latter"]
+      - [扩大, "kuòdà", "to expand"]
+      - [跟踪, "gēnzōng", "to follow up, to track"]
+      - [结论, "jiélùn", "conclusion"]
+      - [当作, "dàngzuò", "to treat as"]
+      - [放松, "fàngsōng", "to relax"]
+      - [处于, "chǔyú", "to be in (a state)"]
+      - [兴奋, "xīngfèn", "excited, stimulated"]
+      - [设置, "shèzhì", "to set"]
+      - [养成, "yǎngchéng", "to develop (a habit)"]
+      - [规律, "guīlǜ", "regular"]
+      - [息, "xī", "(作息) daily routine of work and rest"]
+      - [原则, "yuánzé", "principle (原则上: in principle)"]
+      - [对于, "duìyú", "as for"]
+      - [引导, "yǐndǎo", "to guide"]
+      - [而, "ér", "but, whereas"]
+      - [新生, "xīnshēng", "new students"]
+      - [加入, "jiārù", "to add"]
+      - [良好, "liánghǎo", "good"]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "How many students wore a smart wristband?"}
+        options: ["300", "5,000", "all of them"]
+        answer: 0
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "Why, according to the researchers, is it hard to stop watching?"}
+        options: ["Videos are short and fast, and the algorithm keeps pushing new ones.", "The videos are very long.", "Students have nothing else to do."]
+        answer: 0
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "What extra context does this report give at the end?"}
+        options: ["a Ministry of Education notice on phones in schools", "Taiwan's metro", "a typhoon warning"]
+        answer: 0
+
+  - id: r4
+    kind: news
+    genre: "Taiwan news site"
+    title: {zh: 睡前滑短影音兩小時　大學生晚40分鐘才睡著, en: "Two hours of short videos before bed: students fall asleep 40 minutes later"}
+    script: trad
+    source: "Written for the course: the Taiwan version of the fictional study in Text 3."
+    before: |
+      The same study, reported in the style of a Taiwan news site. As you read, note the words that are
+      different from Text 3 (短影音, 螢幕, 品質, 軟體 …) and anything that this report adds or leaves out.
+    lines:
+      - {zh: 睡前滑短影音兩小時　大學生晚40分鐘才睡著, heading: true}
+      - zh: （記者林佳慧／綜合報導）你也有睡前滑手機、一支接一支看短影音的習慣嗎？一項刊登在國際期刊的最新研究發現，睡前看短影音太久，會讓大學生更晚入睡，睡眠品質也會變差。
+      - zh: 這項研究由多國學者合作，調查了亞洲五所大學、五千多名大學生，其中三百人配戴智慧手環，連續兩週記錄睡眠資料。研究發現，每天睡前看短影音超過兩小時的學生，平均比其他人晚約40分鐘才睡著，熟睡的時間也比較短；白天覺得疲倦、上課無法專心的比例，大約是其他學生的兩倍。
+      - zh: 研究人員指出，短影音內容短、節奏快，影音平臺的演算法還會依照使用者的喜好，不斷推薦新的影片，讓人很難「滑」停下來；手機螢幕的藍光也會抑制褪黑激素分泌。
+      - zh: 就讀臺北一所大學的陳同學坦言，自己幾乎每天都是「滑到睡著」。「本來只想看五分鐘，結果一抬頭已經一點多了。」她說，期中考前曾經試著把手機放在客廳，第一天很不習慣，但一個星期以後，早上起床變得輕鬆很多，上課也比較能專心。
+      - zh: 不過，研究團隊也坦承，這項研究只能說明看短影音和晚睡「有關」，還不能證明兩者之間的因果關係；也有可能是本來就睡不著的人，比較容易拿起手機來滑。研究團隊計劃擴大調查範圍，進行更長期的追蹤。
+      - zh: 臺北一家醫院睡眠中心的主任表示，門診中因為「睡不好」來求助的年輕人越來越多，很多人都有睡前滑手機的習慣。「不少學生搭捷運時也在看影片，眼睛和大腦幾乎沒有休息。」他建議，可以利用手機內建的軟體設定使用時間，睡前一小時把手機放在臥室外，「與其靠意志力，不如靠環境」。
+      - zh: 專家也提醒，網路上的資訊來得又快又多，年輕人更應該學會安排自己的時間，而不是讓演算法替自己決定什麼時候睡覺。
+    checked: [国学, 幕, 陈, 把手, 机, 果]
+    glosses:
+      - [滑, "huá", "to swipe, to scroll (Taiwan: 滑手機)"]
+      - [著, "zháo", "(睡著) to fall asleep"]
+      - [林佳慧, "Lín Jiāhuì", "Lin Jiahui (a fictional reporter)"]
+      - [綜合, "zōnghé", "combined (綜合報導: report from several sources)"]
+      - [導, "dǎo", "(報導) to report (Taiwan form of 報道)"]
+      - [項, "xiàng", "(measure word for studies, items)"]
+      - [刊登, "kāndēng", "to publish"]
+      - [刊, "kān", "(期刊) journal"]
+      - [研究, "yánjiū", "research, study"]
+      - [入, "rù", "(入睡) to fall asleep"]
+      - [品質, "pǐnzhì", "quality (Taiwan)"]
+      - [亞洲, "Yàzhōu", "Asia"]
+      - [戴, "dài", "to wear"]
+      - [智慧, "zhìhuì", "smart (Taiwan: 智慧手環)"]
+      - [資料, "zīliào", "data"]
+      - [疲倦, "píjuàn", "tired"]
+      - [無法, "wúfǎ", "unable to"]
+      - [專心, "zhuānxīn", "to concentrate"]
+      - [節奏, "jiézòu", "pace, rhythm"]
+      - [依照, "yīzhào", "according to"]
+      - [喜好, "xǐhào", "likes, preferences"]
+      - [推薦, "tuījiàn", "to recommend"]
+      - [停下, "tíngxià", "to stop"]
+      - [螢, "yíng", "(螢幕) screen (Taiwan)"]
+      - [抑制, "yìzhì", "to suppress"]
+      - [褪, "tuì", "(褪黑激素) melatonin"]
+      - [分泌, "fēnmì", "secretion"]
+      - [就讀, "jiùdú", "to study (at a school)"]
+      - [坦言, "tǎnyán", "to say frankly"]
+      - [幾乎, "jīhū", "almost"]
+      - [抬頭, "táitóu", "to look up"]
+      - [期中, "qīzhōng", "midterm"]
+      - [客廳, "kètīng", "living room"]
+      - [輕鬆, "qīngsōng", "easy, relaxed"]
+      - [團隊, "tuánduì", "team"]
+      - [坦承, "tǎnchéng", "to admit"]
+      - [之間, "zhījiān", "between"]
+      - [因, "yīn", "(因果關係) cause and effect"]
+      - [擴大, "kuòdà", "to expand"]
+      - [追蹤, "zhuīzōng", "to follow up (Taiwan)"]
+      - [門診, "ménzhěn", "outpatient clinic"]
+      - [求助, "qiúzhù", "to seek help"]
+      - [搭, "dā", "to take (transport)"]
+      - [設定, "shèdìng", "to set (Taiwan)"]
+      - [臥室, "wòshì", "bedroom"]
+      - [意志, "yìzhì", "will (意志力: willpower)"]
+      - [提醒, "tíxǐng", "to remind"]
+      - [學會, "xuéhuì", "to learn to"]
+      - [而, "ér", "but rather"]
+      - [替, "tì", "for, on behalf of"]
+    exercises:
+      - id: r4-q1
+        type: matching
+        prompt: {en: "Match the Taiwan words (Text 4) with the mainland words (Text 3)."}
+        pairs:
+          - [短影音, 短视频]
+          - [品質, 质量]
+          - [螢幕, 屏幕]
+          - [演算法, 算法]
+          - [智慧手環, 智能手环]
+        checked: [品質, 螢幕, 演算法, 智慧手環, 短视频, 屏幕, 智能手环, 算法, 质量, 短影音, 手环, 智能]
+      - id: r4-q2
+        type: multiple_choice
+        prompt: {en: "Which expert does the Taiwan report quote?"}
+        options: ["the head of a hospital sleep centre in Taipei", "a psychology professor in Beijing", "the researchers only"]
+        answer: 0
+      - id: r4-q3
+        type: multiple_choice
+        prompt: {en: "How does the Taiwan report begin, compared with the mainland one?"}
+        options: ["with a question to the reader", "with the expert's advice", "with the same sentence"]
+        answer: 0

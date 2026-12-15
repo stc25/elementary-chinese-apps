@@ -1,0 +1,112 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 菜单, en: "Menu"}
+    lines:
+      - zh: 运河人家　杭州菜　欢迎光临
+      - zh: 招牌菜：东坡肉 68元　西湖醋鱼 88元　龙井虾仁 98元
+      - zh: 家常菜：麻婆豆腐 32元（辣）　西红柿炒鸡蛋 28元　糖醋排骨 48元（酸甜）
+      - zh: 素菜：炒青菜 26元　香菇豆腐 30元　凉拌黄瓜 18元
+      - zh: 汤：西湖牛肉羹 38元
+      - zh: 小吃：葱包桧 15元（杭州传统小吃）　小笼包 20元
+      - zh: 饮料：龙井茶 每壶60元　黄酒 每瓶45元　葡萄酒 每瓶168元　果汁 15元
+      - zh: 本店不收服务费。十人以上请提前预订。吃满三百元，赠送小吃一份。
+    glosses:
+      - [菜单, càidān, menu]
+      - [招牌菜, zhāopáicài, house speciality]
+      - [西湖醋鱼, Xī Hú cùyú, West Lake fish in vinegar sauce]
+      - [龙井虾仁, Lóngjǐng xiārén, shrimps with Longjing tea]
+      - [家常菜, jiāchángcài, home-style dish]
+      - [麻婆豆腐, mápó dòufu, mapo tofu]
+      - [西红柿, xīhóngshì, tomato]
+      - [炒, chǎo, to stir-fry]
+      - [糖醋排骨, tángcù páigǔ, sweet and sour spare ribs]
+      - [青菜, qīngcài, green vegetables]
+      - [香菇, xiānggū, shiitake mushroom]
+      - [凉拌黄瓜, liángbàn huángguā, cucumber salad]
+      - [牛肉羹, niúròugēng, beef soup (thickened)]
+      - [葱包桧, cōngbāohuì, fried spring-onion roll (Hangzhou snack)]
+      - [小笼包, xiǎolóngbāo, steamed soup dumplings]
+      - [壶, hú, pot]
+      - [黄酒, huángjiǔ, yellow rice wine]
+      - [瓶, píng, bottle]
+      - [服务费, fúwùfèi, service charge]
+      - [提前, tíqián, in advance]
+      - [满, mǎn, to reach (an amount)]
+      - [份, fèn, portion]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "Which house speciality is the cheapest?"}
+        options: [东坡肉, 西湖醋鱼, 龙井虾仁]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 麻婆豆腐是辣的。}
+        answer: true
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "Xiao Zhang doesn't eat meat. Which dish could she order?"}
+        options: [香菇豆腐, 糖醋排骨, 西湖牛肉羹]
+        answer: 0
+      - id: r1-q4
+        type: true_false
+        statement: {zh: 在这家餐馆吃饭要另外付服务费。}
+        answer: false
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "What do you get if your table spends 300 yuan?"}
+        options: [一份小吃, 一壶龙井茶, 一瓶黄酒]
+        answer: 0
+
+  - id: r2
+    kind: article
+    title: {zh: 中秋节, en: "The Mid-Autumn Festival"}
+    lines:
+      - zh: 中秋节在农历八月十五，是中国最重要的传统节日之一。这一天的月亮又大又圆，所以人们把中秋节看作一家人团圆的日子。
+      - zh: 中秋节最有名的风俗是吃月饼和赏月。晚上，一家人坐在一起，一边吃月饼，一边看月亮。不管离家多远，很多人都想在这一天回家。回不了家的人，也会给家人打个电话，或者视频聊天。
+      - zh: 月饼的种类很多，有甜的，也有咸的。过节以前，人们还时常把月饼当作礼物，赠送给家人、朋友和同事。
+      - zh: 宋朝的苏东坡写过一首很有名的诗，写的就是中秋节，表达了对家人的想念。苏东坡在杭州做过官，杭州人都说，东坡肉就是他发明的。
+      - zh: 在杭州，中秋节前后还有一个特别的风俗：到钱塘江边去看潮。每年这个时候，江边都热闹极了。
+    glosses:
+      - [农历, nónglì, lunar calendar]
+      - [之一, zhīyī, one of]
+      - [月亮, yuèliang, moon]
+      - [圆, yuán, round; full (moon)]
+      - [看作, kànzuò, to regard as]
+      - [赏月, shǎngyuè, to admire the moon]
+      - [视频聊天, shìpín liáotiān, video call]
+      - [种类, zhǒnglèi, kind; variety]
+      - [当作, dàngzuò, to treat as]
+      - [诗, shī, poem]
+      - [表达, biǎodá, to express]
+      - [想念, xiǎngniàn, longing; to miss]
+      - [做官, zuò guān, to serve as an official]
+      - [官, guān, official]
+      - [首, shǒu, (measure word for poems)]
+      - [发明, fāmíng, to invent]
+      - [潮, cháo, tide; tidal bore]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "When is the Mid-Autumn Festival?"}
+        options: [农历八月十五, 农历一月一日, 农历九月九日]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 月饼都是甜的。}
+        answer: false
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "What do people who can't go home usually do?"}
+        options: [给家人打电话或者视频聊天, 去钱塘江看潮, 去饭馆吃饭]
+        answer: 0
+      - id: r2-q4
+        type: true_false
+        statement: {zh: 杭州人说，东坡肉是苏东坡发明的。}
+        answer: true
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What special custom does Hangzhou have around Mid-Autumn?"}
+        options: [去钱塘江边看潮, 去西湖边吃烤鸭, 去运河上坐船]
+        answer: 0

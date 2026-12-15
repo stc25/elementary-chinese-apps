@@ -1,0 +1,34 @@
+unit: 3
+title: {zh: 数据与图表, en: "Figures, tables and charts"}
+hero:
+  image: unit03.jpg
+  alt: "A woman at a desk reads a printed statistical report open at a bar chart, with a calculator and a laptop showing a line graph."
+
+can_do:
+  - {id: cd1, en: "I can read large numbers, percentages, fractions and multiples in Chinese (万, 亿, 成, 倍, 百分之, 分之)."}
+  - {id: cd2, en: "I can find key figures in a statistical bulletin and tell a change from a level (增长了 / 增长到)."}
+  - {id: cd3, en: "I can read a chart or table with its title, units and source, and match it with the text that describes it."}
+  - {id: cd4, en: "I can note the key figures of a short report in English."}
+
+intro:
+  id: in
+  genre: "Statistical bulletins, charts and data reports"
+  theme: "Population and society: ageing, cities, education"
+  skill: "Reading numbers; reading a chart and the text that describes it"
+  overview: |
+    Whatever your field, sooner or later you will need figures from Chinese sources: a statistical
+    bulletin, a table in a report, a chart in a news article. Numbers look easy because they are written
+    in Arabic numerals, but the words around them are not. Chinese counts large numbers in units of ten
+    thousand (「万」) and a hundred million (「亿」), says 「三成」 for 30%, and distinguishes carefully
+    between "grew **by**" (「增长了」) and "grew **to**" (「增长到」).
+
+    Official statistics have a fixed vocabulary: 「同比」 (year on year), 「环比」 (on the previous
+    period), 「占」 (to account for), 「达」 (to reach). Once you know it, a statistical bulletin (统计公报),
+    one of the most formulaic genres there is, becomes one of the easiest to scan.
+
+    The theme is population and society: a population that is ageing and getting smaller, people moving to
+    the cities, and education.
+  questions:
+    - {en: "How do you read 1.4亿 or 3,600万 as an English number?"}
+    - {en: "What is the difference between 增长了5% and 增长到5%, or between 百分之 and 百分点?"}
+    - {en: "What should you look at in a chart before you read the text about it?"}

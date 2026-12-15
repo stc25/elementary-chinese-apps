@@ -1,0 +1,406 @@
+# Unit 8 vocabulary: 61 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 饭菜和味道, en: "Dishes and flavours"}
+    words:
+      - word: 海鲜
+        pinyin: hǎixiān
+        pos: n.
+        en: seafood
+        example: {zh: 你吃海鲜吗？这家的海鲜很新鲜。, en: "Do you eat seafood? The seafood here is very fresh."}
+      - word: 豆腐
+        pinyin: dòufu
+        pos: n.
+        en: tofu
+        example: {zh: 这里的豆腐做得特别好吃。, en: "The tofu here is especially good."}
+      - word: 烤鸭
+        pinyin: kǎoyā
+        pos: n.
+        en: roast duck
+        example: {zh: 去北京一定要吃烤鸭。, en: "If you go to Beijing, you must try roast duck."}
+      - word: 小吃
+        pinyin: xiǎochī
+        pos: n.
+        en: snack, local street food
+        example: {zh: 杭州有很多有名的小吃。, en: "Hangzhou has lots of famous local snacks."}
+      - word: 素菜
+        pinyin: sùcài
+        pos: n.
+        en: vegetarian dish
+        example: {zh: 小张不吃肉，我们给她点两个素菜吧。, en: "Xiao Zhang doesn't eat meat; let's order her two vegetarian dishes."}
+      - word: 东坡肉
+        pinyin: Dōngpōròu
+        pos: n.
+        en: Dongpo pork (braised pork belly, a Hangzhou dish)
+        example: {zh: 东坡肉是杭州很有名的一个菜。, en: "Dongpo pork is a very famous Hangzhou dish."}
+      - word: 辣
+        pinyin: là
+        pos: adj.
+        en: spicy, hot
+        example: {zh: 杭州菜一般不辣，有点甜。, en: "Hangzhou food usually isn't spicy; it's a little sweet."}
+      - word: 咸
+        pinyin: xián
+        pos: adj.
+        en: salty
+        example: {zh: 这个汤有点咸，再加点水吧。, en: "This soup is a bit salty; add a little water."}
+      - word: 酸
+        pinyin: suān
+        pos: adj.
+        en: sour
+        example: {zh: 这个鱼又酸又甜，非常好吃。, en: "This fish is sweet and sour and delicious."}
+      - word: 淡
+        pinyin: dàn
+        pos: adj.
+        en: bland, light (in taste); weak (tea)
+        example: {zh: 我喜欢吃淡一点的菜。, en: "I like dishes that are a bit lighter in flavour."}
+      - word: 浓
+        pinyin: nóng
+        pos: adj.
+        en: strong, thick, rich
+        example: {zh: 这杯茶太浓了，我喝不了。, en: "This tea is too strong; I can't drink it."}
+      - word: 新鲜
+        pinyin: xīnxiān
+        pos: adj.
+        en: fresh
+        example: {zh: 早上的菜最新鲜。, en: "Vegetables are freshest in the morning."}
+      - word: 尝
+        pinyin: cháng
+        pos: v.
+        en: to taste, to try (food)
+        example: {zh: 你尝尝这个东坡肉，味道怎么样？, en: "Try this Dongpo pork. How does it taste?"}
+      - word: 味儿
+        pinyin: wèir
+        pos: n.
+        en: taste, flavour, smell
+        example: {zh: 这个菜的味儿有点特别。, en: "This dish has a slightly unusual flavour."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [海鲜, "seafood"]
+          - [素菜, "vegetarian dish"]
+          - [辣, "spicy"]
+          - [咸, "salty"]
+          - [酸, "sour"]
+          - [尝, "to taste"]
+      - id: v1-g1
+        type: gap_fill
+        text: "你{1}一下这个鱼，又{2}又甜，非常好吃。"
+        answers: {1: [尝], 2: [酸]}
+        word_bank: [尝, 酸, 淡, 浓]
+
+  - id: v2
+    title: {zh: 餐厅和饮料, en: "Restaurants and drinks"}
+    words:
+      - word: 餐厅
+        pinyin: cāntīng
+        pos: n.
+        en: restaurant, dining hall
+        example: {zh: 宾馆二楼有一个餐厅。, en: "There's a restaurant on the second floor of the hotel."}
+      - word: 餐馆
+        pinyin: cānguǎn
+        pos: n.
+        en: restaurant (usually smaller)
+        example: {zh: 学校旁边有很多小餐馆。, en: "There are lots of little restaurants next to the university."}
+      - word: 酒吧
+        pinyin: jiǔbā
+        pos: n.
+        en: bar
+        example: {zh: 周末我们去酒吧听音乐吧。, en: "Let's go to a bar and listen to music at the weekend."}
+      - word: 白酒
+        pinyin: báijiǔ
+        pos: n.
+        en: baijiu (Chinese spirit)
+        example: {zh: 白酒很容易醉，少喝一点。, en: "Baijiu gets you drunk easily; drink just a little."}
+      - word: 葡萄酒
+        pinyin: pútaojiǔ
+        pos: n.
+        en: wine
+        example: {zh: 你喝红葡萄酒还是白葡萄酒？, en: "Would you like red wine or white wine?"}
+      - word: 饮料
+        pinyin: yǐnliào
+        pos: n.
+        en: drink, beverage
+        example: {zh: 您要什么饮料？我们有茶、果汁和啤酒。, en: "What would you like to drink? We have tea, fruit juice and beer."}
+      - word: 饮食
+        pinyin: yǐnshí
+        pos: n.
+        en: food and drink, diet
+        example: {zh: 南方和北方的饮食很不一样。, en: "Food in the south and the north is very different."}
+      - word: 龙井茶
+        pinyin: Lóngjǐng chá
+        pos: n.
+        en: Longjing (Dragon Well) tea
+        example: {zh: 龙井茶是杭州最有名的茶。, en: "Longjing is Hangzhou's most famous tea."}
+      - word: 盘子
+        pinyin: pánzi
+        pos: n.
+        en: plate, dish
+        example: {zh: 服务员，请再拿一个盘子。, en: "Excuse me, could we have another plate, please?"}
+      - word: 叉子
+        pinyin: chāzi
+        pos: n.
+        en: fork
+        example: {zh: 你用筷子还是用叉子？, en: "Do you use chopsticks or a fork?"}
+      - word: 买单
+        pinyin: mǎidān
+        pos: v.
+        en: to pay the bill
+        example: {zh: 服务员，买单！, en: "Excuse me, the bill, please!"}
+      - word: AA制
+        pinyin: AA zhì
+        pos: n.
+        en: going Dutch, splitting the bill
+        example: {zh: 跟同学吃饭，我们一般AA制。, en: "When we eat with classmates, we usually split the bill."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [餐馆, "restaurant"]
+          - [酒吧, "bar"]
+          - [葡萄酒, "wine"]
+          - [饮料, "drink"]
+          - [盘子, "plate"]
+          - [买单, "to pay the bill"]
+      - id: v2-g1
+        type: gap_fill
+        text: "跟同学吃饭，我们一般{1}。可是老师请客的时候，老师{2}。"
+        answers: {1: [AA制], 2: [买单, 付钱]}
+        word_bank: [AA制, 买单, 饮食, 酒吧]
+
+  - id: v3
+    title: {zh: 节日和聚会, en: "Festivals and gatherings"}
+    words:
+      - word: 中秋节
+        pinyin: Zhōngqiūjié
+        pos: n.
+        en: Mid-Autumn Festival
+        example: {zh: 中秋节的时候，家家都吃月饼。, en: "At the Mid-Autumn Festival every family eats mooncakes."}
+      - word: 月饼
+        pinyin: yuèbing
+        pos: n.
+        en: mooncake
+        example: {zh: 赵老师送了我几个月饼。, en: "Ms Zhao gave me a box of mooncakes."}
+      - word: 团圆
+        pinyin: tuányuán
+        pos: v./n.
+        en: to be reunited (as a family); reunion
+        example: {zh: 中秋节是一家人团圆的日子。, en: "The Mid-Autumn Festival is a day for families to be together."}
+      - word: 传统
+        pinyin: chuántǒng
+        pos: n./adj.
+        en: tradition; traditional
+        example: {zh: 吃月饼是中秋节的传统。, en: "Eating mooncakes is a Mid-Autumn tradition."}
+      - word: 风俗
+        pinyin: fēngsú
+        pos: n.
+        en: custom
+        example: {zh: 每个地方过节的风俗都不太一样。, en: "Every place has slightly different festival customs."}
+      - word: 讲究
+        pinyin: jiǎngjiu
+        pos: v./n.
+        en: to be particular about; etiquette, proper way
+        example: {zh: 中国人吃饭坐哪儿很有讲究。, en: "Where people sit at a Chinese meal follows quite particular rules."}
+      - word: 热闹
+        pinyin: rènao
+        pos: adj.
+        en: lively, bustling
+        example: {zh: 过节的时候，街上特别热闹。, en: "The streets are especially lively at festival time."}
+      - word: 聚会
+        pinyin: jùhuì
+        pos: n./v.
+        en: get-together, party; to get together
+        example: {zh: 周末我们有一个小聚会，你来吗？, en: "We're having a little get-together at the weekend. Are you coming?"}
+      - word: 宴请
+        pinyin: yànqǐng
+        pos: v.
+        en: to host a dinner for, to entertain (formal)
+        example: {zh: 学校宴请了几位外国学者。, en: "The university gave a dinner for several foreign scholars."}
+      - word: 光临
+        pinyin: guānglín
+        pos: v.
+        en: to come, to grace (with one's presence; polite)
+        example: {zh: 欢迎光临！请问几位？, en: "Welcome! How many of you are there?"}
+      - word: 祝贺
+        pinyin: zhùhè
+        pos: v./n.
+        en: to congratulate; congratulations
+        example: {zh: 祝贺你们顺利完成了访谈！, en: "Congratulations on completing the interviews!"}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [中秋节, "Mid-Autumn Festival"]
+          - [团圆, "to be reunited"]
+          - [风俗, "custom"]
+          - [聚会, "get-together"]
+          - [光临, "to come (polite)"]
+          - [祝贺, "to congratulate"]
+      - id: v3-g1
+        type: gap_fill
+        text: "中秋节是一家人{1}的日子，吃月饼是中秋节的{2}。"
+        answers: {1: [团圆], 2: [传统, 风俗]}
+        word_bank: [团圆, 传统, 光临, 热闹]
+
+  - id: v4
+    title: {zh: 敬酒和客气, en: "Toasts and politeness"}
+    words:
+      - word: 敬酒
+        pinyin: jìngjiǔ
+        pos: v.
+        en: to propose a toast
+        example: {zh: 陈教授站起来给大家敬酒。, en: "Prof. Chen stood up and proposed a toast to everyone."}
+      - word: 主宾
+        pinyin: zhǔbīn
+        pos: n.
+        en: guest of honour
+        example: {zh: 今天你是主宾，坐在陈教授旁边。, en: "You're the guest of honour today; sit next to Prof. Chen."}
+      - word: 劝
+        pinyin: quàn
+        pos: v.
+        en: to urge, to persuade
+        example: {zh: 大家一直劝我多吃一点。, en: "Everyone kept urging me to eat a bit more."}
+      - word: 醉
+        pinyin: zuì
+        pos: adj./v.
+        en: drunk; to get drunk
+        example: {zh: 我喝一杯就醉了。, en: "I get drunk after one glass."}
+      - word: 客气
+        pinyin: kèqi
+        pos: adj./v.
+        en: polite; to stand on ceremony
+        example: {zh: 别客气，就像在自己家一样。, en: "Don't stand on ceremony; make yourself at home."}
+      - word: 不敢当
+        pinyin: bù gǎndāng
+        pos: v.
+        en: I don't deserve it (reply to praise)
+        example: {zh: 您这么说，我真是不敢当。, en: "You're too kind; I really don't deserve that."}
+      - word: 谦虚
+        pinyin: qiānxū
+        pos: adj.
+        en: modest
+        example: {zh: 陈教授很有名，可是非常谦虚。, en: "Prof. Chen is very well known, but very modest."}
+      - word: 面子
+        pinyin: miànzi
+        pos: n.
+        en: face, reputation, dignity
+        example: {zh: 在别人面前批评他，他会觉得没面子。, en: "If you criticise him in front of others, he'll lose face."}
+      - word: 称赞
+        pinyin: chēngzàn
+        pos: v.
+        en: to praise
+        example: {zh: 大家都称赞她的中文说得好。, en: "Everyone praised her Chinese."}
+      - word: 赞赏
+        pinyin: zànshǎng
+        pos: v.
+        en: to appreciate, to admire (formal)
+        example: {zh: 陈教授很赞赏她的研究方法。, en: "Prof. Chen greatly appreciates her research methods."}
+      - word: 招呼
+        pinyin: zhāohu
+        pos: v./n.
+        en: to call (someone over), to greet, to look after (guests)
+        example: {zh: 陈教授招呼大家坐下。, en: "Prof. Chen asked everyone to sit down."}
+      - word: 赠送
+        pinyin: zèngsòng
+        pos: v.
+        en: to give as a present (formal)
+        example: {zh: 餐厅给每位客人赠送了一杯龙井茶。, en: "The restaurant gave every guest a cup of Longjing tea."}
+      - word: 大方
+        pinyin: dàfang
+        pos: adj.
+        en: generous; natural, at ease
+        example: {zh: 陈教授请客很大方，点了满满一桌子菜。, en: "Prof. Chen is a generous host: he ordered a whole tableful of dishes."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [敬酒, "to propose a toast"]
+          - [主宾, "guest of honour"]
+          - [劝, "to urge"]
+          - [谦虚, "modest"]
+          - [面子, "face"]
+          - [大方, "generous"]
+      - id: v4-g1
+        type: gap_fill
+        text: "陈教授{1}她的中文进步很快，她连忙说：“{2}！”"
+        answers: {1: [称赞, 说], 2: [不敢当, 哪里哪里]}
+        word_bank: [称赞, 不敢当, 招呼, 客气]
+
+  - id: v5
+    title: {zh: 接受和拒绝, en: "Accepting and declining"}
+    words:
+      - word: 拒绝
+        pinyin: jùjué
+        pos: v.
+        en: to refuse, to turn down
+        example: {zh: 别人请你吃饭，直接拒绝不太好。, en: "If someone invites you to a meal, turning them down flatly isn't very polite."}
+      - word: 推辞
+        pinyin: tuīcí
+        pos: v.
+        en: to decline (an offer, politely)
+        example: {zh: 他推辞了几次，最后还是收下了礼物。, en: "He declined a few times, but in the end accepted the present."}
+      - word: 享受
+        pinyin: xiǎngshòu
+        pos: v./n.
+        en: to enjoy; enjoyment
+        example: {zh: 周末我想好好享受一下。, en: "At the weekend I want to really enjoy myself."}
+      - word: 舍得
+        pinyin: shěde
+        pos: v.
+        en: to be willing to part with, not to grudge
+        example: {zh: 他很舍得花钱请朋友吃饭。, en: "He doesn't mind spending money treating his friends to meals."}
+      - word: 不在乎
+        pinyin: bú zàihu
+        pos: v.
+        en: not to care, not to mind
+        example: {zh: 我不在乎吃什么，跟大家一起就好。, en: "I don't mind what we eat; being with everyone is what matters."}
+      - word: 无所谓
+        pinyin: wúsuǒwèi
+        pos: v.
+        en: it doesn't matter, not to mind
+        example: {zh: 去哪家餐馆都无所谓。, en: "It doesn't matter which restaurant we go to."}
+      - word: 痛快
+        pinyin: tòngkuai
+        pos: adj.
+        en: delighted, to one's heart's content; straightforward
+        example: {zh: 今天吃得真痛快！, en: "We had a wonderful meal today!"}
+      - word: 随意
+        pinyin: suíyì
+        pos: adj./v.
+        en: as you like; (in a toast) drink as much as you like
+        example: {zh: 我干杯，您随意。, en: "I'll drain my glass; you drink as much as you like."}
+      - word: 人家
+        pinyin: rénjia
+        pos: pron.
+        en: others, other people; he/she (the person mentioned)
+        example: {zh: 人家请你吃饭，你应该谢谢人家。, en: "If someone invites you to a meal, you should thank them."}
+      - word: 不管
+        pinyin: bùguǎn
+        pos: conj.
+        en: no matter (what, who, how)
+        example: {zh: 不管谁请客，都要说谢谢。, en: "No matter who's paying, you should say thank you."}
+      - word: 无论
+        pinyin: wúlùn
+        pos: conj.
+        en: no matter (what, who, how; formal)
+        example: {zh: 无论去哪儿，她都带着龙井茶。, en: "Wherever she goes, she takes Longjing tea with her."}
+    exercises:
+      - id: v5-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [拒绝, "to refuse"]
+          - [推辞, "to decline politely"]
+          - [享受, "to enjoy"]
+          - [无所谓, "it doesn't matter"]
+          - [痛快, "to one's heart's content"]
+          - [随意, "as you like"]
+      - id: v5-g1
+        type: gap_fill
+        text: "别人请你吃饭，直接{1}不太好。我们可以说：“谢谢，我真的有事，下次吧。”去哪家餐馆我都{2}。"
+        answers: {1: [拒绝], 2: [无所谓]}
+        word_bank: [拒绝, 无所谓, 舍得, 享受]

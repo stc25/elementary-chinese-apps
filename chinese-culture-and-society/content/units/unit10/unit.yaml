@@ -1,0 +1,31 @@
+unit: 10
+title: {zh: 文学, en: Literature}
+hero: {image: unit10.jpg, alt: "Scenes from Chinese stories, including the Monkey King, rise like ink wash from a reader's open book."}
+
+can_do:
+  - {id: cd1, en: "I can understand adapted versions of famous Chinese stories and essays."}
+  - {id: cd2, en: "I can follow a storyteller's episode and a discussion about contemporary writers."}
+  - {id: cd3, en: "I can describe people and actions in a story with 似的, 仿佛, 不禁 and A着A着."}
+  - {id: cd4, en: "I can talk about a book I have read and recommend it in a short text."}
+
+intro:
+  id: in
+  overview: |
+    Chinese has one of the oldest continuous literary traditions in the world, but its best-known novels
+    grew out of something very popular: storytellers who entertained crowds in teahouses and markets. The
+    four "classic novels" of the Ming and Qing dynasties, *Romance of the Three Kingdoms*, *The Water
+    Margin*, *Journey to the West* and *Dream of the Red Chamber*, are still known to every Chinese reader,
+    mostly through television, films, comics and games.
+
+    In this unit you read short introductions to the four novels and two famous modern texts in adapted
+    form: Lu Xun's story *Kong Yiji* (1919), about a poor scholar laughed at in a village tavern, and Zhu
+    Ziqing's essay *My Father's Back* (1925), in which a father climbs onto a railway platform to buy
+    oranges for his son. The extensive reading retells an episode from *Journey to the West*. You also hear
+    a storyteller perform another episode, and a book club discussing Mo Yan, Yu Hua and Liu Cixin.
+
+    The grammar is the grammar of storytelling: comparisons with 「似的」 and 「仿佛」, actions that
+    happen "despite oneself" with 「不禁」, and 「A着A着」 for one thing turning into another.
+  questions:
+    - {en: "Why did the classic Chinese novels grow out of oral storytelling, and how does it show?"}
+    - {en: "Why is Kong Yiji, a figure of fun in the tavern, a tragic character?"}
+    - {en: "Which Chinese writers are read in English today, and what do translations change?"}

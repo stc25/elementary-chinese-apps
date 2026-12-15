@@ -1,0 +1,50 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: select_word
+    prompt: {en: "Select the main verb."}
+    tokens: [这家, 去年刚成立的, 初创企业, 已经, 获得了, 两轮融资]
+    answer: 4
+    checked: [刚, 成立, 获得, 轮]
+  - id: s-q2
+    type: select_word
+    prompt: {en: "「一位在杭州工作了十年的英国学者」 Select the head noun."}
+    tokens: [一位, 在杭州, 工作了十年的, 英国, 学者]
+    answer: 4
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「随着物价的不断上涨」 What does it mean?"}
+    options: ["as prices keep rising", "prices have stopped rising", "rising with prices"]
+    answer: 0
+    checked: [上涨, 不断]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "「在政府的支持下」 What does it mean?"}
+    options: ["with the support of the government", "below the government", "in the government"]
+    answer: 0
+    checked: [政府, 支持]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "「人工智能对就业的影响」 What is the phrase about?"}
+    options: ["the effect of AI on jobs", "the effect of jobs on AI", "AI jobs"]
+    answer: 0
+    checked: [就业, 影响]
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [企业, "company"]
+      - [利润, "profit"]
+      - [出口, "to export"]
+      - [研发, "R&D"]
+      - [前景, "prospects"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "In a long description before 的, a verb with its own object is …"}
+    options: ["part of the description, not the main verb", "always the main verb", "a mistake"]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "What does 「、」 between phrases usually tell you?"}
+    options: ["The phrases are parallel, of the same kind.", "A new sentence starts.", "The phrase is a quotation."]
+    answer: 0

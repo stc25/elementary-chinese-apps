@@ -1,0 +1,38 @@
+unit: 16
+assessment: true
+title: {zh: 回顾, en: "Review (formative assessment)"}
+hero:
+  image: unit16.jpg
+  alt: "A reading table by the Grand Canal with a stack of Chinese texts from the course: a notice, a newspaper, a statistical bulletin, a journal and an old vertically printed book."
+intro:
+  en: |
+    This unit helps you see how far you have come and what to read or revise next. It is **formative**:
+    there is no pass mark, no grade and no certificate, and nobody but you sees the results.
+
+    **How it works**
+
+    1. **Texts.** Six short texts across the genres of the course, in both scripts: public notices and
+       banners, a news item from Taiwan in traditional characters, a statistical report with a chart, a
+       local regulation, an academic abstract, and an early modern essay that quotes the classics. Each
+       text has questions on gist, scanning, detail, words in context, sentence structure and argument.
+       Use the glosses and tap-to-gloss as usual: they are part of real reading.
+    2. **Timed reading.** One longer text (the extensive reading). Start the timer, read it once for
+       the main ideas, stop the timer, then answer the gist questions.
+    3. **English summary.** Summarise the timed text in English and get feedback from the AI tutor.
+    4. **Can-do review.** Rate yourself against the course aims.
+    5. **Profile.** The profile page shows your scores by reading skill and by unit, the structures to
+       revise (with links to the units' language pages), your reading speed, and your self-ratings.
+
+    You can do the parts in any order and come back to them; the profile uses your best score on each
+    question. Allow about two to three hours in all.
+
+can_do:
+  - {id: ca1, en: "I can understand public notices, banners, headlines and short news items, and find the information I need in them.", units: [1, 2], skills: [gist, scanning]}
+  - {id: ca2, en: "I can read statistical reports, tables and charts, and report the main figures and trends accurately.", units: [3], skills: [scanning, detail]}
+  - {id: ca3, en: "I can read popular science, encyclopedia entries and business news, and work out long sentences.", units: [4, 5, 6], skills: [detail, structure]}
+  - {id: ca4, en: "I can follow the argument of an opinion piece or an academic text, and tell the writer's view from the views they report.", units: [7, 12], skills: [argument]}
+  - {id: ca5, en: "I can read texts in traditional characters, including Taiwan and Hong Kong usage.", units: [8, 13], skills: [traditional]}
+  - {id: ca6, en: "I can understand policy documents, regulations and agreements, and the formal written language (书面语) they use.", units: [9, 10], skills: [written, detail]}
+  - {id: ca7, en: "I can read an academic abstract or article extract in my broad field and find its question, method and findings.", units: [11, 12, 15], skills: [gist, structure]}
+  - {id: ca8, en: "I can read early modern texts and recognise classical quotations and chengyu in modern prose, with the help of notes.", units: [13, 14], skills: [written, words]}
+  - {id: ca9, en: "I can summarise a Chinese text accurately in English.", units: [11, 12, 15], skills: [english]}

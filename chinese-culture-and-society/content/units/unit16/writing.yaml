@@ -1,0 +1,25 @@
+tasks:
+  - id: w1
+    title: {zh: 总结一个论坛讨论, en: "Summarise a forum discussion"}
+    situation:
+      zh: 你在一个学中文的读书小组里。这个星期大家读了阅读4的论坛讨论：“为什么年轻人这么爱逛博物馆？”小组请你写一段简短的总结，给没有时间读原文的同学看。
+      en: >-
+        You belong to a Chinese reading group. This week the group read the forum thread in Reading 4, "Why do
+        young people love museums so much?" The group asks you to write a short summary for members who haven't
+        had time to read it.
+    task:
+      zh: 用自己的话总结这个讨论：楼主提出了什么问题？大家提出了哪些原因和看法（至少三种）？讨论的结论是什么？要客观地介绍别人的看法，不要加入自己的意见，最后可以用一句话说说你自己的看法。至少用三个下面的词语或句型：首先⋯⋯其次⋯⋯、随着、据、在⋯⋯看来、不但不⋯⋯反而⋯⋯、拿⋯⋯来说、此外、总之。
+      en: >-
+        Summarise the discussion in your own words: what question did the original poster ask? What reasons
+        and views did people give (at least three)? What did the discussion conclude? Report the others' views
+        objectively without adding your own; you may add one sentence with your own view at the end. Use at
+        least three of 首先⋯⋯其次⋯⋯, 随着, 据, 在⋯⋯看来, 不但不⋯⋯反而⋯⋯, 拿⋯⋯来说, 此外, 总之.
+    length: {min: 150, max: 250}
+    rubric: summary
+    target_language: [首先⋯⋯其次⋯⋯, 随着, 据, 在⋯⋯看来, 不但不⋯⋯反而⋯⋯, 拿⋯⋯来说, 此外, 总之]
+    model_answer:
+      zh: |-
+        楼主发现，去博物馆的年轻人越来越多，门票很难预约，所以她想知道原因。
+        大家提出了几个原因。首先，电视节目和“国潮”让很多年轻人对文物产生了兴趣，在他们看来，古代的东西不但不老土，反而很酷。其次，大部分博物馆免费开放，对刚工作的年轻人来说很划算。此外，社交媒体让博物馆变成了拍照的好地方。
+        也有人认为，很多人只是跟风拍照，并不真正看展品；一位退休老师却觉得，兴趣可以从拍照开始，慢慢培养。
+        总之，原因有好几个，是热爱还是跟风，每个人不一样。我觉得，只要有更多人走进博物馆，就是好事。

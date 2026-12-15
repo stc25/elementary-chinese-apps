@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% set meta = unit.unit %}
+{% block title %}Unit {{ n }}{% endblock %}
+{% block content %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ url_for('main.dashboard') }}">My course</a> › Unit {{ n }}
+</nav>
+{% if meta.hero %}
+<img class="hero" src="{{ url_for('static', filename='img/hero/' ~ meta.hero.image) }}" alt="{{ meta.hero.alt }}"
+     width="1600" height="900" fetchpriority="high">
+{% endif %}
+<h1><span class="eyebrow">Unit {{ n }}</span>
+  <span lang="zh-Hans">{{ meta.title.zh }}</span> · {{ meta.title.en }}</h1>
+
+{% if assessment %}
+<section class="card prose">
+  <h2>About this assessment</h2>
+  {{ meta.intro | bilingual }}
+</section>
+{% endif %}
+
+<section class="card">
+  <h2>{% if assessment %}Course aims: by the end of the course you can…{% else %}In this unit you will learn to…{% endif %}</h2>
+  <ul class="can-do">
+    {% for cd in meta.can_do %}<li>{{ cd.en | replace("I can ", "") }}</li>{% endfor %}
+  </ul>
+</section>
+
+<h2>Unit parts</h2>
+<ol class="part-list">
+  {% for key, label, endpoint in parts %}
+  {% set done, total = counts.get(key, (0, 0)) %}
+  <li class="part-list__item{% if total and done == total %} part-list__item--done{% endif %}">
+    {% if endpoint %}
+      <a href="{{ url_for(endpoint, n=n) }}">{{ label }}</a>
+      {% if total > 1 %}<span class="part-list__count">{{ done }} of {{ total }} done</span>
+      {% elif total == 1 and done %}<span class="part-list__count">Done</span>{% endif %}
+    {% else %}
+      <span>{{ label }}</span> <span class="tag">coming soon</span>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ol>
+{% endblock %}

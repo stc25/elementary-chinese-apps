@@ -1,0 +1,287 @@
+sets:
+  - id: v1
+    title: {zh: 上网, en: "Going online"}
+    words:
+      - word: 网页
+        pinyin: wǎngyè
+        pos: n.
+        en: "web page"
+        example: {zh: 这个网页打不开，我们换一个吧。, en: "This web page won't open. Let's try another one."}
+      - word: 网址
+        pinyin: wǎngzhǐ
+        pos: n.
+        en: "web address; URL"
+        example: {zh: 请把网址发给我，我自己去看。, en: "Please send me the web address and I'll look myself."}
+      - word: 注册
+        pinyin: zhùcè
+        pos: v.
+        en: "to register; to sign up"
+        example: {zh: 用这个软件以前，要先用手机号注册。, en: "Before you use this app, you have to register with your phone number."}
+      - word: 登录
+        pinyin: dēnglù
+        pos: v.
+        en: "to log in"
+        example: {zh: 我忘了密码，登录不了。, en: "I've forgotten my password and can't log in."}
+      - word: 密码
+        pinyin: mìmǎ
+        pos: n.
+        en: password
+        example: {zh: 密码最好不要用自己的生日。, en: "It's best not to use your birthday as a password."}
+      - word: 搜索
+        pinyin: sōusuǒ
+        pos: v.
+        en: "to search (online)"
+        example: {zh: 不认识的词，可以在网上搜索一下。, en: "If you don't know a word, you can search for it online."}
+      - word: 复制
+        pinyin: fùzhì
+        pos: v.
+        en: "to copy"
+        example: {zh: 把这段话复制下来，发给大家。, en: "Copy this paragraph and send it to everyone."}
+      - word: 软件
+        pinyin: ruǎnjiàn
+        pos: n.
+        en: "software; app"
+        example: {zh: 我手机上有三十多个软件，常用的只有五六个。, en: "I have over thirty apps on my phone, but I only use five or six often."}
+      - word: 智能
+        pinyin: zhìnéng
+        pos: adj./n.
+        en: "smart; intelligent; intelligence"
+        example: {zh: 现在几乎每个人都有智能手机。, en: "Almost everyone has a smartphone now."}
+      - word: 屏幕
+        pinyin: píngmù
+        pos: n.
+        en: screen
+        example: {zh: 看了一天屏幕，眼睛很累。, en: "After looking at a screen all day, my eyes are tired."}
+      - word: 用户
+        pinyin: yònghù
+        pos: n.
+        en: user
+        example: {zh: 这个软件有十亿多用户。, en: "This app has over a billion users."}
+      - word: 平台
+        pinyin: píngtái
+        pos: n.
+        en: platform
+        example: {zh: 年轻人喜欢在网上平台卖自己做的东西。, en: "Young people like to sell things they've made on online platforms."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[登录, "to log in"], [密码, password], [搜索, "to search"], [屏幕, screen], [用户, user]]
+
+  - id: v2
+    title: {zh: 社交媒体, en: "Social media"}
+    words:
+      - word: 微博
+        pinyin: wēibó
+        pos: n.
+        en: "Weibo; microblog"
+        example: {zh: 很多明星都在微博上发消息。, en: "Lots of celebrities post news on Weibo."}
+      - word: 博客
+        pinyin: bókè
+        pos: n.
+        en: blog
+        example: {zh: 她每个星期写一篇博客，介绍杭州的小吃。, en: "She writes a blog post every week about Hangzhou snacks."}
+      - word: 视频
+        pinyin: shìpín
+        pos: n.
+        en: "video"
+        example: {zh: 他拍的视频很有意思，看的人很多。, en: "The videos he makes are interesting and have lots of viewers."}
+      - word: 频道
+        pinyin: píndào
+        pos: n.
+        en: "channel (TV, online)"
+        example: {zh: 我很喜欢一个介绍中国文化的频道。, en: "I really like a channel about Chinese culture."}
+      - word: 刷
+        pinyin: shuā
+        pos: v.
+        en: "to scroll through (a phone, a feed); to brush"
+        example: {zh: 他每天晚上睡觉前都要刷一个小时手机。, en: "Every night before bed he scrolls through his phone for an hour."}
+      - word: 分享
+        pinyin: fēnxiǎng
+        pos: v.
+        en: "to share"
+        example: {zh: 谢谢你分享这篇文章，写得真好。, en: "Thanks for sharing this article. It's really well written."}
+      - word: 共享
+        pinyin: gòngxiǎng
+        pos: v.
+        en: "to share (use in common)"
+        example: {zh: 大家可以共享这些照片。, en: "Everyone can share these photos."}
+      - word: 留言
+        pinyin: liúyán
+        pos: v./n.
+        en: "to leave a message or comment; message"
+        example: {zh: 有问题的话，请在下面留言。, en: "If you have questions, please leave a comment below."}
+      - word: 评论
+        pinyin: pínglùn
+        pos: v./n.
+        en: "to comment; comment; commentary"
+        example: {zh: 这条新闻下面有两千多条评论。, en: "There are over two thousand comments under this news item."}
+      - word: 互动
+        pinyin: hùdòng
+        pos: v./n.
+        en: "to interact; interaction"
+        example: {zh: 主播喜欢跟观众互动。, en: "The presenter likes to interact with the audience."}
+      - word: 热门
+        pinyin: rèmén
+        pos: adj.
+        en: "popular; hot (topic)"
+        example: {zh: 这个话题是今天最热门的话题。, en: "This is today's hottest topic."}
+      - word: 热点
+        pinyin: rèdiǎn
+        pos: n.
+        en: "hot topic; focus of attention"
+        example: {zh: 房价一直是社会的热点问题。, en: "Housing prices have always been a hot social issue."}
+      - word: 排行榜
+        pinyin: páihángbǎng
+        pos: n.
+        en: "ranking list; chart"
+        example: {zh: 这本小说在排行榜上排第一。, en: "This novel is number one in the charts."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[分享, "to share"], [评论, comment], [排行榜, "ranking list"], [互动, "to interact"], [刷, "to scroll through"]]
+
+  - id: v3
+    title: {zh: 新闻和媒体, en: "News and the media"}
+    words:
+      - word: 传媒
+        pinyin: chuánméi
+        pos: n.
+        en: "media; mass communication"
+        example: {zh: 她在大学学的是传媒专业。, en: "She studied media at university."}
+      - word: 报刊
+        pinyin: bàokān
+        pos: n.
+        en: "newspapers and magazines; the press"
+        example: {zh: 现在看报刊的人越来越少了。, en: "Fewer and fewer people read printed newspapers and magazines."}
+      - word: 栏目
+        pinyin: lánmù
+        pos: n.
+        en: "column; section; programme slot"
+        example: {zh: 这个网站有一个介绍新书的栏目。, en: "This website has a section introducing new books."}
+      - word: 编辑
+        pinyin: biānjí
+        pos: n./v.
+        en: "editor; to edit"
+        example: {zh: 他在一家报纸当编辑。, en: "He works as an editor at a newspaper."}
+      - word: 采访
+        pinyin: cǎifǎng
+        pos: v./n.
+        en: "to interview (as a journalist); interview"
+        example: {zh: 记者采访了几位年轻的作家。, en: "The journalist interviewed several young writers."}
+      - word: 发布
+        pinyin: fābù
+        pos: v.
+        en: "to publish; to release; to announce"
+        example: {zh: 公司昨天发布了一个新的软件。, en: "The company released a new app yesterday."}
+      - word: 时事
+        pinyin: shíshì
+        pos: n.
+        en: "current affairs"
+        example: {zh: 他每天早上听半个小时时事新闻。, en: "He listens to half an hour of current-affairs news every morning."}
+      - word: 反映
+        pinyin: fǎnyìng
+        pos: v.
+        en: "to reflect; to report (a problem to someone)"
+        example: {zh: 这些评论反映了年轻人的想法。, en: "These comments reflect young people's views."}
+      - word: 传言
+        pinyin: chuányán
+        pos: n.
+        en: "rumour; hearsay"
+        example: {zh: 网上的传言不一定是真的。, en: "Rumours online are not necessarily true."}
+      - word: 炒作
+        pinyin: chǎozuò
+        pos: v.
+        en: "to hype; to promote sensationally"
+        example: {zh: 有的网红故意炒作，为了吸引更多的人。, en: "Some influencers deliberately create hype to attract more people."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[采访, "to interview"], [编辑, editor], [时事, "current affairs"], [传言, rumour], [发布, "to publish; to release"]]
+
+  - id: v4
+    title: {zh: 潮流和问题, en: "Trends and problems"}
+    words:
+      - word: 潮流
+        pinyin: cháoliú
+        pos: n.
+        en: "trend; fashion"
+        example: {zh: 她总是跟着潮流买衣服。, en: "She always buys clothes that follow the latest trends."}
+      - word: 偶像
+        pinyin: ǒuxiàng
+        pos: n.
+        en: idol
+        example: {zh: 很多中学生的偶像是歌手。, en: "Many secondary-school pupils' idols are singers."}
+      - word: 吸引
+        pinyin: xīyǐn
+        pos: v.
+        en: "to attract"
+        example: {zh: 这个视频吸引了几百万人观看。, en: "This video attracted several million viewers."}
+      - word: 投诉
+        pinyin: tóusù
+        pos: v./n.
+        en: "to complain (formally); complaint"
+        example: {zh: 买到的东西有问题，可以向平台投诉。, en: "If something you buy is faulty, you can complain to the platform."}
+      - word: 敏感
+        pinyin: mǐngǎn
+        pos: adj.
+        en: sensitive
+        example: {zh: 这是一个很敏感的话题，大家的看法很不一样。, en: "This is a very sensitive topic: people's views differ a lot."}
+      - word: 隐私
+        pinyin: yǐnsī
+        pos: n.
+        en: privacy
+        example: {zh: 在网上要注意保护自己的隐私。, en: "You should take care to protect your privacy online."}
+      - word: 盗版
+        pinyin: dàobǎn
+        pos: n./adj.
+        en: "pirated copy; piracy; pirated"
+        example: {zh: 看盗版电影对作者不公平。, en: "Watching pirated films isn't fair to the people who made them."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[隐私, privacy], [盗版, piracy], [偶像, idol], [投诉, "to complain"], [潮流, trend]]
+
+recognition:
+  - {word: 网民, pinyin: wǎngmín, en: "internet user; netizen", text: r1}
+  - {word: 账号, pinyin: zhànghào, en: "account (online)", text: r1}
+  - {word: 朋友圈, pinyin: péngyouquān, en: "WeChat Moments; circle of friends", text: r1}
+  - {word: 公众号, pinyin: gōngzhònghào, en: "(WeChat) official account", text: r1}
+  - {word: 扫码, pinyin: sǎomǎ, en: "to scan a QR code", text: r1}
+  - {word: 支付宝, pinyin: Zhīfùbǎo, en: "Alipay", text: r1}
+  - {word: 热搜, pinyin: rèsōu, en: "trending search; trending topic", text: r1}
+  - {word: 转发, pinyin: zhuǎnfā, en: "to share; to forward (a post)", text: r1}
+  - {word: 点赞, pinyin: diǎnzàn, en: "to like (a post)", text: r1}
+  - {word: 刷屏, pinyin: shuāpíng, en: "to flood one's feed; to go viral", text: r1}
+  - {word: 抖音, pinyin: Dǒuyīn, en: "Douyin (Chinese TikTok)", text: r1}
+  - {word: 短视频, pinyin: duǎn shìpín, en: "short video", text: r1}
+  - {word: 算法, pinyin: suànfǎ, en: "algorithm", text: r1}
+  - {word: 沉迷, pinyin: chénmí, en: "to be addicted to; to be hooked on", text: r1}
+  - {word: 碎片化, pinyin: suìpiànhuà, en: "fragmented; fragmentation", text: r1}
+  - {word: 防火墙, pinyin: fánghuǒqiáng, en: "firewall (here: the 'Great Firewall')", text: r1}
+  - {word: 翻墙, pinyin: fānqiáng, en: "to get round the internet firewall", text: r1}
+  - {word: 审查, pinyin: shěnchá, en: "to examine; censorship", text: r1}
+  - {word: 屏蔽, pinyin: píngbì, en: "to block (a website, a user)", text: r1}
+  - {word: 网络流行语, pinyin: wǎngluò liúxíngyǔ, en: "internet slang", text: r2}
+  - {word: 吃瓜, pinyin: chīguā, en: "(slang) to watch gossip unfold as a bystander", text: r2}
+  - {word: 打卡, pinyin: dǎkǎ, en: "to check in (at a popular place, online)", text: r2}
+  - {word: 种草, pinyin: zhòngcǎo, en: "(slang) to make someone want to buy something", text: r2}
+  - {word: 表情包, pinyin: biǎoqíngbāo, en: "set of stickers; meme", text: r2}
+  - {word: 弹幕, pinyin: dànmù, en: "bullet comments (scrolling across a video)", text: r2}
+  - {word: 粉丝, pinyin: fěnsī, en: "fan; followers", text: r2}
+  - {word: 网红, pinyin: wǎnghóng, en: "internet celebrity; influencer", text: r3}
+  - {word: 流量, pinyin: liúliàng, en: "(web) traffic; clicks", text: r3}
+  - {word: 谣言, pinyin: yáoyán, en: "rumour (false)", text: r3}
+  - {word: 网络文学, pinyin: wǎngluò wénxué, en: "online literature", text: x1}
+  - {word: 连载, pinyin: liánzǎi, en: "to serialise; serial", text: x1}
+  - {word: 阅读量, pinyin: yuèdúliàng, en: "number of reads; views", text: x1}
+  - {word: 付费, pinyin: fùfèi, en: "to pay (a fee)", text: x1}
+  - {word: 玄幻, pinyin: xuánhuàn, en: "fantasy (genre of online fiction)", text: x1}
+  - {word: 穿越, pinyin: chuānyuè, en: "to travel through (time); time-travel (genre)", text: x1}
+  - {word: 电商, pinyin: diànshāng, en: "e-commerce", text: l2}
+  - {word: 直播带货, pinyin: zhíbō dàihuò, en: "live-stream selling", text: l2}
+  - {word: 带货, pinyin: dàihuò, en: "to promote products (as an influencer)", text: l2}
+  - {word: 主播, pinyin: zhǔbō, en: "presenter; live streamer", text: l2}

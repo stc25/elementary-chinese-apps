@@ -1,0 +1,327 @@
+# Unit 6 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 企业和市场, en: "Companies and markets"}
+    words:
+      - {word: 企业, pinyin: qǐyè, pos: n., en: "company, enterprise",
+         example: {zh: 这家企业有五百多个员工。, en: "This company has over five hundred employees."}, checked: [员工]}
+      - {word: 集团, pinyin: jítuán, pos: n., en: "group (of companies)",
+         example: {zh: 这个集团有十几家公司。, en: "The group has more than ten companies."}}
+      - {word: 总部, pinyin: zǒngbù, pos: n., en: "headquarters",
+         example: {zh: 公司的总部在杭州。, en: "The company's headquarters are in Hangzhou."}}
+      - {word: 总裁, pinyin: zǒngcái, pos: n., en: "president, chief executive",
+         example: {zh: 她是这家公司的总裁。, en: "She is the company's chief executive."}}
+      - {word: 机构, pinyin: jīgòu, pos: n., en: "organisation, institution, agency",
+         example: {zh: 这是一家研究机构。, en: "This is a research institution."}, checked: [研究]}
+      - {word: 行业, pinyin: hángyè, pos: n., en: "industry, trade, line of business",
+         example: {zh: 你在哪个行业工作？, en: "What line of business are you in?"}}
+      - {word: 品牌, pinyin: pǐnpái, pos: n., en: "brand",
+         example: {zh: 这是一个中国品牌。, en: "This is a Chinese brand."}}
+      - {word: 平台, pinyin: píngtái, pos: n., en: "platform (online or physical)",
+         example: {zh: 很多人在网上平台买东西。, en: "Many people shop on online platforms."}}
+      - {word: 用户, pinyin: yònghù, pos: n., en: "user",
+         example: {zh: 这个软件有一千多万用户。, en: "This app has over ten million users."}}
+      - {word: 客户, pinyin: kèhù, pos: n., en: "client, customer",
+         example: {zh: 我们的客户主要在国外。, en: "Our clients are mainly abroad."}, checked: [主要]}
+      - {word: 消费者, pinyin: xiāofèizhě, pos: n., en: "consumer",
+         example: {zh: 消费者越来越关心产品的质量。, en: "Consumers care more and more about product quality."}, checked: [关心, 产品, 质量]}
+      - {word: 竞争, pinyin: jìngzhēng, pos: "n./v.", en: "competition; to compete",
+         example: {zh: 这个行业的竞争非常大。, en: "Competition in this industry is fierce."}}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [企业, "company"]
+          - [总部, "headquarters"]
+          - [行业, "industry"]
+          - [品牌, "brand"]
+          - [客户, "client"]
+          - [竞争, "competition"]
+      - id: v1-q2
+        type: multiple_choice
+        prompt: {en: "Who uses an app?"}
+        options: [用户, 总裁, 股东]
+        answer: 0
+
+  - id: v2
+    title: {zh: 钱和投资, en: "Money and investment"}
+    words:
+      - {word: 投资, pinyin: tóuzī, pos: "v./n.", en: "to invest; investment",
+         example: {zh: 他们投资了一家小公司。, en: "They invested in a small company."}}
+      - {word: 资本, pinyin: zīběn, pos: n., en: "capital",
+         example: {zh: 开公司需要资本。, en: "You need capital to start a company."}}
+      - {word: 资产, pinyin: zīchǎn, pos: n., en: "assets, property",
+         example: {zh: 这家银行的资产很多。, en: "This bank has large assets."}}
+      - {word: 股票, pinyin: gǔpiào, pos: n., en: "share, stock",
+         example: {zh: 他买了一些股票。, en: "He bought some shares."}}
+      - {word: 股东, pinyin: gǔdōng, pos: n., en: "shareholder",
+         example: {zh: 他是这家公司最大的股东。, en: "He is the company's largest shareholder."}}
+      - {word: 上市, pinyin: shàngshì, pos: v., en: "to go public (on the stock market); to come on the market",
+         example: {zh: 这家公司去年在上海上市了。, en: "The company went public in Shanghai last year."}}
+      - {word: 金融, pinyin: jīnróng, pos: n., en: "finance",
+         example: {zh: 上海是中国的金融中心。, en: "Shanghai is China's financial centre."}}
+      - {word: 利润, pinyin: lìrùn, pos: n., en: "profit",
+         example: {zh: 今年公司的利润比去年高。, en: "The company's profits are higher this year than last."}}
+      - {word: 收益, pinyin: shōuyì, pos: n., en: "earnings, return",
+         example: {zh: 这次投资的收益不错。, en: "This investment brought good returns."}}
+      - {word: 成本, pinyin: chéngběn, pos: n., en: "cost (of production)",
+         example: {zh: 用机器人可以降低成本。, en: "Using robots can bring costs down."}, checked: [降低]}
+      - {word: 物价, pinyin: wùjià, pos: n., en: "prices (in general)",
+         example: {zh: 这几年物价上涨了不少。, en: "Prices have gone up a lot in the last few years."}, checked: [上涨]}
+      - {word: 成交, pinyin: chéngjiāo, pos: v., en: "to complete a deal; to be sold",
+         example: {zh: 这套房子上个月成交了。, en: "This flat was sold last month."}, checked: [上个月]}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [投资, "investment"]
+          - [股票, "share"]
+          - [股东, "shareholder"]
+          - [利润, "profit"]
+          - [成本, "cost"]
+          - [物价, "prices"]
+      - id: v2-q2
+        type: multiple_choice
+        prompt: {en: "「公司明年计划上市。」 What does the company plan to do?"}
+        options: ["go public on the stock market", "launch a new product in the market", "move to a new market"]
+        answer: 0
+        explanation: {en: "For a company, 上市 is going public; for a product (新产品上市) it is coming on the market."}
+
+  - id: v3
+    title: {zh: 贸易和销售, en: "Trade and sales"}
+    words:
+      - {word: 销售, pinyin: xiāoshòu, pos: "v./n.", en: "to sell; sales",
+         example: {zh: 这种茶主要在网上销售。, en: "This tea is sold mainly online."}, checked: [主要]}
+      - {word: 采购, pinyin: cǎigòu, pos: v., en: "to purchase (for a company)",
+         example: {zh: 公司每年从国外采购很多零件。, en: "The company buys in many parts from abroad every year."}, checked: [零件]}
+      - {word: 供应, pinyin: gōngyìng, pos: "v./n.", en: "to supply; supply",
+         example: {zh: 这家工厂为汽车公司供应电池。, en: "This factory supplies batteries to car companies."}, checked: [工厂]}
+      - {word: 贸易, pinyin: màoyì, pos: n., en: "trade",
+         example: {zh: 两国的贸易越来越多。, en: "Trade between the two countries keeps growing."}}
+      - {word: 出口, pinyin: chūkǒu, pos: "v./n.", en: "to export; exports",
+         example: {zh: 这些汽车出口到欧洲。, en: "These cars are exported to Europe."}, checked: [欧洲]}
+      - {word: 进口, pinyin: jìnkǒu, pos: "v./n.", en: "to import; imports",
+         example: {zh: 中国每年进口大量的石油。, en: "China imports large amounts of oil every year."}, checked: [大量, 石油]}
+      - {word: 快递, pinyin: kuàidì, pos: n., en: "courier, express delivery; parcel",
+         example: {zh: 你的快递到了。, en: "Your parcel has arrived."}}
+      - {word: 农产品, pinyin: nóngchǎnpǐn, pos: n., en: "farm produce",
+         example: {zh: 现在很多农产品都在网上卖。, en: "Much farm produce is now sold online."}}
+      - {word: 配套, pinyin: pèitào, pos: "adj./v.", en: "supporting, matching; to form a complete set",
+         example: {zh: 新车站的配套设施还没有完成。, en: "The new station's supporting facilities aren't finished yet."}, checked: [完成]}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [销售, "sales"]
+          - [采购, "to purchase"]
+          - [供应, "supply"]
+          - [贸易, "trade"]
+          - [出口, "to export"]
+          - [快递, "parcel delivery"]
+      - id: v3-q2
+        type: multiple_choice
+        prompt: {en: "What is the opposite of 出口?"}
+        options: [进口, 销售, 采购]
+        answer: 0
+
+  - id: v4
+    title: {zh: 科技, en: "Technology"}
+    words:
+      - {word: 高科技, pinyin: gāokējì, pos: n., en: "high technology, high-tech",
+         example: {zh: 这是一家高科技公司。, en: "This is a high-tech company."}}
+      - {word: 研发, pinyin: yánfā, pos: "v./n.", en: "to research and develop; R&D",
+         example: {zh: 公司每年在研发上投入很多钱。, en: "The company spends a lot on R&D every year."}, checked: [投入]}
+      - {word: 智能, pinyin: zhìnéng, pos: "adj./n.", en: "smart, intelligent; intelligence",
+         example: {zh: 现在几乎每个人都有智能手机。, en: "Nowadays almost everyone has a smartphone."}, checked: [几乎]}
+      - {word: 数码, pinyin: shùmǎ, pos: "adj./n.", en: "digital",
+         example: {zh: 我买了一台新的数码相机。, en: "I bought a new digital camera."}}
+      - {word: 网络, pinyin: wǎngluò, pos: n., en: "network; the internet",
+         example: {zh: 这里的网络很快。, en: "The internet here is fast."}}
+      - {word: 软件, pinyin: ruǎnjiàn, pos: n., en: "software, app",
+         example: {zh: 这个软件可以帮你学中文。, en: "This app can help you learn Chinese."}}
+      - {word: 硬件, pinyin: yìngjiàn, pos: n., en: "hardware",
+         example: {zh: 电脑的硬件很好，但是软件太老了。, en: "The computer's hardware is good, but the software is too old."}}
+      - {word: 机器人, pinyin: jīqìrén, pos: n., en: "robot",
+         example: {zh: 这个工厂里有很多机器人。, en: "There are many robots in this factory."}, checked: [工厂]}
+      - {word: 电动, pinyin: diàndòng, pos: adj., en: "electric, electrically powered",
+         example: {zh: 他每天骑电动自行车上班。, en: "He rides an e-bike to work every day."}}
+      - {word: 电池, pinyin: diànchí, pos: n., en: "battery",
+         example: {zh: 手机的电池没电了。, en: "The phone's battery is flat."}}
+      - {word: 配置, pinyin: pèizhì, pos: "n./v.", en: "configuration, specification; to equip",
+         example: {zh: 这台电脑的配置很高。, en: "This computer has a high specification."}}
+      - {word: 新兴, pinyin: xīnxīng, pos: adj., en: "new and growing, emerging",
+         example: {zh: 人工智能是一个新兴行业。, en: "Artificial intelligence is an emerging industry."}}
+      - {word: 突破, pinyin: tūpò, pos: "n./v.", en: "breakthrough; to break through",
+         example: {zh: 他们的研究有了重大突破。, en: "Their research has made a major breakthrough."}, checked: [研究, 重大]}
+      - {word: 升级, pinyin: shēngjí, pos: v., en: "to upgrade",
+         example: {zh: 我的手机软件需要升级。, en: "The apps on my phone need updating."}}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [研发, "R&D"]
+          - [智能, "smart"]
+          - [软件, "software"]
+          - [硬件, "hardware"]
+          - [电池, "battery"]
+          - [突破, "breakthrough"]
+      - id: v4-q2
+        type: multiple_choice
+        prompt: {en: "「电动汽车」 is …"}
+        options: ["an electric car", "a car with a computer", "a moving car"]
+        answer: 0
+
+  - id: v5
+    title: {zh: 发展和规划, en: "Development and planning"}
+    words:
+      - {word: 规划, pinyin: guīhuà, pos: "n./v.", en: "(long-term) plan; to plan",
+         example: {zh: 这是城市未来十年的规划。, en: "This is the city's plan for the next ten years."}, checked: [未来]}
+      - {word: 战略, pinyin: zhànlüè, pos: n., en: "strategy (overall)",
+         example: {zh: 公司的发展战略是先国内、后国外。, en: "The company's strategy is home market first, then abroad."}, checked: [国内]}
+      - {word: 策略, pinyin: cèlüè, pos: n., en: "tactics, approach",
+         example: {zh: 我们需要新的销售策略。, en: "We need a new sales approach."}}
+      - {word: 打造, pinyin: dǎzào, pos: v., en: "to build, to create (a brand, a centre)",
+         example: {zh: 他们想打造一个中国的茶叶品牌。, en: "They want to build a Chinese tea brand."}, checked: [茶叶]}
+      - {word: 构建, pinyin: gòujiàn, pos: v., en: "to build, to construct (a system)",
+         example: {zh: 学校正在构建新的网络平台。, en: "The school is building a new online platform."}}
+      - {word: 核心, pinyin: héxīn, pos: n., en: "core, centre",
+         example: {zh: 研发是公司的核心。, en: "R&D is at the core of the company."}}
+      - {word: 关键, pinyin: guānjiàn, pos: "n./adj.", en: "key, crucial",
+         example: {zh: 电池是电动汽车最关键的部分。, en: "The battery is the most crucial part of an electric car."}, checked: [部分]}
+      - {word: 主导, pinyin: zhǔdǎo, pos: "v./adj.", en: "to lead, to dominate; leading",
+         example: {zh: 这个项目由大学主导。, en: "This project is led by the university."}, checked: [项目]}
+      - {word: 前景, pinyin: qiánjǐng, pos: n., en: "prospects, outlook",
+         example: {zh: 这个行业的前景很好。, en: "This industry has good prospects."}}
+      - {word: 潜力, pinyin: qiánlì, pos: n., en: "potential",
+         example: {zh: 农村市场还有很大的潜力。, en: "The rural market still has great potential."}, checked: [农村]}
+      - {word: 运作, pinyin: yùnzuò, pos: "v./n.", en: "to operate, to run; operation",
+         example: {zh: 这家公司运作得很好。, en: "This company is run very well."}}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [规划, "plan"]
+          - [战略, "strategy"]
+          - [核心, "core"]
+          - [前景, "prospects"]
+          - [潜力, "potential"]
+          - [打造, "to build (a brand)"]
+      - id: v5-q2
+        type: multiple_choice
+        prompt: {en: "「这个市场的前景很好。」 What does the sentence talk about?"}
+        options: ["the market's future", "the market's past", "the market's size today"]
+        answer: 0
+
+theme:
+  - {word: 新能源汽车, pinyin: xīnnéngyuán qìchē, en: "new energy vehicle (electric or hybrid)", text: r1}
+  - {word: 营收, pinyin: yíngshōu, en: "revenue", text: r1}
+  - {word: 净利润, pinyin: jìnglìrùn, en: "net profit", text: r1}
+  - {word: 增速, pinyin: zēngsù, en: "growth rate", text: r1}
+  - {word: 出货量, pinyin: chūhuòliàng, en: "shipments", text: r1}
+  - {word: 市场份额, pinyin: shìchǎng fèn'é, en: "market share", text: r1}
+  - {word: 产业链, pinyin: chǎnyèliàn, en: "industrial chain", text: r1}
+  - {word: 供应链, pinyin: gōngyìngliàn, en: "supply chain", text: r1}
+  - {word: 龙头企业, pinyin: lóngtóu qǐyè, en: "leading company (in an industry)", text: r1}
+  - {word: 民营企业, pinyin: mínyíng qǐyè, en: "private enterprise", text: r1}
+  - {word: 转型, pinyin: zhuǎnxíng, en: "to transform; transformation", text: r1}
+  - {word: 初创企业, pinyin: chūchuàng qǐyè, en: "start-up", text: r2}
+  - {word: 人工智能, pinyin: réngōng-zhìnéng, en: "artificial intelligence", text: r2}
+  - {word: 大数据, pinyin: dàshùjù, en: "big data", text: r2}
+  - {word: 算法, pinyin: suànfǎ, en: "algorithm", text: r2}
+  - {word: 芯片, pinyin: xīnpiàn, en: "(micro)chip", text: r2}
+  - {word: 融资, pinyin: róngzī, en: "to raise funds; financing", text: r2}
+  - {word: 估值, pinyin: gūzhí, en: "valuation", text: r2}
+  - {word: 领域, pinyin: lǐngyù, en: "field, area", text: r2}
+  - {word: 运营, pinyin: yùnyíng, en: "to operate, to run (a business); operations", text: r2}
+  - {word: 茶农, pinyin: chánóng, en: "tea farmer", text: r2}
+  - {word: 数字经济, pinyin: shùzì jīngjì, en: "digital economy", text: r3}
+  - {word: 实体经济, pinyin: shítǐ jīngjì, en: "the real economy", text: r3}
+  - {word: 电子商务, pinyin: diànzǐ shāngwù, en: "e-commerce", text: r3}
+  - {word: 国有企业, pinyin: guóyǒu qǐyè, en: "state-owned enterprise", text: r3}
+  - {word: 市值, pinyin: shìzhí, en: "market value", text: r3}
+  - {word: 跨境, pinyin: kuàjìng, en: "cross-border", text: r3}
+  - {word: 电商, pinyin: diànshāng, en: "e-commerce (short for 电子商务)", text: e1}
+  - {word: 网购, pinyin: wǎnggòu, en: "online shopping; to shop online", text: e1}
+  - {word: 直播带货, pinyin: zhíbō dài huò, en: "live-stream selling", text: e1}
+  - {word: 营销, pinyin: yíngxiāo, en: "marketing", text: e1}
+  - {word: 物流, pinyin: wùliú, en: "logistics", text: e1}
+  - {word: 双十一, pinyin: Shuāng Shíyī, en: "Singles' Day (11 November), a big online shopping festival", text: e1}
+
+word_building:
+  intro: |
+    Four characters build much of the vocabulary of business. Three of them name a sector or a kind
+    of thing; 「型」 says what type or size something is.
+  morphemes:
+    - morpheme: 业
+      pinyin: yè
+      meaning: "industry, line of business"
+      explanation: |
+        「业」 after a field names an industry or sector: 「农业」 (agriculture), 「服务业」 (the service
+        sector). With 产 or 企 it is a business: 「产业」 (industry), 「企业」 (company).
+      examples:
+        - [行业, hángyè, "industry, line of business"]
+        - [农业, nóngyè, "agriculture"]
+        - [工业, gōngyè, "industry, manufacturing"]
+        - [服务业, fúwùyè, "the service sector"]
+        - [产业, chǎnyè, "industry, sector"]
+    - morpheme: 商
+      pinyin: shāng
+      meaning: "trade, commerce; trader"
+      explanation: |
+        「商」 is buying and selling: 「商业」 (commerce), 「商品」 (goods). After another word it is
+        often a business that does something: 「电商」 (e-commerce firm), 「供应商」 (supplier).
+      examples:
+        - [商业, shāngyè, "commerce, business"]
+        - [商品, shāngpǐn, "goods, commodity"]
+        - [电商, diànshāng, "e-commerce; e-commerce firm"]
+        - [供应商, gōngyìngshāng, "supplier"]
+        - [商场, shāngchǎng, "shopping centre"]
+    - morpheme: 品
+      pinyin: pǐn
+      meaning: "product, article; quality"
+      explanation: |
+        「品」 is a product or article: 「产品」, 「商品」, 「农产品」. In 「品牌」 and 「品质」 it is
+        quality or kind.
+      examples:
+        - [产品, chǎnpǐn, "product"]
+        - [农产品, nóngchǎnpǐn, "farm produce"]
+        - [食品, shípǐn, "food (product)"]
+        - [用品, yòngpǐn, "articles, supplies"]
+        - [品质, pǐnzhì, "quality"]
+    - morpheme: 型
+      pinyin: xíng
+      meaning: "type, model, size"
+      explanation: |
+        You met 「-型」 in Unit 4: it says what type or size something is, and comes before a noun.
+        Business texts use it all the time: 「大型企业」, 「中小型企业」, 「新型电池」.
+      examples:
+        - [大型, dàxíng, "large(-scale)"]
+        - [中小型, zhōngxiǎoxíng, "small and medium-sized"]
+        - [新型, xīnxíng, "new type of"]
+        - [类型, lèixíng, "type, kind"]
+        - [车型, chēxíng, "(car) model"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "What is 旅游业?"}
+      options: ["the tourism industry", "a travel agent", "a tourist"]
+      answer: 0
+    - id: wb-q2
+      type: multiple_choice
+      prompt: {en: "「化妆品」 (化妆 = to put on make-up) is …"}
+      options: ["cosmetics", "a make-up artist", "a beauty salon"]
+      answer: 0
+    - id: wb-q3
+      type: matching
+      prompt: {en: "Match the words with their meanings."}
+      pairs:
+        - [供应商, "supplier"]
+        - [服务业, "the service sector"]
+        - [中小型, "small and medium-sized"]
+        - [食品, "food products"]

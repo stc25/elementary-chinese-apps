@@ -1,0 +1,27 @@
+tasks:
+  - id: w1
+    title: {zh: 用简单的中文概括一条新闻, en: "Summarise a news report in plain Chinese"}
+    situation:
+      zh: 你的英国朋友在学中文，看不懂下面这条官方新闻，请你用简单、清楚的中文给他写一段概括。
+      en: >-
+        A British friend who is learning Chinese can't follow the official news report below. Write a summary
+        for them in simple, clear Chinese.
+    task:
+      zh: |-
+        读下面的新闻（虚构的，仅供练习），用简单的中文概括主要内容：谁、什么时候、做了什么决定、为什么、对普通人有什么影响。不要照抄原文的固定说法，要用自己的话说清楚。至少用三个下面的词语或句型：依照、凡是⋯⋯都⋯⋯、出台、实施、落实、居民、投票、民意、补贴。
+
+        “近日，市政府依照有关法律法规，在广泛征求民意的基础上，正式出台了《关于进一步推进老旧小区加装电梯工作的实施意见》。《意见》明确，凡是本市2000年以前建成、没有电梯的多层住宅，经本单元业主投票同意后，均可申请加装电梯；市、区两级财政将对每部电梯给予一定补贴。《意见》要求各区切实落实属地责任，简化审批程序，鼓励居民通过协商解决低层住户采光、噪音等问题。《意见》自下月一日起施行。”
+      en: >-
+        Read the (fictional) report and summarise in simple Chinese who decided what, when, why, and how it
+        affects ordinary people. Don't copy the set phrases; say it in your own words. Use at least three of
+        依照, 凡是⋯⋯都⋯⋯, 出台, 实施, 落实, 居民, 投票, 民意, 补贴.
+    length: {min: 150, max: 250}
+    rubric: response
+    target_language: [依照, 凡是⋯⋯都⋯⋯, 出台, 实施, 落实, 居民, 投票, 民意, 补贴, 协商]
+    model_answer:
+      zh: |-
+        最近，市政府出台了一个新的政策，是关于给老楼装电梯的。
+        市政府说，这个政策是依照法律制订的，制订以前也听了很多居民的意见。
+        新政策的意思是：凡是2000年以前建的、没有电梯的老楼，只要同一个单元的业主投票同意，都可以申请装电梯。市里和区里会给每部电梯一些钱，帮大家一起出钱。
+        政府还要求各个区认真落实这个政策，让申请的手续简单一点。如果住在一楼、二楼的人担心阳光少了、声音大了，大家可以坐下来商量。
+        这个政策从下个月一号开始实施。对住在老楼里的老人来说，这是一个好消息。

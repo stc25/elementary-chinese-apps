@@ -1,0 +1,33 @@
+unit: 2
+title: {zh: 新闻标题与短讯, en: "News headlines and short news"}
+hero:
+  image: unit02.jpg
+  alt: "A phone showing a Chinese news app with headlines, next to a folded newspaper and a cup of tea."
+
+can_do:
+  - {id: cd1, en: "I can understand news headlines and work out what they leave out, including common place abbreviations."}
+  - {id: cd2, en: "I can find who, what, when and where in the first sentence of a short news item."}
+  - {id: cd3, en: "I can recognise the written words of news reports: 据, 称, 表示, 将, 与, 并 and 均."}
+  - {id: cd4, en: "I can summarise a short news item in English."}
+
+intro:
+  id: in
+  genre: "Headlines and short news items (消息)"
+  theme: "Society: transport, housing, older people"
+  skill: "Reading headlines; finding who, what, when and where in the first sentence"
+  overview: |
+    News is where most readers of Chinese start reading every day, on paper or, much more often, in a news
+    app. Chinese news writing has a style of its own. Headlines leave out everything they can, and use
+    abbreviations such as 「京」 (Beijing) or 「高铁」 (high-speed rail). Short news items (消息) put the
+    most important facts in the first sentence, so a skilled reader can often stop there.
+
+    News uses the written register (书面语): 「据」 (according to), 「称」 (to state), 「将」 (will),
+    「与」 (and). These are small words, but they appear in almost every report, and from this unit on you
+    will meet them in nearly every text.
+
+    The theme is everyday society: new railway lines, the weather, housing, and the care of older people,
+    one of the big topics in a country where the population is ageing fast.
+  questions:
+    - {en: "What do headlines leave out, and how can you fill it in?"}
+    - {en: "Where in a news item do you find the most important facts?"}
+    - {en: "How does a report show where its information comes from?"}

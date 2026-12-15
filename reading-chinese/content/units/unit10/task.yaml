@@ -1,0 +1,47 @@
+tasks:
+  - id: t1
+    title: {en: "What does the law require? Article 13 in plain English"}
+    text: r1
+    task:
+      en: |
+        Your research group in Cambridge is planning interviews and a questionnaire with residents in
+        China. A colleague who doesn't read Chinese asks: "Do we need people's consent, or are there
+        cases where we don't?" Using Text 1, explain in plain English what **Article 13** requires, and
+        add what **Article 15** says about withdrawing consent. Cover:
+
+        - **the rule**: when may personal information be handled at all?
+        - **the cases** listed in Article 13 (you may group the minor ones);
+        - **the exception** in the last paragraph of Article 13: when is consent not needed?
+        - **withdrawal** (Article 15): what may the person do, and what happens to processing already done?
+        - **what this means for your project.**
+
+        Quote the key Chinese terms (应当, 不得, 方可, 但是 …) where they help.
+    length: {min: 120, max: 250}
+    rubric: summary
+    key_points:
+      - {id: k1, en: "The rule: a handler may (方可) handle personal information only in one of the cases listed (符合下列情形之一的)."}
+      - {id: k2, en: "The cases: (1) the person's consent; (2) necessary for a contract with the person or for HR management; (3) necessary for legal duties or obligations; (4) necessary in a public-health emergency or to protect life, health and property in an emergency; (5) news reporting and public-opinion supervision in the public interest, within a reasonable scope; (6) information the person has made public or that is lawfully public, within a reasonable scope; (7) other cases set by laws or administrative regulations."}
+      - {id: k3, en: "The exception: where other provisions require consent, consent is still not needed in cases (2)–(7) (但是有前款第二项至第七项规定情形的，不需取得个人同意)."}
+      - {id: k4, en: "Withdrawal (Art. 15): where handling is based on consent, the person has the right to withdraw it, and the handler shall provide a convenient way to do so; withdrawal does not affect the validity of processing done before it."}
+      - {id: k5, en: "For a research project: academic research is not one of the listed cases, so the team will normally rely on consent (item 1), must give a convenient way to withdraw, and must stop processing on the basis of consent once it is withdrawn."}
+    model_answer:
+      en: |
+        **The rule.** Under Article 13, personal information may be handled **only** (方可) if one of seven
+        conditions is met. Without one of them, handling is unlawful.
+
+        **The cases.** The first is the person's **consent** (取得个人的同意). The others are cases where
+        handling is necessary (所必需): to make or perform a contract with the person, or for HR
+        management; to carry out legal duties; to respond to a public-health emergency or protect life,
+        health and property in an emergency. Two more cover news reporting in the public interest and
+        information the person has made public themselves, both "within a reasonable scope". The last is
+        any other case set by laws or administrative regulations.
+
+        **The exception.** The final paragraph says that where other articles require consent, it is
+        **not needed** (不需取得个人同意) if one of cases 2–7 applies (但是 …).
+
+        **Withdrawal.** Article 15: if handling is based on consent, the person has the right to withdraw
+        it (有权撤回), and the handler shall (应当) offer an easy way to do so. Processing done before the
+        withdrawal stays valid.
+
+        **For us.** Research is not on the list, so we must rely on consent: ask before each interview,
+        explain how we will use the data, and give an easy way to withdraw.

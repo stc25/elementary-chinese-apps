@@ -1,0 +1,619 @@
+# Vocabulary and grammar by unit. This is the source of truth; docs/syllabus.md is generated from it
+# by `python3 tools/syllabus_report.py`.
+#
+# grammar:             new teaching points. `code` refers to the 2021 HSK grammar lists in HSK/ (e.g. 四18);
+#                      `focus` limits a multi-item code to the items taught here. `beyond` is a structure
+#                      not in the lists (e.g. classical or written-register patterns).
+# review:              lower-level points recycled and extended in the unit.
+# vocab:               ACTIVE words (learnt and drilled in spaced repetition), HSK words separated by spaces.
+# beyond_vocab:        [word, pinyin, English] active words outside the HSK lists.
+# recognition:         RECOGNITION words (glossed in the texts, not drilled), HSK words separated by spaces.
+# beyond_recognition:  [word, pinyin, English] recognition words outside the HSK lists.
+# assessment:          true for the formative assessment unit, which teaches no new words or grammar.
+#
+# About 40 active and 40 recognition words per unit. The course is loosely based on HSK
+# (see HSK/README.md): full coverage is not a goal. Draft 1 (December 2026): all units planned; adjusted as units are written.
+
+units:
+  - unit: 1
+    title_zh: 饮食文化
+    title_en: Food culture
+    grammar:
+      - {code: 四45}
+      - {code: 五43}
+      - {code: 四05, focus: 格外、极、极其}
+      - {code: 四03, focus: 袋、根、批}
+    review: [三64, 三58]
+    vocab: >-
+      饮食 讲究 原料 茶叶 海鲜 豆腐 酸 辣 咸 苦 鲜 淡 浓 风俗 烧 粮食 消化 尝 蔬菜 餐饮 锅 烤鸭 酸甜苦辣 热量 白酒 炒 煮 炸 醋 酱油 厨师 宴会 食欲 馒头 大米 小麦 粥 小吃
+      口味 蒸 品尝 好客 地道
+    recognition: >-
+      麻辣 火候 发酵 辣椒 文人 炖 清淡 调料 均衡 素食 主食 招待 胃口 节俭 习俗
+    beyond_recognition:
+      - [菜系, càixì, regional cuisine]
+      - [川菜, Chuāncài, Sichuan cuisine]
+      - [粤菜, Yuècài, Cantonese cuisine]
+      - [鲁菜, Lǔcài, Shandong cuisine]
+      - [淮扬菜, Huáiyángcài, Huaiyang cuisine (Jiangsu)]
+      - [浙菜, Zhècài, Zhejiang cuisine]
+      - [东坡肉, Dōngpōròu, Dongpo pork (braised pork belly)]
+      - [西湖醋鱼, Xīhú cùyú, West Lake fish in vinegar sauce]
+      - [龙井, Lóngjǐng, Longjing (Dragon Well) tea]
+      - [鲜嫩, xiānnèn, fresh and tender]
+      - [刀工, dāogōng, knife skills (in cooking)]
+      - [色香味, sè xiāng wèi, "colour, aroma and taste"]
+      - [佳肴, jiāyáo, "fine dish; delicacy"]
+      - [美食家, měishíjiā, "gourmet; food lover"]
+      - [贬, biǎn, "to demote (an official); to belittle"]
+      - [劝酒, quànjiǔ, to urge someone to drink (at a meal)]
+      - [茶馆, cháguǎn, teahouse]
+      - [茶艺, cháyì, the art of tea]
+      - [普洱, pǔ'ěr, "Pu'er tea"]
+      - [乌龙茶, wūlóngchá, oolong tea]
+      - [腊肉, làròu, cured pork]
+      - [回锅肉, huíguōròu, twice-cooked pork]
+      - [花椒, huājiāo, Sichuan pepper]
+      - [宴席, yànxí, "banquet; feast"]
+      - [油腻, yóunì, "oily; greasy"]
+      - [餐具, cānjù, tableware]
+
+  - unit: 2
+    title_zh: 家庭与社会
+    title_en: Family and society
+    grammar:
+      - {code: 五09}
+      - {code: 五45, focus: 尽管如此}
+      - {code: 六49, focus: 虽、却}
+      - {code: 四19, focus: 并、以及}
+    review: [二44, 三42]
+    vocab: >-
+      家务 夫妻 婚礼 新郎 新娘 孙子 孙女 依靠 负担 承担 相处 约会 童年 怀念 看望 渐渐 逐渐 尽管 随着 辈 儿女 恋爱 矛盾 沟通 期望 年龄 邻居 长寿 舍不得 一辈子 面子 抱怨 心疼
+      尊敬 养老 亲属 祖父 祖母 孤独 孝顺 婚姻 生育 长辈
+    recognition: >-
+      养老院 保姆 嫁妆 媳妇 女婿 门当户对 赡养 抚养 单身 家族 亲戚
+    beyond_recognition:
+      - [四世同堂, sì shì tóng táng, four generations under one roof]
+      - [催婚, cuīhūn, to pressure someone to marry]
+      - [相亲, xiāngqīn, to go on an arranged blind date]
+      - [剩女, shèngnǚ, "'leftover woman' (unmarried woman over a certain age; derogatory)"]
+      - [啃老, kěnlǎo, "to live off one's parents"]
+      - [丁克, dīngkè, "DINK (dual income, no kids)"]
+      - [空巢老人, kōngcháo lǎorén, "'empty-nest' elderly (whose children live elsewhere)"]
+      - [计划生育, jìhuà shēngyù, family planning (birth control policy)]
+      - [独生子女, dúshēng zǐnǚ, only child]
+      - [三孩政策, sān hái zhèngcè, three-child policy]
+      - [出生率, chūshēnglǜ, birth rate]
+      - [老龄化, lǎolínghuà, ageing (of a population)]
+      - [彩礼, cǎilǐ, "betrothal gifts; bride price"]
+      - [公婆, gōngpó, "husband's parents"]
+      - [孝道, xiàodào, filial piety]
+      - [传宗接代, chuán zōng jiē dài, to carry on the family line]
+      - [晚婚, wǎnhūn, to marry late]
+      - [核心家庭, héxīn jiātíng, nuclear family]
+      - [宗族, zōngzú, "clan; lineage"]
+      - [祠堂, cítáng, ancestral hall]
+      - [族谱, zúpǔ, "genealogy; family tree"]
+      - [代沟, dàigōu, generation gap]
+      - [光宗耀祖, guāng zōng yào zǔ, "to bring honour to one's ancestors"]
+      - [养儿防老, yǎng ér fáng lǎo, to raise children as security for old age]
+      - [天伦之乐, tiānlún zhī lè, the joy of family life]
+
+  - unit: 3
+    title_zh: 教育
+    title_en: Education
+    grammar:
+      - {code: 五53, focus: 以便}
+      - {code: 五52, focus: 为的是}
+      - {code: 四43, focus: 不是、而是}
+      - {code: 四14, focus: 对于}
+      - {beyond: ⋯⋯，以致⋯⋯, note: "an undesired result, written register", focus: 以致}
+    review: [三66, 三70, 三72]
+    vocab: >-
+      录取 及格 本科 奖学金 学分 学术 讲座 论文 研究生 培养 试卷 激烈 智力 专心 教训 积累 挑战 申请 面试 竞争 招生 学科 学位 学者 硕士 博士 勤奋 鼓励 考核 选修 改革 高考 补习
+      素质 升学 报考 必修 考场 笔试 识字
+    recognition: >-
+      状元 冲刺 岳父 辅导 科目 文凭 导师 攻读 就读 求学 公立
+    beyond_recognition:
+      - [科举, kējǔ, imperial civil-service examinations]
+      - [秀才, xiùcai, "licentiate (lowest degree in the imperial exams); scholar"]
+      - [举人, jǔrén, provincial graduate (second degree in the imperial exams)]
+      - [进士, jìnshì, metropolitan graduate (highest degree in the imperial exams)]
+      - [八股文, bāgǔwén, "eight-legged essay; rigid formulaic writing"]
+      - [寒窗, hánchuāng, "(lit.) cold window; years of hard study"]
+      - [应试教育, yìngshì jiàoyù, exam-oriented education]
+      - [素质教育, sùzhì jiàoyù, all-round (quality-oriented) education]
+      - [题海, tíhǎi, "a 'sea' of practice questions"]
+      - [填报, tiánbào, to fill in and submit (e.g. university choices)]
+      - [双减, shuāngjiǎn, "'double reduction' (less homework and tutoring), 2021 policy"]
+      - [课外班, kèwàibān, after-school class]
+      - [内卷, nèijuǎn, "'involution'; pointless over-competition"]
+      - [鸡娃, jīwá, "to push one's children hard; pushy parenting"]
+      - [学区房, xuéqūfáng, "flat in a good school's catchment area"]
+      - [重点学校, zhòngdiǎn xuéxiào, key (elite) school]
+      - [班主任, bānzhǔrèn, "class teacher; form tutor"]
+      - [功名, gōngmíng, official rank and fame (from passing the exams)]
+      - [金榜题名, jīnbǎng tí míng, to pass the imperial exams (name on the golden list)]
+      - [名落孙山, míng luò Sūn Shān, to fail an exam]
+      - [海归, hǎiguī, returnee from study or work abroad]
+      - [私塾, sīshú, old-style private school]
+      - [书院, shūyuàn, academy (traditional)]
+      - [学霸, xuébà, "top student; swot"]
+      - [刷题, shuātí, to grind through practice questions]
+
+  - unit: 4
+    title_zh: 城市与环境
+    title_en: Cities and the environment
+    grammar:
+      - {code: 四62, focus: 分之、百分之、倍、点}
+      - {code: 四39}
+      - {code: 四61}
+      - {code: 五27, focus: 为止、到此为止、到目前为止}
+      - {beyond: 增长了 / 下降到 / 翻了一番, note: "describing trends: change by vs change to", focus: 增长、降到、翻、一番、两番}
+    review: [三55]
+    vocab: >-
+      居民 居住 市区 设施 规模 高铁 堵车 垃圾 资源 改善 显著 下降 扩大 措施 趋势 统计 数据 平均 倍 土地 移民 限制 污染 回收 分类 郊区 乡村 社区 规划 污水 幅度 治理 城乡 城镇
+      绿化 节能 房价 民工 百分点 住宅 能源
+    recognition: >-
+      农民工 四合院 天堂 生态 排放 翻番
+    beyond_recognition:
+      - [渔村, yúcūn, fishing village]
+      - [经济特区, jīngjì tèqū, special economic zone]
+      - [留守儿童, liúshǒu értóng, "'left-behind' children (of migrant workers)"]
+      - [城中村, chéngzhōngcūn, urban village]
+      - [户口, hùkǒu, household registration]
+      - [户籍制度, hùjí zhìdù, household registration system]
+      - [外来人口, wàilái rénkǒu, "people from elsewhere; migrant population"]
+      - [一线城市, yīxiàn chéngshì, first-tier city]
+      - [城镇化, chéngzhènhuà, urbanisation (official term)]
+      - [城市化, chéngshìhuà, urbanisation]
+      - [雾霾, wùmái, smog]
+      - [碳排放, tàn páifàng, carbon emissions]
+      - [碳中和, tàn zhōnghé, carbon neutrality]
+      - [新能源汽车, xīn néngyuán qìchē, new-energy (electric) vehicle]
+      - [共享单车, gòngxiǎng dānchē, shared bicycle]
+      - [垃圾分类, lājī fēnlèi, waste sorting]
+      - [厨余垃圾, chúyú lājī, food waste]
+      - [春运, chūnyùn, Spring Festival travel rush]
+      - [返乡, fǎnxiāng, "to return to one's home town"]
+      - [乡愁, xiāngchóu, "homesickness; nostalgia"]
+      - [胡同, hútòng, "hutong; alley"]
+      - [金山银山, jīnshān yínshān, "mountains of gold and silver; great wealth"]
+      - [绿水青山, lǜshuǐ qīngshān, "clear water and green mountains; unspoilt nature"]
+      - [摩天大楼, mótiān dàlóu, skyscraper]
+      - [拥堵, yōngdǔ, "congested; congestion"]
+      - [人口密度, rénkǒu mìdù, population density]
+      - [高楼大厦, gāolóu dàshà, high-rise buildings]
+      - [地标, dìbiāo, landmark]
+      - [老城区, lǎo chéngqū, "old town; old city district"]
+
+  - unit: 5
+    title_zh: 媒体与网络
+    title_en: Media and the internet
+    grammar:
+      - {code: 六19, focus: 据、据说、据统计、据报道}
+      - {code: 六23, focus: 罢了、啦、嘛}
+      - {code: 四27, focus: 说不定}
+      - {code: 四11, focus: 几乎、似乎}
+    review: [二34]
+    vocab: >-
+      网址 登录 密码 采访 反映 吸引 潮流 刷 复制 投诉 智能 发布 博客 微博 视频 频道 用户 评论 搜索 共享 分享 热门 敏感 软件 编辑 时事 偶像 注册 传媒 报刊 栏目 网页 互动 炒作
+      屏幕 隐私 盗版 排行榜 留言 平台 传言 热点
+    recognition: >-
+      流量 穿越 付费 审查 防火墙 网民 粉丝 谣言 账号 沉迷
+    beyond_recognition:
+      - [抖音, Dǒuyīn, Douyin (Chinese TikTok)]
+      - [短视频, duǎn shìpín, short video]
+      - [朋友圈, péngyouquān, "WeChat Moments; circle of friends"]
+      - [公众号, gōngzhònghào, (WeChat) official account]
+      - [弹幕, dànmù, bullet comments (scrolling across a video)]
+      - [表情包, biǎoqíngbāo, "set of stickers; meme"]
+      - [网络流行语, wǎngluò liúxíngyǔ, internet slang]
+      - [网红, wǎnghóng, "internet celebrity; influencer"]
+      - [带货, dàihuò, to promote products (as an influencer)]
+      - [电商, diànshāng, e-commerce]
+      - [直播带货, zhíbō dàihuò, live-stream selling]
+      - [算法, suànfǎ, algorithm]
+      - [碎片化, suìpiànhuà, "fragmented; fragmentation"]
+      - [刷屏, shuāpíng, "to flood one's feed; to go viral"]
+      - [吃瓜, chīguā, (slang) to watch gossip unfold as a bystander]
+      - [打卡, dǎkǎ, "to check in (at a popular place, online)"]
+      - [种草, zhòngcǎo, (slang) to make someone want to buy something]
+      - [网络文学, wǎngluò wénxué, online literature]
+      - [玄幻, xuánhuàn, fantasy (genre of online fiction)]
+      - [连载, liánzǎi, "to serialise; serial"]
+      - [阅读量, yuèdúliàng, "number of reads; views"]
+      - [屏蔽, píngbì, "to block (a website, a user)"]
+      - [翻墙, fānqiáng, to get round the internet firewall]
+      - [扫码, sǎomǎ, to scan a QR code]
+      - [支付宝, Zhīfùbǎo, Alipay]
+      - [点赞, diǎnzàn, to like (a post)]
+      - [转发, zhuǎnfā, "to share; to forward (a post)"]
+      - [热搜, rèsōu, "trending search; trending topic"]
+      - [主播, zhǔbō, "presenter; live streamer"]
+
+  - unit: 6
+    title_zh: 哲学与宗教
+    title_en: Thought and religion
+    grammar:
+      - {code: 六22, focus: 所、据我所知、有所、有所不同、众所周知}
+      - {code: 六33, focus: 就是说、这就是说、也就是说}
+      - {code: 六03, focus: 本、此、本人、本寺、此处、此后、从此、如此、此事}
+      - {beyond: "所谓⋯⋯，就是⋯⋯ ; ⋯⋯，即⋯⋯", note: defining and explaining a term, focus: 所谓、即、指的是、是指}
+      - {beyond: 之 and 其 in fixed phrases, note: "e.g. 之一, 总之, 其中, 其次; 其 = his/its", focus: 之、之一、总之、其、其中、其次、顺其自然}
+    vocab: >-
+      哲学 宗教 佛教 道教 基督教 信仰 寺 智慧 心灵 和谐 崇拜 本质 探讨 仪式 佛 上帝 天下 原则 思考 规律 含义 神话 神秘 善良 高尚 义务 品质 诚信 道德 迷信 真理 修养 神 象征
+      意识 思维 人间 宁静 遵守 尊重
+    recognition: >-
+      儒家 礼 取经 寺庙 和尚 菩萨 庙会 祖先 风水 君子 小人 中庸 祭祀 学说 弟子 顺其自然
+    beyond_recognition:
+      - [道家, Dàojiā, Daoism (as a school of thought)]
+      - [儒释道, Rú Shì Dào, "Confucianism, Buddhism and Daoism"]
+      - [仁, rén, "benevolence; humaneness (Confucian virtue)"]
+      - [孝, xiào, filial piety]
+      - [无为, wúwéi, "non-action; effortless action (Daoist idea)"]
+      - [阴阳, yīnyáng, yin and yang]
+      - [灶神, Zàoshén, Kitchen God]
+      - [祭祖, jìzǔ, "to offer sacrifices to one's ancestors"]
+      - [香火, xiānghuǒ, "incense burned at a temple; family line"]
+      - [烧香, shāoxiāng, to burn incense]
+      - [求签, qiúqiān, to draw a fortune stick (at a temple)]
+      - [算命, suànmìng, to tell fortunes]
+      - [禅, chán, "Chan (Zen) Buddhism; meditation"]
+      - [轮回, lúnhuí, "reincarnation; cycle of rebirth"]
+      - [因果, yīnguǒ, "cause and effect; karma"]
+      - [教义, jiàoyì, "doctrine; teachings"]
+      - [信徒, xìntú, "believer; follower"]
+      - [藏传佛教, Zàngchuán Fójiào, Tibetan Buddhism]
+      - [修行, xiūxíng, "religious practice; to practise (Buddhism, Daoism)"]
+      - [道观, dàoguàn, Daoist temple]
+      - [思想家, sīxiǎngjiā, thinker]
+      - [诸子百家, zhūzǐ bǎijiā, the Hundred Schools of Thought]
+      - [百家争鸣, bǎijiā zhēngmíng, a hundred schools contend]
+      - [慈悲, cíbēi, compassion]
+
+  - unit: 7
+    title_zh: 古代中国
+    title_en: Imperial China
+    grammar:
+      - {code: 六13, focus: 于、生于、位于、建于、始于、死于、属于、产生于}
+      - {code: 四46, focus: 于是}
+      - {code: 六44, focus: 便}
+      - {beyond: 为⋯⋯所⋯⋯, note: written passive (为世人所知), focus: 为、所、世人、为世人所知}
+    review: [三14, 四39]
+    vocab: >-
+      王 公元 记载 战争 士兵 征服 统一 近代 遗产 流传 地位 敌人 官 建造 修建 古老 继承 势力 繁荣 贸易 边境 保卫 率领 占领 早期 当年 岁月 博物馆 展览 珍贵 皇帝 宫 将军 军队
+      战场 时期 公主 中华 墓 壮观
+    recognition: >-
+      朝代 统治 造纸术 印刷术 火药 指南针 文物 帝国 皇宫 航海 运河
+    beyond_recognition:
+      - [王朝, wángcháo, dynasty]
+      - [兵马俑, bīngmǎyǒng, Terracotta Army]
+      - [丝绸之路, Sīchóu zhī Lù, Silk Road]
+      - [四大发明, sì dà fāmíng, the Four Great Inventions]
+      - [舰队, jiànduì, fleet]
+      - [大运河, Dà Yùnhé, Grand Canal]
+      - [陶俑, táoyǒng, pottery figure]
+      - [宰相, zǎixiàng, "chancellor; prime minister (imperial)"]
+      - [史书, shǐshū, "history book; historical record"]
+      - [正史, zhèngshǐ, official dynastic history]
+      - [朝贡, cháogòng, to pay tribute (to the emperor)]
+      - [使节, shǐjié, envoy]
+      - [骆驼, luòtuo, camel]
+      - [商队, shāngduì, caravan]
+      - [驿站, yìzhàn, post station]
+      - [帝王, dìwáng, "emperor; monarch"]
+      - [朝廷, cháotíng, imperial court]
+      - [远航, yuǎnháng, long voyage]
+      - [战乱, zhànluàn, war and chaos]
+      - [疆域, jiāngyù, territory]
+      - [都城, dūchéng, capital city (historical)]
+      - [盛世, shèngshì, golden age]
+      - [古都, gǔdū, ancient capital]
+
+  - unit: 8
+    title_zh: 汉字与书画
+    title_en: "Characters, calligraphy and painting"
+    grammar:
+      - {code: 五02, focus: 幅、册}
+      - {code: 四36}
+      - {code: 四56, focus: 可见、由此可见}
+      - {beyond: 以⋯⋯为⋯⋯, note: to take A as B (以山水为题材), focus: 以、为、作为、为主}
+    review: [三35, 三36]
+    vocab: >-
+      符号 风格 构造 结构 图案 色彩 描写 形容 典型 经典 欣赏 书法 毛笔 印刷 工艺 展示 模仿 手法 层次 形态 幅 册 文艺 鲜艳 模糊 绘画 墨水 收藏 精美 大师 创意 平衡 古典 优美
+      独特 细致 细节 造型 想象 原始
+    recognition: >-
+      繁体字 国画 墨 印章 碑 线条 诗 首 古人 后人
+    beyond_recognition:
+      - [甲骨文, jiǎgǔwén, oracle-bone script]
+      - [金文, jīnwén, bronze inscriptions]
+      - [篆书, zhuànshū, seal script]
+      - [隶书, lìshū, clerical script]
+      - [楷书, kǎishū, standard (regular) script]
+      - [行书, xíngshū, running script]
+      - [草书, cǎoshū, cursive script]
+      - [偏旁, piānpáng, component of a character]
+      - [部首, bùshǒu, radical (of a character)]
+      - [象形, xiàngxíng, pictographic]
+      - [形声字, xíngshēngzì, phonetic-semantic character]
+      - [简化字, jiǎnhuàzì, simplified character]
+      - [书圣, shūshèng, "'sage of calligraphy' (Wang Xizhi)"]
+      - [山水画, shānshuǐhuà, landscape painting]
+      - [水墨, shuǐmò, ink wash]
+      - [宣纸, xuānzhǐ, Xuan paper (for calligraphy and painting)]
+      - [砚台, yàntai, inkstone]
+      - [文房四宝, wénfáng sì bǎo, the four treasures of the study]
+      - [笔画, bǐhuà, stroke (of a character)]
+      - [题字, tízì, "inscription; to write an inscription"]
+      - [留白, liúbái, empty space (in a painting)]
+      - [意境, yìjìng, "mood; artistic conception"]
+      - [临摹, línmó, to copy (a model of calligraphy or painting)]
+      - [落款, luòkuǎn, signature and seal on a work]
+      - [文人画, wénrénhuà, literati painting]
+      - [拓片, tàpiàn, rubbing (of an inscription)]
+      - [笔墨, bǐmò, "brush and ink; writing"]
+      - [装裱, zhuāngbiǎo, to mount (a painting or calligraphy)]
+      - [卷轴, juànzhóu, scroll]
+      - [书法家, shūfǎjiā, calligrapher]
+      - [笔法, bǐfǎ, brushwork]
+      - [构图, gòutú, composition (of a picture)]
+      - [写意, xiěyì, freehand (expressive) painting]
+      - [工笔, gōngbǐ, fine-brush (detailed) painting]
+      - [墨迹, mòjì, "ink marks; original handwriting"]
+
+  - unit: 9
+    title_zh: 古典诗词
+    title_en: Classical poetry
+    grammar:
+      - {code: 五71}
+      - {code: 六20, focus: 而、同、与}
+      - {code: 五01}
+      - {beyond: reading classical lines, note: "single-character words, omitted subjects, 也 and 矣", focus: 也、矣、乎、之、其、望、思、归、饮、知、夕、可、者}
+    vocab: >-
+      诗人 诗歌 想念 梦 景象 情景 时光 乡 远方 醉 泪水 感想 朗读 风光 桃花 竹子 梅花 秋季 深处 远处 明亮 晴朗 清晨 黑夜 傍晚 乌云 山峰 仰 悲伤 愁 浪漫 迷人 目光 低头 抬头
+      如此 彼此 节奏 意味着 光线
+    recognition: >-
+      霜 悲欢离合 背诵 朗诵 抒情 送别 思念 嫦娥 对联 寂寞 怀旧 朦胧
+    beyond_recognition:
+      - [唐诗, Táng shī, Tang poetry]
+      - [宋词, Sòng cí, Song ci (lyrics)]
+      - [绝句, juéjù, quatrain (four-line poem)]
+      - [律诗, lǜshī, regulated verse (eight-line poem)]
+      - [押韵, yāyùn, to rhyme]
+      - [平仄, píngzè, level and oblique tones (in verse)]
+      - [意象, yìxiàng, "image; imagery"]
+      - [思乡, sīxiāng, to be homesick]
+      - [明月, míngyuè, bright moon]
+      - [山河, shānhé, "mountains and rivers; the land"]
+      - [烽火, fēnghuǒ, "beacon fire; war"]
+      - [家书, jiāshū, letter from home]
+      - [阴晴圆缺, yīn qíng yuán quē, "dark and bright, waxing and waning (of the moon)"]
+      - [吟诵, yínsòng, to chant (poetry)]
+      - [诗仙, shīxiān, "'immortal of poetry' (Li Bai)"]
+      - [诗圣, shīshèng, "'sage of poetry' (Du Fu)"]
+      - [对仗, duìzhàng, parallelism (in verse)]
+      - [词牌, cípái, tune title (of a ci poem)]
+      - [诗句, shījù, line of poetry]
+      - [诗词, shīcí, classical poetry (shi and ci)]
+      - [古诗, gǔshī, classical poem]
+      - [离别, líbié, "to part; parting"]
+      - [惆怅, chóuchàng, "melancholy; wistful"]
+
+  - unit: 10
+    title_zh: 文学
+    title_en: Literature
+    grammar:
+      - {code: 四21}
+      - {code: 六11}
+      - {code: 六10, focus: 不禁、特意}
+      - {code: 五18}
+    review: [二33]
+    vocab: >-
+      著作 情节 人物 角色 主题 题材 悲剧 喜剧 散文 童话 出版 剧本 戏剧 主角 英雄 仿佛 似的 不禁 默默 悄悄 偷偷 慌忙 忍不住 叹气 可怜 同情 绝望 愤怒 吃惊 竟然 居然 难忘 感人
+      打动 心理 幽默 天真 平凡 骂 嫌
+    recognition: >-
+      讽刺 妖怪 科幻 橘子 叙述 名著 主人公 结局 改编 人性 描绘 寓言 出版社 构思 讲述 塑造 素材 问世 片段
+    beyond_recognition:
+      - [四大名著, sì dà míngzhù, the Four Great Classical Novels]
+      - [读书人, dúshūrén, "scholar; educated person"]
+      - [掌柜, zhǎngguì, "shopkeeper; innkeeper"]
+      - [赊账, shēzhàng, to buy on credit]
+      - [说书, shuōshū, traditional storytelling]
+      - [诺贝尔文学奖, Nuòbèi'ěr wénxué jiǎng, Nobel Prize in Literature]
+      - [章回小说, zhānghuí xiǎoshuō, chapter novel (traditional form)]
+      - [文言小说, wényán xiǎoshuō, fiction in classical Chinese]
+      - [译本, yìběn, translation (of a book)]
+      - [长篇小说, chángpiān xiǎoshuō, novel]
+      - [短篇小说, duǎnpiān xiǎoshuō, short story]
+      - [文笔, wénbǐ, writing style]
+      - [武侠小说, wǔxiá xiǎoshuō, martial-arts novel]
+      - [评书, píngshū, storytelling (performance art)]
+      - [叙事, xùshì, "narrative; to narrate"]
+
+  - unit: 11
+    title_zh: 二十世纪的中国
+    title_en: China in the 20th century
+    grammar:
+      - {code: 四30, focus: 自、以来}
+      - {code: 四33, focus: 在⋯⋯下}
+      - {code: 五05, focus: 一向、依旧、仍旧}
+      - {code: 五46, focus: 一旦}
+    review: [三21]
+    vocab: >-
+      政权 政党 民主 解放 爆发 斗争 牺牲 罢工 游行 抗议 侵犯 反抗 抵抗 灾难 此后 回忆 回顾 记忆 艰苦 艰难 贫困 穷人 富人 劳动 物价 恢复 转向 推行 确立 群众 领袖 危机 混乱
+      陷入 遭受 伤亡 一代 先锋 号召 动员
+    recognition: >-
+      侵略 改革开放 变迁 革命 推翻 封建 文盲
+    beyond_recognition:
+      - [辛亥革命, Xīnhài Gémìng, 1911 Revolution]
+      - [五四运动, Wǔsì Yùndòng, May Fourth Movement (1919)]
+      - [新文化运动, Xīn Wénhuà Yùndòng, New Culture Movement]
+      - [白话, báihuà, vernacular Chinese]
+      - [文言, wényán, classical Chinese]
+      - [白话文, báihuàwén, writing in the vernacular]
+      - [抗日战争, Kàng Rì Zhànzhēng, War of Resistance against Japan (1937–45)]
+      - [抗战, kàngzhàn, war of resistance (esp. against Japan)]
+      - [内战, nèizhàn, civil war]
+      - [计划经济, jìhuà jīngjì, planned economy]
+      - [粮票, liángpiào, grain ration coupon]
+      - [票证, piàozhèng, ration coupons]
+      - [人民公社, rénmín gōngshè, "people's commune"]
+      - [大跃进, Dà Yuèjìn, Great Leap Forward (1958–60)]
+      - [饥荒, jīhuang, famine]
+      - [文化大革命, Wénhuà Dà Gémìng, Cultural Revolution (1966–76)]
+      - [文革, Wéngé, Cultural Revolution (short form)]
+      - [红卫兵, Hóngwèibīng, Red Guards]
+      - [上山下乡, shàng shān xià xiāng, sending urban youth to the countryside]
+      - [知青, zhīqīng, "'educated youth' sent to the countryside"]
+      - [军阀, jūnfá, warlord]
+      - [殖民, zhímín, "colonial; to colonise"]
+      - [租界, zūjiè, foreign concession]
+      - [起义, qǐyì, uprising]
+      - [帝制, dìzhì, "monarchy; imperial system"]
+      - [共和, gònghé, "republic; republicanism"]
+      - [口述历史, kǒushù lìshǐ, oral history]
+
+  - unit: 12
+    title_zh: 电影与流行文化
+    title_en: Cinema and popular culture
+    grammar:
+      - {code: 六45}
+      - {code: 五31, focus: 看来}
+      - {code: 四12, focus: 的确、反而、竟然、究竟}
+      - {beyond: 与其⋯⋯，不如⋯⋯, focus: 与其、不如、不如说, note: preferring one option to another}
+    vocab: >-
+      影迷 影星 歌星 艺人 上演 播 拍摄 摄影 镜头 画面 场面 场景 戏 戏曲 相声 舞蹈 歌曲 歌词 专辑 民歌 演奏 娱乐 时装 品牌 国产 评 评选 获奖 冠军 难免 反而 究竟 动画 漫画
+      游戏机 喜爱 赞赏 主持人 嘉宾 剧
+    recognition: >-
+      票房 上映 剧组 字幕 大片 演技 剧情 银幕 出演 对白 放映 纪录片 巨星 拍戏 配音 幕后 亮相
+    beyond_recognition:
+      - [第五代导演, dì wǔ dài dǎoyǎn, Fifth Generation directors]
+      - [武侠片, wǔxiápiàn, martial-arts (wuxia) film]
+      - [功夫片, gōngfupiàn, kung fu film]
+      - [科幻片, kēhuànpiàn, science-fiction film]
+      - [影评, yǐngpíng, film review]
+      - [影评人, yǐngpíngrén, film critic]
+      - [国潮, guócháo, "'national trend' (Chinese-style fashion and design)"]
+      - [汉服, Hànfú, Hanfu (traditional Han clothing)]
+      - [粤语, Yuèyǔ, Cantonese]
+      - [港台, Gǎng-Tái, Hong Kong and Taiwan]
+      - [禁映, jìnyìng, to ban (a film) from screening]
+      - [配乐, pèiyuè, "soundtrack; score"]
+      - [续集, xùjí, sequel]
+      - [院线, yuànxiàn, "cinema chain; cinema release"]
+      - [首映, shǒuyìng, premiere]
+      - [武打, wǔdǎ, "fight scenes; martial-arts action"]
+      - [好莱坞, Hǎoláiwù, Hollywood]
+      - [偶像剧, ǒuxiàngjù, idol drama (TV)]
+      - [综艺, zōngyì, variety show]
+      - [春节档, Chūnjié dàng, Spring Festival film season]
+      - [追星, zhuīxīng, to be a fan of a star]
+
+  - unit: 13
+    title_zh: 经济
+    title_en: The economy
+    grammar:
+      - {code: 五15, focus: 从而、加上}
+      - {code: 五50, focus: 因而}
+      - {code: 六02, focus: 化、式、型、性}
+      - {code: 四29}
+    review: [三71, 三25]
+    vocab: >-
+      企业 投资 销售 进口 行业 收益 利益 财富 破产 失业 汇率 产业 成本 利润 资本 资产 贷款 存款 上涨 消费者 福利 差距 前景 指标 总体 股票 金融 税 外资 赚钱 求职 薪水 白领
+      岗位 招聘 上市 跌 指数 总量 快递
+    recognition: >-
+      市场经济 私营 外贸 顺差 关税 熙熙攘攘 物流 财经 财政 储蓄 供求 股市 雇主 雇员 行情 低迷
+    beyond_recognition:
+      - [双十一, Shuāng Shíyī, "Singles' Day (11 November) shopping festival"]
+      - [光棍节, Guānggùn Jié, "Singles' Day"]
+      - [网购, wǎnggòu, online shopping]
+      - [躺平, tǎngpíng, "'lying flat'; opting out of the rat race"]
+      - [打工人, dǎgōngrén, "(slang) worker; wage slave"]
+      - [九九六, jiǔ jiǔ liù, "'996' (working 9 a.m. to 9 p.m., six days a week)"]
+      - [乡村振兴, xiāngcūn zhènxīng, rural revitalisation]
+      - [脱贫, tuōpín, to escape poverty]
+      - [扶贫, fúpín, poverty alleviation]
+      - [国内生产总值, guónèi shēngchǎn zǒngzhí, gross domestic product (GDP)]
+      - [同比, tóngbǐ, year on year]
+      - [增速, zēngsù, growth rate]
+      - [通货膨胀, tōnghuò péngzhàng, inflation]
+      - [民营企业, mínyíng qǐyè, private enterprise]
+      - [国有企业, guóyǒu qǐyè, state-owned enterprise]
+      - [中国特色社会主义, Zhōngguó tèsè shèhuìzhǔyì, socialism with Chinese characteristics]
+      - [世界工厂, shìjiè gōngchǎng, workshop of the world]
+      - [制造业, zhìzàoyè, manufacturing industry]
+      - [产业链, chǎnyèliàn, industrial chain]
+      - [供应链, gōngyìngliàn, supply chain]
+      - [电子商务, diànzǐ shāngwù, e-commerce]
+
+  - unit: 14
+    title_zh: 政治与政府
+    title_en: Politics and government
+    grammar:
+      - {code: 五14, focus: 依照}
+      - {code: 五33}
+      - {code: 六51, focus: 凡是}
+      - {beyond: abbreviations and official set phrases, focus: 进一步、加强、推动、坚持, note: "人大, 政协, 两会; 进一步加强, 推动, 坚持"}
+    review: [四36]
+    vocab: >-
+      政府 政治 法律 法院 律师 权利 总理 主席 方针 实施 制订 召开 官方 机构 维护 组织 执行 职能 依法 法制 上级 中央 公正 违法 倡导 落实 加以 政策 党 选举 投票 民意 人权 权力
+      机关 监督 决策 出台 深化 职责
+    recognition: >-
+      宪法 基层 干部 腐败 贯彻 简称 行政 司法 体制 官员
+    beyond_recognition:
+      - [全国人民代表大会, Quánguó Rénmín Dàibiǎo Dàhuì, "National People's Congress"]
+      - [人大, Réndà, "National People's Congress (short form)"]
+      - [政协, Zhèngxié, "Chinese People's Political Consultative Conference (short form)"]
+      - [国务院, Guówùyuàn, State Council]
+      - [总书记, zǒngshūjì, general secretary]
+      - [国家主席, guójiā zhǔxí, President (head of state)]
+      - [五年计划, wǔ nián jìhuà, five-year plan]
+      - [政府工作报告, zhèngfǔ gōngzuò bàogào, government work report]
+      - [省份, shěngfèn, province]
+      - [乡镇, xiāngzhèn, township]
+      - [居委会, jūwěihuì, "residents' committee"]
+      - [村委会, cūnwěihuì, village committee]
+      - [反腐, fǎnfǔ, anti-corruption]
+      - [一国两制, yī guó liǎng zhì, "one country, two systems"]
+      - [两会, liǎng huì, "the 'Two Sessions' (NPC and CPPCC meetings)"]
+      - [提案, tí'àn, "proposal; motion"]
+      - [社稷, shèjì, "the state; the nation (classical)"]
+      - [全会, quánhuì, plenary session]
+      - [常委, chángwěi, standing committee member]
+      - [治国, zhìguó, to govern a country]
+      - [执政, zhízhèng, "to be in power; to govern"]
+      - [立法, lìfǎ, "to legislate; legislation"]
+      - [法治, fǎzhì, rule of law]
+
+  - unit: 15
+    title_zh: 中国与世界
+    title_en: China and the world
+    grammar:
+      - {code: 四20, focus: 此外、总之}
+      - {code: 五29, focus: 拿、来说}
+      - {code: 四42}
+      - {code: 六15, focus: 同、与}
+    review: [五09, 六13, 四30]
+    vocab: >-
+      外交官 大陆 交换 对外 海外 同胞 祖国 国籍 两岸 冲突 威胁 援助 峰会 联盟 会谈 协议 签订 签证 友谊 误解 看待 视为 立场 全世界 融合 融入 借鉴 认同 差异 本土 外来 海洋 港口
+      沿海 出访 大使 首相 总统 总之 此外
+    recognition: >-
+      华侨 软实力 和平共处 多边 撑 往来 拜会 公约 订立 国防 国土 海内外 海域 互访 建交 跨国
+    beyond_recognition:
+      - [一带一路, Yīdài Yīlù, Belt and Road Initiative]
+      - [海上丝绸之路, Hǎishàng Sīchóu zhī Lù, Maritime Silk Road]
+      - [唐人街, Tángrénjiē, Chinatown]
+      - [侨乡, qiáoxiāng, home town of many overseas Chinese]
+      - [汉学, Hànxué, "sinology; Chinese studies"]
+      - [汉学家, Hànxuéjiā, sinologist]
+      - [贸易战, màoyìzhàn, trade war]
+      - [孔子学院, Kǒngzǐ Xuéyuàn, Confucius Institute]
+      - [全球化, quánqiúhuà, globalisation]
+      - [移居, yíjū, "to move (to another place); to migrate"]
+      - [汉语热, Hànyǔ rè, boom in learning Chinese]
+      - [使馆, shǐguǎn, embassy]
+      - [外交部, Wàijiāobù, Ministry of Foreign Affairs]
+      - [访华, fǎng Huá, to visit China (officially)]
+      - [国际化, guójìhuà, "internationalisation; to internationalise"]
+
+  - {unit: 16, title_zh: 回顾, title_en: Review (formative assessment), assessment: true, grammar: [], vocab: "", recognition: ""}

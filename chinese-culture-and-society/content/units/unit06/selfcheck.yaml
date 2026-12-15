@@ -1,0 +1,39 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[信仰, belief], [智慧, wisdom], [道德, morality], [宁静, peaceful]]
+  - id: s-q2
+    type: gap_fill
+    text: "{1}“孝”，{2}尊重和照顾父母。"
+    answers: {1: [所谓], 2: [就是, 是指, 指的是]}
+    word_bank: [所谓, 就是, 因为, 而且]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "In 儒释道, what does 释 refer to?"}
+    options: [佛教, 道教, 儒家]
+    answer: 0
+  - id: s-q4
+    type: matching
+    prompt: {en: "Match the people with their ideas."}
+    pairs: [[孔子, 仁], [老子, 无为], [玄奘, "去印度取经"]]
+  - id: s-q5
+    type: gap_fill
+    text: "灵隐寺是中国最有名的寺庙{1}一。这就是孔子{2}说的“仁”。"
+    answers: {1: [之], 2: [所]}
+    word_bank: [之, 所, 其]
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "Which word means 'from then on'?"}
+    options: [从此, 本人, 此处]
+    answer: 0
+  - id: s-q7
+    type: true_false
+    statement: {zh: 道家是一种哲学思想，道教是一种宗教。}
+    answer: true
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "What does 己所不欲，勿施于人 mean?"}
+    options: [自己不希望别人对自己做的事，也不要对别人做, 自己喜欢的，别人也一定喜欢, 不要让别人帮助自己]
+    answer: 0

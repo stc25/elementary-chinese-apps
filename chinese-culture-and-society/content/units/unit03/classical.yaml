@@ -1,0 +1,45 @@
+items:
+  - id: cl1
+    zh: 学而时习之，不亦说乎？
+    source: {zh: 《论语·学而》, en: "The Analects of Confucius, 'Xue Er'"}
+    modern: {zh: 学了以后，常常去复习、练习，不是很快乐的事吗？, en: "To learn and then practise it regularly: is that not a pleasure?"}
+    note: |
+      This is the first line of the *Analects* (《论语》), the sayings of Confucius collected by his
+      followers, and probably the best-known sentence in Chinese. For more than two thousand years
+      children began their education with it.
+
+      Two classical words need care. 「说」 here is read **yuè** and means 「悦」, "glad, pleased". 「之」 is
+      a pronoun, "it" (what has been learned). The pattern 「不亦⋯⋯乎」 is a rhetorical question:
+      "isn't it …?"
+    words:
+      - [而, ér, "and then"]
+      - [时, shí, "at the right time; regularly"]
+      - [习, xí, "to practise"]
+      - [之, zhī, "it (pronoun)"]
+      - [亦, yì, "also"]
+      - [说, yuè, "glad; pleased (= 悦)"]
+      - [乎, hū, "(question particle)"]
+  - id: cl2
+    zh: 三人行，必有我师焉。
+    source: {zh: 《论语·述而》, en: "The Analects of Confucius, 'Shu Er'"}
+    modern: {zh: 几个人一起走路，里面一定有可以当我老师的人。, en: "When three people walk together, one of them is sure to be someone I can learn from."}
+    note: |
+      Confucius continues: choose their good points and follow them, and correct in yourself the faults
+      you see in them. The saying is often quoted to praise modesty and the idea that everyone, not only
+      teachers, has something to teach. 「三」 here means "several", not exactly three.
+    words:
+      - [行, xíng, "to walk; to go"]
+      - [必, bì, "certainly; must"]
+      - [师, shī, "teacher"]
+      - [焉, yān, "among them; (final particle)"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "In 不亦说乎, how is 说 read, and what does it mean?"}
+    options: ["yuè: glad, pleased", "shuō: to speak", "shuì: to persuade"]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {en: "What does 三人行，必有我师焉 teach?"}
+    options: [每个人都有值得我学习的地方, 学习的时候要找三个人, 老师应该跟学生一起走路]
+    answer: 0

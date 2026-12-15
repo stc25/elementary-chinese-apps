@@ -1,0 +1,312 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 李白：《静夜思》和《月下独酌》, en: "Li Bai: Quiet Night Thoughts and Drinking Alone under the Moon"}
+    lines:
+      - zh: 李白（701—762）是唐代最有名的诗人之一，人们叫他“诗仙”。他年轻时离开四川的家乡，到处旅行，喜欢喝酒，喜欢交朋友，性格自由浪漫。他四十多岁时曾经被唐玄宗请到长安，可是只做了不到两年的官，就离开了。李白一生写了上千首诗，流传下来的有九百多首。他的诗想象丰富，语言自然，读起来好像一点儿都不费力。
+      - zh: 《静夜思》大概是中国人最熟悉的一首古诗，几乎每个孩子都会背：
+      - zh: 床前明月光，疑是地上霜。举头望明月，低头思故乡。
+      - zh: 用现代汉语来说，意思是：床前洒满了明亮的月光，我还以为是地上结了一层白霜。我抬起头来，看着天上的明月，又低下头来，想起了远方的家乡。
+      - zh: 这是一首五言绝句：四句，每句五个字。全诗只有二十个字，没有一个难字，却把一个人在异乡的夜晚思乡的情景写得如此真切。诗里的“床”到底是什么，学者们有不同的看法：有人说就是睡觉的床，也有人说是井边的栏杆，或者是一种坐具。另外，我们今天读到的版本跟宋代的版本也不完全一样，宋代的版本是“床前看月光，疑是地上霜。举头望山月，低头思故乡”。不过，这些都不影响人们对这首诗的喜爱。在中国诗歌里，明月是一个非常重要的意象：不管在哪里，人们看到的都是同一个月亮，所以月亮常常意味着思念远方的人和家乡。
+      - zh: 《月下独酌》（其一）则表现了李白的另一面：
+      - zh: 花间一壶酒，独酌无相亲。举杯邀明月，对影成三人。月既不解饮，影徒随我身。暂伴月将影，行乐须及春。我歌月徘徊，我舞影零乱。醒时同交欢，醉后各分散。永结无情游，相期邈云汉。
+      - zh: 意思是：在花丛中摆了一壶酒，我一个人喝，身边没有亲近的人。我举起酒杯，邀请明月，再加上我的影子，就成了三个人。可是月亮不会喝酒，影子也只是跟着我。我暂且和月亮、影子做伴，趁着春天及时行乐吧。我唱歌，月亮好像在天上来回走；我跳舞，影子也跟着乱动。清醒的时候，我们一起快乐；喝醉以后，就各自分开。我愿意和它们永远做没有感情牵挂的朋友，约好将来在遥远的银河相见。
+      - zh: 这首诗写的是寂寞，可是李白没有直接说“我很寂寞”，而是把月亮和影子想象成自己的朋友，热热闹闹地喝酒、唱歌、跳舞。越是热闹，越让人感到他心里的孤独。这种浪漫的想象，正是李白诗歌最大的特点。
+    pinyin_overrides: {独酌无相亲: dú zhuó wú xiāng qīn, 暂伴月将影: zàn bàn yuè jiāng yǐng, 行乐须及春: xíng lè xū jí chūn, 相期邈云汉: xiāng qī miǎo yún hàn, 影徒随我身: yǐng tú suí wǒ shēn, 及时行乐: jí shí xíng lè}
+    glosses:
+      - [唐玄宗, Táng Xuánzōng, "Emperor Xuanzong of Tang"]
+      - [丰富, fēngfù, "rich"]
+      - [费力, fèilì, "to take effort"]
+      - [静夜思, Jìng Yè Sī, "Quiet Night Thoughts"]
+      - [疑, yí, "to suspect; to think"]
+      - [举头, jǔ tóu, "to raise one's head"]
+      - [望, wàng, "to gaze at"]
+      - [思, sī, "to think of; to miss"]
+      - [故乡, gùxiāng, "hometown"]
+      - [洒满, sǎmǎn, "to be sprinkled all over"]
+      - [结, jié, "to form (frost, ice)"]
+      - [五言, wǔ yán, "five-character (lines)"]
+      - [异乡, yìxiāng, "a strange land"]
+      - [真切, zhēnqiè, "vivid and real"]
+      - [井, jǐng, "well"]
+      - [栏杆, lángān, "railing"]
+      - [坐具, zuòjù, "seat; stool"]
+      - [版本, bǎnběn, "version"]
+      - [喜爱, xǐ'ài, "love; affection"]
+      - [月下独酌, Yuè Xià Dú Zhuó, "Drinking Alone under the Moon"]
+      - [壶, hú, "pot; jug"]
+      - [独酌, dú zhuó, "to drink alone"]
+      - [相亲, xiāng qīn, "close companion"]
+      - [邀, yāo, "to invite"]
+      - [影, yǐng, "shadow"]
+      - [既, jì, "since; already"]
+      - [解, jiě, "to understand; to know how to"]
+      - [饮, yǐn, "to drink"]
+      - [徒, tú, "merely; in vain"]
+      - [随, suí, "to follow"]
+      - [暂, zàn, "for the time being"]
+      - [伴, bàn, "to keep company"]
+      - [将, jiāng, "and; with"]
+      - [须, xū, "must"]
+      - [及, jí, "in time for; while"]
+      - [徘徊, páihuái, "to pace up and down"]
+      - [零乱, língluàn, "in disorder"]
+      - [交欢, jiāohuān, "to enjoy together"]
+      - [分散, fēnsàn, "to scatter"]
+      - [无情, wúqíng, "without feelings (here: free of worldly ties)"]
+      - [期, qī, "to arrange to meet"]
+      - [邈, miǎo, "distant"]
+      - [云汉, yúnhàn, "the Milky Way"]
+      - [花丛, huācóng, "cluster of flowers"]
+      - [亲近, qīnjìn, "close; intimate"]
+      - [影子, yǐngzi, "shadow"]
+      - [暂且, zànqiě, "for the time being"]
+      - [做伴, zuòbàn, "to keep company"]
+      - [趁着, chènzhe, "while; taking advantage of"]
+      - [及时行乐, jíshí xínglè, "to enjoy life while one can"]
+      - [清醒, qīngxǐng, "sober"]
+      - [各自, gèzì, "each"]
+      - [牵挂, qiānguà, "worry; attachment"]
+      - [遥远, yáoyuǎn, "distant"]
+      - [银河, yínhé, "the Milky Way"]
+      - [孤独, gūdú, "lonely; loneliness"]
+    checked: [千首诗, 这首诗, 醒时同, 千首, 首诗, 多首, 的诗, 熟悉, 一首, 都会, 我抬, 低下, 全诗, 夜晚, 诗里, 这首, 不管, 同一, 则表现, 的另, 一面, 独酌无, 不解, 我身, 及春, 我舞, 醒时, 时同, 永结, 相期, 中摆, 邀请, 加上, 来回, 银河相, 热闹, 热闹闹, 对诗, 妻子]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {zh: 《静夜思》里，诗人为什么以为地上有霜？}
+        options: [因为月光照在地上，看起来像白霜, 因为天气很冷, 因为他喝醉了]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 学者们对诗里的“床”是什么，看法都一样。}
+        answer: false
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "Why does the moon so often signify longing in Chinese poetry?"}
+        options: [不管在哪里，人们看到的都是同一个月亮, 月亮很冷, 月亮晚上才出来]
+        answer: 0
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {zh: 《月下独酌》里的“三人”是谁？}
+        options: [诗人、明月和诗人的影子, 诗人和两个朋友, 诗人、他的妻子和孩子]
+        answer: 0
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "How does Li Bai show his loneliness in Drinking Alone under the Moon?"}
+        options: [他把月亮和影子想象成朋友，越热闹越孤独, 他直接说“我很寂寞”, 他写自己哭了]
+        answer: 0
+      - id: r1-q6
+        type: matching
+        prompt: {zh: 把诗句和现代汉语的意思连起来。}
+        pairs: [[举头望明月, "I raise my head and gaze at the bright moon"], [低头思故乡, "I lower my head and think of home"], [举杯邀明月, "I raise my cup and invite the moon"]]
+
+  - id: r2
+    kind: article
+    title: {zh: 杜甫：《春望》, en: "Du Fu: Spring View"}
+    lines:
+      - zh: 如果说李白是天上的“诗仙”，那么杜甫（712—770）就是人间的“诗圣”。杜甫比李白小十一岁，两人曾经一起旅行，彼此欣赏，杜甫还写过好几首诗想念李白。可是，两人的诗风格很不一样。李白的诗浪漫、自由；杜甫的诗则更关心国家和老百姓的苦难，写得认真而深沉。因为他的诗真实地记录了唐朝由盛转衰的历史，人们把他的诗叫作“诗史”。
+      - zh: 公元755年，安禄山发动叛乱，第二年，叛军占领了长安。杜甫在去投奔新皇帝的路上被叛军抓住，带回了长安。757年春天，他被困在城里，看着被战争破坏的都城，想念远方的妻子和孩子，写下了这首《春望》：
+      - zh: 国破山河在，城春草木深。感时花溅泪，恨别鸟惊心。烽火连三月，家书抵万金。白头搔更短，浑欲不胜簪。
+      - zh: 用现代汉语来说：国家破碎了，山河却还在；春天来了，长安城里的草木长得又高又密，却没有人管。感伤时局，看到花开也让我流泪；怨恨离别，听到鸟叫也让我心惊。战火已经连续烧了三个月，一封家信比万两黄金还珍贵。我的白头发越抓越少，少得连簪子都快插不住了。
+      - zh: 《春望》是一首五言律诗。律诗一般有八句，对格式的要求非常严格：要押韵，偶数句的最后一个字韵母相同，比如这首诗里的“深”“心”“金”“簪”；每个字的声调要按照平仄的规律排列；中间的四句还要对仗，就是两句的词语一一相对，比如“烽火”对“家书”，“连”对“抵”，“三月”对“万金”。这样的诗读起来节奏感很强，非常好听。不过，对现代人来说，有些字的读音已经变了，所以用普通话读，押韵的效果不一定都很明显。
+      - zh: 这首诗最打动人的，是诗人用美好的春景来写悲伤的心情。春天本来是让人快乐的季节，花开鸟叫，可是在国家破碎、亲人分离的时候，越美的景色，越让人伤心。前两句写的是国家，后面写的是自己的家，最后两句写自己的白发，把国家的苦难和个人的痛苦紧紧地联系在了一起。“家书抵万金”这一句，今天还常常被人引用，比如在疫情期间，很多不能回家的人就用这句诗来形容收到家人消息时的心情。
+      - zh: 杜甫的一生过得很不容易。叛乱结束以后，他带着家人到处流浪，在四川成都住过几年，那里的“杜甫草堂”今天是有名的纪念馆。770年，他在湖南的一条船上去世，死的时候很穷。他生前并不太有名，可是到了宋代，人们越来越推崇他的诗，他的地位也越来越高，直到今天，很多人认为他是中国最伟大的诗人。
+    pinyin_overrides: {浑欲不胜簪: hún yù bù shēng zān, 白头搔更短: bái tóu sāo gèng duǎn, 感时花溅泪: gǎn shí huā jiàn lèi, 草木长得: cǎo mù zhǎng de}
+    glosses:
+      - [春望, Chūn Wàng, "Spring View"]
+      - [苦难, kǔnàn, "suffering"]
+      - [深沉, shēnchén, "deep; profound"]
+      - [真实, zhēnshí, "truthful(ly)"]
+      - [由盛转衰, yóu shèng zhuǎn shuāi, "from flourishing to decline"]
+      - [诗史, shīshǐ, "history in verse"]
+      - [安禄山, Ān Lùshān, "An Lushan (rebel general)"]
+      - [发动, fādòng, "to launch"]
+      - [叛乱, pànluàn, "rebellion"]
+      - [叛军, pànjūn, "rebel army"]
+      - [投奔, tóubèn, "to go to join"]
+      - [抓住, zhuāzhù, "to capture"]
+      - [困, kùn, "to be trapped"]
+      - [破坏, pòhuài, "to damage"]
+      - [国破, guó pò, "the state is broken"]
+      - [草木, cǎomù, "grass and trees"]
+      - [感时, gǎn shí, "grieving over the times"]
+      - [溅泪, jiàn lèi, "to shed tears"]
+      - [恨别, hèn bié, "hating the separation"]
+      - [惊心, jīng xīn, "to startle the heart"]
+      - [抵, dǐ, "to be worth"]
+      - [搔, sāo, "to scratch"]
+      - [浑欲, hún yù, "almost; simply about to"]
+      - [不胜, bù shēng, "unable to bear"]
+      - [簪, zān, "hairpin"]
+      - [破碎, pòsuì, "broken"]
+      - [密, mì, "dense"]
+      - [感伤, gǎnshāng, "to grieve"]
+      - [时局, shíjú, "the state of affairs"]
+      - [流泪, liúlèi, "to shed tears"]
+      - [怨恨, yuànhèn, "to resent"]
+      - [心惊, xīn jīng, "alarmed"]
+      - [两, liǎng, "tael (unit of weight)"]
+      - [黄金, huángjīn, "gold"]
+      - [抓, zhuā, "to scratch"]
+      - [簪子, zānzi, "hairpin"]
+      - [插, chā, "to stick in"]
+      - [格式, géshì, "form; format"]
+      - [严格, yángé, "strict"]
+      - [偶数, ǒushù, "even number"]
+      - [韵母, yùnmǔ, "final (of a syllable)"]
+      - [声调, shēngdiào, "tone"]
+      - [排列, páiliè, "to arrange"]
+      - [相对, xiāngduì, "to correspond"]
+      - [效果, xiàoguǒ, "effect"]
+      - [明显, míngxiǎn, "obvious"]
+      - [打动, dǎdòng, "to move; to touch"]
+      - [分离, fēnlí, "to be separated"]
+      - [痛苦, tòngkǔ, "pain; suffering"]
+      - [联系, liánxì, "to connect"]
+      - [引用, yǐnyòng, "to quote"]
+      - [疫情, yìqíng, "epidemic; the pandemic"]
+      - [流浪, liúlàng, "to wander"]
+      - [杜甫草堂, Dù Fǔ Cǎotáng, "Du Fu's Thatched Cottage"]
+      - [纪念馆, jìniànguǎn, "memorial museum"]
+      - [湖南, Húnán, "Hunan (a province)"]
+      - [生前, shēngqián, "during one's lifetime"]
+      - [推崇, tuīchóng, "to esteem highly"]
+      - [伟大, wěidà, "great"]
+    checked: [几首诗, 的诗则, 这首诗, 的春景, 如果说, 几首, 首诗, 的诗, 诗则, 历史, 城里, 妻子, 这首, 城春, 战火, 一首, 五言, 一一, 节奏感, 的春, 春景, 季节, 紧紧, 期间, 句诗, 不容, 不容易, 上去世, 很穷, 但是诗, 规则, 和解, 和解释]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {zh: 杜甫写《春望》的时候在哪儿？}
+        options: [被叛军占领的长安, 四川成都的家里, 皇帝的宫里]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 李白和杜甫互相欣赏，但是诗的风格很不一样。}
+        answer: true
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "What does 家书抵万金 mean?"}
+        options: [一封家信比万两黄金还珍贵, 家里有很多钱, 写信要花很多钱]
+        answer: 0
+      - id: r2-q4
+        type: matching
+        prompt: {zh: 把律诗的规则和解释连起来。}
+        pairs: [[押韵, "lines end in the same final"], [平仄, "tones arranged in patterns"], [对仗, "words in two lines correspond"]]
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "Why do the spring flowers and birds make the poet sadder?"}
+        options: [国家破碎、亲人分离的时候，越美的景色越让人伤心, 他不喜欢春天, 花和鸟太吵了]
+        answer: 0
+      - id: r2-q6
+        type: true_false
+        statement: {zh: 杜甫活着的时候就已经非常有名了。}
+        answer: false
+
+  - id: r3
+    kind: article
+    title: {zh: 苏轼：《水调歌头》, en: "Su Shi: Prelude to the Water Melody"}
+    lines:
+      - zh: 唐代最流行的是诗，宋代最有代表性的则是词。词本来是配合音乐唱的歌词，每首词都按照一个曲调来写，这个曲调的名字叫“词牌”，比如“水调歌头”“念奴娇”。词的句子有长有短，比诗更自由，更适合表达细致的感情。可惜，宋词的曲子大部分都没有流传下来，今天我们只能读，不能唱了。
+      - zh: 苏轼（1037—1101），号东坡，是宋代最伟大的文人之一，诗、词、文章、书法、绘画样样都好。他曾经两次在杭州做官，组织人们疏浚西湖，用挖出来的泥修了一条长堤，就是今天西湖上的“苏堤”。据说，杭州的名菜东坡肉也跟他有关。不过，苏轼的官场生活很不顺利，因为批评朝廷的政策，他多次被贬到偏远的地方。
+      - zh: 1076年的中秋节，苏轼在密州（今天的山东诸城）做官。他和弟弟苏辙感情很深，可是已经七年没有见面了。那天晚上，他和朋友喝酒一直喝到天亮，喝醉以后，写下了这首《水调歌头》：
+      - zh: 明月几时有？把酒问青天。不知天上宫阙，今夕是何年。我欲乘风归去，又恐琼楼玉宇，高处不胜寒。起舞弄清影，何似在人间。
+      - zh: 转朱阁，低绮户，照无眠。不应有恨，何事长向别时圆？人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。
+      - zh: 用现代汉语来说：明月是从什么时候开始有的？我拿着酒杯问青天。不知道天上的宫殿里，今天晚上是哪一年。我想乘着风回到天上去，又怕那美玉做成的楼阁太高，受不了那里的寒冷。我在月光下跳舞，和自己的影子一起玩，天上哪里比得上人间呢？月亮转过红色的楼阁，低低地照进雕花的窗户，照着睡不着的人。月亮不应该对人有什么怨恨吧，为什么偏偏在人们分别的时候才圆呢？人有悲伤、欢乐、离别和团聚，月亮有阴、晴、圆、缺，这种事自古以来就难以完美。只希望我们都能平平安安，虽然相隔千里，也能一起欣赏这美好的月光。
+      - zh: 中秋节是家人团聚的节日，可是诗人却跟弟弟分离。词的上半部分，苏轼想离开人间，去天上的月宫，那里住着传说中的嫦娥，可是他最后还是选择了人间。下半部分写离别的惆怅和对弟弟的思念，最后却从悲伤中走了出来：既然人生和月亮一样，不可能总是完美，那就接受它，只要彼此都好好地活着，就算不能见面，也能看着同一个月亮。这种豁达的态度，正是苏轼最让人喜爱的地方。
+      - zh: 九百多年来，这首词一直是最有名的中秋诗词。二十世纪八十年代，歌手邓丽君把它谱成了歌曲《但愿人长久》，后来又有很多歌手唱过，宋词就这样又一次被人们唱了起来。今天，每到中秋节，很多人还会给远方的亲友发一句“但愿人长久，千里共婵娟”。
+    pinyin_overrides: {乘着风: chéng zhe fēng, 有长有短: yǒu cháng yǒu duǎn, 长堤: cháng dī, 明月几时有: míng yuè jǐ shí yǒu, 高处不胜寒: gāo chù bù shēng hán, 何似在人间: hé sì zài rén jiān, 转朱阁: zhuǎn zhū gé, 不应有恨: bù yīng yǒu hèn, 何事长向别时圆: hé shì cháng xiàng bié shí yuán, 水调歌头: Shuǐ Diào Gē Tóu, 起舞弄清影: qǐ wǔ nòng qīng yǐng}
+    glosses:
+      - [配合, pèihé, "to go with"]
+      - [歌词, gēcí, "lyrics"]
+      - [曲调, qǔdiào, "tune"]
+      - [水调歌头, Shuǐ Diào Gē Tóu, "Prelude to the Water Melody (tune title)"]
+      - [念奴娇, Niàn Nú Jiāo, "The Charms of Niannu (tune title)"]
+      - [表达, biǎodá, "to express"]
+      - [曲子, qǔzi, "tune; music"]
+      - [号, hào, "literary name"]
+      - [东坡, Dōngpō, "Dongpo (Su Shi's literary name)"]
+      - [伟大, wěidà, "great"]
+      - [组织, zǔzhī, "to organise"]
+      - [疏浚, shūjùn, "to dredge"]
+      - [挖, wā, "to dig"]
+      - [泥, ní, "mud"]
+      - [堤, dī, "causeway; embankment"]
+      - [苏堤, Sū Dī, "the Su Causeway"]
+      - [东坡肉, Dōngpō ròu, "Dongpo pork"]
+      - [官场, guānchǎng, "official circles"]
+      - [顺利, shùnlì, "smooth"]
+      - [朝廷, cháotíng, "the imperial court"]
+      - [政策, zhèngcè, "policy"]
+      - [贬, biǎn, "to demote; to banish"]
+      - [偏远, piānyuǎn, "remote"]
+      - [密州, Mìzhōu, "Mizhou"]
+      - [山东诸城, Shāndōng Zhūchéng, "Zhucheng, Shandong"]
+      - [苏辙, Sū Zhé, "Su Zhe (1039–1112), Su Shi's brother"]
+      - [把酒, bǎ jiǔ, "to hold a wine cup"]
+      - [青天, qīngtiān, "the blue sky"]
+      - [宫阙, gōngquè, "palace"]
+      - [今夕, jīn xī, "tonight"]
+      - [何, hé, "what"]
+      - [欲, yù, "to want"]
+      - [乘风, chéng fēng, "to ride the wind"]
+      - [归去, guī qù, "to go back"]
+      - [恐, kǒng, "to fear"]
+      - [琼楼玉宇, qióng lóu yù yǔ, "jade towers and palaces"]
+      - [不胜, bù shēng, "unable to bear"]
+      - [起舞, qǐ wǔ, "to rise and dance"]
+      - [弄, nòng, "to play with"]
+      - [清影, qīng yǐng, "clear shadow"]
+      - [何似, hé sì, "how can it compare with"]
+      - [朱阁, zhū gé, "red pavilion"]
+      - [绮户, qǐ hù, "carved windows"]
+      - [无眠, wú mián, "sleepless"]
+      - [何事, hé shì, "why"]
+      - [全, quán, "perfect; complete"]
+      - [但愿, dàn yuàn, "if only; I only hope"]
+      - [长久, chángjiǔ, "long-lasting"]
+      - [共, gòng, "to share"]
+      - [婵娟, chánjuān, "the moon (lit. the lovely one)"]
+      - [乘, chéng, "to ride"]
+      - [宫殿, gōngdiàn, "palace"]
+      - [楼阁, lóugé, "pavilion; tower"]
+      - [寒冷, hánlěng, "cold"]
+      - [比得上, bǐ de shàng, "can compare with"]
+      - [雕花, diāohuā, "carved"]
+      - [怨恨, yuànhèn, "resentment"]
+      - [偏偏, piānpiān, "of all times; just"]
+      - [团聚, tuánjù, "reunion"]
+      - [难以, nányǐ, "hard to"]
+      - [完美, wánměi, "perfect"]
+      - [相隔, xiānggé, "to be separated by"]
+      - [月宫, yuègōng, "the moon palace"]
+      - [接受, jiēshòu, "to accept"]
+      - [豁达, huòdá, "open-minded; philosophical"]
+      - [邓丽君, Dèng Lìjūn, "Teresa Teng (1953–1995), singer"]
+      - [谱, pǔ, "to set to music"]
+      - [亲友, qīnyǒu, "family and friends"]
+    checked: [绘画样样, 是诗, 的则, 每首, 比诗, 可惜, 诗, 绘画样, 样样, 有关, 多次, 中秋节, 这首, 不知, 高处, 不胜寒, 不应, 有恨, 时圆, 美玉, 受不了, 影子, 一起玩, 窗户, 才圆, 圆, 事自, 平安安, 分离, 选择, 既然, 就算, 同一, 喜爱, 多年来, 中秋, 歌曲, 一句话, 到京]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {zh: “词牌”是什么？}
+        options: [词按照的曲调的名字, 写词的人的名字, 词的第一句话]
+        answer: 0
+      - id: r3-q2
+        type: true_false
+        statement: {zh: 西湖上的苏堤是苏轼在杭州做官时修的。}
+        answer: true
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "Why did Su Shi write this lyric?"}
+        options: [中秋节晚上，他想念七年没见的弟弟, 他刚刚被皇帝请到京城, 他在庆祝自己的生日]
+        answer: 0
+      - id: r3-q4
+        type: matching
+        prompt: {zh: 把词句和现代汉语的意思连起来。}
+        pairs: [[人有悲欢离合, "people have sorrow and joy, parting and reunion"], [月有阴晴圆缺, "the moon is dark or bright, full or waning"], [千里共婵娟, "a thousand miles apart, we share the same moonlight"]]
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "How does the lyric end?"}
+        options: [诗人接受了人生不完美，希望彼此平安, 诗人决定去天上的月宫, 诗人非常生气，不想过中秋节]
+        answer: 0

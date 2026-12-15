@@ -1,0 +1,22 @@
+sessions:
+  - id: tu1
+    title: {en: "Two commentaries: where they agree and where they differ"}
+    text: e2
+    focus: {en: "How Gao Yan concedes points to Su Qing, where he disagrees, and how he argues."}
+    opening:
+      en: "Let's look at Gao Yan's commentary, the second long text. He is answering Su Qing. In his second paragraph, what does he agree with her about?"
+    questions:
+      - "What does Gao Yan agree with Su Qing about? Which word introduces the concession? (固然)"
+      - "Where exactly do they disagree? (分歧在于……)"
+      - "What are his three reasons? Which one uses 由此可见, and is the conclusion justified?"
+      - "Why does he say that opposing lying flat is not the same as supporting involution?"
+      - "How does he answer Su Qing's mirror metaphor?"
+      - "What does he propose instead, and what evidence does he give? Is a story about one friend's company enough?"
+    goals:
+      - {id: g1, en: "He concedes (固然) that involution is exhausting, pointless competition should be reduced, and people may choose how to live."}
+      - {id: g2, en: "The disagreement is whether lying flat can solve involution; he says no."}
+      - {id: g3, en: "Reasons: it is individual and does not change the rules (由此可见); its costs come later in life; society needs young people's creativity."}
+      - {id: g4, en: "努力 ≠ 内卷: real effort creates new value; many who say 'lying flat' are joking about themselves."}
+      - {id: g5, en: "Proposal: change the rules (working-hours law, more varied assessment) rather than leave the race; the anecdote illustrates but does not prove it."}
+    rubric: tutor
+    max_turns: 10

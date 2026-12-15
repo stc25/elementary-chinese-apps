@@ -1,0 +1,21 @@
+tasks:
+  - id: w1
+    title: {en: "Field notes after the interview"}
+    situation: {en: "You have just interviewed Old Mr Zhou (Listening 1). Prof. Chen wants short field notes in Chinese from everyone on the team, so that the interviews can be compared."}
+    task:
+      en: >-
+        Write field notes on the interview. Give the basic facts (date, place, who was interviewed,
+        anonymised), summarise what you learned about his past and how the estate has changed, note his
+        main needs today, and add one or two of your own observations or questions for the next interview.
+      zh: 写一份访谈笔记：写清楚基本情况（时间、地点、访谈对象，用匿名的方式），总结你了解到的他过去的生活和小区的变化，写出他现在最主要的需要，最后写一两点你自己的看法或者下次访谈要问的问题。
+    length: {min: 120, max: 200}
+    rubric: email
+    target_language: [从……来看, 依旧 / 仍旧, 时常, 当年, 一再, 的确, 自从]
+    model_answer:
+      zh: |-
+        访谈笔记（第一次）
+        时间：10月13日上午　地点：运北小区5号楼　访谈对象：居民A，男，74岁，退休工人
+        一、过去：A一九八六年从工厂分到房子，在小区住了四十年。当年邻居都是一个厂的同事，关系非常亲密，孩子时常在邻居家吃饭。
+        二、变化：自从九十年代工厂关了以后，很多老邻居搬走了，儿女也住到了外面。如今小区里主要是老人和租房的年轻人。
+        三、需要：A住五楼，没有电梯，老伴儿很少下楼。楼很旧，下雨天墙上时常漏水。
+        四、我的看法：从这次访谈来看，电梯的确是老人最大的需要。不过，A一再提到低层的邻居可能不同意。下次访谈要问问一楼、二楼的居民是怎么想的。

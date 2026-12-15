@@ -1,0 +1,45 @@
+items:
+  - id: cl1
+    zh: 百善孝为先。
+    source: {zh: 清·王永彬《围炉夜话》, en: "Wang Yongbin (Qing dynasty), 'Fireside Evening Talks'"}
+    modern: {zh: 在所有的好事里，孝顺父母是第一位的。, en: "Of all the virtues, filial piety comes first."}
+    note: |
+      This line comes from a nineteenth-century book of moral sayings, but the idea is much older: in
+      the Confucian tradition, respect and care for one's parents are the root of all other virtues.
+      The saying is still widely quoted, for example in school textbooks and public posters, and in
+      discussions about who should care for older people.
+
+      Notice 「为」 (wéi), "to be, to count as", a common classical word. You saw it in 「民以食为天」 in
+      Unit 1.
+    words:
+      - [百, bǎi, "a hundred; all (many kinds of)"]
+      - [善, shàn, "good deed; virtue"]
+      - [孝, xiào, "filial piety; duty to one's parents"]
+      - [为, wéi, "to be; to count as"]
+      - [先, xiān, "first"]
+  - id: cl2
+    zh: 父母在，不远游，游必有方。
+    source: {zh: 《论语·里仁》, en: "The Analects of Confucius, 'Li Ren'"}
+    modern: {zh: 父母还活着的时候，不要去很远的地方；如果要去，一定要让父母知道你去哪儿。, en: "While your parents are alive, do not travel far; if you must travel, let them know where you are going."}
+    note: |
+      Confucius is not saying that children must never leave home, only that they should not make their
+      parents worry. Today the line is quoted on both sides of a modern dilemma: millions of young
+      people study and work far from home, and their parents often grow old alone. Some people quote it
+      to criticise this; others point to the second half, 「游必有方」, and say that a phone call or a video
+      call home is a modern way of keeping it.
+    words:
+      - [在, zài, "to be alive"]
+      - [远游, yuǎn yóu, "to travel far"]
+      - [必, bì, "must; certainly"]
+      - [方, fāng, "direction; a fixed destination"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "In 百善孝为先, what does 为 mean?"}
+    options: [是, 为了, 因为]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {en: "According to 父母在，不远游，游必有方, what should you do if you have to go far away?"}
+    options: [让父母知道你去哪儿, 带父母一起去, 每天回家]
+    answer: 0

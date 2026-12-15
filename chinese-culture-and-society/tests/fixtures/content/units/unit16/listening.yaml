@@ -1,0 +1,13 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 打电话, en: "A phone call"}
+    lines:
+      - {speaker: chen, zh: 你好！}
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: true_false
+        statement: {zh: 陈教授说“你好”。}
+        answer: true
+        units: [1]

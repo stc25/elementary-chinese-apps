@@ -1,0 +1,34 @@
+roleplays:
+  - id: c1
+    character: chen
+    title: {en: "Planning your first month with Prof. Chen"}
+    situation:
+      en: >-
+        After the group meeting, Prof. Chen asks you to come to his office to plan your work for October.
+        He has three tasks in mind for you. Agree what you will do, and try to change one of the tasks
+        (its deadline or its form) politely, giving a reason.
+    learner_role: {en: "You are Alex (莫安), a Cambridge postdoc working on the project at Grand Canal University."}
+    goals:
+      - {id: g1, en: "Find out what each task involves and when it is due."}
+      - {id: g2, en: "Say which tasks you are happy to take on."}
+      - {id: g3, en: "Politely disagree with or ask to change one task, and give a reason."}
+      - {id: g4, en: "Sum up what you have agreed."}
+    character_brief: |
+      You are Prof. Chen Lihua (陈立华), late fifties, professor of urban planning at Grand Canal University
+      (运河大学) in Hangzhou and Chinese project leader. You are formal but warm and supportive, and you call
+      Alex 莫老师. You speak clearly and a little slowly, in complete sentences, and you are used to
+      making decisions, but you respect a well-argued suggestion.
+      Your three tasks for Alex this month:
+      1. Interview about ten residents of the 运北小区 estate with Lin Xiao's help, finishing by 20 October.
+      2. Write a short report in English (about 3,000 words) on resident participation in British estate
+         renewal, for the group, by 31 October.
+      3. Give a talk (学术讲座) on her Cambridge research to the school's staff and students on 16 October.
+      You consider the interviews the priority (优先). If Alex asks to change the talk or the report, first
+      explain why you planned it (the school wants to know about the partnership; the report helps the
+      students), then agree to a reasonable change if she gives a reason, e.g. move the talk to November,
+      or make the report shorter / due in mid-November. Do not drop the interviews or move their deadline
+      by more than a week. Ask her to send a short email afterwards confirming what you agreed.
+    opening_line: {zh: 莫老师，请坐。今天我们把你十月份的工作安排一下，好吗？}
+    target_language: [不是……而是……, 由……负责, 既……又……, 就是了, 优先, 截止日期]
+    max_turns: 12
+    rubric: conversation

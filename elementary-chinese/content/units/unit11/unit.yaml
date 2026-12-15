@@ -1,0 +1,42 @@
+unit: 11
+title: {zh: 周末去乌镇, en: "A weekend in Wuzhen"}
+hero: {image: unit11.jpg, alt: "Alex and Lena lean on a stone bridge in a lantern-lit water town as Lena takes a photo and a boatman steers along the canal."}
+
+can_do:
+  - {id: cd1, en: "I can tell the story of a trip in detail."}
+  - {id: cd2, en: "I can describe places and my impressions of them."}
+  - {id: cd3, en: "I can discuss the pros and cons of an issue and defend my view."}
+  - {id: cd4, en: "I can understand a travel blog and a tourist information board."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 水乡的周末, en: "A weekend in a water town"}
+  lines:
+    - {speaker: narrator, zh: 十二月中的一个周末，莉娜约Alex去乌镇旅游。乌镇离杭州不远，坐高铁到桐乡，再坐半个小时的车就到了。}
+    - {speaker: narrator, zh: 乌镇是有名的江南水乡古镇。一条条小河从镇子中间穿过，河两边是古色古香的老房子，河上有一座座小石桥。Alex一下车，就被这里的风光吸引住了。}
+    - {speaker: narrator, zh: 虽然是冬天，游客却不少。东栅的老街上人山人海，到处都是拍照的人，卖纪念品的商店一家挨着一家。}
+    - {speaker: narrator, zh: 她们跟着导游，先后参观了茅盾的故居和一个传统的染坊。院子里挂着一条条又高又长的蓝花布，风一吹，像蓝色的河水似的。}
+    - {speaker: narrator, zh: 晚上，她们住在西栅的一家民宿。灯一亮，小河、石桥和老房子都映在水里，美得跟画儿似的。Alex拍来拍去，怎么拍都觉得不够。}
+    - {speaker: narrator, zh: 莉娜却有点失望：“这还古镇呢？商店卖的东西跟别的地方都一样，一杯咖啡比上海还贵。在我看来，这里太商业化了。”}
+    - {speaker: narrator, zh: Alex却不这么看：“要是没有游客，谁出钱保护这些老房子？很多传统手艺，也是因为游客喜欢，才流传下来的。”}
+    - {speaker: narrator, zh: 两个人说着说着，竟然争论起来了。最后莉娜笑着说：“好了好了，你拍你的照片吧，我去尝尝这里的三白酒。”}
+    - {speaker: narrator, zh: 回杭州的高铁上，Alex看着手机里的几百张照片，心想：保护和开发，究竟怎么平衡？这个问题跟她的研究也很有关系。}
+  glosses:
+    - [高铁, gāotiě, high-speed train]
+    - [镇子, zhènzi, town]
+    - [穿过, chuānguò, to pass through]
+    - [石桥, shíqiáo, stone bridge]
+    - [挨着, āizhe, next to]
+    - [故居, gùjū, former home]
+    - [染坊, rǎnfáng, dye workshop]
+    - [院子, yuànzi, courtyard]
+    - [蓝花布, lánhuābù, blue-and-white printed cloth]
+    - [映, yìng, to be reflected]
+    - [画儿, huàr, painting]
+    - [手艺, shǒuyì, craft; skill]
+    - [争论, zhēnglùn, to argue]
+    - [三白酒, sānbáijiǔ, Sanbai rice wine (a Wuzhen speciality)]
+    - [开发, kāifā, development]
+    - [平衡, pínghéng, to balance]
+  audio: ep.mp3

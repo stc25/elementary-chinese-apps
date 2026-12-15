@@ -1,0 +1,23 @@
+sessions:
+  - id: tu1
+    title: {en: "The storm report"}
+    text: r2
+    focus: {en: "Find who, what, when and where in the second news item, and where each piece of information comes from."}
+    opening:
+      en: "Let's look at the second news item, about the storm (「台风带来暴雨」). Read its first sentence: what happened, and when did it start?"
+    questions:
+      - "What happened, and when did it start? (受台风影响，本市从昨天下午起出现大到暴雨)"
+      - "Where does this information come from? (据市气象台消息)"
+      - "How many roads were closed, and as of when? (截至今天上午8时，12条道路临时封闭)"
+      - "Who gave that figure? (市公安局交警支队称)"
+      - "Was anyone hurt? (暂无人员伤亡报告)"
+      - "What are the electricity authorities doing? (派出100多名工人连夜抢修)"
+      - "How long will the rain last, and what are residents asked to do?"
+    goals:
+      - {id: g1, en: "Heavy rain has fallen since yesterday afternoon because of a typhoon; some roads are badly flooded."}
+      - {id: g2, en: "The information comes from the city weather station, the traffic police and the weather authorities."}
+      - {id: g3, en: "As of 8 a.m. today, 12 roads are temporarily closed; no casualties have been reported so far."}
+      - {id: g4, en: "Over 100 electricity workers are doing emergency repairs through the night."}
+      - {id: g5, en: "Rain is expected until Friday; residents are asked to avoid unnecessary journeys."}
+    rubric: tutor
+    max_turns: 10

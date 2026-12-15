@@ -1,0 +1,114 @@
+points:
+  - code: 五31
+    title: {zh: 在⋯⋯看来, en: "在⋯⋯看来: 'in the view of…'"}
+    structure: 在 + person / group + 看来，opinion
+    explanation: |
+      「在⋯⋯看来」 introduces whose opinion follows: "in my view", "as far as critics are concerned". It is
+      a little more formal than 「我觉得」 and is very common in reviews and discussions, because it makes
+      clear that something is a view, not a fact:
+
+      「在我看来，这部电影最大的成就是它的视觉效果。」
+      「在很多影评人看来，续集太多不是好事。」
+
+      The person can be a pronoun, a name or a group: 「在年轻人看来」, 「在梁先生看来」.
+    examples:
+      - {zh: 在我看来，这部电影的画面比故事更好。, en: "In my view, the images in this film are better than the story."}
+      - {zh: 在很多观众看来，国产电影越来越好看了。, en: "In many viewers' eyes, Chinese films are getting better and better."}
+      - {zh: 在老一代人看来，邓丽君的歌是最好听的。, en: "To the older generation, Teresa Teng's songs are the best."}
+    exercises:
+      - id: g-五31-p1
+        type: word_order
+        prompt: {zh: 把词语排成句子。}
+        tokens: [在, 我, 看来, 这部电影, 值得, 一看]
+        translation: {en: "In my view, this film is worth seeing."}
+      - id: g-五31-p2
+        type: multiple_choice
+        prompt: {zh: 哪个句子是对的？}
+        options: [在影评人看来，这部电影的剧情不太合理。, 在影评人看，这部电影的剧情不太合理。, 影评人在看来，这部电影的剧情不太合理。]
+        answer: 0
+
+  - beyond: 与其⋯⋯，不如⋯⋯
+    id: g-yq
+    title: {zh: 与其⋯⋯，不如⋯⋯, en: "与其⋯⋯，不如⋯⋯: 'rather than…, better to…'"}
+    structure: 与其 + option A，（还）不如 + option B
+    explanation: |
+      This pattern compares two options and prefers the second: "rather than A, (it would be) better to B".
+      Both parts are usually verb phrases:
+
+      「与其在家看手机，不如去电影院看一场电影。」
+
+      A second use is common in reviews: 「与其说⋯⋯，不如说⋯⋯」 "it is not so much… as…", which corrects
+      one description with a better one:
+
+      「与其说它是一部完美的电影，不如说它是一次勇敢的尝试。」
+    examples:
+      - {zh: 与其在家看手机，不如去电影院看一场电影。, en: "Rather than sit at home on your phone, you'd do better to go and see a film."}
+      - {zh: 与其花时间找新故事，不如把老故事再讲一遍。, en: "Rather than spend time finding new stories, (they think it's) better to tell the old one again."}
+      - {zh: 与其说这是一部科幻片，不如说这是一部家庭片。, en: "It's not so much a science-fiction film as a family drama."}
+    exercises:
+      - id: g-yq-p1
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "{1}在家看电视，{2}去电影院看电影。"
+        answers: {1: [与其], 2: [不如]}
+        word_bank: [与其, 不如, 反而]
+      - id: g-yq-p2
+        type: multiple_choice
+        prompt: {zh: “与其说他是演员，不如说他是歌星”是什么意思？}
+        options: [他更像一个歌星, 他更像一个演员, 他不是演员，也不是歌星]
+        answer: 0
+
+  - code: 六45
+    title: {zh: 不但不⋯⋯，反而⋯⋯, en: "不但不⋯⋯，反而⋯⋯: 'not only not…, but on the contrary…'"}
+    structure: subject + 不但不 / 不但没（有）+ expected result，反而 + opposite result
+    explanation: |
+      This pattern says that the expected thing did not happen and the opposite did: "far from…, in fact…".
+      The first clause uses 「不但不」 (or 「不但没有」 for past events); the second uses 「反而」:
+
+      「观众不但没有少，反而越来越多了。」
+      「他不但不生气，反而笑了。」
+
+      「反而」 can also be used alone after a contrast: 「下雨了，天气反而更热了。」
+    examples:
+      - {zh: 这部电影上映以后，观众不但没有少，反而越来越多了。, en: "After the film opened, audiences didn't fall off; they grew."}
+      - {zh: 批评的人越多，他不但不生气，反而更努力了。, en: "The more people criticised him, the harder he worked, rather than being upset."}
+      - {zh: 很多香港歌手不但没有多唱粤语歌，反而多唱普通话的歌。, en: "Many Hong Kong singers didn't sing more in Cantonese; instead they sang more in Mandarin."}
+    exercises:
+      - id: g-六45-p1
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "这部续集{1}比第一部好，{2}更难看了。"
+        answers: {1: [不但没有, 不但不], 2: [反而]}
+        word_bank: [不但没有, 反而, 究竟]
+      - id: g-六45-p2
+        type: sentence_order
+        prompt: {zh: 把句子排成一段话。}
+        sentences: [很多人以为手机会让电影院越来越少，, 可是电影院不但没有少，, 反而越来越多了。]
+
+  - code: 四12
+    title: {zh: 的确、反而、竟然、究竟, en: "的确, 反而, 竟然, 究竟: adverbs of attitude"}
+    structure: subject + 的确 / 竟然 / 究竟 + verb phrase
+    explanation: |
+      These adverbs show the speaker's attitude:
+
+      - **的确** "indeed, really": confirms something. 「国产电影的质量的确提高了。」
+      - **反而** "on the contrary": the opposite of what was expected (see above).
+      - **竟然** "to one's surprise": something unexpected. 「这部小成本电影竟然成了票房冠军。」
+      - **究竟** "after all, exactly": in questions, it asks for the real answer and sounds insistent.
+        「这部电影究竟好在哪里？」 It is a written equivalent of 「到底」.
+    examples:
+      - {zh: 这部电影的画面的确很美。, en: "The images in this film really are beautiful."}
+      - {zh: 一个三十年以前的游戏，竟然又火了。, en: "Amazingly, a thirty-year-old game has become popular again."}
+      - {zh: 你究竟喜欢哪一部？, en: "Which one do you actually like?"}
+    exercises:
+      - id: g-四12-p1
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "他说这部电影好看，看了以后，{1}很好看。可是第二部{2}为什么这么受欢迎，我还是不明白。"
+        answers: {1: [的确], 2: [究竟]}
+        word_bank: [的确, 究竟, 竟然]
+      - id: g-四12-p2
+        type: multiple_choice
+        prompt: {zh: 哪个词表示 “to one's surprise”？}
+        options: [竟然, 的确, 究竟]
+        answer: 0

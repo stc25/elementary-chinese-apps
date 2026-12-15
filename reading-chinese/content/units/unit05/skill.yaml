@@ -1,0 +1,184 @@
+points:
+  - title: {zh: 用好词典, en: "Using a dictionary well"}
+    checked: [以, 拼音, 部首, 笔画, 手写, 输入, 检字, 查, 多音字, 词性, 例句, 著, 著称, 为, 系, 长, 部首检字, 词条, 摄像头, 识别, 宀, 艹, 扌, 纟, 第, 偏旁, 画, 音, 笔顺]
+    explanation: |
+      A dictionary app such as Pleco gives you three ways in. Choose the one that fits what you know:
+
+      | You know … | Look it up by … | How |
+      |---|---|---|
+      | the pronunciation | **pinyin** | type it, with or without tones: 「zhucheng」 finds 「著称」 |
+      | nothing but the shape | **handwriting** (手写) | draw it with a finger; the stroke order needn't be perfect, but the number of strokes helps |
+      | the shape, on paper | **radical** (部首检字) | find the radical, then count the remaining strokes |
+      | the text is on a screen or a page | **copy or camera** | paste it, or point the camera at it (OCR) |
+
+      Looking a word up is only half the job. Then **choose the right entry**:
+
+      1. **Look up the word, not the character.** 「著」 alone has several meanings; 「著称」 has one.
+         Most apps show the words a character is part of: pick the one in your text.
+      2. **Watch for characters with two readings** (多音字). In entries, 「为」 is often **wéi** (is, as)
+         rather than wèi (for); 「系」 can be **xì** (department; is) or jì (to tie).
+      3. **Match the part of speech.** If the gap in the sentence needs a verb, skip the noun senses.
+      4. **Read an example.** Does the example sentence look like yours? If not, try the next sense.
+
+      Don't look up every new word: guess first (Unit 4), and look up the words the main point depends on.
+    examples:
+      - {zh: 杭州以西湖著称。, en: "Hangzhou is known for West Lake."}
+    exercises:
+      - id: sk-q1
+        type: multiple_choice
+        prompt: {en: "You see a character in a printed book and have no idea how to say it. Which look-up method do you need?"}
+        options: ["handwriting, radical or camera", "pinyin", "none: it must be a name"]
+        answer: 0
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "「东部为平原」 Your dictionary gives 为 as wèi 'for' and wéi 'to be; to act as'. Which fits?"}
+        options: ["wéi, 'to be'", "wèi, 'for'"]
+        answer: 0
+      - id: sk-q3
+        type: multiple_choice
+        prompt: {en: "You meet 「著作」 in a sentence. What should you look up?"}
+        options: ["著作, the whole word", "著 and 作 separately", "only 著"]
+        answer: 0
+        checked: [作, 著]
+      - id: sk-q4
+        type: sentence_order
+        prompt: {en: "Put the steps of a radical look-up in order."}
+        sentences: ["Find the radical of the character.", "Count the radical's strokes and find it in the list.",
+                    "Count the remaining strokes.", "Pick the character from the short list.",
+                    "Choose the sense that fits your sentence."]
+
+  - title: {zh: 认出专名, en: "Recognising proper names"}
+    checked: [专名, 书名号, 今, 字, 号, 姓, 名, 省, 市, 县, 江, 河, 湖, 山, 寺, 园, 桥, 朝, 国, 教授, 先生, 梦溪笔谈, 沈括, 存中, 镇江, 润州, 灵隐寺, 王, 李, 陈, 张, 刘, 杭, 浙江省, 杭州市, 西湖]
+    explanation: |
+      Encyclopedia entries are full of names, and a name you don't recognise can look like a string of
+      unknown words. These clues tell you that you are looking at a name, so you can read on without
+      looking it up:
+
+      | Clue | Name of … | Examples |
+      |---|---|---|
+      | 「《》」 around it | a book, a journal, a list | 「《梦溪笔谈》」, 「《世界遗产名录》」 |
+      | ends in 省, 市, 县, 江, 河, 湖, 山, 寺, 园, 桥 | a place | 「浙江省」, 「钱塘江」, 「灵隐寺」, 「梦溪园」 |
+      | ends in 朝 or 国, or 宋, 唐, 明, 清 | a dynasty or a state | 「秦朝」, 「北宋」, 「辽国」 |
+      | a common surname + one or two characters, then dates or a title | a person | 「沈括（1031—1095）」, 「陈教授」 |
+      | 「今」 + a modern name in brackets | an old place name | 「润州（今江苏镇江）」 |
+
+      People in imperial China often had several names. An entry gives them at the start:
+      「沈括……，字存中」: 「字」 introduces the courtesy name, taken as an adult.
+    examples:
+      - {zh: 沈括，字存中，钱塘（今浙江杭州）人。, en: "Shen Kuo, courtesy name Cunzhong, was from Qiantang (present-day Hangzhou, Zhejiang)."}
+    exercises:
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "「他晚年住在江宁（今江苏南京）。」 What is 江宁?"}
+        options: ["an old name for Nanjing", "a river in Jiangsu", "a person's name"]
+        answer: 0
+        checked: [江宁, 江苏, 南京, 晚年]
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "「苏轼，字子瞻，北宋文学家。」 What is 子瞻?"}
+        options: ["Su Shi's courtesy name", "his birthplace", "the title of his book"]
+        answer: 0
+        checked: [苏轼, 子瞻, 文学家]
+      - id: sk-q7
+        type: matching
+        prompt: {en: "What kind of name is each?"}
+        pairs:
+          - [《史记》, "a book"]
+          - [唐朝, "a dynasty"]
+          - [灵隐寺, "a temple"]
+          - [钱塘江, "a river"]
+        checked: [史记]
+
+  - title: {zh: 外国名字：音译和意译, en: "Foreign names: sound and meaning"}
+    checked: [校友, 斯, 尔, 克, 德, 特, 亚, 利, 伊, 维, 拉, 尼, 巴, 布, 马, 罗, 普, 森, 顿, 登, 卡, 莎士比亚, 纽约, 冰岛, 硅谷, 新西兰, 剑河, 剑, 桥, 牛, 津, 康, 牛顿, 达尔文, 爱因斯坦, 伦敦, 李约瑟, 牛津, 剑桥, 康桥, 霍金, 奥斯汀, 哈佛, 莎, 士, 比, 坦, 文, 敦, 约, 瑟, 冰, 岛, 硅, 谷, 西兰, 新, 可口可乐, 音]
+    explanation: |
+      Foreign names are written in one of three ways:
+
+      | Method | How | Examples |
+      |---|---|---|
+      | **音译** (by sound) | characters chosen for their sound; the meaning doesn't matter | 「牛顿」 Newton, 「达尔文」 Darwin, 「爱因斯坦」 Einstein, 「伦敦」 London |
+      | **意译** (by meaning) | each part translated | 「牛津」 Ox-ford, 「冰岛」 Ice-land, 「硅谷」 Silicon Valley |
+      | half and half | one part by sound, one by meaning | 「剑桥」 Cam (sound) + bridge, 「新西兰」 New (meaning) + Zealand |
+
+      A transliterated name is a string of characters that **make no sense together**. A small set of
+      characters is used again and again for sound, so learn to recognise them:
+
+      > 斯 尔 克 德 特 亚 利 伊 维 拉 尼 巴 布 马 罗 普 森 顿 登 卡
+
+      If three or four of these come together (「莎士比亚」, 「奥斯汀」), you are almost certainly
+      looking at a foreign name. Say it aloud in pinyin: 「Shāshìbǐyà」 → Shakespeare.
+
+      Some foreigners chose a Chinese name for themselves. Joseph Needham's 「李约瑟」 has the common
+      surname 李 and the sound of "Joseph"; such a name looks Chinese, so the entry usually gives the
+      original name in brackets.
+    examples:
+      - {zh: 牛顿和达尔文都是剑桥大学的校友。, en: "Newton and Darwin were both at Cambridge."}
+    exercises:
+      - id: sk-q8
+        type: multiple_choice
+        prompt: {en: "「哈佛大学」 How is 哈佛 written?"}
+        options: ["by sound (Harvard)", "by meaning", "half by sound, half by meaning"]
+        answer: 0
+        checked: [哈佛]
+      - id: sk-q9
+        type: multiple_choice
+        prompt: {en: "Which of these is most likely a transliterated foreign name?"}
+        options: [马克斯, 博物馆, 名胜]
+        answer: 0
+        checked: [马克斯]
+      - id: sk-q10
+        type: matching
+        prompt: {en: "Say each name aloud and match it with the English."}
+        pairs:
+          - [莎士比亚, "Shakespeare"]
+          - [霍金, "Hawking"]
+          - [奥斯汀, "Austen"]
+          - [纽约, "New York"]
+
+  - title: {zh: 年代和朝代, en: "Dates and dynasties"}
+    checked: [公元前, 公元, 世纪, 年代, 初, 末, 中期, 后期, 秦朝, 汉朝, 隋朝, 唐朝, 宋朝, 元朝, 明朝, 清朝, 北宋, 南宋, 朝代, 约, 今, 前, 民国, 中华民国, 王朝]
+    explanation: |
+      Entries give dates in a few fixed ways:
+
+      | Chinese | English |
+      |---|---|
+      | 「公元前221年」 | 221 BC |
+      | 「公元605年」, or just 「605年」 | AD 605 |
+      | 「1031—1095」 (a long dash) | 1031–1095 |
+      | 「13世纪」, 「20世纪初」, 「19世纪末」 | the 13th century, the early 20th, the late 19th |
+      | 「80年代」, 「20世纪80年代」 | the 1980s |
+      | 「约1209年」 | c. 1209 |
+
+      Chinese history is told by dynasty (朝代), so entries often date events by dynasty instead of by
+      year: 「北宋时期」, 「明朝初期」. You don't need to memorise every dynasty; these are the ones you will
+      meet most often:
+
+      | Dynasty | Dates | Note |
+      |---|---|---|
+      | 「秦朝」 | 221–207 BC | first unified empire |
+      | 「汉朝」 | 206 BC–AD 220 | |
+      | 「隋朝」 | 581–618 | built the Grand Canal |
+      | 「唐朝」 | 618–907 | |
+      | 「宋朝」 (北宋, 南宋) | 960–1279 | Hangzhou the capital from 1138 |
+      | 「元朝」 | 1271–1368 | |
+      | 「明朝」 | 1368–1644 | |
+      | 「清朝」 | 1644–1911 | the last dynasty |
+
+      A useful aid: 「秦汉隋唐宋元明清」, the main dynasties in order.
+    examples:
+      - {zh: 这座桥始建于明朝，20世纪80年代重新修建。, en: "The bridge was first built under the Ming and rebuilt in the 1980s."}
+    exercises:
+      - id: sk-q11
+        type: multiple_choice
+        prompt: {en: "「19世纪末」 When is this?"}
+        options: ["the late 19th century", "the early 19th century", "the end of the 1900s"]
+        answer: 0
+      - id: sk-q12
+        type: sentence_order
+        prompt: {en: "Put the dynasties in order, earliest first."}
+        sentences: [秦朝, 隋朝, 唐朝, 宋朝, 明朝, 清朝]
+      - id: sk-q13
+        type: multiple_choice
+        prompt: {en: "「公元前486年」 When is this?"}
+        options: ["486 BC", "AD 486", "486 years ago"]
+        answer: 0

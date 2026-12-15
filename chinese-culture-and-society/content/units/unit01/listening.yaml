@@ -1,0 +1,95 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 老饭馆里的厨师, en: "The chef at the old restaurant"}
+    audio: l1.mp3
+    lines:
+      - {speaker: yeqing, zh: 大家好，欢迎收听《叶晴聊文化》。今天我们来到了杭州一家有一百多年历史的老饭馆，请到了这里的厨师胡师傅。胡师傅，您好！}
+      - {speaker: chef, zh: 你好，叶晴！欢迎欢迎！}
+      - {speaker: yeqing, zh: 胡师傅，您做厨师多少年了？}
+      - {speaker: chef, zh: 我十八岁开始学做菜，到今年已经三十七年了。}
+      - {speaker: yeqing, zh: 很多外国朋友觉得中国菜很难做。您觉得，做好中国菜最重要的是什么？}
+      - {speaker: chef, zh: 我觉得首先是原料。我们每天早上五点就去市场，买最好的鱼和蔬菜。其次是火候。同一个菜，火大一点儿或者小一点儿，时间长一点儿或者短一点儿，味道就完全不一样。这个很难写在书上，要靠经验。}
+      - {speaker: yeqing, zh: 那什么样的菜才是地道的杭州菜呢？}
+      - {speaker: chef, zh: 杭州菜口味比较清淡，有一点儿甜，但是没有上海菜那么甜。我们讲究保留原料本来的鲜味，调料放得不多。}
+      - {speaker: yeqing, zh: 跟三十年前相比，现在客人的口味有没有变化？}
+      - {speaker: chef, zh: 变化很大！以前大家生活不好，喜欢吃油多、肉多的菜。现在客人更注意健康，常常让我们少放油、少放盐，还有人会问一个菜的热量高不高。所以我们的做法也在变。比如东坡肉，现在的油比以前少多了，吃了也容易消化。}
+      - {speaker: yeqing, zh: 最后，请您给第一次来杭州的朋友推荐两个菜吧。}
+      - {speaker: chef, zh: 那一定是东坡肉和龙井虾仁！一个浓，一个淡，正好。}
+      - {speaker: yeqing, zh: 好，谢谢胡师傅！听众朋友们，我们下次再见！}
+    glosses:
+      - [收听, shōutīng, "to listen to (a programme)"]
+      - [保留, bǎoliú, "to keep; to preserve"]
+      - [经验, jīngyàn, "experience"]
+      - [虾仁, xiārén, "shelled shrimp"]
+      - [听众, tīngzhòng, "listeners"]
+      - [鲜味, xiānwèi, "savoury taste; freshness"]
+      - [推荐, tuījiàn, "to recommend"]
+    pinyin_overrides: {间长: jiān cháng}
+    checked: [历史, 一百多年, 同一, 三十年前, 有没有, 盐, 聊]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "How long has Master Hu been a chef?"}
+        options: [三十七年, 十八年, 一百多年]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "What does he say is the most important thing, and what comes second?"}
+        options: [首先是原料，其次是火候, 首先是火候，其次是调料, 首先是经验，其次是市场]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 胡师傅觉得杭州菜比上海菜甜。}
+        answer: false
+      - id: l1-q4
+        type: true_false
+        statement: {zh: 现在的客人比以前更注意健康。}
+        answer: true
+      - id: l1-q5
+        type: true_false
+        statement: {zh: 胡师傅的饭馆现在不做东坡肉了。}
+        answer: false
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 说说中国茶, en: "About Chinese tea"}
+    audio: l2.mp3
+    lines:
+      - {speaker: narrator, zh: 中国是茶的故乡。几千年前，中国人就开始种茶、喝茶了。今天，我们请杭州的茶艺老师沈老师给大家介绍一下中国茶。}
+      - {speaker: teamaster, zh: 中国茶的种类很多，一般可以分成绿茶、红茶、乌龙茶等几大类。主要看茶叶有没有发酵，发酵了多少。绿茶不发酵，比如我们杭州的龙井，颜色是绿的，喝起来很清香。红茶是完全发酵的，颜色比较深，味道也比较浓。乌龙茶在中间，是半发酵的。云南的普洱茶比较特别，放的时间越长，往往越贵。}
+      - {speaker: narrator, zh: 很多人说，喝茶不只是喝东西，也是一种文化。}
+      - {speaker: teamaster, zh: 对。中国有自己的茶艺，讲究用什么水、什么杯子，水要多热，茶要泡多长时间。比如泡龙井，水不能太热，八十度左右最好，这样茶叶不会变苦。}
+      - {speaker: narrator, zh: 喝茶也有一些有意思的习俗吧？}
+      - {speaker: teamaster, zh: 是的。在广东，人们早上喜欢去喝早茶，一边喝茶，一边吃点心，常常一坐就是一两个小时。还有，别人给你倒茶的时候，你可以用两个手指在桌子上轻轻敲两下，表示感谢。听说，这个习俗跟清朝的一位皇帝有关系。}
+      - {speaker: narrator, zh: 下次喝茶的时候，你也可以试一试。}
+    glosses:
+      - [故乡, gùxiāng, "home; birthplace"]
+      - [种类, zhǒnglèi, "kind; type"]
+      - [清香, qīngxiāng, "delicate fragrance"]
+      - [泡, pào, "to steep; to make (tea)"]
+      - [早茶, zǎochá, "morning tea (with dim sum)"]
+      - [点心, diǎnxin, "dim sum; snacks"]
+      - [手指, shǒuzhǐ, "finger"]
+      - [敲, qiāo, "to knock; to tap"]
+      - [皇帝, huángdì, "emperor"]
+    checked: [分成, 几千年前, 有没有, 有关系]
+    exercises:
+      - id: l2-q1
+        type: matching
+        prompt: {en: "Match each kind of tea with what Ms Shen says about it."}
+        pairs: [[绿茶, "not fermented"], [红茶, "fully fermented"], [乌龙茶, "half fermented"], [普洱茶, "often dearer the longer it is kept"]]
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "Why should the water for Longjing tea not be too hot?"}
+        options: [茶叶会变苦, 茶会变红, 杯子会坏]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 喝早茶的时候，人们一边喝茶一边吃点心。}
+        answer: true
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "What can you do when someone pours tea for you?"}
+        options: [用手指轻轻敲桌子表示感谢, 马上站起来, 把茶杯拿起来]
+        answer: 0

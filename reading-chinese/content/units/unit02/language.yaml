@@ -1,0 +1,195 @@
+points:
+  - code: 六19
+    title: {zh: 据, en: "据: according to (a source)"}
+    structure: 据 + source (+ verb), …
+    checked: [介绍, 了解, 统计, 公司, 人口, 万, 老龄, 超, 人次]
+    explanation: |
+      News reports always say where their information comes from. 「据」 (according to) introduces the
+      source, usually at the start of the sentence:
+
+      - 「据 + noun」: 「据新华社报道」 (according to a Xinhua report), 「据市气象台消息」.
+      - 「据 + verb」 in fixed phrases: 「据报道」 (according to reports), 「据介绍」 (according to what we
+        were told), 「据了解」 (it is understood that), 「据统计」 (according to statistics).
+      - 「据悉」: it is reported / understood that (the source is not named).
+
+      Two verbs report what someone said: 「称」 (to state, to claim) and 「表示」 (to say, to indicate).
+      Both are followed directly by the words reported, often after a comma: 「发言人称，……」.
+      「称」 is neutral in news, but it can also suggest that the claim has not been checked.
+    examples:
+      - {zh: 据新华社报道，春运期间全国旅客出行将超90亿人次。, en: "According to Xinhua, there will be over 9 billion passenger trips nationwide during the Spring Festival travel season."}
+      - {zh: 据统计，本市60岁以上的老人约有200万。, en: "According to statistics, there are about two million people over 60 in the city."}
+      - {zh: 公司发言人表示，此次事故的原因正在调查中。, en: "The company spokesperson said the cause of the accident is under investigation."}
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "「据悉，新线路将于明年开通。」 What does 据悉 tell you?"}
+        options: ["The information comes from a source that is not named.", "The reporter saw it happen.", "The information is wrong."]
+        answer: 0
+      - id: l1-q2
+        type: select_word
+        prompt: {en: "「据市气象台消息，降雨将持续到周五。」 Which words name the source?"}
+        tokens: [据, 市气象台, 消息，, 降雨, 将, 持续到周五]
+        answer: [1, 2]
+        explanation: {en: "「据」 introduces the source: 「市气象台消息」 (news from the city weather station)."}
+        checked: [持续, 降雨, 气象台]
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "Which two verbs introduce what someone said?"}
+        options: ["称 and 表示", "据 and 将", "与 and 并"]
+        answer: 0
+
+  - code: 五10
+    title: {zh: 将, en: "将: will (written future)"}
+    structure: 将 + verb; 将于 + time + verb
+    checked: [于, 已, 已经, 开放, 结束, 举行, 增开, 食堂, 今日]
+    explanation: |
+      「将」 before a verb is the written way to say something will happen (spoken 会 or 要). With a time,
+      news often writes 「将于」 + time + verb: 「将于3月5日召开」 (will be held on 5 March); 「于」 is the
+      written 在.
+
+      Its partner for the past is 「已」 (written 已经): 「已开通」 (has opened). Together, 「已」 and 「将」
+      tell you what has happened and what is still to come, which is often what a reader most needs.
+
+      Don't confuse it with 「将」 used like 把 (将 + object + verb), which you will meet later:
+      「将门关上」 (close the door). If a noun follows 「将」, it is probably the 把 use.
+    examples:
+      - {zh: 新的老年食堂将于明年1月开放。, en: "The new canteens for older people will open in January next year."}
+      - {zh: 春运已于今日开始，将持续40天。, en: "The Spring Festival travel season began today and will last 40 days."}
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "「两会将于3月5日召开。」 When is the meeting?"}
+        options: ["It will begin on 5 March.", "It began on 5 March.", "It was cancelled on 5 March."]
+        answer: 0
+      - id: l2-q2
+        type: matching
+        prompt: {en: "Match the written words with their spoken equivalents."}
+        pairs:
+          - [将, 会 / 要]
+          - [已, 已经]
+          - [于, 在]
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 「新线路已开通」的意思是新线路还没有开通。}
+        answer: false
+
+  - code: 六20
+    focus: 与
+    title: {zh: 与, en: "与: and, with (written)"}
+    structure: A 与 B; 与 + person + verb
+    checked: [相比, 合作, 签署, 协议, 大学, 增长, 去年, 之间, 运河]
+    explanation: |
+      「与」 is the written 和. It links two nouns (「本市与临江市」) and also means "with": 「与……合作」
+      (to cooperate with), 「与……相比」 (compared with).
+
+      In titles and headlines it joins two topics: 「新闻标题与短讯」 (headlines and short news).
+    examples:
+      - {zh: 本市与临江市之间开通了高铁。, en: "A high-speed line has opened between the city and Linjiang."}
+      - {zh: 与去年相比，乘客增长了两成。, en: "Compared with last year, passenger numbers have grown by 20%."}
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {en: "「与去年同期相比」 What does this phrase mean?"}
+        options: ["compared with the same period last year", "together with last year", "since the same period last year"]
+        answer: 0
+      - id: l3-q2
+        type: gap_fill
+        text: "运河大学{1}剑桥大学签署了合作协议。"
+        answers: {1: [与, 和]}
+        word_bank: [与, 并, 均]
+
+  - code: 四19
+    focus: 并、以及
+    title: {zh: 并、以及, en: "并 and 以及: and (also)"}
+    structure: verb 并 verb; A、B 以及 C
+    checked: [通过, 讨论, 设备, 电动车, 报道, 学生, 老师, 公交, 延长, 运行]
+    explanation: |
+      Written Chinese has different words for "and", depending on what they join:
+
+      | Word | Joins | Example |
+      |---|---|---|
+      | 「与」, 「及」 | nouns | 「学生及老师」 |
+      | 「以及」 | the last item of a list | 「高铁、地铁以及公交」 |
+      | 「并」 | verbs or clauses: "and also" | 「讨论并通过了计划」 |
+
+      「并」 joining two verbs is very common in news: the second action follows the first.
+      「并将」 means "and will also": 「春运期间还将增开列车，并将调整运行时间」.
+
+      Careful: 「并」 before a negative (「并不」, 「并没有」) means "not at all, actually not", a
+      different use.
+    examples:
+      - {zh: 会议讨论并通过了新的养老计划。, en: "The meeting discussed and approved the new plan for older people."}
+      - {zh: 本市的高铁、地铁以及公交都将延长运行时间。, en: "High-speed trains, the underground and buses in the city will all run longer hours."}
+    exercises:
+      - id: l4-q1
+        type: gap_fill
+        prompt: {en: "Choose the word that fits."}
+        text: "警方已抓获嫌疑人，{1}将继续调查。"
+        answers: {1: [并]}
+        word_bank: [并, 与, 以及]
+        checked: [警方, 抓获, 嫌疑人, 继续, 调查]
+      - id: l4-q2
+        type: select_word
+        prompt: {en: "「社区将定期上门看望老人，并为他们安装紧急呼叫设备。」 Select the word that links the two actions."}
+        tokens: [社区, 将, 定期, 上门, 看望老人，, 并, 为他们, 安装, 紧急呼叫设备。]
+        answer: 5
+        checked: [定期, 上门, 看望, 安装, 紧急, 呼叫]
+
+  - beyond: 均、皆
+    title: {zh: 均、皆, en: "均 and 皆: all (written)"}
+    structure: subject + 均 / 皆 + verb
+    checked: [名, 受伤, 送往, 医院, 人人, 知, 皆知, 有所, 下降, 未]
+    explanation: |
+      「均」 and 「皆」 are written forms of 「都」 (all, both). Like 都, they come before the verb and look
+      back at a plural subject: 「三名伤者均已送往医院」 (all three injured have been taken to hospital).
+
+      「均」 is common in news and official texts; it also means "average" in words like 「人均」 (per
+      person). 「皆」 is more literary and appears in set phrases: 「人人皆知」 (everyone knows).
+    examples:
+      - {zh: 三名伤者均已送往医院。, en: "All three injured have been taken to hospital."}
+      - {zh: 两地的租金均有所下降。, en: "Rents in both places have fallen somewhat."}
+    exercises:
+      - id: l5-q1
+        type: multiple_choice
+        prompt: {en: "「乘客均未受伤」 What happened to the passengers?"}
+        options: ["None of them was injured.", "Some were injured.", "All were injured."]
+        answer: 0
+        explanation: {en: "「均」 = 都; 「未」 = 没有: none of the passengers was injured."}
+      - id: l5-q2
+        type: matching
+        prompt: {en: "Match the written words with their spoken equivalents."}
+        pairs:
+          - [均, 都]
+          - [与, 和]
+          - [此次, 这次]
+          - [未, 没有]
+
+  - beyond: headline style
+    title: {zh: 标题的语言, en: "The grammar of headlines"}
+    checked: [遭, 致, 获, 拟, 引, 超, 受, 某, 男子, 被撞, 一地, 起, 明起, 抓获, 逆行, 新规]
+    explanation: |
+      Headlines are not just shortened sentences: they have their own grammar.
+
+      - **No 了.** Headlines are written in the present: 「新线今日开通」 (new line opens today).
+      - **被 is often dropped,** or replaced by 遭 / 受: 「一男子骑车被撞」, 「粤东遭暴雨袭击」.
+      - **Numbers are approximate:** 「超千万」 (over ten million), 「近百人」 (nearly a hundred).
+      - **起 after a time** means "from … on": 「明起」 (from tomorrow), 「1月起」 (from January).
+      - **Unnamed people and places:** 「一男子」 (a man), 「某地」 (a certain place), 「多地」 (many places).
+
+      To read a headline as a sentence, add the subject, 了 for past events, and 的 where a description
+      runs into a noun.
+    examples:
+      - {zh: 一男子骑车逆行被撞, en: "A man riding (a bicycle) the wrong way is hit (by a car)."}
+      - {zh: 本市1月起实施新规, en: "The city's new rules take effect from January."}
+    exercises:
+      - id: l6-q1
+        type: multiple_choice
+        prompt: {en: "「本市1月起实施新规」 When do the new rules start?"}
+        options: ["from January", "until January", "they started last January"]
+        answer: 0
+      - id: l6-q2
+        type: multiple_choice
+        prompt: {en: "「春运首日发送旅客超千万人次」 How many trips were there?"}
+        options: ["more than ten million", "exactly ten million", "nearly a thousand"]
+        answer: 0
+        checked: [首日, 发送, 旅客, 人次]

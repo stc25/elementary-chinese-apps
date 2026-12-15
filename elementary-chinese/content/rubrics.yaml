@@ -1,0 +1,131 @@
+# Rubrics for LLM feedback on writing and chat. Scores run from 1 to 4.
+# The descriptors are written for the course's target level (A2+ to B1); 3 means "at the expected level".
+
+rubrics:
+  email:
+    title: Formal and semi-formal emails and messages
+    criteria:
+      - id: task
+        name: Task completion
+        levels:
+          1: Most required points are missing or unclear.
+          2: Some required points are covered; others are missing or unclear.
+          3: All required points are covered clearly.
+          4: All points are covered clearly, with relevant detail.
+      - id: range
+        name: Vocabulary and grammar range
+        levels:
+          1: Very basic words and sentences only; meaning often unclear.
+          2: Simple words and patterns; little use of the unit's target language.
+          3: Uses some of the unit's target vocabulary and patterns appropriately.
+          4: Uses a good range of target language, including linked sentences.
+      - id: accuracy
+        name: Accuracy
+        levels:
+          1: Frequent errors make the text hard to follow.
+          2: Errors are noticeable, but the meaning is mostly clear.
+          3: Some errors, but they rarely affect meaning.
+          4: Few errors; the text reads naturally.
+      - id: register
+        name: Organisation and register
+        levels:
+          1: No clear structure; the register is wrong for the reader.
+          2: Some structure; the register is inconsistent.
+          3: Clear structure with appropriate opening, closing and politeness.
+          4: Well organised and consistently appropriate for the reader.
+
+  report:
+    title: Reports and summaries
+    criteria:
+      - id: task
+        name: Task completion
+        levels:
+          1: Most required points are missing or unclear.
+          2: Some required points are covered; others are missing or unclear.
+          3: All required points are covered clearly.
+          4: All points are covered clearly, with relevant detail.
+      - id: range
+        name: Vocabulary and grammar range
+        levels:
+          1: Very basic words and sentences only; meaning often unclear.
+          2: Simple words and patterns; little use of the unit's target language.
+          3: Uses some of the unit's target vocabulary and patterns appropriately.
+          4: Uses a good range of target language, including linked sentences.
+      - id: accuracy
+        name: Accuracy
+        levels:
+          1: Frequent errors make the text hard to follow.
+          2: Errors are noticeable, but the meaning is mostly clear.
+          3: Some errors, but they rarely affect meaning.
+          4: Few errors; the text reads naturally.
+      - id: organisation
+        name: Organisation and objectivity
+        levels:
+          1: No clear structure; opinions and facts are mixed up.
+          2: Some structure, but points are listed without links, or the writer takes sides.
+          3: Clear structure; different views are reported fairly and linked.
+          4: Well organised, balanced and concise, with clear links between points.
+
+  presentation:
+    title: Presentation scripts and spoken reports
+    criteria:
+      - id: task
+        name: Task completion
+        levels:
+          1: Most required points are missing or unclear.
+          2: Some required points are covered; others are missing or unclear.
+          3: All required points are covered clearly.
+          4: All points are covered clearly, with relevant detail.
+      - id: range
+        name: Vocabulary and grammar range
+        levels:
+          1: Very basic words and sentences only; meaning often unclear.
+          2: Simple words and patterns; little use of the unit's target language.
+          3: Uses some of the unit's target vocabulary and patterns appropriately.
+          4: Uses a good range of target language, including linked sentences.
+      - id: accuracy
+        name: Accuracy
+        levels:
+          1: Frequent errors make the text hard to follow.
+          2: Errors are noticeable, but the meaning is mostly clear.
+          3: Some errors, but they rarely affect meaning.
+          4: Few errors; the text reads naturally.
+      - id: delivery
+        name: Structure and register
+        levels:
+          1: No clear structure; the register is wrong for the audience.
+          2: Some structure, but little signposting; the register is inconsistent.
+          3: Clear structure with signposting (首先、其次、总之); polite, formal register suited to the audience.
+          4: Well signposted and easy to follow when heard; consistently appropriate and courteous.
+
+  conversation:
+    title: Text-based role-play conversations
+    criteria:
+      - id: task
+        name: Goals achieved
+        levels:
+          1: Few of the conversation goals were achieved.
+          2: Some goals were achieved, with help from the other speaker.
+          3: Most goals were achieved independently.
+          4: All goals were achieved, and the learner moved the conversation forward.
+      - id: range
+        name: Vocabulary and grammar range
+        levels:
+          1: Isolated words and very short phrases.
+          2: Short, simple sentences; little use of target language.
+          3: Uses some target vocabulary and patterns appropriately.
+          4: Uses a good range of target language, including linked sentences.
+      - id: accuracy
+        name: Accuracy
+        levels:
+          1: Frequent errors make messages hard to understand.
+          2: Errors are noticeable, but the meaning is mostly clear.
+          3: Some errors, but they rarely affect meaning.
+          4: Few errors; messages read naturally.
+      - id: interaction
+        name: Interaction
+        levels:
+          1: Replies rarely connect to what the other person said.
+          2: Replies to questions but rarely asks or follows up.
+          3: Replies appropriately, asks questions and follows up.
+          4: Keeps the conversation going naturally, with appropriate politeness.

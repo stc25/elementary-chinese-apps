@@ -1,0 +1,42 @@
+tasks:
+  - id: t1
+    title: {en: "A policy brief in English"}
+    text: r1
+    task:
+      en: |
+        Your research group is planning a study of community participation in urban renewal in China, and
+        your partners have sent you the Linjiang notice (Text 1). Write a short brief in English for
+        colleagues who don't read Chinese:
+
+        - **what the policy wants to achieve**, and which compounds it covers;
+        - **how**: the main kinds of work, and how they are funded;
+        - **the role of residents**: what they decide, and when;
+        - **who is responsible**, and the main deadlines.
+
+        Keep to the facts in the notice; leave out the formulas.
+    length: {min: 100, max: 220}
+    rubric: summary
+    key_points:
+      - {id: k1, en: "Aim: improve living conditions and the quality of the city by renovating 120 old compounds (about 36,000 households) in 2026, mainly those built before the end of 2000; based on the State Council's 2020 guidance."}
+      - {id: k2, en: "Three kinds of work: basic (water, power, gas, roads; repairing stairwells, walls and roofs), improvement (lifts, parking, barrier-free access; clearing clutter and illegal structures), upgrading (elderly care, childcare, markets, greenery)."}
+      - {id: k3, en: "Funding: city subsidy of up to 3 million yuan per compound and 200,000 yuan per lift; districts add matching funds."}
+      - {id: k4, en: "Residents: participation is voluntary; consulted through councils and questionnaires; a plan needs the agreement of at least two thirds of owners and must be displayed for at least 7 days; no work without their agreement."}
+      - {id: k5, en: "Responsibility and deadlines: districts and departments implement; the city housing and urban–rural construction bureau coordinates and reports quarterly; district plans due by 31 March 2026; no noisy work 10 pm–6 am."}
+    model_answer:
+      en: |
+        **Aim.** In 2026 Linjiang plans to renovate 120 old residential compounds (about 36,000
+        households), mainly those built before the end of 2000, to improve living conditions. The notice
+        implements the State Council's 2020 guidance on renovating old urban compounds.
+
+        **How.** There are three kinds of work: basic repairs (water, power, gas, roads, unsafe
+        stairwells, walls and roofs); improvements (lifts, parking, barrier-free access, clearing clutter
+        and illegal structures); and, where possible, upgrades such as elderly-care and childcare
+        services and more green space. The city pays up to 3 million yuan per compound and 200,000 yuan
+        per new lift; districts add their own funds.
+
+        **Residents.** Participation is voluntary. Residents are consulted through councils and
+        questionnaires; a plan needs the agreement of at least two thirds of the owners and must be on
+        public display for at least seven days. Work may not start without their agreement.
+
+        **Responsibility.** Districts carry the work out; the city housing bureau coordinates and
+        publishes progress every quarter. District plans are due by 31 March 2026.

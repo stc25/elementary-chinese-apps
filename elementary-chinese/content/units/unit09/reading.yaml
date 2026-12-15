@@ -1,0 +1,127 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 看病流程, en: "How to see a doctor"}
+    lines:
+      - zh: 运河区人民医院　门诊就诊指南
+      - zh: 一、挂号：请先在手机上关注本院公众号，或者在一楼的自助机上挂号。第一次来的病人需要办一张就诊卡，外国人请带好护照。
+      - zh: 二、选科室：发烧、咳嗽、嗓子疼、肚子不舒服，请挂内科；外伤请挂外科。不知道挂哪个科，可以先问一楼服务台的护士。
+      - zh: 三、看病：挂号以后，请到二楼内科门诊等候叫号。看病时请告诉医生您对什么药物过敏。
+      - zh: 四、检查和付费：如果医生让您验血或者做其他检查，请先在自助机上付费，再去检查。有医保的病人可以直接用医保付费。
+      - zh: 五、拿药：在一楼药房拿药。西药和中药在不同的窗口。
+      - zh: 门诊时间：周一到周日　8:00—17:00
+      - zh: 急诊二十四小时开放。如果病情严重，比如呼吸困难、发烧很严重，请马上去急诊。
+    glosses:
+      - [流程, liúchéng, procedure]
+      - [就诊, jiùzhěn, to see a doctor]
+      - [指南, zhǐnán, guide]
+      - [关注, guānzhù, to follow (an account)]
+      - [本院, běn yuàn, this hospital]
+      - [公众号, gōngzhònghào, official (WeChat) account]
+      - [自助机, zìzhùjī, self-service machine]
+      - [就诊卡, jiùzhěnkǎ, patient card]
+      - [科室, kēshì, department]
+      - [咳嗽, késou, to cough]
+      - [外伤, wàishāng, injury]
+      - [外科, wàikē, surgery (department)]
+      - [服务台, fúwùtái, information desk]
+      - [等候, děnghòu, to wait]
+      - [叫号, jiào hào, to call numbers]
+      - [付费, fùfèi, to pay]
+      - [验血, yànxuè, blood test]
+      - [药房, yàofáng, pharmacy]
+      - [西药, xīyào, Western medicine]
+      - [窗口, chuāngkǒu, counter; window]
+      - [开放, kāifàng, to be open]
+      - [病情, bìngqíng, condition (of an illness)]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What does a foreign patient need to bring on their first visit?"}
+        options: [护照, 学生证, 银行卡]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "Alex has a fever and a sore throat. Which department should she register with?"}
+        options: [内科, 外科, 急诊]
+        answer: 0
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 看病的时候，应该告诉医生自己对什么药物过敏。}
+        answer: true
+      - id: r1-q4
+        type: true_false
+        statement: {zh: 中药和西药在一个窗口拿。}
+        answer: false
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "When should you go straight to A&E?"}
+        options: [呼吸困难或者发烧很严重, 嗓子有点疼, 不知道挂哪个科]
+        answer: 0
+
+  - id: r2
+    kind: article
+    title: {zh: 技术支持的邮件, en: "An email from IT support"}
+    lines:
+      - zh: 主题：关于课题组电脑中病毒的情况说明
+      - zh: 林晓老师：您好！
+      - zh: 您课题组的电脑上周五中了病毒，我们检查以后，把情况说明如下。
+      - zh: 一、原因：这台电脑的系统很久没有更新，有一个安全漏洞。病毒是通过一个邮件附件进来的，于是导致了部分文件损坏。
+      - zh: 二、损失：电脑硬件没有问题。三百多份问卷的数据中，十一月一日以前的数据有备份，没有损失。最近两个星期的数据文件损坏了，目前还打不开。
+      - zh: 三、修复：我们已经给电脑杀毒，并且更新了系统。损坏的文件，我们正在想办法修复，大约需要三到五个工作日。我们会尽力，但是不能保证都能修复。万一修不好，建议您按照纸质问卷重新输入。
+      - zh: 四、建议：为了防止数据丢失，请每天备份重要文件，最好同时保存在两个地方。另外，不认识的人发来的附件，千万不要打开。
+      - zh: 给您的研究带来不便，我们非常抱歉。有问题请随时联系我们。
+      - zh: 信息技术中心　吴明
+    glosses:
+      - [技术支持, jìshù zhīchí, technical support]
+      - [主题, zhǔtí, subject]
+      - [情况说明, qíngkuàng shuōmíng, report on the situation]
+      - [如下, rúxià, as follows]
+      - [系统, xìtǒng, (operating) system]
+      - [更新, gēngxīn, to update]
+      - [安全, ānquán, security]
+      - [通过, tōngguò, through]
+      - [附件, fùjiàn, attachment]
+      - [部分, bùfen, part; some]
+      - [目前, mùqián, at present]
+      - [工作日, gōngzuòrì, working day]
+      - [尽力, jìnlì, to do one's best]
+      - [保证, bǎozhèng, to guarantee]
+      - [按照, ànzhào, according to]
+      - [纸质, zhǐzhì, paper]
+      - [重新, chóngxīn, again; anew]
+      - [输入, shūrù, to enter (data)]
+      - [防止, fángzhǐ, to prevent]
+      - [保存, bǎocún, to save]
+      - [千万, qiānwàn, (by all means) never]
+      - [不便, búbiàn, inconvenience]
+      - [信息技术中心, xìnxī jìshù zhōngxīn, IT centre]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "How did the virus get into the computer?"}
+        options: [通过一个邮件附件, 通过一个软件, 通过一个网站]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 电脑的硬件也坏了。}
+        answer: false
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Which data was lost?"}
+        options: [最近两个星期的数据, 十一月一日以前的数据, 全部三百多份问卷的数据]
+        answer: 0
+      - id: r2-q4
+        type: true_false
+        statement: {zh: 技术人员保证所有文件都能修复。}
+        answer: false
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What does IT suggest if the files can't be repaired?"}
+        options: [按照纸质问卷重新输入, 买一台新电脑, 重新做一次问卷调查]
+        answer: 0
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {en: "Which piece of advice is in the email?"}
+        options: [每天备份，保存在两个地方, 每个星期更新一次系统, 不要用邮件发文件]
+        answer: 0

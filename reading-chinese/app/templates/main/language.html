@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, exercise %}
+{% block title %}Unit {{ n }} language and structure{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/exercises.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Language and structure</span> Structures of written Chinese</h1>
+<p class="lead">The structures you met in this unit's texts. The aim is to recognise them quickly when you read:
+  the practice asks you to find, match and interpret them, not to produce them.</p>
+
+<nav class="toc" aria-label="Language points">
+  <ol>
+    {% for p in points %}<li><a href="#g-{{ p.code or loop.index }}"><span lang="zh-Hans">{{ p.title.zh | script }}</span></a></li>{% endfor %}
+    {% if reviews %}<li><a href="#review">Review</a></li>{% endif %}
+  </ol>
+</nav>
+
+{% for p in points %}
+<section class="unit-section" id="g-{{ p.code or loop.index }}" aria-labelledby="g-{{ p.code or loop.index }}-title">
+  <h2 id="g-{{ p.code or loop.index }}-title">{{ p.title.en | zh(p.pinyin_overrides) }}
+    {% if p.code %}<span class="tag" title="Point in the HSK grammar standard">HSK {{ p.code }}</span>{% endif %}</h2>
+  {% if p.structure %}<p class="structure">{{ p.structure | zh(p.pinyin_overrides) }}</p>{% endif %}
+  <div class="prose">{{ p.explanation | rich(p.pinyin_overrides) }}</div>
+  {% if p.examples %}
+  <h3>Examples</h3>
+  <ul class="examples">
+    {% for e in p.examples %}
+    <li><p class="examples__zh">{{ e.zh | zh(p.pinyin_overrides) }}</p><p class="examples__en small">{{ e.en }}</p></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% if p.exercises %}
+  <h3>Practice</h3>
+  {% for ex in p.exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+  {% endif %}
+</section>
+{% endfor %}
+
+{% if reviews %}
+<section class="unit-section" id="review" aria-labelledby="review-title">
+  <h2 id="review-title">Review: patterns you have met before</h2>
+  {% for r in reviews %}
+  <div class="card">
+    <h3>{% if r.title %}{{ r.title.en | zh }}{% else %}HSK {{ r.code }}{% endif %}</h3>
+    <div class="prose">{{ r.note | rich }}</div>
+    <ul class="examples">
+      {% for e in r.examples %}
+      <li><p class="examples__zh">{{ e.zh | zh }}</p><p class="examples__en small">{{ e.en }}</p></li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

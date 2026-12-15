@@ -1,0 +1,40 @@
+unit: 9
+title: {zh: 出了问题, en: "Things go wrong"}
+hero: {image: unit09.jpg, alt: "On a rainy evening Xiao Zhang stares at a broken file on her screen as Professor Chen reassures her, while Lin Xiao hands medicine to Alex, who has a cold."}
+
+can_do:
+  - {id: cd1, en: "I can explain a problem and what caused it."}
+  - {id: cd2, en: "I can describe symptoms and understand a doctor's advice."}
+  - {id: cd3, en: "I can apologise and propose a solution."}
+  - {id: cd4, en: "I can understand a hospital guide and a technical support email."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 祸不单行, en: "Troubles never come singly"}
+  lines:
+    - {speaker: narrator, zh: 十一月中，问卷调查进行得很顺利。小张已经把三百多份问卷的数据都输进了电脑。}
+    - {speaker: narrator, zh: 可是一天早上，小张哭着给林晓打电话：她的电脑中了病毒，数据文件打不开了！更糟糕的是，最近两个星期的数据，她竟然一次也没有备份。}
+    - {speaker: narrator, zh: 林晓马上去找学校的技术人员。技术人员说，文件损坏得很严重，能不能修复，现在还不知道。}
+    - {speaker: narrator, zh: 就在这个时候，Alex也病了。她发烧、咳个不停、嗓子疼，晚上难受得一点儿也睡不着。}
+    - {speaker: narrator, zh: 第二天，林晓陪她去医院。挂号、看病、验血、拿药，前前后后花了一个上午。医生诊断是病毒性感冒，让她在家休息三天。}
+    - {speaker: narrator, zh: Alex很着急：访谈的录音还没整理完，数据又出了问题，计划恐怕要推迟了。}
+    - {speaker: narrator, zh: 可是林晓说：“有什么好着急的？身体最重要。万一文件修不好，纸质问卷都还在，大不了我们再输入一遍。”}
+    - {speaker: narrator, zh: 陈教授知道以后，干脆把整个计划推迟了两个星期。他说：“问题总算发现得早。以后所有的数据，每天都要备份！”}
+  glosses:
+    - [祸不单行, huò bù dān xíng, troubles never come singly]
+    - [进行, jìnxíng, to go (on); proceed]
+    - [顺利, shùnlì, smoothly]
+    - [输, shū, to enter (data); type in]
+    - [哭, kū, to cry]
+    - [中, zhòng, to be hit by (a virus)]
+    - [文件, wénjiàn, file]
+    - [技术人员, jìshù rényuán, technician]
+    - [咳个不停, ké ge bù tíng, to cough non-stop]
+    - [难受, nánshòu, unwell; uncomfortable]
+    - [验血, yànxuè, blood test]
+    - [病毒性感冒, bìngdúxìng gǎnmào, viral flu]
+    - [纸质, zhǐzhì, paper (version)]
+    - [大不了, dàbuliǎo, at worst]
+    - [输入, shūrù, to enter (data)]
+  audio: ep.mp3

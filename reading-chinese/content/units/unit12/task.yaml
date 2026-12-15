@@ -1,0 +1,48 @@
+tasks:
+  - id: t1
+    title: {en: "Reading notes on the article"}
+    text: r3
+    task:
+      en: |
+        Write reading notes in English on the whole article you read in Texts 1–3 (刘静, "New urban
+        residents, neighbourhood integration and belonging"), as you would for your own research. Use
+        these headings:
+
+        - **Question**: what the article asks, and the gap in research it addresses;
+        - **Method**: where, what data, how many;
+        - **Findings**: the main results (two or three);
+        - **Strength**: one thing the article does well, with a reason;
+        - **Weakness**: one limit of the evidence or the argument, with a reason.
+
+        Notes can be in short sentences. Quote one or two key Chinese terms in brackets where they help.
+        The strength and the weakness are your own judgement, but base them on what the article says.
+    length: {min: 120, max: 250}
+    rubric: analysis
+    key_points:
+      - {id: k1, en: "Question and gap: what affects new urban residents' sense of belonging in their neighbourhood, in what settings they interact with local residents, and how integration differs between kinds of neighbourhood; earlier research focused on jobs, household registration and income, and little on neighbourhood life and belonging."}
+      - {id: k2, en: "Method: fieldwork in two neighbourhoods in Linjiang (Qiaoxi: old compounds by the canal; Jingyuan: new commodity housing), 2024–25; a questionnaire (426 valid, 255 new residents, 171 locals) and 38 semi-structured interviews, plus observation."}
+      - {id: k3, en: "Findings: belonging is linked to length of residence and home ownership but most clearly to taking part in neighbourhood activities; interaction happens around children's schooling, the neighbourhood canteen and volunteering; in the old neighbourhood new residents join an existing network, in the new one residents build a community together."}
+      - {id: k4, en: "A reasoned strength, e.g. mixed methods (figures and interviews); a clear comparison of two kinds of neighbourhood; candid about its limits and careful hedging; challenges the 'economic integration first' view with evidence."}
+      - {id: k5, en: "A reasoned weakness, e.g. the survey shows correlation, not cause; only two neighbourhoods in one city; interviewees self-selected (mostly people who take part); local residents' views under-studied; belonging to a neighbourhood is not the same as to the city."}
+    model_answer:
+      en: |
+        **Question.** What shapes new urban residents' (新市民) sense of belonging (归属感) in their
+        neighbourhood, where do they interact with local residents, and does this differ by type of
+        neighbourhood? Earlier work focused on jobs, income and household registration rather than
+        neighbourhood life.
+
+        **Method.** Fieldwork in two Linjiang neighbourhoods, 2024–25: Qiaoxi (old compounds, low rents) and
+        Jingyuan (new commodity housing). Questionnaire (426 valid: 255 new residents, 171 locals);
+        38 semi-structured interviews; observation.
+
+        **Findings.** (1) Belonging rises with length of residence and home ownership, but is most clearly
+        linked to taking part in activities (3.85 for frequent participants vs 2.64 for those who never
+        do). (2) Contact happens through children's schooling, the neighbourhood canteen and volunteering.
+        (3) In Qiaoxi new residents join an existing network; in Jingyuan residents build one together.
+
+        **Strength.** Combines figures with interviews, so it shows both *that* participation and belonging
+        go together and *how* contact happens; the limitations are stated frankly.
+
+        **Weakness.** The survey shows correlation only (相关关系): people who already feel at home may
+        simply take part more, and the interviewees were mostly participants, so the role of activities may
+        be overestimated.

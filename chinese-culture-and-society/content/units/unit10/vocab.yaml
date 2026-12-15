@@ -1,0 +1,272 @@
+sets:
+  - id: v1
+    title: {zh: 文学作品, en: "Literary works"}
+    words:
+      - word: 著作
+        pinyin: zhùzuò
+        pos: n.
+        en: "(written) work; writings"
+        example: {zh: 鲁迅的著作，很多国家的人都读过。, en: "Lu Xun's writings are read in many countries."}
+      - word: 情节
+        pinyin: qíngjié
+        pos: n.
+        en: plot
+        example: {zh: 这部小说的情节很简单，可是人物写得特别好。, en: "The plot of this novel is simple, but the characters are very well drawn."}
+      - word: 人物
+        pinyin: rénwù
+        pos: n.
+        en: "character (in a story); figure"
+        example: {zh: 《红楼梦》里有几百个人。, en: "There are several hundred characters in Dream of the Red Chamber."}
+      - word: 角色
+        pinyin: juésè
+        pos: n.
+        en: "role; part"
+        example: {zh: 她在电影里演一个老师的角色。, en: "She plays the part of a teacher in the film."}
+      - word: 主题
+        pinyin: zhǔtí
+        pos: n.
+        en: "theme; subject"
+        example: {zh: 这本书的主题是家庭和爱情。, en: "The themes of this book are family and love."}
+      - word: 题材
+        pinyin: tícái
+        pos: n.
+        en: "subject matter; material"
+        example: {zh: 他的小说很多是农村题材。, en: "Many of his novels are about rural life."}
+      - word: 悲剧
+        pinyin: bēijù
+        pos: n.
+        en: tragedy
+        example: {zh: 这个故事最后是一个悲剧，读了让人很难过。, en: "The story ends in tragedy; it is sad to read."}
+      - word: 喜剧
+        pinyin: xǐjù
+        pos: n.
+        en: comedy
+        example: {zh: 我不喜欢太难过的电影，更喜欢看喜剧。, en: "I don't like very sad films; I prefer comedies."}
+      - word: 散文
+        pinyin: sǎnwén
+        pos: n.
+        en: "prose; essay"
+        example: {zh: 朱自清的散文语言很美，很多人都读过。, en: "Zhu Ziqing's essays are beautifully written, and many people have read them."}
+      - word: 童话
+        pinyin: tónghuà
+        pos: n.
+        en: "fairy tale; children's story"
+        example: {zh: 小时候，妈妈每天晚上给我讲童话。, en: "When I was little, my mother told me a fairy tale every night."}
+      - word: 出版
+        pinyin: chūbǎn
+        pos: v.
+        en: "to publish"
+        example: {zh: 这本小说是去年出版的，已经卖了一百万本。, en: "This novel came out last year and has already sold a million copies."}
+      - word: 剧本
+        pinyin: jùběn
+        pos: n.
+        en: "script; play (text)"
+        example: {zh: 这部电影的剧本是一位有名的作家写的。, en: "The script of this film was written by a well-known writer."}
+      - word: 戏剧
+        pinyin: xìjù
+        pos: n.
+        en: "drama; theatre"
+        example: {zh: 他在大学里学的是戏剧。, en: "He studied drama at university."}
+      - word: 主角
+        pinyin: zhǔjué
+        pos: n.
+        en: "lead role; main character"
+        example: {zh: 这个故事的主角是一个普通的农民。, en: "The main character of this story is an ordinary farmer."}
+      - word: 英雄
+        pinyin: yīngxióng
+        pos: n.
+        en: hero
+        example: {zh: 在孩子们心里，孙悟空是一个大英雄。, en: "To children, the Monkey King is a great hero."}
+
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[情节, plot], [悲剧, tragedy], [喜剧, comedy], [童话, "fairy tale"], [英雄, hero]]
+  - id: v2
+    title: {zh: 描写动作, en: "Describing actions"}
+    words:
+      - word: 仿佛
+        pinyin: fǎngfú
+        pos: adv.
+        en: "as if; seemingly"
+        example: {zh: 读这本书的时候，我仿佛回到了小时候。, en: "Reading this book, I felt as if I were a child again."}
+      - word: 似的
+        pinyin: shìde
+        pos: part.
+        en: "as if; like"
+        example: {zh: 他高兴得像个孩子似的。, en: "He was as happy as a child."}
+      - word: 不禁
+        pinyin: bùjīn
+        pos: adv.
+        en: "can't help (doing); despite oneself"
+        example: {zh: 读到最后一句，我不禁笑了起来。, en: "When I read the last line, I couldn't help laughing."}
+      - word: 默默
+        pinyin: mòmò
+        pos: adv.
+        en: "silently; quietly"
+        example: {zh: 父亲没有说话，只是默默地帮我把行李放好。, en: "My father said nothing; he just quietly put my luggage in place."}
+      - word: 悄悄
+        pinyin: qiāoqiāo
+        pos: adv.
+        en: "quietly; without being noticed"
+        example: {zh: 孩子已经睡了，妈妈悄悄地走了出去。, en: "The child was asleep, and the mother quietly went out."}
+      - word: 偷偷
+        pinyin: tōutōu
+        pos: adv.
+        en: "secretly; on the sly"
+        example: {zh: 上课的时候，他偷偷地看小说。, en: "He secretly read a novel during the lesson."}
+      - word: 慌忙
+        pinyin: huāngmáng
+        pos: adv.
+        en: "in a hurry; flustered"
+        example: {zh: 听到有人来了，他慌忙把书放了回去。, en: "Hearing someone coming, he hastily put the book back."}
+      - word: 忍不住
+        pinyin: rěn bu zhù
+        pos: v.
+        en: "can't help; unable to bear"
+        example: {zh: 这个故事太有意思了，大家都忍不住笑了。, en: "The story was so amusing that nobody could help laughing."}
+      - word: 叹气
+        pinyin: tànqì
+        pos: v.
+        en: "to sigh"
+        example: {zh: 他看着外面，又叹气了。, en: "He looked outside and sighed again."}
+
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[仿佛, "as if"], [不禁, "can't help"], [悄悄, quietly], [慌忙, "in a hurry"], [叹气, "to sigh"]]
+  - id: v3
+    title: {zh: 感情, en: "Feelings"}
+    words:
+      - word: 可怜
+        pinyin: kělián
+        pos: adj.
+        en: "poor; pitiful"
+        example: {zh: 这只小狗没有家，真可怜。, en: "This puppy has no home, poor thing."}
+      - word: 同情
+        pinyin: tóngqíng
+        pos: v.
+        en: "to sympathise with"
+        example: {zh: 读了这个故事，我很同情书里的主角。, en: "After reading this story, I felt great sympathy for the main character."}
+      - word: 绝望
+        pinyin: juéwàng
+        pos: v./adj.
+        en: "to despair; desperate"
+        example: {zh: 他找了两年工作都没找到，感到很绝望。, en: "He looked for work for two years without success and felt desperate."}
+      - word: 愤怒
+        pinyin: fènnù
+        pos: adj.
+        en: "angry; indignant"
+        example: {zh: 听到这个消息，大家都非常愤怒。, en: "Everyone was very angry when they heard the news."}
+      - word: 吃惊
+        pinyin: chījīng
+        pos: v.
+        en: "to be surprised; to be startled"
+        example: {zh: 我很吃惊，他竟然能用中文读小说了。, en: "I was surprised that he can actually read novels in Chinese now."}
+      - word: 竟然
+        pinyin: jìngrán
+        pos: adv.
+        en: "unexpectedly; actually (to one's surprise)"
+        example: {zh: 这么长的小说，他竟然一个晚上就看完。, en: "Such a long novel, and he finished it in one evening."}
+      - word: 居然
+        pinyin: jūrán
+        pos: adv.
+        en: "unexpectedly; to one's surprise"
+        example: {zh: 天这么冷，他居然只穿了一件衬衫。, en: "It's so cold, and yet he's wearing just a shirt."}
+      - word: 难忘
+        pinyin: nánwàng
+        pos: adj.
+        en: unforgettable
+        example: {zh: 第一次读这本书的那个晚上，真让人难忘。, en: "The evening I first read this book was unforgettable."}
+      - word: 感人
+        pinyin: gǎnrén
+        pos: adj.
+        en: "moving; touching"
+        example: {zh: 这是一个非常感人的故事。, en: "This is a very moving story."}
+      - word: 打动
+        pinyin: dǎdòng
+        pos: v.
+        en: "to move; to touch (someone's heart)"
+        example: {zh: 这部电影打动了很多观众。, en: "This film moved many viewers."}
+
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[同情, "to sympathise"], [绝望, "to despair"], [愤怒, angry], [吃惊, "to be surprised"], [感人, moving]]
+  - id: v4
+    title: {zh: 人物和性格, en: "Characters and personality"}
+    words:
+      - word: 心理
+        pinyin: xīnlǐ
+        pos: n.
+        en: "psychology; state of mind"
+        example: {zh: 这篇小说把孩子的心理写得非常真实。, en: "This story captures a child's state of mind very truthfully."}
+      - word: 幽默
+        pinyin: yōumò
+        pos: adj.
+        en: humorous
+        example: {zh: 他说话很幽默，大家都喜欢跟他说话。, en: "He's very funny, and everyone likes talking to him."}
+      - word: 天真
+        pinyin: tiānzhēn
+        pos: adj.
+        en: "innocent; naive"
+        example: {zh: 小孩子的问题常常很天真。, en: "Young children's questions are often very innocent."}
+      - word: 平凡
+        pinyin: píngfán
+        pos: adj.
+        en: "ordinary; commonplace"
+        example: {zh: 这本小说写的是平凡人的生活。, en: "This book is about the lives of ordinary people."}
+      - word: 骂
+        pinyin: mà
+        pos: v.
+        en: "to scold; to curse"
+        example: {zh: 他回家太晚，被妈妈骂了一顿。, en: "He came home too late and got a telling-off from his mother."}
+      - word: 嫌
+        pinyin: xián
+        pos: v.
+        en: "to dislike; to find (something) too…"
+        example: {zh: 有的学生嫌这本书太长，不想读。, en: "Some students find this book too long and don't want to read it."}
+
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[幽默, humorous], [天真, innocent], [平凡, ordinary], [骂, "to scold"], [嫌, "to dislike"]]
+recognition:
+  - {word: 四大名著, pinyin: sì dà míngzhù, en: "the Four Great Classical Novels", text: r1}
+  - {word: 名著, pinyin: míngzhù, en: "classic (book); masterpiece", text: r1}
+  - {word: 长篇小说, pinyin: chángpiān xiǎoshuō, en: "novel", text: r1}
+  - {word: 问世, pinyin: wènshì, en: "to come out; to appear", text: r1}
+  - {word: 改编, pinyin: gǎibiān, en: "to adapt", text: r1}
+  - {word: 说书, pinyin: shuōshū, en: "traditional storytelling", text: r1}
+  - {word: 章回小说, pinyin: zhānghuí xiǎoshuō, en: "chapter novel (traditional form)", text: r1}
+  - {word: 文言小说, pinyin: wényán xiǎoshuō, en: "fiction in classical Chinese", text: r1}
+  - {word: 塑造, pinyin: sùzào, en: "to create (a character); to shape", text: r1}
+  - {word: 主人公, pinyin: zhǔréngōng, en: "protagonist", text: r1}
+  - {word: 妖怪, pinyin: yāoguài, en: "demon; monster", text: r1}
+  - {word: 短篇小说, pinyin: duǎnpiān xiǎoshuō, en: "short story", text: r2}
+  - {word: 叙述, pinyin: xùshù, en: "to narrate; narration", text: r2}
+  - {word: 讲述, pinyin: jiǎngshù, en: "to tell; to relate", text: r2}
+  - {word: 读书人, pinyin: dúshūrén, en: "scholar; educated person", text: r1}
+  - {word: 掌柜, pinyin: zhǎngguì, en: "shopkeeper; innkeeper", text: r2}
+  - {word: 赊账, pinyin: shēzhàng, en: "to buy on credit", text: r2}
+  - {word: 讽刺, pinyin: fěngcì, en: "to satirise; satire", text: r2}
+  - {word: 人性, pinyin: rénxìng, en: "human nature", text: r2}
+  - {word: 橘子, pinyin: júzi, en: "orange; tangerine", text: r3}
+  - {word: 片段, pinyin: piànduàn, en: "extract; passage", text: r3}
+  - {word: 描绘, pinyin: miáohuì, en: "to depict; to portray", text: r3}
+  - {word: 文笔, pinyin: wénbǐ, en: "writing style", text: r3}
+  - {word: 素材, pinyin: sùcái, en: "material (for writing)", text: r3}
+  - {word: 寓言, pinyin: yùyán, en: "fable; allegory", text: x1}
+  - {word: 评书, pinyin: píngshū, en: "storytelling (performance art)", text: l1}
+  - {word: 诺贝尔文学奖, pinyin: Nuòbèi'ěr wénxué jiǎng, en: "Nobel Prize in Literature", text: l2}
+  - {word: 科幻, pinyin: kēhuàn, en: "science fiction", text: l2}
+  - {word: 译本, pinyin: yìběn, en: "translation (of a book)", text: l2}
+  - {word: 出版社, pinyin: chūbǎnshè, en: "publisher", text: l2}
+  - {word: 武侠小说, pinyin: wǔxiá xiǎoshuō, en: "martial-arts novel", text: l2}
+  - {word: 叙事, pinyin: xùshì, en: "narrative; to narrate", text: l2}
+  - {word: 结局, pinyin: jiéjú, en: "ending; outcome", text: r1}
+  - {word: 构思, pinyin: gòusī, en: "to plan (a work); conception", text: r1}

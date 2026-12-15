@@ -1,0 +1,31 @@
+unit: 13
+title: {zh: 经济, en: The economy}
+hero: {image: unit13.jpg, alt: "A tea farmer live-streams from the terraces while parcels are loaded for delivery in her village."}
+
+can_do:
+  - {id: cd1, en: "I can understand economic news and explanatory articles about the Chinese economy."}
+  - {id: cd2, en: "I can follow a business news report with figures and a short lecture on economic history."}
+  - {id: cd3, en: "I can describe trends, causes and results with 由于, 因而, 从而, 加上, 占, 达到 and 同比."}
+  - {id: cd4, en: "I can summarise a short economic report with figures."}
+
+intro:
+  id: in
+  overview: |
+    In 1978 China's economy was smaller than Italy's; today it is the second largest in the world, the
+    biggest manufacturer and the biggest exporter. Hundreds of millions of people have left poverty, and
+    Chinese companies lead in fields from e-commerce and mobile payment to electric cars. The economy also
+    faces hard questions: slower growth, a long property slump, an ageing population, high youth
+    unemployment, and trade tensions with other countries.
+
+    The readings look at the special economic zones, with Shenzhen as the example; at Hangzhou, home of
+    Alibaba, and the Singles' Day shopping festival; and at how young people talk about work, from
+    "involution" to "lying flat". The extensive reading returns to the tea village of Xiao Mei, the live
+    streamer from Unit 5. You hear a business news report on a year's economic data, and Dr Fang on the
+    move from the planned to the market economy.
+
+    The grammar is the language of cause, effect and figures: 「由于」, 「因而」, 「从而」, 「加上」, the
+    suffixes 「-化」, 「-式」, 「-型」 and 「-性」, and 「一年比一年」. Instructions are in Chinese.
+  questions:
+    - {en: "What made Shenzhen grow from a small town into a city of seventeen million?"}
+    - {en: "How has online shopping changed Chinese cities and villages?"}
+    - {en: "Why do some young Chinese people talk about 'lying flat', and do young people in the UK feel the same?"}

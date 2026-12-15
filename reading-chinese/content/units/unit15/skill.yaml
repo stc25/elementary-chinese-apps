@@ -1,0 +1,108 @@
+points:
+  - title: {zh: 建立自己的专业词表, en: "Building your own field word list"}
+    checked: [词表, 术语, 语料库, 随机对照试验, 对照组, 实验组, 样本量, 偏差, 城市外交, 联盟, 史料, 绘画, 题材, 关键词, 摘要, 髋, 骨折]
+    explanation: |
+      After this course your most useful tool is a **personal word list** (个人词表) of the terms in your
+      field. General vocabulary grows slowly; field terms are few, repeat constantly and can be learnt
+      fast. A good entry has five parts:
+
+      | Term | Pinyin | English | Example from a real text | Source |
+      |---|---|---|---|---|
+      | 对照组 | duìzhàozǔ | control group | 对照组出院后接受常规护理。 | Unit 15, Text 3 |
+
+      Where to find terms:
+
+      1. **Keywords (关键词) and abstracts (摘要)** of Chinese articles in your field: the same terms come
+         back in article after article.
+      2. **Bilingual abstracts.** Most Chinese journals print an English title, abstract and keywords: a
+         ready-made parallel text.
+      3. **Term databases and corpora (语料库)**, such as the national term database 术语在线, and the
+         bilingual glossaries published by professional bodies.
+
+      Collect terms as **whole words**, not single characters: 随机对照试验 is one term, and learning it as
+      one saves you from misreading it. Review your list with the course's spaced-repetition tool or any
+      flashcard application, and add an example sentence each time you meet a term in a new context.
+    examples:
+      - {zh: 关键词：髋部骨折；老年人；康复；社区卫生服务；随机对照试验, en: "Keywords: hip fracture; older people; rehabilitation; community health services; randomised controlled trial"}
+    exercises:
+      - id: sk-q1
+        type: multiple_choice
+        prompt: {en: "Where are you most likely to find a ready-made Chinese–English list of the key terms of an article?"}
+        options: ["its keywords and bilingual abstract", "the references", "the acknowledgements"]
+        answer: 0
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "Why collect 随机对照试验 as one entry rather than four separate words?"}
+        options: ["It is one fixed term (randomised controlled trial), and learning it whole avoids misreading it.", "Because the characters are rare.", "Because it has no English equivalent."]
+        answer: 0
+
+  - title: {zh: 批判地使用机器翻译, en: "Using machine translation critically"}
+    checked: [机器翻译, 误译, 直译, 两组, 再入院率, 差异, 无统计学意义, 老旧小区, 城市更新, 本研究, 为, 单中心研究, 其, 他, 她, 它, 校对, 原文, 语境]
+    explanation: |
+      Machine translation (机器翻译) of Chinese is now good enough to give you the gist of most academic
+      texts quickly. Its output is also **fluent**, so its mistakes are easy to miss. Use it as a first
+      draft, never as the last word, and check the places where it typically goes wrong:
+
+      | Problem | Example | Typical mistranslation | Correct |
+      |---|---|---|---|
+      | Technical phrases translated word by word | 差异无统计学意义 | "the difference is meaningless" | the difference was not statistically significant |
+      | Words with a special sense in a field | 老旧小区 | "old community" | ageing residential compound |
+      | Pronouns and omitted subjects | 其, 他 / 她 | wrong person or "it" | check who is meant |
+      | Negation and scope | 不完全相同 | "completely different" | not exactly the same |
+      | Names, titles and quotations | 张择端, 《东京梦华录》 | mangled or "translated" | standard romanisation and title |
+      | Chengyu and classical phrases | 事半功倍 | a literal phrase | the figurative meaning |
+      | Tense and number | (none marked in Chinese) | guessed | check the context |
+
+      A good routine: (1) read the Chinese first for structure; (2) read the machine translation for gist;
+      (3) for every sentence you will **quote or rely on**, check the translation against the original
+      word by word (校对), especially terms, numbers, negatives and who does what.
+    examples:
+      - {zh: 两组的再入院率差异无统计学意义。, en: "There was no statistically significant difference in readmission rates between the two groups. (Not: 'The readmission rates of the two groups were meaningless.')"}
+    exercises:
+      - id: sk-q3
+        type: multiple_choice
+        prompt: {en: "A machine translation renders 「这可能带来一定的偏差」 as 'This may bring certain deviation.' What is the best correction?"}
+        options: ["This may introduce some bias.", "This will certainly cause a deviation.", "This brings a certain kind of difference."]
+        answer: 0
+        checked: [可能, 带来, 一定, 偏差]
+      - id: sk-q4
+        type: multiple_choice
+        prompt: {en: "「卫星测量的是地面的温度，而不是人们感受到的空气温度。两者之间有密切的关系，但并不完全相同。」 A machine translation ends: '…but they are completely different.' What is wrong?"}
+        options: ["the negation: 并不完全相同 means 'not exactly the same', not 'completely different'", "the word 'satellite'", "nothing"]
+        answer: 0
+        checked: [卫星, 测量, 温度, 感受, 两者, 密切, 并不完全相同]
+      - id: sk-q5
+        type: matching
+        prompt: {en: "Match each problem in a machine translation with the Chinese that causes it."}
+        pairs:
+          - ["a technical phrase read word by word", 无统计学意义]
+          - ["a chengyu translated literally", 事半功倍]
+          - ["a pronoun with an unclear referent", 其]
+          - ["a negation with the wrong scope", 不完全]
+        checked: [无统计学意义, 事半功倍, 其, 不完全]
+
+  - title: {zh: 精读还是略读, en: "Deciding what to read closely and what to skim"}
+    checked: [精读, 略读, 摘要, 引言, 结论, 讨论, 方法, 结果, 小标题, 首句, 研究]
+    explanation: |
+      You will never have time to read every Chinese text closely, and you do not need to. Decide **before**
+      you read, from your purpose:
+
+      | Purpose | What to read | How |
+      |---|---|---|
+      | Is this relevant to me? | title, abstract, keywords, headings | skim (略读), 2–3 minutes |
+      | What did they find? | abstract, results, conclusion | read closely (精读) |
+      | Can I trust it? | methods, limitations in the discussion | read closely |
+      | What do they argue? | introduction, first sentence of each paragraph, conclusion | skim, then read key passages closely |
+      | I want to quote it | the passage you quote | read closely and check any translation |
+
+      In this unit you read one track closely and skimmed the others. Skimming a Chinese text works well
+      because academic prose signposts its structure heavily: headings (小标题), numbered sections, the
+      first sentence of each paragraph (首句) and connectives such as 首先, 其次, 因此, 总之.
+    examples:
+      - {zh: 本研究也存在一定的局限性。, en: "This study also has certain limitations. (A sentence to look for when you ask 'Can I trust it?')"}
+    exercises:
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "You want to know whether to trust a study's results. Which parts should you read closely?"}
+        options: ["the methods and the limitations in the discussion", "the title and the keywords", "the acknowledgements"]
+        answer: 0

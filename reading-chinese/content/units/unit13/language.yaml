@@ -1,0 +1,186 @@
+points:
+  - beyond: "early modern function words"
+    focus: 之、其、乃、亦、惟、则、盖、焉
+    title: {zh: 近代文章中的文言虚词, en: "Classical function words in early modern prose: 之, 其, 乃, 亦, 惟, 则, 盖, 焉"}
+    checked: [之, 其, 乃, 亦, 惟, 则, 盖, 焉, 者, 也, 国, 道, 大光, 卒, 光复, 旧物, 是语, 袭, 译, 欧西, 言, 人固有之, 宜然, 固, 宜, 然, 思, 既往, 故, 留恋, 心, 将来, 智, 少年, 入, 成童, 界, 始, 将, 玛志尼, 意大利, 雄邦, 以上, 公, 曰]
+    explanation: |
+      Eight small classical words do most of the work in early modern prose. Each has one or two common
+      meanings; context decides which.
+
+      | Word | Common meanings | Example | Modern Chinese |
+      |---|---|---|---|
+      | 之 | 的; him, it (object) | 国之老少 | 国家的老少 |
+      | 其 | his, its, their; (in questions) really? | 其道大光 | 它的道路非常光明 |
+      | 乃 | then, only then; to be | 卒乃光复旧物 | 最后才恢复了原来的国土 |
+      | 亦 | also | 国亦宜然 | 国家也应该这样 |
+      | 惟 | only; because (惟⋯⋯故⋯⋯) | 惟思将来也故生希望心 | 因为想着将来，所以有希望 |
+      | 则 | then (in conditions); as for | 少年智则国智 | 少年聪明，国家就聪明 |
+      | 盖 | for, because; probably (opening an explanation) | 是语也，盖袭译欧西人之言也 | 这句话大概是照搬欧洲人的说法 |
+      | 焉 | (sentence-final) in it, there; how? | 而今乃始将入成童以上少年之界焉 | ⋯⋯才开始进入少年的阶段 |
+
+      Two of these you have met in modern academic prose: 「则」 (Unit 12, contrast) and 「其」 (Units 10–11).
+      In early modern texts they are much more frequent and their meanings wider.
+    examples:
+      - {zh: 任公曰：人固有之，国亦宜然。, en: "Rengong says: people have this (difference between old and young), and nations should too."}
+      - {zh: 少年智则国智，少年富则国富。, en: "If the young are wise, the nation is wise; if the young are rich, the nation is rich."}
+    exercises:
+      - id: l1-q1
+        type: matching
+        prompt: {en: "Match the classical words with their modern equivalents."}
+        pairs:
+          - [亦, 也]
+          - [之, 的]
+          - [则, 就]
+          - [惟, 只]
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "「国亦宜然」 What does 亦 mean?"}
+        options: ["also", "already", "then"]
+        answer: 0
+        checked: [宜然]
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "「卒乃光复旧物」 (Italy, after Mazzini) What does 乃 mean?"}
+        options: ["then, only then", "but", "because"]
+        answer: 0
+        checked: [卒, 光复, 旧物]
+
+  - beyond: "older forms"
+    title: {zh: 旧的写法, en: "Older forms: 那 for 哪, 他 for 她 and 它, 的 for 地, 底"}
+    checked: [故乡, 罢, 么, 伊, 底, 那, 美丽, 佳处, 远远, 默默, 站着, 招, 闰土, 杨二嫂, 我底, 书底, 宏儿]
+    explanation: |
+      The written vernacular of the 1910s–1940s was new, and many conventions of modern Chinese were not yet
+      fixed. These forms look like mistakes today but are normal in texts of the period:
+
+      | Older form | Modern | Example |
+      |---|---|---|
+      | 那 (which) | 哪 | 没有声音的民族是那几种民族 (哪几种) |
+      | 他 (for things and women) | 它, 她 | 我的故乡⋯⋯要我记起他的美丽 (它的美丽) |
+      | 伊 (she) | 她 | 人都叫伊“豆腐西施” (in 《故乡》) |
+      | 的 (adverbial) | 地 | 远远的对面站着; 默默的站着 (远远地, 默默地) |
+      | 底 (possessive, some writers c. 1920) | 的 | 我底书 (我的书) |
+      | 罢 | 吧 | 我们就称为“文学革新”罢 |
+      | 么 (question) | 吗 | 宏儿不是正在想念水生么 |
+
+      「她」 was proposed for "she" around 1920 and 「它」 for "it" later; for some years writers used 「他」 for
+      all three, or 「伊」 for "she". Do not correct these forms when you quote: quote the text as printed,
+      and explain the form if needed.
+    examples:
+      - {zh: 我们试想现在没有声音的民族是那几种民族。, en: "Let us think which peoples are voiceless today. (那 = 哪)"}
+      - {zh: 宏儿没有见过我，远远的对面站着只是看。, en: "Hong'er had never seen me; he just stood at a distance opposite and stared. (的 = 地)"}
+    exercises:
+      - id: l2-q1
+        type: matching
+        prompt: {en: "Match the older forms with their modern equivalents."}
+        pairs:
+          - ["那 (which)", 哪]
+          - ["罢", 吧]
+          - ["伊", 她]
+          - ["默默的站着", 默默地站着]
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "「我的故乡好得多了。但要我记起他的美丽⋯⋯」 What does 他 refer to?"}
+        options: ["the home town (modern 它)", "a man the narrator remembers", "the narrator's father"]
+        answer: 0
+        checked: [美丽]
+
+  - beyond: "vertical text and older punctuation"
+    title: {zh: 竖排和旧式标点, en: "Vertical text and older punctuation"}
+    checked: [竖排, 句读, 标点, 右, 左, 直行, 横排, 新式, 符号, 古书, 圈点, 断句, 新式标点, 教育部, 研究]
+    explanation: |
+      **Vertical text** (「竖排」, 「直行」) is read top to bottom, and the columns right to left. Books open
+      from what is, to a Western reader, the back. Most books in mainland China have been printed
+      horizontally (「横排」) since the 1950s, but vertical printing is still common in Taiwan and Hong Kong,
+      in reprints of old books, and in calligraphy and signs.
+
+      In vertical text:
+
+      - quotation marks are 「」 and 『』 for quotes within quotes;
+      - a book title may be marked with a wavy line beside it instead of 《》;
+      - full stops and commas sit at the top right of their square.
+
+      **Older punctuation.** Classical books were mostly printed without punctuation; readers marked the
+      pauses themselves (「句读」, 「断句」), often with small circles and dots beside the characters (「圈点」).
+      A set of modern punctuation marks (「新式标点符号」) was proposed by 胡适 and others in 1919 and adopted by
+      the Ministry of Education in 1920. In texts of the 1920s you will find all three: no punctuation,
+      circles and dots, and modern marks.
+
+      Today, punctuation added to an old text is the editor's work, and it is part of the interpretation:
+      different editions sometimes punctuate the same sentence differently.
+    examples:
+      - {zh: 大学者，研究高深学问者也。, en: "A university is a place for advanced learning. (Cai Yuanpei, 1917; punctuation added by later editors)"}
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {en: "You open a vertically printed book. Where does the first line of a page begin?"}
+        options: ["at the top right", "at the top left", "at the bottom right"]
+        answer: 0
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {en: "What were 句读 (jùdòu)?"}
+        options: ["the pauses in a classical text, marked by readers or editors", "a kind of vertical book", "the title of a chapter"]
+        answer: 0
+
+  - code: 六49
+    title: {zh: 虽⋯⋯，但/可/却/也⋯⋯, en: "虽⋯⋯，但 / 可 / 却 / 也⋯⋯: although …"}
+    structure: 虽（然）⋯⋯，但（是）/ 可（是）/ 却 / 也⋯⋯
+    checked: [虽, 却, 闰土, 鲁迅, 文字, 现在, 皱纹, 石像, 仿佛, 刻, 全然, 中国, 相]
+    explanation: |
+      「虽」 (formal) or 「虽然」 opens a concession: "although …". The main clause follows with 「但（是）」,
+      「可（是）」, 「却」 or 「也」. 「却」 comes after the subject of the second clause and stresses the surprise:
+      "and yet". In early modern prose 「虽」 is often used alone, without 「然」.
+
+      | Example | Meaning |
+      |---|---|
+      | 中国**虽然**有文字，现在**却**已经和大家不相干。 | although China has a script, it now has nothing to do with most people |
+      | **虽然**我一见便知道是闰土，**但**又不是我这记忆上的闰土了。 | although I knew at once it was Runtu, he was not the Runtu of my memory |
+      | 脸上**虽然**刻着许多皱纹，**却**全然不动。 | although his face was deeply lined, it did not move at all |
+
+      When you read, the clause after 「但」 or 「却」 usually carries the writer's point; the 「虽」 clause
+      concedes something first.
+    examples:
+      - {zh: 中国虽然有文字，现在却已经和大家不相干。, en: "Although China has a written language, it now has nothing to do with ordinary people."}
+    exercises:
+      - id: l4-q1
+        type: gap_fill
+        prompt: {en: "Fill in the gap."}
+        text: "他虽然很想说话，{1}没有作声。"
+        answers: {1: [却, 但, 可]}
+        word_bank: [却, 则, 乃]
+        checked: [作声]
+      - id: l4-q2
+        type: multiple_choice
+        prompt: {en: "「虽然我一见便知道是闰土，但又不是我这记忆上的闰土了。」 What is the main point?"}
+        options: ["Runtu has changed: he is not the Runtu the narrator remembers.", "The narrator recognised Runtu at once.", "The narrator has a bad memory."]
+        answer: 0
+        checked: [闰土, 记忆]
+
+  - code: 六21
+    focus: 若
+    title: {zh: 连词“若”, en: "若: if (formal)"}
+    structure: 若⋯⋯，（则）⋯⋯
+    checked: [若, 徒, 志, 发财, 宗旨, 既, 乖, 趋向, 异, 则, 少年, 者, 前程, 浩浩, 后顾, 茫茫, 我, 官, 自]
+    explanation: |
+      「若」 is a formal "if", common in early modern and official writing (Unit 10's laws use 「若」 and
+      「如」 too). The result clause often has 「则」: 「若⋯⋯，则⋯⋯」 (if …, then …). Modern Chinese has
+      「如果」 or 「要是」.
+
+      「若」 has other classical meanings (like, as if; you), but at the start of a clause it is almost always
+      "if". 「倘若」 and 「倘」 (if) are its vernacular partners: 鲁迅 writes 「倘若有了炬火」 and
+      「倘要说得客气一点」.
+    examples:
+      - {zh: 若徒志在做官发财，宗旨既乖，趋向自异。, en: "If you aim only at becoming an official and getting rich, your purpose is wrong and you will go the wrong way."}
+    exercises:
+      - id: l5-q1
+        type: multiple_choice
+        prompt: {en: "「若我少年者，前程浩浩，后顾茫茫。」 What does 若 introduce?"}
+        options: ["a condition or a case: as for us, the young …", "a comparison: like the young", "a question: are we young?"]
+        answer: 0
+        explanation: {en: "「若⋯⋯者」 here is 'as for …, if we take …': it turns from the old to the young. Context decides; 'if' is the commonest meaning."}
+      - id: l5-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gap."}
+        text: "{1}能爱惜时间，努力求学，则必有所成。"
+        answers: {1: [若, 倘若]}
+        word_bank: [若, 虽, 亦]
+        checked: [爱惜, 求学, 则, 必, 有所, 成, 虽]

@@ -1,0 +1,17 @@
+unit: 1
+title: {zh: 好消息, en: "Good news"}
+hero: {image: unit01.jpg, alt: "In a Cambridge office, Alex laughs with delight at her laptop while Lin Xiao waves from a video call on a second screen."}
+
+can_do:
+  - {id: cd1, en: "I can introduce myself and my research in a professional setting."}
+  - {id: cd2, en: "I can understand a formal email and a short project summary."}
+  - {id: cd3, en: "I can write a short formal email reply."}
+  - {id: cd4, en: "I can use appropriate forms of address with Chinese colleagues."}
+
+intro:
+  id: in
+  overview: |
+    Test fixture based on Unit 1 of *Elementary Chinese*. The theme is 「学术交流」.
+  questions:
+    - {en: "How do researchers introduce themselves?"}
+    - {en: "What goes into a formal email?"}

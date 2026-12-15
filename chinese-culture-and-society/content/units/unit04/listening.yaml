@@ -1,0 +1,112 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 纪录片：北京的变化, en: "Documentary: how Beijing has changed"}
+    audio: l1.mp3
+    lines:
+      - {speaker: narrator, zh: 四十年前的北京，是一座自行车的城市。每天早上，长安街上的自行车像河水一样流过。那时候，大多数北京人住在胡同和四合院里，邻居们共用一个水龙头，冬天烧煤取暖。}
+      - {speaker: narrator, zh: 随着经济的发展，北京的规模迅速扩大。从二环到六环，一条条环路被修了起来，市区面积比以前大了好几倍。很多胡同被拆了，盖起了高楼；也有一些老城区被保护了下来，成了游客喜欢去的地方。}
+      - {speaker: narrator, zh: 汽车也越来越多。到2012年为止，北京的汽车已经超过了五百万辆，交通拥堵成了大问题。很多人每天上下班要在路上花两三个小时。}
+      - {speaker: narrator, zh: 更严重的是空气污染。2013年冬天，北京常常被雾霾包围，有时候连对面的楼都看不清楚。很多居民出门要戴口罩，“雾霾”成了那一年最热门的词之一。}
+      - {speaker: narrator, zh: 从那以后，政府采取了一系列措施：用天然气代替烧煤，把一些工厂搬到了外地，限制汽车的数量，并鼓励人们买新能源汽车。据统计，到2023年，北京空气里的PM2.5比2013年下降了百分之六十多，蓝天的天数显著增加。}
+      - {speaker: narrator, zh: 有意思的是，自行车又回来了。2016年以后，街上出现了很多共享单车，用手机扫一下就能骑走。很多年轻人上下班先坐地铁，再骑共享单车。四十年过去了，北京变了很多，可是对很多老北京人来说，胡同里的生活仍然是最美好的回忆。}
+    glosses:
+      - [共用, gòngyòng, "to share (the use of)"]
+      - [水龙头, shuǐlóngtóu, "tap"]
+      - [煤, méi, "coal"]
+      - [取暖, qǔnuǎn, "to keep warm; heating"]
+      - [迅速, xùnsù, "rapid"]
+      - [环路, huánlù, "ring road"]
+      - [拆, chāi, "to pull down"]
+      - [保护, bǎohù, "to protect"]
+      - [超过, chāoguò, "to exceed"]
+      - [严重, yánzhòng, "serious"]
+      - [包围, bāowéi, "to surround"]
+      - [口罩, kǒuzhào, "face mask"]
+      - [采取, cǎiqǔ, "to adopt (measures)"]
+      - [一系列, yíxìliè, "a series of"]
+      - [天然气, tiānránqì, "natural gas"]
+      - [代替, dàitì, "to replace"]
+      - [扫, sǎo, "to scan"]
+      - [仍然, réngrán, "still"]
+      - [回忆, huíyì, "memory"]
+    checked: [很多, 上下班, 四十年前, 之一, 戴, 据统计, 政府, 热门, 盖起, 蓝天]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "What was Beijing like forty years ago?"}
+        options: [是一座自行车的城市，很多人住在胡同里, 到处是高楼和汽车, 空气污染很严重]
+        answer: 0
+      - id: l1-q2
+        type: true_false
+        statement: {zh: 北京所有的胡同都被拆了。}
+        answer: false
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "Which of these was NOT one of the measures against air pollution?"}
+        options: [让居民都搬到外地去, 用天然气代替烧煤, 限制汽车的数量]
+        answer: 0
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "By how much did PM2.5 in Beijing fall between 2013 and 2023?"}
+        options: [百分之六十多, 百分之六, 一倍]
+        answer: 0
+      - id: l1-q5
+        type: true_false
+        statement: {zh: 2016年以后，北京骑自行车的人又多了起来。}
+        answer: true
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 高铁改变了中国, en: "How high-speed rail changed China"}
+    audio: l2.mp3
+    lines:
+      - {speaker: yeqing, zh: 各位听众好！今天我坐在从上海开往杭州的高铁上。窗外的风景一闪而过，可是车厢里非常安静，桌上的一杯水几乎一点儿也不动。坐在我旁边的是赵工，一位修了十几年高铁的工程师。赵工，您好！}
+      - {speaker: zhaogong, zh: 你好！这趟车的最高速度是每小时三百五十公里，从上海到杭州，四十来分钟就到了。古人说“上有天堂，下有苏杭”，现在去“天堂”，比去市区的一些地方还快。}
+      - {speaker: yeqing, zh: 中国的高铁是从什么时候开始的？}
+      - {speaker: zhaogong, zh: 2008年，北京到天津的高铁开通了，那是第一条。到2023年底为止，全国的高铁已经超过了四万五千公里，占全世界高铁总长度的三分之二以上。北京到上海，以前坐火车要十几个小时，现在只要四个半小时左右。}
+      - {speaker: yeqing, zh: 高铁给人们的生活带来了什么变化？}
+      - {speaker: zhaogong, zh: 变化很大。很多人住在一个城市，在另一个城市工作，每天坐高铁上下班。春运的时候，高铁也帮助几千万人回家过年。另外，跟坐飞机、开车相比，坐高铁的碳排放要低得多。中国提出要在2060年以前实现碳中和，高铁在交通方面能起很大的作用。}
+      - {speaker: yeqing, zh: 不过，也有人说，修高铁花的钱太多了。}
+      - {speaker: zhaogong, zh: 这个问题确实存在。修高铁需要很大的投资，铁路公司的债务也很高。有一些线路经过人口少的地方，坐车的人不多。所以专家们一直在讨论，以后应该在哪儿修、修多少。我觉得，高铁不能只算经济账，也要看它给城乡发展带来的好处。}
+      - {speaker: yeqing, zh: 谢谢赵工！好，列车马上就要到杭州了。我们下次节目再见！}
+    glosses:
+      - [风景, fēngjǐng, "scenery"]
+      - [一闪而过, yì shǎn ér guò, "to flash past"]
+      - [车厢, chēxiāng, "carriage"]
+      - [速度, sùdù, "speed"]
+      - [公里, gōnglǐ, "kilometre"]
+      - [古人, gǔrén, "people of ancient times"]
+      - [开通, kāitōng, "to open (to traffic)"]
+      - [超过, chāoguò, "to exceed"]
+      - [长度, chángdù, "length"]
+      - [实现, shíxiàn, "to achieve; to realise"]
+      - [起作用, qǐ zuòyòng, "to play a role"]
+      - [确实, quèshí, "indeed"]
+      - [投资, tóuzī, "investment"]
+      - [铁路, tiělù, "railway"]
+      - [债务, zhàiwù, "debt"]
+      - [线路, xiànlù, "line; route"]
+      - [算账, suànzhàng, "to do the sums"]
+      - [列车, lièchē, "train"]
+    checked: [上下班, 全世界, 三分之二, 之一, 几乎, 另一个, 桌上, 窗外, 经济账, 这趟车]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "How long does the train take from Shanghai to Hangzhou?"}
+        options: [四十来分钟, 四个半小时, 十几个小时]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 中国第一条高铁是北京到上海的。}
+        answer: false
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "What share of the world's high-speed rail is in China?"}
+        options: [三分之二以上, 一半, 四分之一]
+        answer: 0
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "What problem with high-speed rail does Engineer Zhao admit?"}
+        options: [投资很大，债务很高，有的线路坐车的人不多, 速度太慢, 车厢太吵]
+        answer: 0

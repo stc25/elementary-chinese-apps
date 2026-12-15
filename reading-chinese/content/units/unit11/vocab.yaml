@@ -1,0 +1,321 @@
+# Unit 11 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 研究和出版, en: "Research and publishing"}
+    words:
+      - {word: 课题, pinyin: kètí, pos: n., en: "research topic, research project",
+         example: {zh: 这个课题我们研究了三年。, en: "We worked on this research project for three years."}, checked: [研究]}
+      - {word: 论文, pinyin: lùnwén, pos: n., en: "paper, article, thesis",
+         example: {zh: 她的博士论文是关于城市历史的。, en: "Her doctoral thesis is about urban history."}, checked: [关于, 历史]}
+      - {word: 学术, pinyin: xuéshù, pos: n., en: "learning, scholarship; academic",
+         example: {zh: 下个月学校有一个学术会议。, en: "The university is holding an academic conference next month."}, checked: [下个月]}
+      - {word: 学问, pinyin: xuéwen, pos: n., en: "learning, knowledge, scholarship",
+         example: {zh: 张老师很有学问。, en: "Professor Zhang is very learned."}}
+      - {word: 出版, pinyin: chūbǎn, pos: v., en: "to publish",
+         example: {zh: 这本书是去年出版的。, en: "This book was published last year."}}
+      - {word: 编辑, pinyin: biānjí, pos: "v./n.", en: "to edit; editor",
+         example: {zh: 他在一家学术期刊当编辑。, en: "He is an editor at an academic journal."}, checked: [期刊]}
+      - {word: 参考, pinyin: cānkǎo, pos: v., en: "to consult, to refer to (参考文献: references)",
+         example: {zh: 写论文要参考很多前人的研究。, en: "Writing a paper means consulting a lot of earlier research."}, checked: [前人, 研究]}
+      - {word: 资料, pinyin: zīliào, pos: n., en: "material(s), data, sources",
+         example: {zh: 他在图书馆找了很多历史资料。, en: "He found a lot of historical material in the library."}, checked: [历史]}
+      - {word: 来源, pinyin: láiyuán, pos: n., en: "source, origin",
+         example: {zh: 文章里的数据都要注明来源。, en: "The sources of all data in an article must be given."}, checked: [注明]}
+      - {word: 现状, pinyin: xiànzhuàng, pos: n., en: "present situation, current state",
+         example: {zh: 本文介绍了这个领域的研究现状。, en: "This article describes the current state of research in the field."}, checked: [本文, 领域, 研究]}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [课题, "research project"]
+          - [论文, "paper, thesis"]
+          - [出版, "to publish"]
+          - [编辑, "editor"]
+          - [资料, "sources, material"]
+          - [现状, "current state"]
+
+  - id: v2
+    title: {zh: 研究的动词, en: "Verbs of research"}
+    words:
+      - {word: 探讨, pinyin: tàntǎo, pos: v., en: "to explore, to discuss (a question)",
+         example: {zh: 本文探讨城市绿地和健康的关系。, en: "This article explores the relationship between urban green space and health."}, checked: [本文, 绿地]}
+      - {word: 探索, pinyin: tànsuǒ, pos: v., en: "to explore, to search for (new ways)",
+         example: {zh: 各地都在探索新的社区管理办法。, en: "Places everywhere are looking for new ways to manage communities."}, checked: [各地, 办法]}
+      - {word: 分析, pinyin: fēnxī, pos: "v./n.", en: "to analyse; analysis",
+         example: {zh: 我们对调查数据进行了分析。, en: "We analysed the survey data."}}
+      - {word: 调研, pinyin: diàoyán, pos: "v./n.", en: "to investigate, to do fieldwork; research, survey",
+         example: {zh: 暑假他去农村调研了一个月。, en: "He spent a month doing fieldwork in the countryside over the summer."}, checked: [暑假]}
+      - {word: 考察, pinyin: kǎochá, pos: v., en: "to examine, to study (on the spot)",
+         example: {zh: 本文考察了运河城镇的发展过程。, en: "This article examines how the canal towns developed."}, checked: [本文, 运河, 城镇]}
+      - {word: 采用, pinyin: cǎiyòng, pos: v., en: "to adopt, to use (a method)",
+         example: {zh: 本研究采用问卷调查的方法。, en: "This study uses a questionnaire survey."}, checked: [研究, 问卷]}
+      - {word: 运用, pinyin: yùnyòng, pos: v., en: "to apply, to make use of",
+         example: {zh: 学生要学会运用学过的知识。, en: "Students must learn to apply what they have learnt."}, checked: [学会]}
+      - {word: 借鉴, pinyin: jièjiàn, pos: v., en: "to draw on, to learn from",
+         example: {zh: 我们可以借鉴其他国家的经验。, en: "We can draw on other countries' experience."}}
+      - {word: 揭示, pinyin: jiēshì, pos: v., en: "to reveal, to bring to light",
+         example: {zh: 这项研究揭示了气候变化对农业的影响。, en: "This study reveals the effects of climate change on agriculture."}, checked: [项, 研究, 气候]}
+      - {word: 概括, pinyin: gàikuò, pos: v., en: "to summarise, to sum up",
+         example: {zh: 请用一句话概括这篇文章的观点。, en: "Please sum up the article's argument in one sentence."}, checked: [一句话, 观点]}
+      - {word: 描述, pinyin: miáoshù, pos: v., en: "to describe",
+         example: {zh: 这一部分描述了研究的方法。, en: "This section describes the research method."}, checked: [研究]}
+      - {word: 针对, pinyin: zhēnduì, pos: "v./prep.", en: "to be aimed at; in view of, with regard to",
+         example: {zh: 针对这个问题，我们提出了三点建议。, en: "We make three suggestions to address this problem."}}
+      - {word: 涉及, pinyin: shèjí, pos: v., en: "to involve, to touch on",
+         example: {zh: 这个课题涉及历史和社会学两个领域。, en: "This project involves two fields, history and sociology."}, checked: [历史, 社会学, 领域]}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the verbs with their meanings."}
+        pairs:
+          - [探讨, "to explore (a question)"]
+          - [考察, "to examine"]
+          - [采用, "to use (a method)"]
+          - [借鉴, "to draw on"]
+          - [揭示, "to reveal"]
+          - [概括, "to sum up"]
+      - id: v2-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "本文{1}访谈的方法，{2}了居民参与的过程。"
+        answers: {1: [采用], 2: [考察]}
+        word_bank: [采用, 考察, 出版]
+        checked: [本文, 访谈, 参与]
+
+  - id: v3
+    title: {zh: 测量和检验, en: "Measuring and testing"}
+    words:
+      - {word: 测量, pinyin: cèliáng, pos: v., en: "to measure",
+         example: {zh: 我们测量了每个公园的面积。, en: "We measured the area of each park."}}
+      - {word: 测定, pinyin: cèdìng, pos: v., en: "to determine (by measuring), to test",
+         example: {zh: 实验室测定了水里的成分。, en: "The laboratory determined what the water contained."}, checked: [成分]}
+      - {word: 检测, pinyin: jiǎncè, pos: "v./n.", en: "to test, to detect; testing",
+         example: {zh: 这些食品都要经过检测。, en: "All these foods have to be tested."}, checked: [食品]}
+      - {word: 监测, pinyin: jiāncè, pos: "v./n.", en: "to monitor; monitoring",
+         example: {zh: 这个城市每天监测空气质量。, en: "The city monitors air quality every day."}, checked: [质量]}
+      - {word: 检验, pinyin: jiǎnyàn, pos: "v./n.", en: "to test, to check; test",
+         example: {zh: 理论要经过实践的检验。, en: "Theories must be tested in practice."}, checked: [理论, 实践]}
+      - {word: 鉴定, pinyin: jiàndìng, pos: "v./n.", en: "to appraise, to identify; appraisal",
+         example: {zh: 专家鉴定这幅画是明代的。, en: "Experts identified the painting as Ming."}, checked: [幅, 明代]}
+      - {word: 程序, pinyin: chéngxù, pos: n., en: "procedure; (computer) program",
+         example: {zh: 申请要按照规定的程序进行。, en: "Applications must follow the set procedure."}, checked: [规定]}
+      - {word: 模型, pinyin: móxíng, pos: n., en: "model",
+         example: {zh: 他们建立了一个预测人口的模型。, en: "They built a model to forecast population."}, checked: [预测, 人口]}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [测量, "to measure"]
+          - [监测, "to monitor"]
+          - [检验, "to test"]
+          - [鉴定, "to appraise"]
+          - [程序, "procedure"]
+          - [模型, "model"]
+
+  - id: v4
+    title: {zh: 结构和特征, en: "Structure and characteristics"}
+    words:
+      - {word: 结构, pinyin: jiégòu, pos: n., en: "structure",
+         example: {zh: 这篇论文的结构很清楚。, en: "The paper is clearly structured."}}
+      - {word: 构成, pinyin: gòuchéng, pos: "v./n.", en: "to make up, to constitute; composition",
+         example: {zh: 这个委员会由七位专家构成。, en: "The committee is made up of seven experts."}, checked: [委员会]}
+      - {word: 要素, pinyin: yàosù, pos: n., en: "key element, factor",
+         example: {zh: 时间、地点和人物是故事的三个要素。, en: "Time, place and characters are the three elements of a story."}, checked: [人物]}
+      - {word: 层次, pinyin: céngcì, pos: n., en: "level, layer; arrangement (of ideas)",
+         example: {zh: 这篇文章层次分明，很好读。, en: "The article is well organised and easy to read."}, checked: [分明]}
+      - {word: 层面, pinyin: céngmiàn, pos: n., en: "level, aspect",
+         example: {zh: 这个问题要从政策和社会两个层面来看。, en: "The problem must be looked at on two levels: policy and society."}}
+      - {word: 系统, pinyin: xìtǒng, pos: "n./adj.", en: "system; systematic",
+         example: {zh: 他系统地研究了这段历史。, en: "He studied this period of history systematically."}, checked: [历史, 研究]}
+      - {word: 形态, pinyin: xíngtài, pos: n., en: "form, shape, pattern",
+         example: {zh: 城市的形态和交通有很大的关系。, en: "A city's form is closely linked to its transport."}}
+      - {word: 特征, pinyin: tèzhēng, pos: n., en: "characteristic, feature",
+         example: {zh: 本文分析了学术摘要的语言特征。, en: "This article analyses the linguistic features of academic abstracts."}, checked: [本文, 摘要]}
+      - {word: 特性, pinyin: tèxìng, pos: n., en: "property, characteristic (of a thing)",
+         example: {zh: 这种材料有不怕水的特性。, en: "This material is water-resistant."}, checked: [材料]}
+      - {word: 本质, pinyin: běnzhì, pos: n., en: "essence, nature",
+         example: {zh: 我们要看到问题的本质。, en: "We need to see the heart of the problem."}}
+      - {word: 本身, pinyin: běnshēn, pos: pron., en: "itself, in itself",
+         example: {zh: 方法本身没有问题，问题在于数据。, en: "The method itself is fine; the problem lies in the data."}, checked: [在于]}
+      - {word: 性质, pinyin: xìngzhì, pos: n., en: "nature, character, quality",
+         example: {zh: 这两个问题的性质不一样。, en: "The two problems are different in nature."}}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [结构, "structure"]
+          - [要素, "key element"]
+          - [层面, "level, aspect"]
+          - [特征, "feature"]
+          - [本质, "essence"]
+          - [性质, "nature, character"]
+      - id: v4-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "数据{1}没有问题，但是分析的{2}不太清楚。"
+        answers: {1: [本身], 2: [结构]}
+        word_bank: [本身, 结构, 构成]
+
+  - id: v5
+    title: {zh: 分类, en: "Classification"}
+    words:
+      - {word: 分为, pinyin: fēnwéi, pos: v., en: "to divide into",
+         example: {zh: 本文分为五个部分。, en: "This article is divided into five sections."}, checked: [本文]}
+      - {word: 列入, pinyin: lièrù, pos: v., en: "to include in (a list, a plan)",
+         example: {zh: 这本期刊已经列入核心期刊目录。, en: "The journal has been included in the list of core journals."}, checked: [本期, 刊, 期刊, 核心期刊, 目录]}
+      - {word: 列为, pinyin: lièwéi, pos: v., en: "to list as, to class as",
+         example: {zh: 这座古镇被列为文化遗产。, en: "The old town has been listed as cultural heritage."}, checked: [古镇, 遗产]}
+      - {word: 类型, pinyin: lèixíng, pos: n., en: "type",
+         example: {zh: 我们把社区分为三种类型。, en: "We divided the communities into three types."}, checked: [型]}
+      - {word: 种类, pinyin: zhǒnglèi, pos: n., en: "kind, variety",
+         example: {zh: 图书馆的资料种类很多。, en: "The library has many kinds of material."}}
+      - {word: 典型, pinyin: diǎnxíng, pos: "adj./n.", en: "typical; typical case",
+         example: {zh: 这个村子是一个典型的江南水乡。, en: "This village is a typical water town south of the Yangtze."}, checked: [江南, 水乡]}
+      - {word: 个别, pinyin: gèbié, pos: adj., en: "individual; a few, isolated",
+         example: {zh: 这只是个别现象，不能说明问题。, en: "This is only an isolated case and proves nothing."}, checked: [现象]}
+      - {word: 综合, pinyin: zōnghé, pos: "v./adj.", en: "to synthesise; comprehensive",
+         example: {zh: 这是一所综合性大学。, en: "This is a comprehensive university."}, checked: [综合性, 所]}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [分为, "to divide into"]
+          - [列入, "to include in (a list)"]
+          - [类型, "type"]
+          - [典型, "typical"]
+          - [个别, "isolated, individual"]
+          - [综合, "comprehensive"]
+
+  - id: v6
+    title: {zh: 结论和意义, en: "Conclusions and significance"}
+    words:
+      - {word: 结论, pinyin: jiélùn, pos: n., en: "conclusion",
+         example: {zh: 现在下结论还太早。, en: "It's too early to draw a conclusion."}}
+      - {word: 规律, pinyin: guīlǜ, pos: n., en: "pattern, regularity, law (of nature)",
+         example: {zh: 研究发现，城市发展有一定的规律。, en: "The study finds that cities develop according to certain patterns."}, checked: [研究]}
+      - {word: 模式, pinyin: móshì, pos: n., en: "model, pattern, mode",
+         example: {zh: 这种管理模式值得借鉴。, en: "This management model is worth learning from."}, checked: [值得]}
+      - {word: 途径, pinyin: tújìng, pos: n., en: "way, channel, means",
+         example: {zh: 读论文是了解学术前沿的重要途径。, en: "Reading papers is an important way to keep up with the latest research."}, checked: [了解, 前沿]}
+      - {word: 定位, pinyin: dìngwèi, pos: "v./n.", en: "to position, to locate; positioning, role",
+         example: {zh: 这本期刊的定位是城市研究。, en: "The journal's focus is urban studies."}, checked: [本期, 刊, 期刊, 研究]}
+      - {word: 意味着, pinyin: yìwèizhe, pos: v., en: "to mean, to imply",
+         example: {zh: 被引次数多，不一定意味着文章质量高。, en: "Being cited a lot does not necessarily mean an article is good."}, checked: [次数, 质量, 被引]}
+      - {word: 在于, pinyin: zàiyú, pos: v., en: "to lie in, to consist in",
+         example: {zh: 问题的关键在于数据是否可靠。, en: "The key question is whether the data are reliable."}, checked: [是否, 可靠]}
+      - {word: 相反, pinyin: xiāngfǎn, pos: "adj./conj.", en: "opposite; on the contrary",
+         example: {zh: 结果和我们的假设正好相反。, en: "The result was the exact opposite of our hypothesis."}, checked: [假设]}
+    exercises:
+      - id: v6-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [结论, "conclusion"]
+          - [规律, "pattern, regularity"]
+          - [模式, "model"]
+          - [途径, "means, channel"]
+          - [意味着, "to mean, to imply"]
+          - [在于, "to lie in"]
+
+theme:
+  - {word: 文献, pinyin: wénxiàn, en: "literature, documents (参考文献: references)"}
+  - {word: 样本, pinyin: yàngběn, en: "sample"}
+  - {word: 假设, pinyin: jiǎshè, en: "hypothesis; to suppose"}
+  - {word: 框架, pinyin: kuàngjià, en: "framework"}
+  - {word: 视角, pinyin: shìjiǎo, en: "perspective, angle"}
+  - {word: 旨在, pinyin: zhǐzài, en: "to aim to, to be intended to"}
+  - {word: 阐述, pinyin: chǎnshù, en: "to expound, to set out"}
+  - {word: 论述, pinyin: lùnshù, en: "to discuss, to argue; discussion"}
+  - {word: 验证, pinyin: yànzhèng, en: "to verify, to test"}
+  - {word: 呈现, pinyin: chéngxiàn, en: "to present, to show"}
+  - {word: 归纳, pinyin: guīnà, en: "to sum up, to induce"}
+  - {word: 局限, pinyin: júxiàn, en: "limitation; to limit"}
+  - {word: 目录, pinyin: mùlù, en: "table of contents; catalogue"}
+  - {word: 基金, pinyin: jījīn, en: "fund, foundation"}
+  - {word: 摘要, pinyin: zhāiyào, en: "abstract"}
+  - {word: 关键词, pinyin: guānjiàncí, en: "keyword"}
+  - {word: 期刊, pinyin: qīkān, en: "journal; periodical"}
+  - {word: 核心期刊, pinyin: héxīn qīkān, en: "core journal (on a list of leading journals)"}
+  - {word: 综述, pinyin: zōngshù, en: "(literature) review"}
+  - {word: 实证, pinyin: shízhèng, en: "empirical"}
+  - {word: 案例, pinyin: ànlì, en: "case (study)"}
+  - {word: 变量, pinyin: biànliàng, en: "variable"}
+  - {word: 维度, pinyin: wéidù, en: "dimension"}
+  - {word: 路径, pinyin: lùjìng, en: "path; route"}
+  - {word: 知网, pinyin: Zhīwǎng, en: "CNKI (China National Knowledge Infrastructure)"}
+  - {word: 题名, pinyin: tímíng, en: "title (in a catalogue)"}
+  - {word: 本文, pinyin: běnwén, en: "this article"}
+  - {word: 研究方法, pinyin: yánjiū fāngfǎ, en: "research method"}
+  - {word: 索书号, pinyin: suǒshūhào, en: "call number"}
+  - {word: 馆藏, pinyin: guǎncáng, en: "library holdings"}
+  - {word: 学位论文, pinyin: xuéwèi lùnwén, en: "thesis"}
+  - {word: 会议论文, pinyin: huìyì lùnwén, en: "conference paper"}
+  - {word: 被引, pinyin: bèi yǐn, en: "cited"}
+  - {word: 作者单位, pinyin: zuòzhě dānwèi, en: "author's institution"}
+  - {word: 基金项目, pinyin: jījīn xiàngmù, en: "funding project"}
+  - {word: 中图分类号, pinyin: Zhōngtú fēnlèihào, en: "Chinese Library Classification number"}
+  - {word: 显著性, pinyin: xiǎnzhùxìng, en: "significance (statistics)"}
+  - {word: 回归分析, pinyin: huíguī fēnxī, en: "regression analysis"}
+
+word_building:
+  intro: |
+    Three characters are everywhere in research writing: 「度」 (degree, extent), 「值」 (value) and
+    「点」 (point). Each comes at the end of a word and turns a description into something you can
+    measure or discuss.
+  morphemes:
+    - morpheme: 度
+      pinyin: dù
+      meaning: "degree, extent; (temperature) degree"
+      explanation: |
+        「度」 after an adjective or a noun makes a measurable quantity: 「满意度」 (degree of
+        satisfaction), 「可信度」 (credibility), 「密度」 (density). It also means a dimension or angle:
+        「维度」, 「角度」, and a period: 「年度」 (year, as in an annual report).
+      examples:
+        - [程度, chéngdù, "degree, extent"]
+        - [满意度, mǎnyìdù, "satisfaction (level)"]
+        - [密度, mìdù, "density"]
+        - [角度, jiǎodù, "angle, point of view"]
+        - [年度, niándù, "year (financial, academic)"]
+    - morpheme: 值
+      pinyin: zhí
+      meaning: "value; to be worth"
+      explanation: |
+        「值」 is a value, often a number: 「数值」, 「平均值」 (mean), 「p值」 (p-value). As a verb it means to
+        be worth: 「值得」 (worth doing), 「价值」 (value, worth).
+      examples:
+        - [数值, shùzhí, "numerical value"]
+        - [平均值, píngjūnzhí, "mean, average"]
+        - [价值, jiàzhí, "value"]
+        - [值得, zhíde, "to be worth"]
+        - [产值, chǎnzhí, "output value"]
+    - morpheme: 点
+      pinyin: diǎn
+      meaning: "point; aspect"
+      explanation: |
+        「点」 is a point in an argument or a list: 「观点」 (view, argument), 「重点」 (main point),
+        「特点」 (characteristic), 「论点」 (claim, thesis). Reviewers ask about an article's 「创新点」:
+        what is new in it.
+      examples:
+        - [观点, guāndiǎn, "view, argument"]
+        - [重点, zhòngdiǎn, "focus, key point"]
+        - [特点, tèdiǎn, "characteristic"]
+        - [论点, lùndiǎn, "claim, thesis"]
+        - [要点, yàodiǎn, "main points"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "「居民对改造的满意度较高。」 What does 满意度 mean?"}
+      options: ["the level of satisfaction", "the reasons for satisfaction", "satisfied residents"]
+      answer: 0
+      checked: [改造]
+    - id: wb-q2
+      type: gap_fill
+      prompt: {en: "Fill in the gaps."}
+      text: "这篇文章的{1}很新，很{2}一读。"
+      answers: {1: [观点], 2: [值得]}
+      word_bank: [观点, 值得, 程度]

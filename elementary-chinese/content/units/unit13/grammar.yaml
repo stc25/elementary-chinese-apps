@@ -1,0 +1,224 @@
+points:
+  - code: 四11
+    title: {zh: 几乎、似乎, en: "几乎, 似乎: almost; it seems"}
+    structure: subject + 几乎 + verb / 都 ｜ subject + 似乎 + verb phrase
+    explanation: |
+      Two adverbs that **soften** a statement, useful when describing data or impressions:
+
+      - 「几乎」 *almost, nearly*: 「她几乎一夜没睡。」 (She hardly slept all night.) 「几乎所有的居民都
+        同意」, 「几乎每个老小区都有这个问题」. It often goes with 「都」 or a negative.
+      - 「似乎」 *it seems, apparently*: an impression, not a certainty. 「郑局长似乎对这个建议很感兴趣。」
+        It is more formal than 「好像」.
+
+      Both go before the verb (or before 「所有」, 「每」). They are good tools for not sounding too
+      certain in front of officials.
+    examples:
+      - {zh: 汇报以前，她几乎一夜没睡。, en: "She barely slept the night before the presentation."}
+      - {zh: 几乎每个老小区都面临同样的问题。, en: "Almost every old estate faces the same problems."}
+      - {zh: 区里似乎比我们想的还支持。, en: "The district seems even more supportive than we thought."}
+    exercises:
+      - id: g-四11-p1
+        type: gap_fill
+        text: "{1}每个老小区都有加装电梯的问题。"
+        answers: {1: [几乎]}
+        word_bank: [几乎, 似乎, 未必]
+      - id: g-四11-p2
+        type: gap_fill
+        text: "刘科长{1}对我们的结论保留意见。"
+        answers: {1: [似乎, 好像]}
+        word_bank: [似乎, 几乎, 哪怕]
+
+  - code: 四10
+    title: {zh: 未必, en: "未必: not necessarily"}
+    structure: subject + 未必 + verb / adjective
+    explanation: |
+      「未必」 means *not necessarily, may not*. It **politely doubts** a claim without flatly denying it:
+
+      - 「一个小区的情况，未必能代表全区。」 (One estate may not be representative of the whole
+        district.)
+      - 「贵的未必好。」 (Expensive isn't necessarily good.)
+
+      It is close to 「不一定」 but more formal, and much softer than 「不」. In a Q&A, you can accept part of a
+      point with 「这个说法未必全对」 rather than saying 「您说得不对」.
+    examples:
+      - {zh: 一个小区的情况，未必能代表全区。, en: "The situation on one estate may not represent the whole district."}
+      - {zh: 晚上开会，居民未必都有时间。, en: "If meetings are held in the evening, not all residents will necessarily be free."}
+    exercises:
+      - id: g-四10-p1
+        type: gap_fill
+        text: "你们只调查了一个小区，结论{1}能代表全区。"
+        answers: {1: [未必, 不一定]}
+        word_bank: [未必, 几乎, 毕竟]
+      - id: g-四10-p2
+        type: multiple_choice
+        prompt: {en: "What does 贵的未必好 mean?"}
+        options: ["Expensive things aren't necessarily good.", "Expensive things are never good.", "Expensive things are always good."]
+        answer: 0
+
+  - code: 四27
+    title: {zh: 说不定, en: "说不定: maybe, perhaps"}
+    structure: 说不定 + possibility ｜ subject + 说不定 + verb
+    explanation: |
+      「说不定」 introduces a **possibility**, often a hopeful one: *maybe, it could well be that*.
+
+      - 「说不定以后我们可以多调查几个小区。」 (Perhaps in future we could survey a few more estates.)
+
+      It can stand at the start of the sentence or after the subject. As a verb phrase it also means
+      *hard to say*: 「这个现在还说不定。」 (That's hard to say yet.) It is more colloquial than 「也许」
+      and 「可能」.
+    examples:
+      - {zh: 说不定以后我们可以多调查几个小区。, en: "Perhaps in future we could survey a few more estates."}
+      - {zh: 试点成功的话，说不定全区都会推广。, en: "If the pilot succeeds, it may well be rolled out across the district."}
+    exercises:
+      - id: g-四27-p1
+        type: gap_fill
+        text: "{1}明年别的区也会来学习。"
+        answers: {1: [说不定, 也许]}
+        word_bank: [说不定, 未必, 哪怕]
+      - id: g-四27-p2
+        type: multiple_choice
+        prompt: {en: "What does 这个现在还说不定 mean?"}
+        options: ["It's hard to say yet.", "We mustn't talk about it yet.", "It has already been decided."]
+        answer: 0
+
+  - code: 四49
+    title: {zh: ……，然而……, en: "……，然而……: however"}
+    structure: statement，然而 + contrasting statement
+    explanation: |
+      「然而」 means *however* and introduces a **contrast**. It is formal: you will hear it in reports,
+      speeches and official discussions rather than in chat.
+
+      - 「晚上开议事会，想法很好。然而，居委会只有六个人。」
+
+      It usually comes at the start of the second clause or sentence. In speech, 「可是」 or 「不过」 are
+      more common; 「然而」 sounds measured and serious.
+    examples:
+      - {zh: 晚上开议事会，想法很好。然而，居委会只有六个人。, en: "Evening council meetings are a good idea. However, the residents' committee has only six people."}
+      - {zh: 七成的居民愿意参与，然而真正参加过的只有两成。, en: "70% of residents are willing to take part; however, only 20% actually have."}
+    exercises:
+      - id: g-四49-p1
+        type: gap_fill
+        text: "这个建议很有意思，{1}实施起来不太容易。"
+        answers: {1: [然而, 可是, 不过, 但是]}
+        word_bank: [然而, 哪怕, 至于]
+      - id: g-四49-p2
+        type: multiple_choice
+        prompt: {en: "Where would 然而 sound most natural?"}
+        options: ["in a formal presentation", "in a WeChat message to a friend", "when chatting in a restaurant"]
+        answer: 0
+
+  - code: 四57
+    title: {zh: 哪怕……，也……, en: "哪怕……，也……: even if"}
+    structure: 哪怕 + (extreme) condition，也 / 还 + result
+    explanation: |
+      「哪怕」 means *even if*, often with an **extreme** condition, and is followed by 「也」 or 「还」:
+
+      - 「哪怕大家都加班，也忙不过来。」 (Even if everyone worked overtime, they couldn't cope.)
+      - 「哪怕只有一个人反对，也要听听他的意见。」
+
+      It is close to 「即使」 (Unit 12) but more colloquial and more emphatic. The condition is often small
+      or extreme: 「哪怕一分钟」, 「哪怕只有一个人」.
+    examples:
+      - {zh: 哪怕大家都加班，也忙不过来。, en: "Even if everyone worked overtime, they still couldn't cope."}
+      - {zh: 哪怕只有一个人反对，也要听听他的意见。, en: "Even if only one person objects, we should hear them out."}
+    exercises:
+      - id: g-四57-p1
+        type: gap_fill
+        text: "{1}只有十分钟，我们{2}要把建议讲清楚。"
+        answers: {1: [哪怕, 即使], 2: [也]}
+        word_bank: [哪怕, 也, 毕竟, 就]
+      - id: g-四57-p2
+        type: word_order
+        tokens: [哪怕, 只有, 一个人, 反对, 也要, 听听, 他的意见]
+        translation: {en: "Even if only one person objects, we should listen to their views."}
+
+  - code: 五13
+    title: {zh: 依据, en: "依据: on the basis of"}
+    structure: 依据 + source / evidence，+ action or conclusion ｜ 以……为依据
+    explanation: |
+      「依据」 means *on the basis of, according to*. It is more formal than 「根据」 (review below) and
+      typical of reports, policy and law:
+
+      - 「依据我们的调查，……」 (On the basis of our survey, …)
+      - 「依据有关的法规，……」 (Under the relevant regulations, …)
+
+      It is also a noun, *basis, grounds*: 「这个结论的依据是什么？」 (What is this conclusion based
+      on?) Officials may ask exactly this question.
+    examples:
+      - {zh: 依据调查的结果，我们提出了四条建议。, en: "On the basis of the survey results, we made four recommendations."}
+      - {zh: 你们的结论有什么依据？, en: "What is your conclusion based on?"}
+      - {zh: 依据有关的法规，加装电梯要大多数业主同意。, en: "Under the relevant regulations, retrofitting a lift needs the agreement of most owners."}
+    exercises:
+      - id: g-五13-p1
+        type: gap_fill
+        text: "{1}我们的调查，七成的居民愿意参与。"
+        answers: {1: [依据, 根据]}
+        word_bank: [依据, 至于, 然而]
+      - id: g-五13-p2
+        type: multiple_choice
+        prompt: {en: "An official asks 这个结论的依据是什么？ What does he want to know?"}
+        options: ["what the conclusion is based on", "who wrote the conclusion", "when the conclusion will be ready"]
+        answer: 0
+
+  - code: 五08
+    title: {zh: 毕竟, en: "毕竟: after all"}
+    structure: 毕竟 + (the decisive fact)
+    explanation: |
+      「毕竟」 means *after all*: it points to a **basic fact** that explains or justifies something, often
+      admitting a limitation:
+
+      - 「您说得对，毕竟这只是一个案例研究。」 (You're right; after all, this is only a case study.)
+      - 「别太着急，毕竟这是第一次试点。」
+
+      It is a useful, gracious way to **concede** a point in a Q&A while keeping your position. It goes
+      before the verb or at the start of the clause.
+    examples:
+      - {zh: 您说得对，毕竟这只是一个案例研究。, en: "You're right; after all, this is only a case study."}
+      - {zh: 别太着急，毕竟这是第一次试点。, en: "Don't be impatient; after all, this is the first pilot."}
+    exercises:
+      - id: g-五08-p1
+        type: gap_fill
+        text: "您说得对，{1}我们只调查了一个小区。"
+        answers: {1: [毕竟]}
+        word_bank: [毕竟, 说不定, 几乎]
+      - id: g-五08-p2
+        type: multiple_choice
+        prompt: {en: "Which reply concedes the point most politely?"}
+        options: [您说得有道理，毕竟样本还不够多。, 您说得不对。, 这不是我的问题。]
+        answer: 0
+
+  - beyond: 至于……
+    title: {zh: 至于……, en: "至于……: as for …"}
+    structure: …。至于 + new (related) topic，+ comment
+    explanation: |
+      「至于」 introduces a **new, related topic** after you have dealt with one: *as for, as to*. It is not in
+      the HSK Level 1–5 lists, but it is everywhere in meetings and discussions:
+
+      - 「你们的建议很有针对性。至于具体怎么做，我们区里还要讨论。」 (Your recommendations are well
+        targeted. As for exactly how to implement them, the district still needs to discuss that.)
+
+      It is also a polite way to **set a question aside** for later. Don't confuse it with 「关于」, which
+      introduces the topic of a whole text or talk.
+    examples:
+      - {zh: 你们的建议很好。至于具体怎么做，我们还要讨论。, en: "Your recommendations are good. As for exactly how to carry them out, we still need to discuss that."}
+      - {zh: 电梯的问题我们已经讲了。至于费用，下次再说吧。, en: "We've covered the lifts. As for the cost, let's leave that for next time."}
+    exercises:
+      - id: g-zy-p1
+        type: gap_fill
+        text: "试点的地方已经选好了。{1}费用，下次开会再讨论。"
+        answers: {1: [至于]}
+        word_bank: [至于, 关于, 毕竟]
+      - id: g-zy-p2
+        type: multiple_choice
+        prompt: {en: "What is Director Zheng doing when he says 至于具体怎么做，我们还要讨论?"}
+        options: ["setting the details aside for later", "refusing the recommendations", "asking Alex to explain the details now"]
+        answer: 0
+
+reviews:
+  - code: 四17
+    note: |
+      「根据」 *according to, on the basis of*: 「根据调查，……」 It is the everyday equivalent of 「依据」.
+      Use 「根据」 in most situations and 「依据」 in formal reports or when talking about laws and regulations.
+    examples:
+      - {zh: 根据我们的调查，老人最需要的是电梯。, en: "According to our survey, what older residents need most is a lift."}
+      - {zh: 根据居民的意见，我们改了方案。, en: "We changed the plan based on residents' views."}

@@ -1,0 +1,104 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 电台热线：春节催婚, en: "Radio phone-in: pressure to marry at Spring Festival"}
+    audio: l1.mp3
+    lines:
+      - {speaker: yeqing, zh: 各位听众，晚上好！这里是《叶晴聊文化》热线节目。春节快到了，很多在外地工作的年轻人要回家过年。可是有人说，回家最怕的就是被父母催婚。今天我们就来聊聊这个话题。第一位听众已经打进来了。喂，您好！}
+      - {speaker: zhangayi, zh: 喂，叶晴你好！我姓张，今年六十岁了。我女儿三十一岁，在北京工作，到现在还没有男朋友。我跟她爸爸急死了！每次打电话我都问她，她就不高兴，说我们不理解她。}
+      - {speaker: yeqing, zh: 张阿姨，您为什么这么着急呢？}
+      - {speaker: zhangayi, zh: 我们老了，总有一天要离开她。她一个人在北京，生病了谁照顾她？还有，亲戚朋友见面都问：“你女儿结婚了吗？”我真不知道怎么回答，觉得很没面子。}
+      - {speaker: yeqing, zh: 谢谢张阿姨。我想很多父母都有这样的想法。我们再听听年轻人怎么说。下一位听众，您好！}
+      - {speaker: xiaozhou, zh: 你好！我姓周，三十一岁，在杭州做软件工程师。我也是每年过年都被催。说实话，我不是不想结婚，而是还没遇到合适的人。}
+      - {speaker: yeqing, zh: 那你父母怎么说？}
+      - {speaker: xiaozhou, zh: 我妈常说：“别太挑了，差不多就行。”可是我觉得，婚姻是一辈子的事，不能为了结婚而结婚。再说，杭州的房子这么贵，我又不想啃老，工作压力也大，很多同事都选择晚婚。尽管我理解父母的心情，但这件事还是应该由我自己决定。}
+      - {speaker: yeqing, zh: 那你有什么办法跟父母沟通吗？}
+      - {speaker: xiaozhou, zh: 我现在每个星期都给他们打电话，不只说结婚的事，也聊聊工作和生活。我想让他们知道，我一个人也过得很好。今年我还打算带他们去旅游。}
+      - {speaker: yeqing, zh: 谢谢小周。听了两位的话，我觉得父母和孩子其实都是为了对方好，问题在于沟通。春节回家，不妨多听听对方的想法。好，我们休息一下，广告之后再见。}
+    glosses:
+      - [电台, diàntái, "radio station"]
+      - [热线, rèxiàn, "hotline; phone-in"]
+      - [听众, tīngzhòng, "listeners"]
+      - [话题, huàtí, "topic"]
+      - [软件, ruǎnjiàn, "software"]
+      - [工程师, gōngchéngshī, "engineer"]
+      - [遇到, yùdào, "to meet; to come across"]
+      - [合适, héshì, "suitable; right"]
+      - [挑, tiāo, "to be choosy"]
+      - [压力, yālì, "pressure"]
+      - [心情, xīnqíng, "feelings; mood"]
+      - [对方, duìfāng, "the other side; each other"]
+      - [在于, zàiyú, "to lie in; to be a matter of"]
+      - [不妨, bùfáng, "might as well; why not"]
+      - [广告, guǎnggào, "advertisement"]
+    checked: [聊, 不理解, 不知道, 之后, 催, 再说, 我妈, 着急, 而, 而是, 聊聊, 说实话, 选择]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "What is the topic of today's programme?"}
+        options: [春节回家时父母催婚, 怎么买春节回家的火车票, 年轻人在外地怎么找工作]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Which of these is one of Mrs Zhang's reasons for worrying?"}
+        options: [她怕女儿生病的时候没人照顾, 她怕女儿在北京找不到工作, 她想让女儿回杭州工作]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 小周不想结婚。}
+        answer: false
+      - id: l1-q4
+        type: true_false
+        statement: {zh: 小周说，他的很多同事因为房子贵、工作压力大而晚婚。}
+        answer: true
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "What does Ye Qing say at the end?"}
+        options: [问题在于父母和孩子怎么沟通, 父母不应该关心孩子结婚的事, 年轻人应该早一点儿结婚]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 高老师谈家庭的变化, en: "Mr Gao on how family life has changed"}
+    audio: l2.mp3
+    lines:
+      - {speaker: yeqing, zh: 高老师，您好！听说您从小在北京的四合院里长大。您能给我们讲讲您童年的家吗？}
+      - {speaker: gao, zh: 好啊。我是1956年出生的。那时候，我们一家三辈人住在一个四合院里：祖父、祖母、父母，还有我们兄弟姐妹五个。院子里还住着另外三家人。邻居们关系特别好，谁家有事，大家都来帮忙。}
+      - {speaker: yeqing, zh: 那么多人住在一起，会不会有矛盾呢？}
+      - {speaker: gao, zh: 当然有。房子小，人多，难免会吵架。可是那时候大家都觉得，一家人在一起最重要。祖父说的话，大家都要听，我们对长辈特别尊敬。}
+      - {speaker: yeqing, zh: 您是哪一年结婚的？}
+      - {speaker: gao, zh: 1982年。我们的婚礼非常简单，请亲戚朋友吃了一顿饭，就算结婚了。不像现在，婚礼要花那么多钱。后来，我们只有一个女儿。那时候实行计划生育，城市里的家庭大多只有一个孩子。}
+      - {speaker: yeqing, zh: 您的女儿现在在哪儿呢？}
+      - {speaker: gao, zh: 她在深圳工作，已经成家了，有一个儿子。她很孝顺，每天都跟我们视频。不过，一年只能回来一两次。我和老伴两个人住，说实话，有时候也觉得有点儿孤独。}
+      - {speaker: yeqing, zh: 您以后打算怎么养老呢？会去养老院吗？}
+      - {speaker: gao, zh: 我们这一辈人，年轻的时候抚养孩子，老了以后，总希望儿女能赡养自己。可是现在社会不一样了，年轻人工作压力很大，我们不想成为他们的负担。现在社区里有很多服务，有人帮我们买菜、看病，我们觉得挺好。等我们真的老得动不了了，去养老院也可以。随着社会的发展，人们的想法也在慢慢变化。}
+    glosses:
+      - [四合院, sìhéyuàn, "courtyard house (traditional Beijing housing)"]
+      - [兄弟姐妹, xiōngdì jiěmèi, "brothers and sisters"]
+      - [院子, yuànzi, "courtyard"]
+      - [难免, nánmiǎn, "hard to avoid"]
+      - [吵架, chǎojià, "to quarrel"]
+      - [老伴, lǎobàn, "(of an old couple) husband or wife"]
+      - [视频, shìpín, "to video-call"]
+      - [社区, shèqū, "community; neighbourhood"]
+      - [服务, fúwù, "service"]
+    checked: [年轻人, 祖父母, 一家人, 一个儿子, 从来不, 大多, 妻子, 就算, 成家, 有事, 父母, 说实话]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "Who lived in Mr Gao's family home when he was a child?"}
+        options: [三辈人：祖父母、父母和五个孩子, 只有父母和他自己, 他和他的妻子、女儿]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 高老师说，以前四合院里的人从来不吵架。}
+        answer: false
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 高老师的婚礼花了很多钱。}
+        answer: false
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "How does Mr Gao feel about care in old age?"}
+        options: [不想成为女儿的负担，社区服务和养老院都可以接受, 一定要跟女儿住在一起, 马上就要去养老院]
+        answer: 0

@@ -1,0 +1,20 @@
+tasks:
+  - id: w1
+    title: {en: "Summary of viewpoints for the project report"}
+    situation: {en: "Prof. Chen wants a short Chinese summary of the residents' meeting on the Building 3 lift (story, Reading 1 and Listening 1) for the project report."}
+    task:
+      en: >-
+        Write a summary of about 200 characters. Briefly say what the meeting was about, then report the
+        main points of view and the reasons behind them, without taking sides. End with what happened at
+        the end of the meeting and one question the project should look into.
+      zh: 写一段两百字左右的总结：先简单说明会议的内容，然后客观地介绍几种主要的看法和原因，不要说你自己支持哪一方。最后说说会议的结果，并提出一个课题组可以研究的问题。
+    length: {min: 150, max: 260}
+    rubric: report
+    target_language: [在……看来, 拿……来说, 一般来说, 尽管……但是……, 却, 甚至, 一方面……另一方面……]
+    model_answer:
+      zh: |-
+        12月5日，运北小区3号楼开了居民议事会，讨论加装电梯的问题。
+        一般来说，楼层越高的居民越支持装电梯。拿五楼的周大爷来说，尽管要出不少钱，但是他非常愿意，因为电梯关系到老人能不能出门。
+        一楼的马师傅却反对。在他看来，电梯对一楼没有好处，还会挡阳光、有噪音，甚至影响睡觉。二楼的冯阿姨主要担心费用，认为二楼很少用电梯，也要出钱，不太公正。六楼一位租房的年轻人支持装电梯，但是有业主认为租房的人以后会搬走，意见不那么重要。
+        会议没有达成协议。何主任建议请设计师调整电梯的位置，并重新考虑费用分摊的办法。
+        值得研究的问题是：一方面要尊重业主的权利，另一方面，租房的居民有没有说话的机会？

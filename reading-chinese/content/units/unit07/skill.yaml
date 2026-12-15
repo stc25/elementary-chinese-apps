@@ -1,0 +1,125 @@
+points:
+  - title: {zh: 论证的结构, en: "The shape of an argument"}
+    checked: [消极, 懒惰, 论点, 论据, 反驳, 结论, 笔者, 认为, 首先, 其次, 再次, 最后, 比如, 例如, 事实上, 数据, 显示, 诚然, 固然, 当然, 但, 但是, 有人, 会说, 综上所述, 总之, 因此, 由此可见, 倾向于, 倾向, 于, 后一种, 看法, 躺平, 内卷, 回应, 理性, 一种, 在很大程度上, 程度, 却, 笔者却认为]
+    explanation: |
+      Opinion pieces and editorials are built from the same few parts, and each part has its own
+      signal words. Learn the signals and you can find the structure before you understand every word.
+
+      | Part | What it does | Signals |
+      |---|---|---|
+      | **Thesis** (论点) | the writer's main claim | 「笔者认为」, 「笔者倾向于⋯⋯」, often at the end of the introduction |
+      | **Reasons** | why the claim is right | 「首先」, 「其次」, 「再次」, 「最后」; 「第一」, 「第二」 |
+      | **Evidence** (论据) | facts, figures, examples | 「比如」, 「例如」, 「事实上」, 「数据显示」, a story about someone |
+      | **Concession** | admitting a point to the other side | 「诚然」, 「固然」, 「当然」, 「不可否认」, then 「但(是)」 |
+      | **Answering an objection** | stating the other view, then rejecting it | 「有人会说⋯⋯」, 「有人认为⋯⋯」, then 「然而」 or 「但」 |
+      | **Conclusion** | the claim again, often with a proposal | 「综上所述」, 「总之」, 「因此」, 「由此可见」 |
+
+      The **concession** is easy to misread: the sentence after 「诚然」 or 「固然」 is **not** the
+      writer's main point. The main point comes after 「但」.
+
+      To get the gist of a long commentary quickly, read the introduction, the first sentence of each
+      paragraph and the conclusion.
+    examples:
+      - {zh: 很多人指责躺平的年轻人消极、懒惰。笔者却认为，躺平在很大程度上是对内卷的一种理性回应。, en: "Many people criticise young people who lie flat as negative and lazy. I believe, however, that lying flat is to a large extent a rational response to involution."}
+    exercises:
+      - id: sk-q1
+        type: matching
+        prompt: {en: "Match each signal with the part of an argument it introduces."}
+        pairs:
+          - [笔者认为, "thesis"]
+          - [比如, "evidence"]
+          - [诚然, "concession"]
+          - [综上所述, "conclusion"]
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "「内卷固然让人疲惫，……但是，躺平能不能解决内卷的问题？笔者的回答是：不能。」 What is Gao Yan's main point?"}
+        options: ["Lying flat cannot solve involution.", "Involution is exhausting.", "Both are equally important."]
+        answer: 0
+        checked: [疲惫, 解决, 回答]
+      - id: sk-q3
+        type: sentence_order
+        prompt: {en: "Put the parts of Lin Yuan's opinion piece (Text 1) in order."}
+        sentences: ["the facts: fewer postgraduate applicants, more civil-service applicants",
+                    "two views, and the writer's thesis", "first reason (首先)", "second reason (其次)",
+                    "concession (诚然)", "conclusion (综上所述)"]
+
+  - title: {zh: 事实还是观点？, en: "Fact or opinion?"}
+    checked: [事实, 观点, 数据, 显示, 据, 报道, 公布, 年, 万, 人, 应该, 必须, 不应该, 显然, 无疑, 难道, 合理, 片面, 正常, 理性, 我认为, 认为, 很正常, 选择, 稳定, 看重, 工作, 年轻人, 是, 的, 报名, 人数, 达到, 最高点, 以后, 下降, 增速, 放慢, 经济, 行业, 裁员, 不断, 情况, 下]
+    explanation: |
+      A **fact** can be checked: a figure, a date, an event, what a document says. An **opinion** is a
+      judgement that people could disagree with. Commentary mixes the two, often in one sentence.
+
+      | Usually fact | Usually opinion |
+      |---|---|
+      | figures and dates: 「2025年只有388万」 | judging words: 「合理」, 「片面」, 「正常」, 「理性」 |
+      | sources: 「据⋯⋯报道」, 「数据显示」, 「⋯⋯公布了」 | what should happen: 「应该」, 「必须」, 「不应该」 |
+      | events: 「2021年，一位网友在网上发帖」 | certainty words: 「显然」, 「无疑」, 「毋庸置疑」 |
+      | | rhetorical questions: 「难道不是⋯⋯吗？」 |
+
+      Watch the sentences that **join** a fact to an opinion: 「在经济增速放慢⋯⋯的情况下（fact），年轻人
+      看重工作的稳定，是很正常的选择（opinion）」. A true fact does not make the opinion true.
+
+      Also notice when a writer gives an opinion **as if** it were a fact: 「毋庸置疑」, 「众所周知」 and
+      「显然」 claim that nobody could disagree. That is a reason to ask whether they could.
+    examples:
+      - {zh: 在经济增速放慢的情况下，年轻人看重工作的稳定，是很正常的选择。, en: "With economic growth slowing, it is a perfectly normal choice for young people to value job security."}
+    exercises:
+      - id: sk-q4
+        type: matching
+        prompt: {en: "Fact or opinion?"}
+        pairs:
+          - ["2021年，最高人民法院公布了一批案例。", "fact"]
+          - ["躺平是社会进步的一种表现。", "opinion"]
+          - ["报名人数在2023年达到474万。", "fact"]
+          - ["与其躺平，不如站起来。", "opinion"]
+        checked: [最高人民法院, 公布, 批, 案例, 进步, 表现]
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "「毋庸置疑，这是一项受到大多数家长欢迎的改革。」 What does 毋庸置疑 do here?"}
+        options: ["It presents a claim as beyond doubt.", "It gives a source for the claim.", "It admits a weakness."]
+        answer: 0
+        checked: [项, 改革, 受到, 大多数]
+
+  - title: {zh: 这是谁的观点？, en: "Whose opinion is it?"}
+    checked: [笔者, 认为, 看来, 在, 有人, 有观点, 观点, 很多人, 据说, 众所周知, 大家都知道, 我们, 本报, 表示, 说, 楼主, 楼上, 不可否认, 在一定程度上, 一定, 程度, 也许, 可能, 似乎, 恐怕, 社论, 评论员, 家长, 这些, 只要, 升学, 考试, 还在, 竞争, 就, 不会, 停止]
+    explanation: |
+      Not every opinion in a commentary is the writer's. Before you agree or disagree, check **whose**
+      view the sentence gives:
+
+      | Signal | Whose view |
+      |---|---|
+      | 「笔者认为」, 「在笔者看来」; 「我们认为」 in an editorial | the writer's (in an editorial, the paper's) |
+      | 「有人认为」, 「有观点认为」, 「在很多人看来」, 「据说」 | other people's, often about to be answered |
+      | 「某某表示」, 「某某说」, quotation marks | a named person's |
+      | 「众所周知」, 「大家都知道」 | presented as everyone's, which may not be true |
+
+      Writers also **hedge**: they make a claim weaker so that it is harder to attack:
+
+      - 「不可否认」 (it cannot be denied): usually a concession, before 「但」;
+      - 「在一定程度上」 (to some extent), 「在很大程度上」 (to a large extent);
+      - 「也许」, 「可能」, 「似乎」, 「恐怕」 (perhaps, probably, it seems, I'm afraid).
+
+      A hedged claim is not a weak argument: it is often a more careful one.
+    examples:
+      - {zh: 在这些家长看来，只要升学考试还在，竞争就不会停止。, en: "In these parents' view, as long as entrance exams exist, the competition will never stop."}
+    exercises:
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "「有人会说，如果每个人都躺平，社会就无法发展了。」 Is this Su Qing's own view?"}
+        options: ["No: it is an objection she goes on to answer.", "Yes: it is her thesis.", "Yes: it is her conclusion."]
+        answer: 0
+        checked: [无法]
+      - id: sk-q7
+        type: matching
+        prompt: {en: "Whose view does each signal introduce?"}
+        pairs:
+          - [笔者认为, "the writer's"]
+          - [有人认为, "other people's"]
+          - [众所周知, "presented as everyone's"]
+          - [楼主说, "the original poster's"]
+      - id: sk-q8
+        type: multiple_choice
+        prompt: {en: "「躺平在很大程度上是对内卷的一种理性回应。」 What does 在很大程度上 do?"}
+        options: ["It limits the claim: 'to a large extent', not completely.", "It makes the claim absolute.",
+                  "It gives a figure."]
+        answer: 0

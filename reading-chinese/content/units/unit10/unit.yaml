@@ -1,0 +1,35 @@
+unit: 10
+title: {zh: 法律与规章, en: "Laws and regulations"}
+hero:
+  image: unit10.jpg
+  alt: "A researcher at a library desk reading a printed agreement next to an open book of laws."
+
+can_do:
+  - {id: cd1, en: "I can find my way round a law, a regulation or an agreement by its structure (章, 条, 款, 项) and cite an article precisely."}
+  - {id: cd2, en: "I can tell duties, permissions and prohibitions apart (应当, 可以, 不得) and follow conditions and exceptions (⋯⋯的，⋯⋯; 但是; 除外)."}
+  - {id: cd3, en: "I can understand the formal words of legal texts: 所, 者, 依照, 依据, 予以, 视为."}
+  - {id: cd4, en: "I can explain in plain English what an article of a law or a clause of an agreement requires."}
+
+intro:
+  id: in
+  genre: "Laws, university regulations and research agreements"
+  theme: "Research and daily life: data protection, intellectual property, university rules"
+  skill: "Reading legal text: definitions, conditions and exceptions; who must or may do what"
+  overview: |
+    Sooner or later, research with a Chinese partner involves legal text: the rules for visiting
+    scholars at the host university, a collaboration agreement (合作协议) to sign, or a law that governs
+    what you may do with interview data. You will not need to become a lawyer, but you will need to
+    know what you are agreeing to.
+
+    Legal Chinese is the most formal register you have met so far, and also the most regular. Every
+    text is divided into articles (第一条, 第二条 …); every article says who **shall** (应当), **may**
+    (可以) or **shall not** (不得) do what, and under which conditions. Once you can see that skeleton,
+    long articles become much easier to read.
+
+    The first text is real: extracts from the PRC Personal Information Protection Law (2021). Laws are
+    not protected by copyright in the PRC or Taiwan. The university rules, the agreement and the
+    Taiwan university regulation are written for the course; 临江大学 and 南溪大學 are fictional.
+  questions:
+    - {en: "Have you ever signed a research agreement or a data-sharing agreement? Which parts did you read most carefully?"}
+    - {en: "What do you expect a law on personal information to say about collecting data in interviews?"}
+    - {en: "In English legal texts, how are duty, permission and prohibition expressed (shall, may, shall not)?"}

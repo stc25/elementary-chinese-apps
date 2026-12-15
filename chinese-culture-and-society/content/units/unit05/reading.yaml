@@ -1,0 +1,159 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 中国人的手机生活, en: "Life on the phone in China"}
+    lines:
+      - zh: 据统计，中国的网民已经超过了十亿，几乎所有人都用智能手机上网。对很多中国人来说，一天的生活是从打开手机开始的。早上醒来，先看看微信：朋友发来的消息、朋友圈里的照片，还有关注的公众号发布的文章。出门买东西，扫码就能付钱，用微信或者支付宝都可以，很多年轻人已经好几年没用过现金了。
+      - zh: 想知道最近发生了什么事，很多人会去刷微博。微博上的“热搜”排行榜反映了大家最关心的热点。一条有意思的消息，几个小时就能被转发几十万次，在网上刷屏。用户可以给喜欢的内容点赞，也可以在下面留言、评论。
+      - zh: 这几年，最受欢迎的是抖音这样的短视频平台。一个视频只有十几秒到几分钟，内容什么都有：做饭、旅游、搞笑、新闻。平台的算法会根据你看过的内容，不断给你推荐新的视频，所以很多人一刷就是一两个小时。有人担心，年轻人越来越沉迷于短视频，阅读也变得“碎片化”，很难专心看完一本书。
+      - zh: 中国的网络还有一个特点：很多外国网站和软件，比如谷歌、脸书，在中国不能直接使用，这就是常说的“防火墙”。政府认为，这是为了保护网络安全，管理网上的信息；批评的人则认为，这是一种网络审查，限制了人们获取信息的自由。有的人用“翻墙”软件访问外国网站。在国内的平台上，一些敏感的内容也可能被屏蔽，有的账号会被关闭。
+    glosses:
+      - [超过, chāoguò, "to exceed"]
+      - [醒, xǐng, "to wake up"]
+      - [关注, guānzhù, "to follow (an account); to pay attention to"]
+      - [现金, xiànjīn, "cash"]
+      - [内容, nèiróng, "content"]
+      - [搞笑, gǎoxiào, "funny; comedy"]
+      - [根据, gēnjù, "according to; based on"]
+      - [推荐, tuījiàn, "to recommend"]
+      - [安全, ānquán, "security; safety"]
+      - [信息, xìnxī, "information"]
+      - [则, zé, "(written) on the other hand; however"]
+      - [获取, huòqǔ, "to obtain"]
+      - [自由, zìyóu, "freedom"]
+      - [访问, fǎngwèn, "to visit (a website)"]
+      - [关闭, guānbì, "to close down"]
+    checked: [沉迷于, 很多, 担心, 政府, 十几秒, 网络, 醒来, 阅读]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What does the first paragraph say about paying for things?"}
+        options: [扫码就能付钱，很多年轻人不用现金了, 大家都用现金, 只能用支付宝付钱]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "What does the Weibo 热搜 list show?"}
+        options: [大家最关心的热点, 最好看的短视频, 最便宜的东西]
+        answer: 0
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 短视频平台的算法会根据你看过的内容推荐新视频。}
+        answer: true
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "What are some people worried about?"}
+        options: [年轻人沉迷于短视频，很难专心看书, 短视频太长了, 手机太贵了]
+        answer: 0
+      - id: r1-q5
+        type: matching
+        prompt: {en: "Match each side with its view of the 'firewall', as given in the text."}
+        pairs: [[政府, "it protects internet security"], [批评的人, "it limits freedom to get information"], [有的人, "use software to get round it"]]
+      - id: r1-q6
+        type: true_false
+        statement: {zh: 文章说，所有的中国网民都用翻墙软件。}
+        answer: false
+
+  - id: r2
+    kind: article
+    title: {zh: 你懂网络流行语吗？, en: "Do you understand internet slang?"}
+    lines:
+      - zh: 如果你在中国的网上待过一段时间，你一定会发现，很多词在词典里查不到，或者意思跟词典里的完全不一样。这些词就是网络流行语。它们来得快，去得也快，有的几个月就没人用了，有的却成了日常用语，甚至被收进了词典。
+      - zh: 比如“吃瓜”，本来的意思是吃西瓜，现在指在网上看热闹、看别人的新闻，自己不参加。网友常说：“我只是一个吃瓜群众罢了。”再比如“打卡”，原来是上班的时候记录时间，现在指去一个有名的地方拍照，发到网上：“今天去西湖打卡啦！”还有“种草”，意思是别人的推荐让你很想买一样东西：“看了她的视频，我被种草了。”
+      - zh: 年轻人聊天的时候，还喜欢用表情包。一张有意思的图片，加上几个字，常常比一大段话更能表达心情。在一些视频网站上，观众一边看，一边发评论，这些评论像子弹一样从屏幕上飞过，叫作“弹幕”。偶像的粉丝们更是有很多只有自己人才懂的说法。
+      - zh: 对于网络流行语，大家的看法不一样。有人说，这些词生动、幽默，反映了社会的变化，语言本来就是在变化的嘛。也有人担心，流行语用得太多，会让人不会好好说话、好好写文章。你觉得呢？
+    glosses:
+      - [待, dāi, "to stay"]
+      - [词典, cídiǎn, "dictionary"]
+      - [日常用语, rìcháng yòngyǔ, "everyday language"]
+      - [甚至, shènzhì, "even"]
+      - [收, shōu, "to include"]
+      - [指, zhǐ, "to refer to; to mean"]
+      - [看热闹, kàn rènao, "to watch the fun (as a bystander)"]
+      - [网友, wǎngyǒu, "internet user; online friend"]
+      - [群众, qúnzhòng, "the masses; the public"]
+      - [记录, jìlù, "to record"]
+      - [表达, biǎodá, "to express"]
+      - [观众, guānzhòng, "audience; viewers"]
+      - [子弹, zǐdàn, "bullet"]
+      - [生动, shēngdòng, "lively; vivid"]
+      - [幽默, yōumò, "humorous"]
+    checked: [加上, 担心, 拍照, 推荐, 更是, 聊天, 西瓜, 流行语, 说法]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What does the first paragraph say about internet slang?"}
+        options: [来得快，去得也快，有的成了日常用语, 都能在词典里查到, 只有老人用]
+        answer: 0
+      - id: r2-q2
+        type: matching
+        prompt: {en: "Match the slang with its meaning."}
+        pairs: [[吃瓜, "watch gossip as a bystander"], [打卡, "visit a famous place and post photos"], [种草, "make someone want to buy something"], [弹幕, "comments flying across a video"]]
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 文章认为，所有人都喜欢网络流行语。}
+        answer: false
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "In 「我只是一个吃瓜群众罢了」, what does 罢了 add?"}
+        options: ["'that's all', playing it down", "a question", "strong anger"]
+        answer: 0
+
+  - id: r3
+    kind: message
+    title: {zh: 新闻评论：奶茶“有毒”是谣言, en: "Comments on a news post: 'poisonous' bubble tea was a rumour"}
+    lines:
+      - zh: 【热点新闻】前几天，一个有几百万粉丝的网红发布视频说，某品牌的奶茶里“含有有害物质，喝多了会生病”，视频很快被转发了二十多万次。据本市市场管理部门昨天发布的消息，经过检查，这家公司的奶茶没有发现任何问题，这个说法是谣言。目前，该网红已经删除视频并公开道歉。
+      - zh: 【小鱼】我就说嘛！我天天喝，也没什么问题啊。
+      - zh: 【爱吃的老王】这种传言太多了。上个月说香蕉有问题，这个月说奶茶有问题，说不定下个月就轮到咖啡啦。
+      - zh: 【理性看新闻】这个网红为什么要这样说？说到底，还不是为了流量。粉丝越多，带货赚的钱就越多。我觉得平台应该管一管，至少这种视频要先查清楚再发布。
+      - zh: 【学新闻的学生】说句公道话，也不能完全怪一个人。我们每个人看到这种消息的时候，都应该先想一想：消息是从哪儿来的？有没有可靠的来源？似乎很多人只看标题就转发了。
+      - zh: 【小鱼】同意楼上！以后转发以前，我先查一查。
+    glosses:
+      - [某, mǒu, "a certain; some"]
+      - [品牌, pǐnpái, "brand"]
+      - [含有, hányǒu, "to contain"]
+      - [有害物质, yǒuhài wùzhì, "harmful substance"]
+      - [市场管理部门, shìchǎng guǎnlǐ bùmén, "market regulation authority"]
+      - [经过, jīngguò, "after; through (a process)"]
+      - [任何, rènhé, "any"]
+      - [目前, mùqián, "at present"]
+      - [该, gāi, "(written) the said; this"]
+      - [删除, shānchú, "to delete"]
+      - [公开, gōngkāi, "public; openly"]
+      - [道歉, dàoqiàn, "to apologise"]
+      - [轮到, lúndào, "to be someone's turn"]
+      - [理性, lǐxìng, "rational"]
+      - [说到底, shuō dào dǐ, "in the end; when all is said and done"]
+      - [赚, zhuàn, "to earn"]
+      - [至少, zhìshǎo, "at least"]
+      - [公道话, gōngdàohuà, "fair words"]
+      - [怪, guài, "to blame"]
+      - [可靠, kěkào, "reliable"]
+      - [来源, láiyuán, "source"]
+      - [标题, biāotí, "headline; title"]
+      - [楼上, lóushàng, "(online) the post above"]
+    checked: [挣, 上个月, 下个月, 有没有, 说法, 赚的钱]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "What did the market regulation authority find?"}
+        options: [奶茶没有问题，网红的说法是谣言, 奶茶里有有害物质, 他们还没有检查]
+        answer: 0
+      - id: r3-q2
+        type: true_false
+        statement: {zh: 那个网红后来删除了视频，并道歉了。}
+        answer: true
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "According to 理性看新闻, why did the influencer make the claim?"}
+        options: [为了流量，为了挣更多的钱, 因为她喝奶茶生病了, 因为平台让她说的]
+        answer: 0
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "What does 学新闻的学生 suggest?"}
+        options: [转发以前，先想一想消息的来源, 以后不要看网上的新闻, 应该不让网红发视频]
+        answer: 0
+      - id: r3-q5
+        type: true_false
+        statement: {zh: 小鱼以后打算先查一查，再转发消息。}
+        answer: true

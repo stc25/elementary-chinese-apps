@@ -1,0 +1,53 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {en: "Match the traditional words with the simplified ones."}
+    pairs:
+      - [圖書館, 图书馆]
+      - [應該, 应该]
+      - [錢, 钱]
+      - [關門, 关门]
+    checked: [圖書館, 應該, 錢, 關門]
+  - id: s-q2
+    type: multiple_choice
+    prompt: {en: "Which traditional character is used in 「头发」 (hair)?"}
+    options: [髮, 發]
+    answer: 0
+    checked: [髮, 發, 头发]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「我坐計程車去捷運站。」 Where is this sentence most likely from?"}
+    options: ["Taiwan", "Hong Kong", "the mainland"]
+    answer: 0
+    checked: [計程車, 捷運站, 捷運, 站]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "What is 「軟體」 on the mainland?"}
+    options: [软件, 硬件, 网络]
+    answer: 0
+    checked: [軟體, 软件, 硬件, 网络]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Which year is 民國100年?"}
+    options: ["2011", "2000", "1900"]
+    answer: 0
+    checked: [民國]
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "「佢唔係學生。」 What does it mean?"}
+    options: ["He isn't a student.", "He is a student.", "Is he a student?"]
+    answer: 0
+    checked: [佢, 唔, 係, 學生, 唔係]
+  - id: s-q7
+    type: true_false
+    statement: {en: "In Taiwan, 「機車」 usually means a motor scooter."}
+    answer: true
+  - id: s-q8
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [两岸, "both sides of the Strait"]
+      - [转换, "to convert"]
+      - [误解, "misunderstanding"]
+      - [招生, "admissions"]

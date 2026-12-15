@@ -1,0 +1,45 @@
+items:
+  - id: cl1
+    zh: 上有天堂，下有苏杭。
+    source: {zh: 民间谚语（宋代已有记载）, en: "Popular saying (recorded from the Song dynasty)"}
+    modern: {zh: 天上有天堂，地上有苏州和杭州。, en: "In heaven there is paradise; on earth there are Suzhou and Hangzhou."}
+    note: |
+      This saying praises Suzhou and Hangzhou, two cities in the rich lower Yangtze region, famous for
+      their lakes, gardens, silk and tea. An early form, 「天上天堂，地下苏杭」, is recorded in a Song-dynasty
+      local history of Suzhou. Both cities still use the saying in tourist advertising.
+
+      The two halves are parallel (上 / 下, 天堂 / 苏杭), a structure you will see again and again in
+      classical sayings and couplets. 「苏杭」 is an abbreviation: one character from each name.
+    words:
+      - [上, shàng, "above; in heaven"]
+      - [下, xià, "below; on earth"]
+      - [天堂, tiāntáng, "paradise; heaven"]
+      - [苏杭, Sū Háng, "Suzhou and Hangzhou"]
+  - id: cl2
+    zh: 绿水青山就是金山银山。
+    source: {zh: 习近平，2005年在浙江安吉县余村提出, en: "Xi Jinping, first stated at Yu Village, Anji County, Zhejiang, in 2005"}
+    modern: {zh: 好的自然环境就像很多钱一样，非常重要。, en: "Clear water and green mountains are as valuable as mountains of gold and silver."}
+    note: |
+      This is not a classical quotation but a modern political slogan, coined in 2005 by Xi Jinping, then
+      Party secretary of Zhejiang, when he visited a village that had closed its quarries to restore its
+      environment. It was later written into the Party constitution and is used everywhere in
+      environmental policy. Supporters see it as a turn away from growth at any cost; observers also point
+      out that local officials still face strong pressure to grow the economy, so practice varies.
+
+      It is included here because it is built like a classical saying: two parallel four-character
+      phrases linked by 「就是」, using classical images (green mountains, gold and silver).
+    words:
+      - [绿水, lǜshuǐ, "clear (green) water"]
+      - [青山, qīngshān, "green mountains"]
+      - [金山银山, jīnshān yínshān, "mountains of gold and silver"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "In 上有天堂，下有苏杭, what does 苏杭 stand for?"}
+    options: [苏州和杭州, 江苏和杭州, 苏东坡和杭州]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {en: "What is the main idea of 绿水青山就是金山银山?"}
+    options: [好的环境跟钱一样重要, 山里有很多钱, 应该在山上多建工厂]
+    answer: 0

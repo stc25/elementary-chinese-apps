@@ -1,0 +1,316 @@
+# Unit 15 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 研究工作和翻译, en: "Research work and translation"}
+    words:
+      - {word: 跨, pinyin: kuà, pos: v., en: "to cross, to span (跨学科: interdisciplinary; 跨国: transnational)",
+         example: {zh: 这是一个跨学科的研究项目。, en: "This is an interdisciplinary research project."}, checked: [研究, 项目]}
+      - {word: 专用, pinyin: zhuānyòng, pos: "adj./v.", en: "special-purpose; for the exclusive use of",
+         example: {zh: 每个领域都有自己的专用术语。, en: "Every field has its own special terms."}, checked: [领域, 术语]}
+      - {word: 纠正, pinyin: jiūzhèng, pos: v., en: "to correct",
+         example: {zh: 机器翻译的错误需要人来纠正。, en: "Errors in machine translation need to be corrected by a person."}, checked: [机器翻译]}
+      - {word: 误, pinyin: wù, pos: "n./v.", en: "error; mistaken (误解: misunderstanding; 误译: mistranslation)",
+         example: {zh: 这个误译让读者完全误解了作者的意思。, en: "This mistranslation made readers completely misunderstand the author."}, checked: [误译, 误解]}
+      - {word: 翻译, pinyin: fānyì, pos: "v./n.", en: "to translate; translation, translator",
+         example: {zh: 这篇文章已经翻译成了英文。, en: "This article has already been translated into English."}}
+      - {word: 词汇, pinyin: cíhuì, pos: n., en: "vocabulary",
+         example: {zh: 读专业文章，首先要掌握专业词汇。, en: "To read specialist articles you first need to master the specialist vocabulary."}, checked: [掌握]}
+      - {word: 输出, pinyin: shūchū, pos: "v./n.", en: "to output, to export; output",
+         example: {zh: 机器翻译输出的句子常常很通顺，但不一定准确。, en: "The sentences a machine translation outputs are often fluent but not necessarily accurate."}, checked: [机器翻译, 通顺, 准确]}
+      - {word: 生成, pinyin: shēngchéng, pos: v., en: "to generate, to produce",
+         example: {zh: 这个软件可以自动生成词表。, en: "This software can generate word lists automatically."}, checked: [软件, 自动, 词表]}
+      - {word: 运行, pinyin: yùnxíng, pos: v., en: "to run, to operate (of a program, a system, a satellite)",
+         example: {zh: 这个程序在普通电脑上就能运行。, en: "This program runs on an ordinary computer."}, checked: [程序]}
+      - {word: 用于, pinyin: yòngyú, pos: v., en: "to be used for",
+         example: {zh: 这些数据只用于研究。, en: "These data are used only for research."}, checked: [数据, 研究]}
+      - {word: 用来, pinyin: yònglái, pos: v., en: "to be used to, to serve to",
+         example: {zh: 这个词典可以用来查专业术语。, en: "This dictionary can be used to look up technical terms."}, checked: [术语]}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [跨, "to span, cross"]
+          - [纠正, "to correct"]
+          - [词汇, "vocabulary"]
+          - [输出, "to output"]
+          - [生成, "to generate"]
+          - [运行, "to run (a program)"]
+      - id: v1-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "这个软件可以{1}查找专业术语，但它{2}的译文还要自己检查。"
+        answers: {1: [用来], 2: [生成, 输出]}
+        word_bank: [用来, 生成, 纠正]
+        checked: [软件, 查找, 术语, 译文]
+
+  - id: v2
+    title: {zh: 艺术和文学, en: "Arts and literature"}
+    words:
+      - {word: 戏剧, pinyin: xìjù, pos: n., en: "drama, theatre",
+         example: {zh: 她研究的是明清戏剧。, en: "She works on Ming and Qing drama."}, checked: [研究, 明, 清]}
+      - {word: 绘画, pinyin: huìhuà, pos: n., en: "painting (the art)",
+         example: {zh: 宋代绘画对城市生活有很多描写。, en: "Song-dynasty painting depicts a great deal of city life."}, checked: [宋代, 描写]}
+      - {word: 书法, pinyin: shūfǎ, pos: n., en: "calligraphy",
+         example: {zh: 书法是中国最重要的艺术之一。, en: "Calligraphy is one of China's most important arts."}, checked: [之一]}
+      - {word: 题材, pinyin: tícái, pos: n., en: "subject matter, theme (of a work)",
+         example: {zh: 这幅画的题材是普通人的生活。, en: "The subject of this painting is the life of ordinary people."}, checked: [幅, 普通人]}
+      - {word: 情节, pinyin: qíngjié, pos: n., en: "plot (of a story); circumstances",
+         example: {zh: 这部小说的情节很复杂。, en: "The novel's plot is very complicated."}}
+      - {word: 人物, pinyin: rénwù, pos: n., en: "figure, character (in a story or picture); personage",
+         example: {zh: 画上有八百多个人物。, en: "There are over eight hundred figures in the painting."}, checked: [物]}
+      - {word: 象征, pinyin: xiàngzhēng, pos: "v./n.", en: "to symbolise; symbol",
+         example: {zh: 在中国画里，松树常常象征长寿。, en: "In Chinese painting the pine often symbolises long life."}, checked: [松树, 长寿, 中国画]}
+      - {word: 手法, pinyin: shǒufǎ, pos: n., en: "technique, method (in art or writing)",
+         example: {zh: 画家用了很多写实的手法。, en: "The painter used many realistic techniques."}, checked: [画家, 写实]}
+      - {word: 风格, pinyin: fēnggé, pos: n., en: "style",
+         example: {zh: 这两幅画的风格很不一样。, en: "The two paintings are very different in style."}, checked: [幅]}
+      - {word: 乐曲, pinyin: yuèqǔ, pos: n., en: "piece of music",
+         example: {zh: 这首乐曲是根据一个民间故事写的。, en: "This piece of music is based on a folk tale."}, checked: [首, 民间, 根据]}
+      - {word: 舞蹈, pinyin: wǔdǎo, pos: n., en: "dance",
+         example: {zh: 她在大学学习舞蹈和戏剧。, en: "She studies dance and drama at university."}}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [戏剧, "drama"]
+          - [绘画, "painting"]
+          - [书法, "calligraphy"]
+          - [题材, "subject matter"]
+          - [情节, "plot"]
+          - [象征, "to symbolise"]
+      - id: v2-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "这位画家的{1}很独特：他用写实的{2}，画普通人的生活。"
+        answers: {1: [风格], 2: [手法]}
+        word_bank: [风格, 手法, 情节]
+        checked: [画家, 独特, 写实, 普通人]
+
+  - id: v3
+    title: {zh: 政治和经济, en: "Politics and economics"}
+    words:
+      - {word: 民意, pinyin: mínyì, pos: n., en: "public opinion (民意调查: opinion poll)",
+         example: {zh: 民意调查显示，大多数居民支持这个计划。, en: "An opinion poll shows that most residents support the plan."}, checked: [显示, 居民, 计划]}
+      - {word: 外交官, pinyin: wàijiāoguān, pos: n., en: "diplomat",
+         example: {zh: 他做了三十年外交官。, en: "He was a diplomat for thirty years."}}
+      - {word: 首脑, pinyin: shǒunǎo, pos: n., en: "head (of state or government), leader",
+         example: {zh: 各国首脑将在下个月见面。, en: "The heads of government will meet next month."}, checked: [下个月]}
+      - {word: 峰会, pinyin: fēnghuì, pos: n., en: "summit (meeting)",
+         example: {zh: 这次峰会讨论了气候变化问题。, en: "The summit discussed climate change."}, checked: [气候]}
+      - {word: 联盟, pinyin: liánméng, pos: n., en: "alliance, league",
+         example: {zh: 四十多个城市组成了一个联盟。, en: "More than forty cities formed an alliance."}, checked: [组成]}
+      - {word: 会谈, pinyin: huìtán, pos: "n./v.", en: "talks; to hold talks",
+         example: {zh: 两国外长举行了会谈。, en: "The two foreign ministers held talks."}, checked: [外长, 举行]}
+      - {word: 汇率, pinyin: huìlǜ, pos: n., en: "exchange rate",
+         example: {zh: 汇率的变化影响了项目的预算。, en: "Changes in the exchange rate affected the project's budget."}, checked: [项目, 预算]}
+      - {word: 外汇, pinyin: wàihuì, pos: n., en: "foreign currency, foreign exchange",
+         example: {zh: 这个国家的外汇收入主要来自旅游。, en: "The country's foreign-exchange income comes mainly from tourism."}, checked: [收入]}
+      - {word: 金额, pinyin: jīn'é, pos: n., en: "sum of money, amount",
+         example: {zh: 合同的金额是五百万元。, en: "The contract is worth five million yuan."}, checked: [合同]}
+      - {word: 税, pinyin: shuì, pos: n., en: "tax",
+         example: {zh: 城市的收入主要来自税。, en: "A city's revenue comes mainly from taxes."}, checked: [收入]}
+      - {word: 财富, pinyin: cáifù, pos: n., en: "wealth",
+         example: {zh: 运河给这座城市带来了大量财富。, en: "The canal brought great wealth to the city."}, checked: [座]}
+      - {word: 财产, pinyin: cáichǎn, pos: n., en: "property, assets",
+         example: {zh: 这些文物是国家的财产。, en: "These cultural relics are state property."}, checked: [文物]}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [民意, "public opinion"]
+          - [外交官, "diplomat"]
+          - [峰会, "summit"]
+          - [联盟, "alliance"]
+          - [汇率, "exchange rate"]
+          - [财富, "wealth"]
+
+  - id: v4
+    title: {zh: 自然科学和工程, en: "Natural sciences and engineering"}
+    words:
+      - {word: 工程, pinyin: gōngchéng, pos: n., en: "engineering; project, works",
+         example: {zh: 他是学土木工程的。, en: "He studied civil engineering."}, checked: [土木]}
+      - {word: 化石, pinyin: huàshí, pos: n., en: "fossil",
+         example: {zh: 这块化石已经有一亿年了。, en: "This fossil is a hundred million years old."}, checked: [亿]}
+      - {word: 进化, pinyin: jìnhuà, pos: "v./n.", en: "to evolve; evolution",
+         example: {zh: 达尔文提出了进化论。, en: "Darwin put forward the theory of evolution."}, checked: [达尔文, 论]}
+      - {word: 繁殖, pinyin: fánzhí, pos: v., en: "to breed, to reproduce",
+         example: {zh: 这种鸟每年春天繁殖。, en: "This bird breeds every spring."}, checked: [鸟]}
+      - {word: 卫星, pinyin: wèixīng, pos: n., en: "satellite",
+         example: {zh: 科学家用卫星图像研究城市的变化。, en: "Scientists use satellite images to study changes in cities."}, checked: [图像, 研究, 家用]}
+      - {word: 太空, pinyin: tàikōng, pos: n., en: "outer space",
+         example: {zh: 从太空看，城市的晚上非常明亮。, en: "Seen from space, cities are very bright at night."}, checked: [明亮]}
+      - {word: 火箭, pinyin: huǒjiàn, pos: n., en: "rocket",
+         example: {zh: 这颗卫星是用火箭送上太空的。, en: "The satellite was sent into space on a rocket."}, checked: [颗]}
+      - {word: 天文, pinyin: tiānwén, pos: n., en: "astronomy (天文学)",
+         example: {zh: 他从小就对天文很感兴趣。, en: "He has been interested in astronomy since childhood."}, checked: [感兴趣]}
+      - {word: 仪器, pinyin: yíqì, pos: n., en: "instrument, apparatus",
+         example: {zh: 实验室里有很多精密仪器。, en: "The lab has a lot of precision instruments."}, checked: [实验室, 精密]}
+      - {word: 机械, pinyin: jīxiè, pos: "n./adj.", en: "machinery; mechanical",
+         example: {zh: 她是学机械工程的。, en: "She studied mechanical engineering."}}
+      - {word: 装置, pinyin: zhuāngzhì, pos: "n./v.", en: "device, installation; to install",
+         example: {zh: 这个装置可以测量空气中的温度和湿度。, en: "This device can measure the temperature and humidity of the air."}, checked: [测量, 温度, 湿度]}
+      - {word: 公式, pinyin: gōngshì, pos: n., en: "formula",
+         example: {zh: 用这个公式可以算出结果。, en: "You can calculate the result with this formula."}}
+      - {word: 精, pinyin: jīng, pos: "adj./n.", en: "fine, precise; essence (精确: precise; 精神: spirit)",
+         example: {zh: 他对这个领域研究得很精。, en: "He has studied this field in great depth."}, checked: [领域, 研究]}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [化石, "fossil"]
+          - [进化, "evolution"]
+          - [卫星, "satellite"]
+          - [仪器, "instrument"]
+          - [装置, "device"]
+          - [公式, "formula"]
+
+  - id: v5
+    title: {zh: 医学, en: "Medicine"}
+    words:
+      - {word: 医药, pinyin: yīyào, pos: n., en: "medicine and pharmaceuticals (医药公司: pharmaceutical company)",
+         example: {zh: 这家医药公司也资助了这项研究。, en: "This pharmaceutical company also funded the study."}, checked: [资助, 项, 研究]}
+      - {word: 临床, pinyin: línchuáng, pos: adj., en: "clinical (临床试验: clinical trial)",
+         example: {zh: 这种新药还在做临床试验。, en: "This new drug is still in clinical trials."}, checked: [临床试验]}
+      - {word: 诊断, pinyin: zhěnduàn, pos: "v./n.", en: "to diagnose; diagnosis",
+         example: {zh: 医生诊断他得了肺炎。, en: "The doctor diagnosed pneumonia."}, checked: [肺炎, 得了]}
+      - {word: 病情, pinyin: bìngqíng, pos: n., en: "patient's condition",
+         example: {zh: 经过治疗，她的病情好转了。, en: "After treatment her condition improved."}, checked: [治疗, 好转]}
+      - {word: 康复, pinyin: kāngfù, pos: "v./n.", en: "to recover; rehabilitation",
+         example: {zh: 手术以后，他在社区做康复训练。, en: "After the operation he did rehabilitation exercises in the community."}, checked: [训练]}
+      - {word: 手术, pinyin: shǒushù, pos: n., en: "operation, surgery",
+         example: {zh: 手术很成功。, en: "The operation was a success."}}
+      - {word: 外科, pinyin: wàikē, pos: n., en: "surgery (department) (外科医生: surgeon)",
+         example: {zh: 她是一位外科医生。, en: "She is a surgeon."}, checked: [位]}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [临床, "clinical"]
+          - [诊断, "to diagnose"]
+          - [病情, "patient's condition"]
+          - [康复, "rehabilitation"]
+          - [手术, "operation"]
+          - [外科, "surgery (department)"]
+
+theme:
+  - {word: 人文, pinyin: rénwén, en: "humanities; humanistic"}
+  - {word: 偏差, pinyin: piānchā, en: "deviation, bias"}
+  - {word: 话语, pinyin: huàyǔ, en: "discourse"}
+  - {word: 考古, pinyin: kǎogǔ, en: "archaeology"}
+  - {word: 术语, pinyin: shùyǔ, en: "technical term"}
+  - {word: 社会科学, pinyin: shèhuì kēxué, en: "social sciences"}
+  - {word: 自然科学, pinyin: zìrán kēxué, en: "natural sciences"}
+  - {word: 人文学科, pinyin: rénwén xuékē, en: "humanities"}
+  - {word: 跨学科, pinyin: kuà xuékē, en: "interdisciplinary"}
+  - {word: 机器翻译, pinyin: jīqì fānyì, en: "machine translation"}
+  - {word: 校对, pinyin: jiàoduì, en: "to proofread; to check"}
+  - {word: 社会学, pinyin: shèhuìxué, en: "sociology"}
+  - {word: 经济学, pinyin: jīngjìxué, en: "economics"}
+  - {word: 政治学, pinyin: zhèngzhìxué, en: "political science"}
+  - {word: 人类学, pinyin: rénlèixué, en: "anthropology"}
+  - {word: 宗教学, pinyin: zōngjiàoxué, en: "religious studies"}
+  - {word: 史学, pinyin: shǐxué, en: "historiography"}
+  - {word: 文学史, pinyin: wénxuéshǐ, en: "literary history"}
+  - {word: 流行病学, pinyin: liúxíngbìngxué, en: "epidemiology"}
+  - {word: 临床试验, pinyin: línchuáng shìyàn, en: "clinical trial"}
+  - {word: 样本量, pinyin: yàngběnliàng, en: "sample size"}
+  - {word: 对照组, pinyin: duìzhàozǔ, en: "control group"}
+  - {word: 实验组, pinyin: shíyànzǔ, en: "experimental group"}
+  - {word: 材料科学, pinyin: cáiliào kēxué, en: "materials science"}
+  - {word: 碳排放, pinyin: tàn páifàng, en: "carbon emissions"}
+  - {word: 文本, pinyin: wénběn, en: "text"}
+  - {word: 语境, pinyin: yǔjìng, en: "context"}
+  - {word: 误译, pinyin: wùyì, en: "mistranslation"}
+  - {word: 直译, pinyin: zhíyì, en: "literal translation"}
+  - {word: 词表, pinyin: cíbiǎo, en: "word list"}
+  - {word: 语料库, pinyin: yǔliàokù, en: "corpus"}
+
+word_building:
+  intro: |
+    Six prefixes build technical terms in every field. Most of them translate English prefixes directly:
+    learn them once and you can read hundreds of terms. 「超-、多-、反-、无-、准-」 are also this unit's
+    language point 六01; here, with 「非-」, they are words to collect.
+  morphemes:
+    - morpheme: 非
+      pinyin: fēi
+      meaning: "non-, un- (not)"
+      explanation: |
+        「非」 is the classical "not": in terms it makes non- or un- words: 「非正式」 (informal),
+        「非营利」 (non-profit), 「非物质文化遗产」 (intangible cultural heritage), 「非典型」 (atypical).
+      examples:
+        - [非正式, fēi zhèngshì, "informal"]
+        - [非营利, fēi yínglì, "non-profit"]
+        - [非物质, fēi wùzhì, "intangible"]
+    - morpheme: 反
+      pinyin: fǎn
+      meaning: "anti-, counter-, reverse"
+      explanation: |
+        「反」 is "against, opposite": 「反作用」 (counter-effect), 「反思」 (to reflect critically, literally
+        "think back"), 「反馈」 (feedback), 「反对」 (to oppose).
+      examples:
+        - [反思, fǎnsī, "critical reflection"]
+        - [反馈, fǎnkuì, "feedback"]
+        - [反作用, fǎn zuòyòng, "counter-effect"]
+    - morpheme: 超
+      pinyin: chāo
+      meaning: "super-, ultra-, beyond"
+      explanation: |
+        「超」 is "to go beyond": 「超过」 (to exceed), 「超大城市」 (megacity), 「超声波」 (ultrasound),
+        「超越」 (to transcend).
+      examples:
+        - [超大城市, chāodà chéngshì, "megacity"]
+        - [超声, chāoshēng, "ultrasound"]
+        - [超越, chāoyuè, "to transcend"]
+    - morpheme: 多
+      pinyin: duō
+      meaning: "multi-, poly-"
+      explanation: |
+        「多」 in terms is "multi-": 「多元」 (plural, diverse), 「多学科」 (multidisciplinary),
+        「多边」 (multilateral), 「多中心」 (multicentre, of a trial).
+      examples:
+        - [多元, duōyuán, "pluralistic"]
+        - [多边, duōbiān, "multilateral"]
+        - [多中心, duō zhōngxīn, "multicentre"]
+    - morpheme: 无
+      pinyin: wú
+      meaning: "without, -less, non-"
+      explanation: |
+        「无」 is "without": 「无线」 (wireless), 「无人机」 (drone, literally "unmanned machine"),
+        「无效」 (ineffective, invalid), 「无意识」 (unconscious).
+      examples:
+        - [无人机, wúrénjī, "drone"]
+        - [无效, wúxiào, "ineffective"]
+        - [无线, wúxiàn, "wireless"]
+    - morpheme: 准
+      pinyin: zhǔn
+      meaning: "quasi-, para-; accurate; standard"
+      explanation: |
+        「准」 is "accurate" (准确) and "standard" (标准), and as a prefix "quasi-": 「准实验」
+        (quasi-experiment), 「准公共产品」 (quasi-public good).
+      examples:
+        - [准实验, zhǔn shíyàn, "quasi-experiment"]
+        - [准确, zhǔnquè, "accurate"]
+        - [标准, biāozhǔn, "standard"]
+  exercises:
+    - id: wb-q1
+      type: matching
+      prompt: {en: "Match the terms with their meanings."}
+      pairs:
+        - [非营利, "non-profit"]
+        - [反馈, "feedback"]
+        - [超大城市, "megacity"]
+        - [多边, "multilateral"]
+        - [无人机, "drone"]
+        - [准实验, "quasi-experiment"]
+    - id: wb-q2
+      type: multiple_choice
+      prompt: {en: "「非物质文化遗产」 What is it?"}
+      options: ["intangible cultural heritage", "material culture", "a heritage that is not cultural"]
+      answer: 0
+      checked: [非物质, 文化遗产]

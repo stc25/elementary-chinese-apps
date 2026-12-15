@@ -1,0 +1,56 @@
+items:
+  - id: cl1
+    zh: 书，如也。如其学，如其才，如其志，总之曰如其人而已。
+    source: {zh: 刘熙载《艺概·书概》, en: "Liu Xizai, Outline of the Arts, 'On Calligraphy' (1873)"}
+    modern: {zh: 书法，就是“像”。像写字的人读过的书，像他的才能，像他的志向，总之，就是像这个人自己。, en: "Calligraphy is resemblance: it resembles the writer's learning, talent and aims; in short, it resembles the person."}
+    note: |
+      The everyday saying 「字如其人」 ("your handwriting is like you") sums up an old idea, stated most
+      clearly by the Qing critic Liu Xizai: a person's writing shows their education, ability and character.
+      For this reason, people were sometimes judged by their handwriting, in the imperial examinations and
+      beyond. As the calligrapher Mr Wu says in this unit's listening, the idea has its limits: some fine
+      calligraphers were not admirable people.
+
+      「如」 means "to be like", 「其」 "his, her", 「志」 "aims, ambition", 「曰」 (yuē) "to say, to call",
+      and 「而已」 "that's all", the classical 「罢了」.
+    words:
+      - [书, shū, "calligraphy"]
+      - [如, rú, "to be like"]
+      - [其, qí, "his; her; its"]
+      - [学, xué, "learning"]
+      - [才, cái, "talent"]
+      - [志, zhì, "aim; ambition"]
+      - [曰, yuē, "to say; to call"]
+      - [而已, éryǐ, "that's all"]
+  - id: cl2
+    zh: 后之视今，亦犹今之视昔，悲夫！
+    source: {zh: 王羲之《兰亭集序》, en: "Wang Xizhi, Preface to the Orchid Pavilion Poems (353)"}
+    modern: {zh: 后人看我们今天，也就像我们今天看古人一样，真让人难过啊！, en: "Those who come after will look on us as we look on those before: how sad!"}
+    note: |
+      After describing the happy gathering at the Orchid Pavilion, Wang Xizhi turns to the shortness of
+      life. Reading the writings of earlier people, he feels what they felt, and he knows that later readers
+      will one day read his words in the same way. He ends the preface by saying that he has written down the
+      poems of the day so that later readers may be moved by them too, which, more than 1,600 years later,
+      they still are.
+
+      「之」 links subject and verb (「后之视今」 "those after looking at today"), 「视」 is "to look at",
+      「亦犹」 is "also just like", 「昔」 is "the past", and 「夫」 (fú) at the end is an exclamation.
+    words:
+      - [后, hòu, "later people"]
+      - [视, shì, "to look at"]
+      - [今, jīn, "the present"]
+      - [亦, yì, "also"]
+      - [犹, yóu, "just like"]
+      - [昔, xī, "the past"]
+      - [悲, bēi, "sad"]
+      - [夫, fú, "(exclamation) ah!"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "What idea does 字如其人 express?"}
+    options: [一个人的字能表现出他的知识和性格, 写字要写得像别人, 字写得好的人都是好人]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {en: "In 后之视今，亦犹今之视昔, how do later people look at us?"}
+    options: [就像我们看古人一样, 比我们看古人更清楚, 他们不会看我们]
+    answer: 0

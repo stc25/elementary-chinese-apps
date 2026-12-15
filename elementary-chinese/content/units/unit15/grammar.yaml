@@ -1,0 +1,226 @@
+points:
+  - code: 五57
+    title: {zh: 再也不/没……, en: "再也不/没……: never again, no longer"}
+    structure: Subject + 再也 + 不 / 没(有) + verb phrase
+    explanation: |
+      「再也」 with a negative makes it **emphatic** that something will never (or never again) happen:
+
+      - 「再也不」 looks forward: *never again, not any more*. 「学会用筷子以后，她再也不用叉子了。」
+      - 「再也没(有)」 looks back: *never … again (since then)*. 「那次以后，我再也没见过他。」
+
+      Compare the plain 「不再」 (*no longer*), which is weaker and more neutral: 「她不再用叉子了。」
+      「再也不……了」 often expresses a strong feeling or a firm decision.
+    examples:
+      - {zh: 学会用筷子以后，她再也不用叉子了。, en: "Once she learned to use chopsticks, she never used a fork again."}
+      - {zh: 那次以后，我再也没去过那家饭馆。, en: "I never went back to that restaurant after that."}
+      - {zh: 有了电梯，周大爷再也不用爬五楼了。, en: "With the lift, Mr Zhou will never have to climb the stairs to the fifth floor again."}
+    exercises:
+      - id: g-五57-p1
+        type: gap_fill
+        text: "有了电梯，周大爷{1}不用爬五楼了。"
+        answers: {1: [再也]}
+        word_bank: [再也, 再次, 偶尔]
+      - id: g-五57-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence means 'I have never been back there since'?"}
+        options: [那次以后，我再也没去过那儿。, 那次以后，我再也不去那儿了。, 那次以后，我又去了一次。]
+        answer: 0
+      - id: g-五57-p3
+        type: word_order
+        tokens: [她, 再也, 不, 怕, 用中文, 开会, 了]
+        translation: {en: "She's no longer afraid of holding meetings in Chinese."}
+
+  - code: 五06
+    title: {zh: 偶尔、再次, en: "偶尔 occasionally, 再次 once again"}
+    structure: Subject + 偶尔 / 再次 + verb phrase
+    explanation: |
+      Two adverbs of frequency and repetition:
+
+      - 「偶尔」 *occasionally, once in a while*: less often than 「有时候」. 「我偶尔还会想起在杭州的日子。」
+      - 「再次」 *once again, a second time*: more formal than 「又」 or 「再」, and common in speeches,
+        thanks and official writing. 「再次感谢大家！」 (Thank you all once again!)
+
+      Both go **before the verb**. 「偶尔」 can also stand at the start of the sentence for emphasis.
+    examples:
+      - {zh: 我偶尔还会想起在杭州的日子。, en: "Once in a while I still think about my days in Hangzhou."}
+      - {zh: 最后，我再次感谢大家！, en: "Finally, I'd like to thank everyone once again!"}
+      - {zh: 希望我们明年能再次见面。, en: "I hope we can meet again next year."}
+    exercises:
+      - id: g-五06-p1
+        type: gap_fill
+        text: "最后，我想{1}感谢陈教授和课题组的每一位同事。"
+        answers: {1: [再次]}
+        word_bank: [再次, 偶尔, 再也]
+      - id: g-五06-p2
+        type: gap_fill
+        text: "她平时不喝酒，只是{1}喝一点儿。"
+        answers: {1: [偶尔]}
+        word_bank: [偶尔, 再次, 从此]
+      - id: g-五06-p3
+        type: multiple_choice
+        prompt: {en: "Which word fits best at the end of a formal speech: ……，___感谢大家的支持！"}
+        options: [再次, 偶尔, 再也]
+        answer: 0
+
+  - code: 五55
+    title: {zh: 再……也……, en: "再……也……: no matter how …, still …"}
+    structure: 再 + adjective / verb，(subject) 也 + result
+    explanation: |
+      「再……也……」 means *however (much) …, still …*. 「再」 marks the degree, which can be as high as you
+      like; 「也」 introduces what doesn't change:
+
+      - 「工作再忙，也要注意身体。」 (However busy you are, you must look after your health.)
+      - 「路再远，我也会回来看你们。」 (However far it is, I'll come back to see you.)
+
+      It is close to 「无论多……都……」 but shorter and more colloquial. The result clause often contains
+      「也要」, 「也会」 or 「也不」.
+    examples:
+      - {zh: 工作再忙，也要注意身体。, en: "However busy you are with work, you must look after your health."}
+      - {zh: 路再远，我也会回来看你们。, en: "However far it is, I'll come back to see you all."}
+      - {zh: 中文再难，她也每天坚持学习。, en: "However hard Chinese was, she kept studying every day."}
+    exercises:
+      - id: g-五55-p1
+        type: gap_fill
+        text: "工作{1}忙，{2}要注意身体。"
+        answers: {1: [再], 2: [也]}
+        word_bank: [再, 也, 就, 才]
+      - id: g-五55-p2
+        type: multiple_choice
+        prompt: {en: "What does 路再远，我也会回来看你们 mean?"}
+        options: ["However far it is, I'll come back to see you.", "The road is too far, so I can't come back.", "If the road is far, I'll come back again."]
+        answer: 0
+      - id: g-五55-p3
+        type: word_order
+        tokens: [问题, 再, 难, 我们, 也, 能, 解决]
+        translation: {en: "However difficult the problem, we can solve it."}
+
+  - code: 五54
+    title: {zh: 没有……就没有……, en: "没有……就没有……: without …, there would be no …"}
+    structure: 没有 + A，就没有 + B
+    explanation: |
+      「没有A，就没有B」 says that A is the **necessary condition** for B: *without A there would be no B*.
+      It is a strong way of giving credit and is typical of speeches and thanks:
+
+      - 「没有大家的支持，就没有这个项目的成功。」 (Without everyone's support this project would not
+        have succeeded.)
+      - 「没有居民的参与，就没有真正的社区更新。」
+
+      Compare 「离不开」 (*cannot do without*): 「项目的成功离不开大家的支持。」
+    examples:
+      - {zh: 没有大家的支持，就没有这个项目的成功。, en: "Without everyone's support, this project would not have succeeded."}
+      - {zh: 没有居民的参与，就没有好的改造方案。, en: "Without residents taking part, there can be no good renewal plan."}
+    exercises:
+      - id: g-五54-p1
+        type: gap_fill
+        text: "{1}小张的帮助，{2}没有这么完整的数据。"
+        answers: {1: [没有], 2: [就]}
+        word_bank: [没有, 就, 再, 也]
+      - id: g-五54-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence has the same meaning as 没有大家的努力，就没有今天的成绩?"}
+        options: [今天的成绩离不开大家的努力。, 大家不努力，今天也有成绩。, 今天的成绩跟大家没有关系。]
+        answer: 0
+
+  - code: 四16
+    title: {zh: 替, en: "替: for, on behalf of"}
+    structure: Subject + 替 + person + verb phrase
+    explanation: |
+      「替」 means *for, on behalf of, in place of* someone. It is very common in set phrases when saying
+      goodbye and passing on greetings:
+
+      - 「请替我向周大爷问好。」 (Please give my regards to Mr Zhou.)
+      - 「我真替你高兴！」 (I'm really happy for you!)
+      - 「你走了以后，谁替你上课？」 (Who will teach your classes after you've gone?)
+
+      「替」 is close to 「为」 and 「给」. 「替你高兴」 and 「为你高兴」 mean the same; 「替」 is more
+      colloquial.
+    examples:
+      - {zh: 请替我向周大爷问好。, en: "Please give my regards to Mr Zhou."}
+      - {zh: 听说你要去剑桥，我真替你高兴！, en: "I heard you're going to Cambridge. I'm really happy for you!"}
+      - {zh: 今天陈教授不在，林晓替他开会。, en: "Prof. Chen isn't here today, so Lin Xiao is chairing the meeting for him."}
+    exercises:
+      - id: g-四16-p1
+        type: gap_fill
+        text: "请{1}我向何主任问好。"
+        answers: {1: [替, 帮]}
+        word_bank: [替, 被, 把]
+      - id: g-四16-p2
+        type: multiple_choice
+        prompt: {en: "Lin Xiao tells you he's been invited to Cambridge. What do you say?"}
+        options: [太好了，我真替你高兴！, 我替你去吧。, 你替我高兴吧。]
+        answer: 0
+
+  - code: 四24
+    title: {zh: 一A一B, en: "一A一B: fixed four-character patterns"}
+    structure: 一 + A + 一 + B
+    explanation: |
+      Many fixed expressions repeat 「一」 before two related words. Depending on A and B, the pattern
+      means:
+
+      - **every single** (A and B are similar nouns): 「一草一木」 (every blade of grass and every tree),
+        「一点一滴」 (every little bit)
+      - **taking turns** (A and B are opposites): 「一问一答」 (one asking, the other answering)
+
+      These expressions are common in speeches and reflective writing: 「这里的一草一木，我都会记得。」
+      Learn them as set phrases.
+    examples:
+      - {zh: 这里的一草一木，我都会记得。, en: "I'll remember every little thing about this place."}
+      - {zh: 我的中文是一点一滴积累起来的。, en: "My Chinese was built up bit by bit."}
+      - {zh: 采访的时候，我们一问一答，谈了两个小时。, en: "In the interview we went back and forth with questions and answers for two hours."}
+    exercises:
+      - id: g-四24-p1
+        type: multiple_choice
+        prompt: {en: "What does 我的中文是一点一滴积累起来的 mean?"}
+        options: ["My Chinese was built up little by little.", "My Chinese is only a little bit good.", "I learned Chinese all at once."]
+        answer: 0
+      - id: g-四24-p2
+        type: multiple_choice
+        prompt: {en: "Alex wants to say she'll remember every little thing about Yunbei. Which sentence fits?"}
+        options: [运北小区的一草一木，我都会记得。, 运北小区的一问一答，我都会记得。, 运北小区的一来一去，我都会记得。]
+        answer: 0
+
+  - code: 五16
+    title: {zh: 也好, en: "也好: may as well; whether … or …"}
+    structure: "…，也好 / A也好，B也好，都……"
+    explanation: |
+      「也好」 has two common uses:
+
+      1. On its own, it accepts a situation that is **not ideal but acceptable**: *that's fine too, may as
+         well*. 「不能见面，打个电话也好。」 (If we can't meet, a phone call will do.)
+      2. Repeated, 「A也好，B也好」 means *whether A or B*, usually followed by 「都」:
+         「中国学生也好，外国学生也好，都可以参加。」 (Chinese and foreign students alike can take part.)
+
+      Use 2 is like 「不管A还是B，都……」 but more colloquial.
+    examples:
+      - {zh: 不能见面，打个电话也好。, en: "If we can't meet, a phone call will do."}
+      - {zh: 在杭州也好，在剑桥也好，我们都要保持联系。, en: "Whether in Hangzhou or in Cambridge, let's keep in touch."}
+      - {zh: 早点儿走也好，路上车少。, en: "It's just as well to leave early; there's less traffic."}
+    exercises:
+      - id: g-五16-p1
+        type: gap_fill
+        text: "在杭州{1}，在剑桥{2}，我们都要保持联系。"
+        answers: {1: [也好], 2: [也好]}
+        word_bank: [也好, 再也, 偶尔]
+      - id: g-五16-p2
+        type: multiple_choice
+        prompt: {en: "Your friend can't come to the farewell party but will see you at the station. What do you say?"}
+        options: [来车站送我也好。, 你再也别来了。, 你来车站也不好。]
+        answer: 0
+
+reviews:
+  - code: 四30
+    note: |
+      「（自）……以来」 *since …*: it gives the starting point of a period that continues up to now, and is
+      often followed by a summary of what has happened. 「自从」 or 「自」 can be added before the time
+      or event. It is typical of reflective writing and speeches.
+    examples:
+      - {zh: 自从来到杭州以来，我认识了很多好朋友。, en: "Since coming to Hangzhou I've made many good friends."}
+      - {zh: 去年九月以来，我们一共做了十八次访谈。, en: "Since last September we've done eighteen interviews in all."}
+  - code: 三19
+    note: |
+      Mood adverbs add the speaker's attitude. In reflections and farewells, these are especially useful:
+      「终于」 (*at last*), 「确实」 (*really, indeed*), 「其实」 (*actually*), 「简直」 (*simply*), 「根本」
+      (*at all*, with a negative).
+    examples:
+      - {zh: 一年以前，我根本看不懂中文菜单。, en: "A year ago I couldn't read a Chinese menu at all."}
+      - {zh: 这一年确实很忙，其实也很开心。, en: "This year has certainly been busy, but actually it's been a lot of fun."}

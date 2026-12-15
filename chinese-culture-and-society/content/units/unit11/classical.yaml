@@ -1,0 +1,68 @@
+items:
+  - id: cl1
+    zh: 才学疏浅，恐难胜任，恕不从命。
+    source: {zh: 胡适的故事（据说）, en: "From an anecdote about Hu Shi (probably apocryphal)"}
+    modern: {zh: 干不了，谢谢！, en: "Can't do it, thanks!"}
+    note: |
+      This is the anecdote from Reading 2 set out as 文言 and 白话 side by side. The classical version is
+      polite and modest; the vernacular one says the same in five characters. Hu Shi's point was that the
+      vernacular can be as short as classical Chinese and is easier to understand.
+
+      Read the classical line word by word: 「才学」 "talent and learning", 「疏浅」 "thin and shallow",
+      「恐」 "I fear", 「难」 "hard", 「胜任」 "to be equal to a task", 「恕」 "forgive (me)", 「从命」 "to
+      follow (your) command". The subject 「我」 is left out, as is usual in classical Chinese.
+    words:
+      - [才学, cáixué, "talent and learning"]
+      - [疏浅, shūqiǎn, "thin and shallow"]
+      - [恐, kǒng, "to fear (that)"]
+      - [胜任, shèngrèn, "to be equal to (a task)"]
+      - [恕, shù, "to forgive"]
+      - [从命, cóngmìng, "to obey; to comply"]
+  - id: cl2
+    zh: 革命尚未成功，同志仍须努力。
+    source: {zh: 传为孙中山遗言, en: "Attributed to Sun Yat-sen's last words (1925)"}
+    modern: {zh: 革命还没有成功，同志们还要继续努力。, en: "The revolution is not yet complete; comrades, keep striving."}
+    note: |
+      Sun Yat-sen's best-known saying is written in a style between classical and modern Chinese, typical of
+      the early 20th century. It is quoted on both sides of the Taiwan Strait and still used, often
+      jokingly, to say that a job is not finished yet.
+
+      「尚未」 = 「还没有」; 「仍」 = 「仍旧」, "still"; 「须」 = 「必须」, "must". Notice how classical Chinese
+      uses one character where the modern language has two.
+    words:
+      - [尚未, shàngwèi, "not yet"]
+      - [同志, tóngzhì, comrade]
+      - [仍, réng, still]
+      - [须, xū, must]
+  - id: cl3
+    zh: 天下兴亡，匹夫有责。
+    source: {zh: 梁启超根据顾炎武《日知录》概括, en: "Liang Qichao's summary of Gu Yanwu, Record of Daily Knowledge"}
+    modern: {zh: 国家是好是坏，每一个老百姓都有责任。, en: "The rise and fall of the nation is the responsibility of every ordinary person."}
+    note: |
+      The 17th-century scholar Gu Yanwu wrote that the fate of 「天下」 (civilisation as a whole, not just one
+      dynasty) is the concern of everyone, however humble. In 1915 the reformer Liang Qichao put the idea
+      into these eight characters, and they became a rallying cry in the patriotic movements of the 20th
+      century, including the May Fourth Movement and the war against Japan.
+
+      「兴」 "to rise, flourish"; 「亡」 "to perish"; 「匹夫」 "an ordinary man"; 「有责」 "has a
+      responsibility".
+    words:
+      - [天下, tiānxià, "the realm; the world"]
+      - [兴, xīng, "to rise; to flourish"]
+      - [亡, wáng, "to perish"]
+      - [匹夫, pǐfū, "an ordinary man"]
+      - [责, zé, responsibility]
+exercises:
+  - id: cl-q1
+    type: matching
+    prompt: {zh: 把文言和现代汉语连起来。}
+    pairs: [[尚未, 还没有], [仍, 仍旧], [须, 必须], [恐, 恐怕]]
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {zh: 这个故事想说明什么？}
+    options: [白话也可以写得很简单, 文言比白话更好, 写文章要写得很长]
+    answer: 0
+  - id: cl-q3
+    type: true_false
+    statement: {zh: “天下兴亡，匹夫有责”的意思是：国家的命运只是皇帝的事。}
+    answer: false

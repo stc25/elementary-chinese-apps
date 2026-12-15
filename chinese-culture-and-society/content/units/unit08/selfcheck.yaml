@@ -1,0 +1,38 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[风格, style], [欣赏, "to appreciate"], [收藏, "to collect"], [细节, detail]]
+  - id: s-q2
+    type: gap_fill
+    text: "墙上挂着一{1}山水画，桌子上放着一{2}毛笔。"
+    answers: {1: [幅], 2: [支]}
+    word_bank: [幅, 支, 册]
+  - id: s-q3
+    type: word_order
+    tokens: [这是, 一幅, 很有名的, 宋代, 山水画]
+    translation: {en: "This is a very famous Song-dynasty landscape painting."}
+  - id: s-q4
+    type: gap_fill
+    text: "中国山水画{1}水墨{2}，色彩很少。"
+    answers: {1: [以], 2: [为主]}
+    word_bank: [以, 为主, 被]
+  - id: s-q5
+    type: matching
+    prompt: {en: "Match the four treasures with their uses."}
+    pairs: [[笔, "to write and paint with"], [墨, "ground with water to make ink"], [纸, "to write on"], [砚台, "the stone for grinding ink"]]
+  - id: s-q6
+    type: true_false
+    statement: {zh: 今天的汉字里，大部分是形声字。}
+    answer: true
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "Who is called the 书圣?"}
+    options: [王羲之, 黄公望, 李白]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "Which sentence uses 可见 correctly?"}
+    options: [他每天都练字，可见他很喜欢书法。, 可见明天我们去博物馆吧。, 他喜欢书法，可见吗？]
+    answer: 0

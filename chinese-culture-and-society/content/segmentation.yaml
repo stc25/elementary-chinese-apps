@@ -1,0 +1,20 @@
+# Corrections to how tap-to-gloss splits Chinese text into words, used everywhere in the app.
+# app/content.py segment() prefers words from the unit's vocabulary, the HSK lists and CC-CEDICT;
+# use this file where it still picks the wrong split. Changes apply without restarting the app.
+#
+# words: extra words to keep together (common words missing from the HSK lists).
+# splits: a phrase and how to split it, separated by spaces (the parts must spell the phrase).
+
+words:
+  - 年轻人
+  - 这个
+  - 几个
+  - 送别
+  - 三分之二
+  - 来来往往
+
+splits:
+  不顺利: 不 顺利
+  出现在: 出现 在
+  好不好吃: 好 不 好吃
+  八十多亿: 八十 多 亿

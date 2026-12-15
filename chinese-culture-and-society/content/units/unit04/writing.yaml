@@ -1,0 +1,19 @@
+tasks:
+  - id: w1
+    title: {en: "How a city I know has changed"}
+    situation:
+      en: >-
+        A Chinese website for international students runs a column 「我眼中的城市变化」 ("city changes through
+        my eyes"). Contributors describe a city they know well and how it has changed.
+    task:
+      en: >-
+        Describe how a city or town you know has changed over the last ten or twenty years. Use at least
+        one figure (population, prices, transport). Say what has improved, what problems there are, and how
+        you feel about the changes.
+      zh: 介绍一个你熟悉的城市在最近十年或二十年里发生的变化。至少用一个数字（人口、房价、交通等），说说哪些方面改善了，有什么问题，你对这些变化有什么看法。
+    length: {min: 80, max: 120}
+    rubric: response
+    target_language: [增长到, 下降了, 翻了一番, 百分之⋯⋯, ⋯⋯来, 到⋯⋯为止, 被, 改善, 规模, 房价]
+    model_answer:
+      zh: |-
+        我的家乡剑桥是一个小城市。二十年前，剑桥的人口只有十来万，现在已经增长到十五万左右。城市的规模扩大了，郊区盖了很多新住宅，火车站附近也被改造得很漂亮。不过，房价几乎翻了一番，很多年轻人买不起房子。另外，市区堵车越来越严重。我觉得，剑桥变得更热闹了，可是也失去了一些安静。

@@ -1,0 +1,326 @@
+# Unit 9 vocabulary: 61 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 哪儿不舒服, en: "Symptoms"}
+    words:
+      - word: 发烧
+        pinyin: fāshāo
+        pos: v.
+        en: to have a fever
+        example: {zh: 她昨天晚上开始发烧，今天还没退。, en: "She started running a fever last night and it still hasn't gone down."}
+      - word: 咳
+        pinyin: ké
+        pos: v.
+        en: to cough
+        example: {zh: 我咳了一个晚上，一点儿也没睡好。, en: "I coughed all night and didn't sleep well at all."}
+      - word: 嗓子
+        pinyin: sǎngzi
+        pos: n.
+        en: throat; voice
+        example: {zh: 我嗓子疼，说话有点困难。, en: "I've got a sore throat; it's a bit hard to talk."}
+      - word: 肚子
+        pinyin: dùzi
+        pos: n.
+        en: belly, stomach
+        example: {zh: 吃完饭以后，我肚子有点不舒服。, en: "After the meal my stomach felt a bit funny."}
+      - word: 恶心
+        pinyin: ěxin
+        pos: adj.
+        en: nauseous, sick
+        example: {zh: 我有点恶心，什么都不想吃。, en: "I feel a bit sick; I don't want to eat anything."}
+      - word: 过敏
+        pinyin: guòmǐn
+        pos: v.
+        en: to be allergic
+        example: {zh: 你对什么药过敏吗？, en: "Are you allergic to any medicine?"}
+      - word: 胃
+        pinyin: wèi
+        pos: n.
+        en: stomach
+        example: {zh: 他胃不好，不能吃太辣的东西。, en: "He has a bad stomach and can't eat very spicy food."}
+      - word: 呼吸
+        pinyin: hūxī
+        pos: v./n.
+        en: to breathe; breathing
+        example: {zh: 你呼吸有没有困难？, en: "Do you have any difficulty breathing?"}
+      - word: 病毒
+        pinyin: bìngdú
+        pos: n.
+        en: virus
+        example: {zh: 这次感冒是病毒引起的，很多人都感冒了。, en: "This cold is caused by a virus; lots of people have caught it."}
+      - word: 严重
+        pinyin: yánzhòng
+        pos: adj.
+        en: serious, severe
+        example: {zh: 别担心，问题不太严重。, en: "Don't worry, the problem isn't very serious."}
+      - word: 受不了
+        pinyin: shòu bu liǎo
+        pos: v.
+        en: can't stand, can't bear
+        example: {zh: 嗓子疼得受不了，我得去看医生。, en: "My throat hurts so much I can't bear it; I need to see a doctor."}
+      - word: 忍受
+        pinyin: rěnshòu
+        pos: v.
+        en: to bear, to put up with
+        example: {zh: 如果疼得不能忍受，就马上去医院。, en: "If the pain becomes unbearable, go to hospital straight away."}
+
+  - id: v2
+    title: {zh: 去医院看病, en: "At the hospital"}
+    words:
+      - word: 挂号
+        pinyin: guàhào
+        pos: v.
+        en: to register (at a hospital), to book an appointment
+        example: {zh: 现在很多医院可以在手机上挂号。, en: "Many hospitals now let you register on your phone."}
+      - word: 急诊
+        pinyin: jízhěn
+        pos: n.
+        en: emergency treatment, A&E
+        example: {zh: 晚上医生都下班了，只能去看急诊。, en: "The doctors have all gone home in the evening; you can only go to A&E."}
+      - word: 门诊
+        pinyin: ménzhěn
+        pos: n.
+        en: outpatient department
+        example: {zh: 门诊早上八点开始看病。, en: "The outpatient department starts seeing patients at eight in the morning."}
+      - word: 内科
+        pinyin: nèikē
+        pos: n.
+        en: internal medicine (department)
+        example: {zh: 发烧、咳得很严重，应该挂内科。, en: "For a fever or cough you should register with internal medicine."}
+      - word: 护士
+        pinyin: hùshi
+        pos: n.
+        en: nurse
+        example: {zh: 护士让我先在这儿等一下。, en: "The nurse asked me to wait here first."}
+      - word: 诊断
+        pinyin: zhěnduàn
+        pos: v./n.
+        en: to diagnose; diagnosis
+        example: {zh: 医生诊断是一般的感冒，不用担心。, en: "The doctor diagnosed an ordinary cold; nothing to worry about."}
+      - word: 治疗
+        pinyin: zhìliáo
+        pos: v./n.
+        en: to treat; treatment
+        example: {zh: 这种病不难治疗，休息几天就好了。, en: "This illness isn't hard to treat; a few days' rest and you'll be fine."}
+      - word: 手术
+        pinyin: shǒushù
+        pos: n.
+        en: operation, surgery
+        example: {zh: 王阿姨去年做过一次手术，现在身体很好。, en: "Auntie Wang had an operation last year; she's very well now."}
+      - word: 药物
+        pinyin: yàowù
+        pos: n.
+        en: medicine, medication (formal)
+        example: {zh: 你现在在吃什么药物吗？, en: "Are you taking any medication at the moment?"}
+      - word: 中药
+        pinyin: zhōngyào
+        pos: n.
+        en: traditional Chinese medicine
+        example: {zh: 有的人感冒了喜欢吃中药。, en: "Some people like to take Chinese medicine when they have a cold."}
+      - word: 注射
+        pinyin: zhùshè
+        pos: v.
+        en: to inject, to give an injection
+        example: {zh: 你的情况不严重，不用注射，吃药就行。, en: "Your condition isn't serious; you don't need an injection, tablets will do."}
+      - word: 恢复
+        pinyin: huīfù
+        pos: v.
+        en: to recover; to restore
+        example: {zh: 多喝水，多休息，身体很快就会恢复。, en: "Drink plenty of water and rest, and you'll soon recover."}
+      - word: 医保
+        pinyin: yībǎo
+        pos: n.
+        en: health insurance (state medical insurance)
+        example: {zh: 外国人可以用医保吗？我得问问。, en: "Can foreigners use the medical insurance? I'll have to ask."}
+      - word: 病假
+        pinyin: bìngjià
+        pos: n.
+        en: sick leave
+        example: {zh: 医生给我开了三天病假。, en: "The doctor gave me three days' sick leave."}
+
+  - id: v3
+    title: {zh: 电脑出了问题, en: "Computer problems"}
+    words:
+      - word: 丢
+        pinyin: diū
+        pos: v.
+        en: to lose
+        example: {zh: 我的手机丢了，你能帮我打一下吗？, en: "I've lost my phone; could you ring it for me?"}
+      - word: 数据丢失
+        pinyin: shùjù diūshī
+        pos: phr.
+        en: data loss; to lose data
+        example: {zh: 为了防止数据丢失，文件要每天备份。, en: "To prevent data loss, files should be backed up every day."}
+      - word: 备份
+        pinyin: bèifèn
+        pos: v./n.
+        en: to back up; backup
+        example: {zh: 你的文件有备份吗？, en: "Do you have a backup of your files?"}
+      - word: 损坏
+        pinyin: sǔnhuài
+        pos: v.
+        en: to damage; to be corrupted
+        example: {zh: 这个文件损坏了，打不开。, en: "This file is corrupted and won't open."}
+      - word: 漏洞
+        pinyin: lòudòng
+        pos: n.
+        en: loophole; (security) hole, bug
+        example: {zh: 这个软件有漏洞，病毒很容易进来。, en: "This software has a security hole; viruses can easily get in."}
+      - word: 损失
+        pinyin: sǔnshī
+        pos: n./v.
+        en: loss; to lose
+        example: {zh: 还好有备份，我们没有什么损失。, en: "Luckily there was a backup, so we didn't lose anything."}
+      - word: 中断
+        pinyin: zhōngduàn
+        pos: v.
+        en: to break off, to be interrupted
+        example: {zh: 网络突然中断了，我的邮件没发出去。, en: "The connection suddenly dropped and my email didn't go."}
+      - word: 修复
+        pinyin: xiūfù
+        pos: v.
+        en: to repair, to restore
+        example: {zh: 技术人员说，这个文件也许能修复。, en: "The technician said this file might be recoverable."}
+      - word: 杀毒
+        pinyin: shādú
+        pos: v.
+        en: to remove viruses; antivirus
+        example: {zh: 电脑中了病毒，得马上杀毒。, en: "The computer has a virus; it needs to be cleaned straight away."}
+      - word: 键盘
+        pinyin: jiànpán
+        pos: n.
+        en: keyboard
+        example: {zh: 这个键盘有点问题，打字很慢。, en: "This keyboard has a problem; typing is very slow."}
+      - word: 鼠标
+        pinyin: shǔbiāo
+        pos: n.
+        en: (computer) mouse
+        example: {zh: 我的鼠标没电了，你有电池吗？, en: "My mouse has run out of battery; do you have any batteries?"}
+      - word: 硬件
+        pinyin: yìngjiàn
+        pos: n.
+        en: hardware
+        example: {zh: 电脑的硬件没问题，是软件出了问题。, en: "There's nothing wrong with the hardware; it's the software."}
+      - word: 电池
+        pinyin: diànchí
+        pos: n.
+        en: battery
+        example: {zh: 这台电脑的电池只能用两个小时。, en: "This computer's battery only lasts two hours."}
+
+  - id: v4
+    title: {zh: 心情和道歉, en: "Feelings and apologies"}
+    words:
+      - word: 着急
+        pinyin: zháojí
+        pos: adj.
+        en: worried, anxious, in a hurry
+        example: {zh: 别着急，我们慢慢想办法。, en: "Don't worry, we'll work something out."}
+      - word: 慌
+        pinyin: huāng
+        pos: adj.
+        en: flustered, panicky
+        example: {zh: 文件打不开了，小张心里很慌。, en: "The file wouldn't open, and Xiao Zhang panicked."}
+      - word: 慌忙
+        pinyin: huāngmáng
+        pos: adv.
+        en: in a rush, hurriedly
+        example: {zh: 她慌忙给林晓打了个电话。, en: "She hurriedly phoned Lin Xiao."}
+      - word: 糟糕
+        pinyin: zāogāo
+        pos: adj.
+        en: terrible; "oh no!"
+        example: {zh: 糟糕！我忘了备份了！, en: "Oh no! I forgot to back it up!"}
+      - word: 不幸
+        pinyin: búxìng
+        pos: adj./n.
+        en: unfortunate; misfortune
+        example: {zh: 更不幸的是，Alex这个时候也病了。, en: "Even more unfortunately, Alex fell ill at the same time."}
+      - word: 后悔
+        pinyin: hòuhuǐ
+        pos: v.
+        en: to regret
+        example: {zh: 小张很后悔，没有早点备份。, en: "Xiao Zhang deeply regretted not backing up sooner."}
+      - word: 抱歉
+        pinyin: bàoqiàn
+        pos: adj.
+        en: sorry, apologetic
+        example: {zh: 很抱歉，报告要晚交几天。, en: "I'm very sorry, but the report will be a few days late."}
+      - word: 误会
+        pinyin: wùhuì
+        pos: v./n.
+        en: to misunderstand; misunderstanding
+        example: {zh: 别误会，我不是在批评你。, en: "Don't get me wrong, I'm not criticising you."}
+      - word: 误解
+        pinyin: wùjiě
+        pos: v./n.
+        en: to misunderstand; misconception
+        example: {zh: 有的人对中医有一些误解。, en: "Some people have misconceptions about Chinese medicine."}
+      - word: 补偿
+        pinyin: bǔcháng
+        pos: v./n.
+        en: to compensate; compensation
+        example: {zh: 公司说会给我们一些补偿。, en: "The company said it would give us some compensation."}
+      - word: 补救
+        pinyin: bǔjiù
+        pos: v.
+        en: to remedy, to put right
+        example: {zh: 现在补救还来得及。, en: "There's still time to put it right."}
+
+  - id: v5
+    title: {zh: 原因和结果, en: "Causes and outcomes"}
+    words:
+      - word: 引起
+        pinyin: yǐnqǐ
+        pos: v.
+        en: to cause, to give rise to
+        example: {zh: 这次问题是一个病毒引起的。, en: "This problem was caused by a virus."}
+      - word: 导致
+        pinyin: dǎozhì
+        pos: v.
+        en: to lead to, to result in (usually something bad)
+        example: {zh: 没有备份，导致两个星期的数据都丢了。, en: "Not backing up meant two weeks' data was lost."}
+      - word: 于是
+        pinyin: yúshì
+        pos: conj.
+        en: so, thereupon
+        example: {zh: 文件打不开，于是她马上给林晓打了电话。, en: "The file wouldn't open, so she phoned Lin Xiao at once."}
+      - word: 万一
+        pinyin: wànyī
+        pos: conj.
+        en: in case, if by any chance
+        example: {zh: 万一文件修不好，我们怎么办？, en: "What do we do if the file can't be repaired?"}
+      - word: 竟然
+        pinyin: jìngrán
+        pos: adv.
+        en: unexpectedly, actually (surprise)
+        example: {zh: 这么重要的数据，她竟然没有备份！, en: "Such important data, and she hadn't even backed it up!"}
+      - word: 居然
+        pinyin: jūrán
+        pos: adv.
+        en: unexpectedly, to one's surprise
+        example: {zh: 才三天，文件居然修好了。, en: "Only three days, and the file had actually been repaired."}
+      - word: 反而
+        pinyin: fǎn'ér
+        pos: adv.
+        en: on the contrary, instead
+        example: {zh: 吃了药，病不但没好，反而更严重了。, en: "After taking the medicine, she didn't get better; she got worse instead."}
+      - word: 差点儿
+        pinyin: chàdiǎnr
+        pos: adv.
+        en: almost, nearly
+        example: {zh: 我差点儿把文件丢了。, en: "I nearly lost the file."}
+      - word: 干脆
+        pinyin: gāncuì
+        pos: adv./adj.
+        en: simply, just (decisively); straightforward
+        example: {zh: 你病得这么严重，干脆在家休息吧。, en: "You're so ill, just stay home and rest."}
+      - word: 总算
+        pinyin: zǒngsuàn
+        pos: adv.
+        en: at last, finally (after difficulty)
+        example: {zh: 等了两个小时，总算看上病了。, en: "After two hours' wait, I finally got to see the doctor."}
+      - word: 延长
+        pinyin: yáncháng
+        pos: v.
+        en: to extend, to prolong
+        example: {zh: 陈教授同意把调研时间延长两个星期。, en: "Professor Chen agreed to extend the fieldwork by two weeks."}

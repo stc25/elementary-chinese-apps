@@ -1,0 +1,276 @@
+points:
+  - code: 五43
+    title: {zh: 跟……相比, en: "跟……相比: compared with"}
+    structure: 跟 / 和 + A + 相比，B + comparison
+    explanation: |
+      You already compare things with 「比」: 「这套比那套贵」. 「跟……相比」 sets up the comparison
+      first, as a separate phrase, and then says what is different. It sounds a little more careful and
+      is common when you weigh up options or describe a change.
+
+      - 「跟伦敦相比，杭州的房租便宜一些。」 (Compared with London, rents in Hangzhou are a bit lower.)
+      - 「跟去年相比，今年的房租贵了不少。」 (Compared with last year, rents are a lot higher this year.)
+
+      「和」 can replace 「跟」. The second part often contains 「更」, 「一些」, 「一点」 or 「多了」, which
+      show the size of the difference. Don't put 「相比」 at the end of the sentence: it closes the 「跟」
+      phrase, before the comma.
+    examples:
+      - {zh: 跟伦敦相比，杭州的房租便宜一些。, en: "Compared with London, rents in Hangzhou are a bit lower."}
+      - {zh: 跟上一套相比，这套房子的光线好多了。, en: "Compared with the last one, this flat gets much better light."}
+      - {zh: 和市区相比，这个小区更宁静，但是交通没有那么方便。, en: "Compared with the city centre, this compound is more peaceful, but transport isn't as convenient."}
+    exercises:
+      - id: g-五43-p1
+        type: gap_fill
+        text: "{1}上一套{2}，这套房子明亮多了。"
+        answers: {1: [跟, 和], 2: [相比]}
+        word_bank: [跟, 相比, 比, 更]
+      - id: g-五43-p2
+        type: word_order
+        tokens: [跟, 伦敦, 相比, 杭州的, 房租, 便宜, 一些]
+        alternatives:
+          - [杭州的, 房租, 跟, 伦敦, 相比, 便宜, 一些]
+        translation: {en: "Compared with London, rents in Hangzhou are a bit lower."}
+      - id: g-五43-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [跟去年相比，今年的房租贵了不少。, 今年的房租相比跟去年贵了不少。, 跟去年，今年的房租相比贵了不少。]
+        answer: 0
+
+  - code: 四29
+    title: {zh: 一+量词+比+一+量词, en: "一天比一天: more and more, each … than the last"}
+    structure: 一 + measure word + 比 + 一 + measure word + adjective
+    explanation: |
+      Repeating 「一 + measure word」 around 「比」 says that something keeps changing, or that each item
+      in a series is more so than the one before:
+
+      - 「天气一天比一天冷。」 (The weather is getting colder every day.)
+      - 「我们看的房子一套比一套贵。」 (Each flat we saw was more expensive than the last.)
+
+      With time words (「一天」, 「一年」, 「一次」) it describes a gradual change. With other measure words
+      (「一套」, 「一个」, 「一家」) it compares the members of a group, one after another. The adjective
+      comes last, and you don't add 「很」 or 「更」.
+    examples:
+      - {zh: 天气一天比一天冷了，杭州的房子又没有暖气。, en: "It's getting colder every day, and Hangzhou flats have no central heating."}
+      - {zh: 杭州的房租一年比一年贵。, en: "Rents in Hangzhou are going up year after year."}
+      - {zh: 这几个房间一个比一个明亮。, en: "Each of these rooms is brighter than the last."}
+    exercises:
+      - id: g-四29-p1
+        type: gap_fill
+        text: "冬天快到了，天气{1}冷。"
+        answers: {1: [一天比一天]}
+        word_bank: [一天比一天, 一天一天, 比一天]
+      - id: g-四29-p2
+        type: word_order
+        tokens: [他们, 看的, 房子, 一套, 比, 一套, 贵]
+        translation: {en: "Each flat they saw was more expensive than the last."}
+      - id: g-四29-p3
+        type: multiple_choice
+        prompt: {en: "What does 她的中文一年比一年好 mean?"}
+        options: ["Her Chinese gets better every year.", "Her Chinese was better a year ago.", "Her Chinese is good, but only for one year."]
+        answer: 0
+
+  - code: 四05
+    title: {zh: 格外、极、极其, en: "格外, 极, 极其: especially, extremely"}
+    structure: 格外 / 极 / 极其 + adjective (or verb of feeling)
+    explanation: |
+      These adverbs make an adjective stronger, like 「很」 or 「非常」, but each has its own flavour:
+
+      - 「格外」 *especially, unusually*: more than normal, often because of a particular situation.
+        「下过雨以后，西湖格外漂亮。」
+      - 「极」 *extremely*: short and strong, often in writing: 「这个房间极小。」 You also know the
+        spoken form after the adjective: 「好极了」.
+      - 「极其」 *extremely*: formal, usually before a two-syllable adjective or verb: 「极其方便」,
+        「极其重要」.
+
+      In everyday speech, 「特别」 and 「非常」 are the usual choices. Use 「格外」 when you want to say
+      "even more than usual".
+    examples:
+      - {zh: 这个房子朝南，冬天也格外暖和。, en: "This flat faces south, so it's unusually warm even in winter."}
+      - {zh: 那个房间极小，只放得下一张床。, en: "That room is tiny: there's only space for a bed."}
+      - {zh: 合同极其重要，签以前一定要看清楚。, en: "The contract is extremely important; be sure to read it carefully before signing."}
+    exercises:
+      - id: g-四05-p1
+        type: gap_fill
+        text: "下过雨以后，小区里{1}宁静。"
+        answers: {1: [格外, 极其, 特别, 非常]}
+        word_bank: [格外, 极了, 比较]
+      - id: g-四05-p2
+        type: multiple_choice
+        prompt: {en: "Which word is the most formal?"}
+        options: [极其, 特别, 挺]
+        answer: 0
+      - id: g-四05-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [这个小区的交通方便极了。, 这个小区的交通极了方便。, 这个小区的交通方便极其。]
+        answer: 0
+        explanation: {en: "极了 follows the adjective; 极 and 极其 go before it."}
+
+  - code: 四03
+    title: {zh: 打、袋、根、卷、棵、批, en: "Measure words: 打, 袋, 根, 卷, 棵, 批"}
+    structure: number + 打 / 袋 / 根 / 卷 / 棵 / 批 + noun
+    explanation: |
+      Six more measure words, all useful when setting up a home:
+
+      - 「打」 *a dozen*: 「一打鸡蛋」
+      - 「袋」 *bags or packets*: 「一袋米」, 「两袋牛奶」
+      - 「根」 *long, thin things*: 「一根香蕉」, 「一根头发」
+      - 「卷」 *rolls*: 「一卷纸」
+      - 「棵」 *trees and plants*: 「一棵树」
+      - 「批」 *a batch or group arriving together*: 「一批家具」, 「一批新学生」
+
+      Note the readings: 「打」 is **dá** as a measure word (from English *dozen*) but dǎ as a verb;
+      「卷」 is **juǎn** here.
+    pinyin_overrides: {打: dá, 一打鸡蛋: yì dá jīdàn, 卷: juǎn}
+    examples:
+      - {zh: 我去超市买了一袋米、两卷纸，还有一打鸡蛋。, en: "I went to the supermarket and bought a bag of rice, two rolls of paper and a dozen eggs."}
+      - {zh: 小区里有很多棵大树，夏天很凉快。, en: "There are lots of big trees in the compound, so it's cool in summer."}
+      - {zh: 二手家具店今天来了一批新家具。, en: "A batch of new furniture arrived at the second-hand furniture shop today."}
+    exercises:
+      - id: g-四03-p1
+        type: gap_fill
+        text: "我要买一{1}米、两{2}纸和三{3}香蕉。"
+        answers: {1: [袋], 2: [卷], 3: [根]}
+        word_bank: [袋, 卷, 根, 棵]
+      - id: g-四03-p2
+        type: matching
+        prompt: {en: "Match each measure word with a noun."}
+        pairs:
+          - [一棵, 树]
+          - [一批, 学生]
+          - [一卷, 纸]
+          - [一袋, 牛奶]
+
+  - code: 四04
+    title: {zh: 借用量词, en: "Borrowed measure words: 一碗汤, 一屋子人"}
+    structure: 一 + container / place noun + noun
+    explanation: |
+      Many nouns for containers can act as measure words: 「一碗汤」 (a bowl of soup), 「一杯茶」,
+      「一盒饺子」. You know some of these already.
+
+      Nouns for places or body parts can also be "borrowed" in the same way. With 「一」 they mean
+      **a whole … full of** or **all over**:
+
+      - 「一屋子人」 (a room full of people)
+      - 「一桌子菜」 (a table covered with dishes)
+      - 「一手油」 (hands covered in grease)
+      - 「一脸水」 (water all over your face)
+
+      This use is lively and descriptive, and often suggests "a lot".
+    examples:
+      - {zh: 王阿姨给我送来一碗汤。, en: "Auntie Wang brought me a bowl of soup."}
+      - {zh: 搬家那天，来了一屋子朋友帮忙。, en: "On moving day, a whole roomful of friends came to help."}
+      - {zh: 修完热水器，他弄了一手油。, en: "After fixing the water heater, his hands were covered in grease."}
+    exercises:
+      - id: g-四04-p1
+        type: gap_fill
+        text: "王阿姨给我送来了一{1}热汤。"
+        answers: {1: [碗]}
+        word_bank: [碗, 根, 张]
+      - id: g-四04-p2
+        type: multiple_choice
+        prompt: {en: "What does 他做了一桌子菜 mean?"}
+        options: ["He cooked enough dishes to cover the table.", "He cooked one dish at the table.", "He cooked a dish for one table."]
+        answer: 0
+
+  - code: 四36
+    title: {zh: 多项定语, en: "Several modifiers before a noun"}
+    structure: whose + this / that + number + measure + phrase with 的 + adjective + noun-type modifier + noun
+    explanation: |
+      When several words describe a noun, they come in a fairly fixed order. The general rule is: the more
+      a modifier *identifies* the thing, the further left it goes; the more it says what *kind* of thing it
+      is, the closer it is to the noun.
+
+      1. whose: 「孙先生的」
+      2. this / that: 「那」
+      3. number + measure word: 「一套」
+      4. longer phrase with 「的」: 「朝南的」, 「去年装修的」
+      5. short adjective without 「的」: 「大」, 「新」
+      6. noun-type modifier: 「二手」, 「木头」
+      7. the noun
+
+      - 「孙先生的那套朝南的房子」 (Mr Sun's south-facing flat)
+      - 「一张漂亮的二手书桌」 (a nice second-hand desk)
+
+      Use 「的」 only once or twice in a phrase: too many sound clumsy.
+    examples:
+      - {zh: 我在网上买了一张漂亮的二手书桌。, en: "I bought a nice second-hand desk online."}
+      - {zh: 孙先生的那套朝南的房子已经租出去了。, en: "Mr Sun's south-facing flat has already been let."}
+      - {zh: 王阿姨送来的那碗热汤特别好喝。, en: "The hot soup Auntie Wang brought round was delicious."}
+    exercises:
+      - id: g-四36-p1
+        type: word_order
+        tokens: [我, 买了, 一张, 漂亮的, 二手, 书桌]
+        translation: {en: "I bought a nice second-hand desk."}
+      - id: g-四36-p2
+        type: multiple_choice
+        prompt: {en: "Which phrase has the right order?"}
+        options: [一个朝南的大房间, 一个大朝南的房间, 大一个朝南的房间]
+        answer: 0
+      - id: g-四36-p3
+        type: multiple_choice
+        prompt: {en: "Which phrase has the right order?"}
+        options: [孙先生的那两套房子, 那孙先生的两套房子, 两套孙先生的那房子]
+        answer: 0
+
+  - code: 四40
+    title: {zh: 存现句（2）, en: "Something appears or disappears: 隔壁搬来了一家人"}
+    structure: place / time + verb + direction or result (+ 了) + number + measure + person / thing
+    explanation: |
+      To say that someone or something **appears in** or **disappears from** a place, Chinese starts
+      with the place, then the verb, and puts the person or thing *after* the verb:
+
+      - 「对门走过来一位阿姨。」 (A woman came over from the flat opposite.)
+      - 「隔壁搬来了一家新邻居。」 (New neighbours have moved in next door.)
+      - 「我们楼搬走了两家人。」 (Two families have moved out of our building.)
+
+      The verb needs a direction or result after it (「来」, 「过来」, 「进来」, 「走」). The person or thing
+      is usually new information, so it has a number: 「一位阿姨」, 「两家人」, not 「那位阿姨」.
+    examples:
+      - {zh: 隔壁搬来了一家新邻居。, en: "A new family has moved in next door."}
+      - {zh: 小区门口开进来一辆车。, en: "A car drove in through the compound gate."}
+      - {zh: 这个楼上个月搬走了两家人。, en: "Two families moved out of this building last month."}
+    exercises:
+      - id: g-四40-p1
+        type: word_order
+        tokens: [隔壁, 搬来了, 一家, 新邻居]
+        translation: {en: "A new family has moved in next door."}
+      - id: g-四40-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [前边开过来一辆车。, 一辆车前边开过来。, 前边开过来那辆车。]
+        answer: 0
+        explanation: {en: "The place comes first and the new thing, with a number, comes after the verb."}
+      - id: g-四40-p3
+        type: gap_fill
+        text: "电梯里{1}出来一位保安。"
+        answers: {1: [走]}
+        word_bank: [走, 有, 是]
+
+reviews:
+  - code: 二49
+    note: |
+      Results after a verb: 「打扫干净」 (clean until it's clean), 「看清楚」 (read until it's clear),
+      「修好」 (fix so it works), 「搬完」 (finish moving). Negate with 「没」: 「热水器还没修好」.
+    examples:
+      - {zh: 搬家以前，我们要把房间打扫干净。, en: "Before moving in, we have to clean the rooms properly."}
+      - {zh: 签合同以前，一定要看清楚。, en: "Make sure you read it carefully before signing the contract."}
+  - code: 三46
+    note: |
+      「到」, 「住」 and 「走」 as results: 「找到」 (find, succeed in looking), 「记住」 (remember, fix in the
+      memory), 「搬走」 / 「拿走」 (move or take away).
+    examples:
+      - {zh: 找了一个星期，终于找到了合适的房子。, en: "After a week of looking, we finally found a suitable flat."}
+      - {zh: 以前住在这里的人把柜子搬走了。, en: "The person who lived here before took the cupboard away."}
+  - code: 三69
+    note: |
+      「要是……，就……」: *if …, then …*, a spoken alternative to 「如果」. Useful when negotiating:
+    examples:
+      - {zh: 要是签一年的合同，房租能不能便宜一点？, en: "If I sign a one-year contract, could the rent be a bit lower?"}
+      - {zh: 要是热水器明天还修不好，我就得投诉了。, en: "If the water heater still isn't fixed tomorrow, I'll have to complain."}
+  - code: 三58
+    note: |
+      More comparisons with 「比」: with a verb and 「得」 (「她找得比我快」), and with a number after the
+      verb (「这套比那套多两百块」).
+    examples:
+      - {zh: 这套房子比那套贵三百块。, en: "This flat costs three hundred more than that one."}
+      - {zh: 林晓找房子找得比我快。, en: "Lin Xiao finds flats faster than I do."}

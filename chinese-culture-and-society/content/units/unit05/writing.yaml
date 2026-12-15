@@ -1,0 +1,20 @@
+tasks:
+  - id: w1
+    title: {en: "A comment replying to an online post"}
+    situation:
+      en: >-
+        On a Chinese social-media platform, a user has posted: 「我决定一个月不刷短视频！大家觉得我能做到吗？你们每天花多少时间在手机上？」
+        ("I've decided to give up short videos for a month! Do you think I can do it? How much time do you
+        spend on your phone each day?")
+    task:
+      en: >-
+        Write a comment replying to the post. Say how you use your phone and social media, give your view
+        on short videos or the internet, and give the poster one piece of advice. Use an informal online
+        style, with at least one particle such as 嘛, 啦 or 罢了.
+      zh: 给这个帖子写一条评论：说说你平时怎么用手机和社交媒体，谈谈你对短视频或者网络的看法，再给发帖的人一个建议。用网上聊天的口气，至少用一个“嘛、啦、罢了”这样的语气助词。
+    length: {min: 80, max: 120}
+    rubric: response
+    target_language: [据说, 说不定, 几乎, 似乎, 嘛, 啦, 罢了, 刷, 分享, 屏幕]
+    model_answer:
+      zh: |-
+        加油！你一定能做到。我以前几乎每天都刷两三个小时短视频，后来发现看书的时候很难专心。现在我每天只刷半个小时，睡觉前把手机放在别的房间。短视频也不是完全不好，学做饭、学外语都很有用嘛，只是不能刷太多罢了。给你一个建议：先把通知关掉。说不定一个月以后，你会多出很多时间啦！

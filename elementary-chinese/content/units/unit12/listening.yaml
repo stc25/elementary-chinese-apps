@@ -1,0 +1,121 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 陈教授的意见, en: "Professor Chen's feedback"}
+    lines:
+      - {speaker: chen, zh: 莫老师，你的初稿我仔细看过了。总体来说很不错，结构清楚，数据也很详细。我提几点意见，供你参考。}
+      - {speaker: alex, zh: 谢谢陈老师，您请说。}
+      - {speaker: chen, zh: 首先，开头太长了。你花了五分钟介绍研究背景，可是区里的领导对小区的情况比我们还了解。背景一分钟就够了，最好一开始就讲主要的发现。}
+      - {speaker: alex, zh: 明白了。那我把第二张幻灯片再简单一点。}
+      - {speaker: chen, zh: 其次，有的图表信息太多。比如第五张，一张图上有八种颜色，谁也看不清楚。即使数据很重要，也要选最关键的两三个。}
+      - {speaker: linxiao, zh: 陈老师，我们可以把详细的数据放在附件里，汇报的时候只展示主要的比例。}
+      - {speaker: chen, zh: 好，这个办法好。此外，还有一个说法的问题。你写“居民的意见不受重视”，这句话太直接了，领导听了可能会不太舒服。可以换个说法，比如“居民希望有更多表达意见的机会”。}
+      - {speaker: alex, zh: 这一点我没想到。在英国，我们一般会说得比较直接。}
+      - {speaker: chen, zh: 这就是文化的差别。意思一样，说法不一样，效果就不一样。最后，建议部分要具体。区里最关心的是：我们可以做什么？要花多少钱？你的建议都很好，可是每一条最好再说明一下怎么做。}
+      - {speaker: alex, zh: 好的。我这个周末就改，星期一再发给您。陈老师，您的意见对我很有启发，谢谢您！}
+      - {speaker: chen, zh: 不客气。你的中文汇报，比很多中国学生讲得都好。别紧张，好好准备！}
+    glosses:
+      - [初稿, chūgǎo, first draft]
+      - [没想到, méi xiǎngdào, didn't think of]
+      - [供, gōng, for (your reference)]
+      - [背景, bèijǐng, background]
+      - [领导, lǐngdǎo, leader; official]
+      - [了解, liǎojiě, to know about]
+      - [简单, jiǎndān, simple]
+      - [关键, guānjiàn, key]
+      - [附件, fùjiàn, appendix]
+      - [受重视, shòu zhòngshì, to be taken seriously]
+      - [直接, zhíjiē, direct]
+      - [表达, biǎodá, to express]
+      - [效果, xiàoguǒ, effect]
+      - [部分, bùfen, part; section]
+      - [具体, jùtǐ, concrete; specific]
+      - [紧张, jǐnzhāng, nervous]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "What does Prof. Chen say about the opening?"}
+        options: [背景太长，应该早点讲主要的发现, 背景太短，要多介绍小区, 开头很好，不用改]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "What is wrong with the fifth slide?"}
+        options: [信息太多，颜色太多, 没有数据来源, 字太小]
+        answer: 0
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "What does Lin Xiao suggest?"}
+        options: [把详细的数据放在附件里, 去掉所有的图表, 请陈教授来汇报]
+        answer: 0
+      - id: l1-q4
+        type: true_false
+        statement: {zh: 陈教授觉得“居民的意见不受重视”这个说法太直接了。}
+        answer: true
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "What should the recommendations include?"}
+        options: [每一条怎么做, 更多英国的例子, 更多的数据]
+        answer: 0
+      - id: l1-q6
+        type: true_false
+        statement: {zh: Alex打算下个星期五再把报告发给陈教授。}
+        answer: false
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 讲座片段：城市的老龄化, en: "Lecture extract: an ageing city"}
+    lines:
+      - {speaker: chen, zh: 同学们，今天我们先看一组数据。大家看这个图表：二〇〇〇年，中国六十岁以上的人口，占总人口的比例大约是百分之十。到了二〇二四年底，这个比例上升到了百分之二十二左右，也就是说，每五个人里，就有一个多是老人。}
+      - {speaker: chen, zh: 二十几年里，比例增加了一倍多，而且上升的幅度越来越大。可见，老龄化的速度比很多人想的都快。}
+      - {speaker: chen, zh: 在城市里，老龄化的特征又有所不同。新小区里年轻人多，可是二三十年以前建的老小区，老人的比例往往高得多。我们调查的运北小区，六十岁以上的居民就占了百分之三十八。}
+      - {speaker: chen, zh: 这对老小区改造有什么影响呢？首先，电梯、扶手、无障碍通道这些设施的需求越来越大。其次，老人是参与最多的群体，可是也最容易被忽视。此外，年轻的租房居民参与得很少，这也是一个值得思考的问题。}
+      - {speaker: chen, zh: 总之，老小区改造不仅仅是修房子，更是为不同的群体建立一个共同参与的机制。下节课，我们会对几个城市的老小区加以对比。}
+    glosses:
+      - [同学们, tóngxuémen, everyone (addressing students)]
+      - [人口, rénkǒu, population]
+      - [占, zhàn, to make up]
+      - [总人口, zǒng rénkǒu, total population]
+      - [底, dǐ, end (of a year)]
+      - [也就是说, yě jiù shì shuō, that is to say]
+      - [一倍, yí bèi, double]
+      - [速度, sùdù, speed]
+      - [有所, yǒusuǒ, somewhat]
+      - [建, jiàn, to build]
+      - [往往, wǎngwǎng, often; tend to]
+      - [影响, yǐngxiǎng, effect]
+      - [扶手, fúshǒu, handrail]
+      - [无障碍通道, wúzhàng'ài tōngdào, step-free access]
+      - [设施, shèshī, facilities]
+      - [需求, xūqiú, demand; need]
+      - [忽视, hūshì, to overlook]
+      - [不仅仅, bù jǐnjǐn, not merely]
+      - [建立, jiànlì, to set up]
+      - [共同, gòngtóng, common; joint]
+      - [节, jié, (measure word for classes)]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "What proportion of China's population was over 60 at the end of 2024?"}
+        options: [大约百分之二十二, 大约百分之十, 大约百分之三十八]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 老龄化上升的幅度越来越小。}
+        answer: false
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "Where is the proportion of older people usually higher?"}
+        options: [二三十年以前建的老小区, 新小区, 大学里]
+        answer: 0
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "Which group does Prof. Chen say takes part least?"}
+        options: [年轻的租房居民, 老人, 业主]
+        answer: 0
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {en: "What will the next class do?"}
+        options: [对比几个城市的老小区, 去运北小区调查, 写报告]
+        answer: 0

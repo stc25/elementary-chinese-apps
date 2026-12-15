@@ -1,0 +1,39 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs: [[登录, "to log in"], [隐私, privacy], [评论, comment], [谣言, "rumour (false)"]]
+  - id: s-q2
+    type: gap_fill
+    text: "{1}统计，中国的网民已经超过了十亿。"
+    answers: {1: [据]}
+    word_bank: [据, 对于, 随着]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "Which particle fits? 「别生气，我只是开个玩笑____。」"}
+    options: [罢了, 吗, 嘛]
+    answer: 0
+  - id: s-q4
+    type: word_order
+    tokens: [他, 说不定, 已经, 看到, 这条消息, 了]
+    translation: {en: "He may have already seen this message."}
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Which word fits? 「____所有的年轻人都有智能手机。」"}
+    options: [几乎, 似乎, 罢了]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the online words with their meanings."}
+    pairs: [[点赞, "to like (a post)"], [转发, "to share (a post)"], [打卡, "to check in at a popular place"], [网红, influencer]]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "What does 耳听为虚，眼见为实 mean?"}
+    options: [自己看到的比听别人说的更可靠, 听比看更重要, 看到的都不可靠]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "What does 嘛 show in 「我就说嘛！」?"}
+    options: ["it was obvious: 'I told you so'", "a question", "a guess"]
+    answer: 0

@@ -1,0 +1,187 @@
+{# Shared pieces of the unit pages. #}
+
+{% macro breadcrumbs(n, label) %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ url_for('main.dashboard') }}">My course</a> ›
+  <a href="{{ url_for('main.unit', n=n) }}">Unit {{ n }}</a> › {{ label }}
+</nav>
+{% endmacro %}
+
+{% macro part_nav(n, prev_part, next_part) %}
+<nav class="part-nav" aria-label="Unit parts">
+  {% if prev_part %}<a class="part-nav__prev" href="{{ url_for(prev_part[2], n=n) }}">‹ {{ prev_part[1] }}</a>{% endif %}
+  <a class="part-nav__up" href="{{ url_for('main.unit', n=n) }}">Unit {{ n }} overview</a>
+  {% if next_part %}<a class="part-nav__next" href="{{ url_for(next_part[2], n=n) }}">{{ next_part[1] }} ›</a>{% endif %}
+</nav>
+{% endmacro %}
+
+{% macro audio_player(id, src) %}
+<div class="audio-card">
+  <audio id="{{ id }}" controls preload="none" src="{{ src }}"></audio>
+  <div class="speed" data-speed-for="{{ id }}" role="group" aria-label="Playback speed">
+    <span aria-hidden="true">Speed</span>
+    <button type="button" data-speed="0.9">0.9×</button>
+    <button type="button" data-speed="1" aria-pressed="true">1×</button>
+  </div>
+</div>
+{% endmacro %}
+
+{# The lines of a story, reading text or listening script. #}
+{# A text, line by line. With gloss_url, each word can be tapped (or reached with the arrow keys)
+   to show its meaning: see the tap-to-gloss part of main.js. #}
+{% macro text_lines(block, cast, gloss_url=None) %}
+<div class="zh-text"{% if gloss_url %} data-gloss-url="{{ gloss_url }}"{% endif %}>
+  {% for line in block.lines %}
+    {% set zh = line.zh | zhw(block.pinyin_overrides) if gloss_url else line.zh | zh(block.pinyin_overrides) %}
+    {% if line.speaker and line.speaker != "narrator" %}
+    <p class="zh-text__line"><span class="speaker">{{ cast[line.speaker].name_zh | zh }}：</span>{{ zh }}</p>
+    {% else %}
+    <p class="zh-text__line">{{ zh }}</p>
+    {% endif %}
+  {% endfor %}
+</div>
+{% endmacro %}
+
+{% macro glossary(entries, heading="Words to help you") %}
+{% if entries %}
+<div class="glossary">
+  <h3>{{ heading }}</h3>
+  <dl>
+    {% for word, py, en in entries %}
+    <div class="glossary__row"><dt lang="zh-Hans">{{ word | script }}</dt><dd><span class="pinyin">{{ py }}</span> {{ en }}</dd></div>
+    {% endfor %}
+  </dl>
+</div>
+{% endif %}
+{% endmacro %}
+
+{# One automatically marked exercise. `v` comes from exercises.view(): it has no answers in it. #}
+{% macro exercise(v, n, progress) %}
+{% set done = progress.get(v.id) %}
+{% set pid = "ex-" ~ v.id ~ "-prompt" %}
+<form class="exercise exercise--{{ v.type | replace('_', '-') }}" data-exercise data-type="{{ v.type }}"
+      data-check-url="{{ url_for('main.check', n=n, item_id=v.id) }}"
+      {% if done %}data-answered{% endif %} aria-labelledby="{{ pid }}">
+  <div class="exercise__head">
+    <div class="exercise__prompt" id="{{ pid }}">
+      {% if v.prompt %}{{ v.prompt | bilingual }}{% else %}<p>{{ v.default_prompt }}</p>{% endif %}
+    </div>
+    <span class="tag tag--done" data-status {% if not done %}hidden{% endif %}>
+      {% if done and done.score is not none %}Best: {{ (done.score * 100) | round | int }}%{% endif %}
+    </span>
+  </div>
+
+  {% if v.type == "multiple_choice" %}
+  <div class="choices" role="radiogroup" aria-labelledby="{{ pid }}">
+    {% for i, option in v.options %}
+    <label class="choice" data-part="{{ i }}"><input type="radio" name="choice" value="{{ i }}" required> {{ option | zh }}</label>
+    {% endfor %}
+  </div>
+
+  {% elif v.type == "true_false" %}
+  <p class="exercise__statement zh-text" id="ex-{{ v.id }}-statement">{{ v.statement | bilingual }}</p>
+  <div class="choices choices--inline" role="radiogroup" aria-labelledby="{{ pid }} ex-{{ v.id }}-statement">
+    {% for value, label in v.choices %}
+    <label class="choice" data-part="{{ value }}"><input type="radio" name="choice" value="{{ value }}" required> {{ label }}</label>
+    {% endfor %}
+  </div>
+
+  {% elif v.type == "gap_fill" %}
+  <p class="exercise__gaps zh-text">
+    {%- for kind, value, lead, tail in v.parts -%}
+      {%- if kind == "gap" -%}
+        {%- if lead or tail %}<span class="zh-nb">{{ lead | zh }}{% endif -%}
+        <input type="text" class="gap" data-gap="{{ value }}" data-part="{{ value }}" aria-label="Gap {{ value }}"
+               lang="zh-Hans" autocomplete="off" autocapitalize="off" spellcheck="false">
+        {%- if lead or tail %}{{ tail | zh }}</span>{% endif -%}
+      {%- else -%}{{ value | zh }}{%- endif -%}
+    {%- endfor -%}
+  </p>
+  {% if v.word_bank %}
+  <div class="word-bank" role="group" aria-label="Word bank: choose a word for the selected gap">
+    {% for word in v.word_bank %}
+    <button type="button" class="token" data-bank-word="{{ word }}">{{ word | zh }}</button>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% elif v.type == "matching" %}
+  <div class="match-list">
+    {% for i, left in v.left %}
+    <div class="match-row" data-part="{{ i }}">
+      <label class="match-row__item" for="ex-{{ v.id }}-m{{ i }}">{{ left | zh }}</label>
+      <select id="ex-{{ v.id }}-m{{ i }}" data-pair="{{ i }}">
+        <option value="">Choose…</option>
+        {% for j, right in v.right %}<option value="{{ j }}">{{ right }}</option>{% endfor %}
+      </select>
+    </div>
+    {% endfor %}
+  </div>
+
+  {% elif v.type == "word_order" %}
+  <p class="small" id="ex-{{ v.id }}-help">Select the words in order. Select a word in your sentence to put it back.</p>
+  <div class="order-answer zh-text" data-order-answer data-part="all" role="group" aria-label="Your sentence"
+       aria-describedby="ex-{{ v.id }}-help"></div>
+  <div class="order-bank zh-text" data-order-bank role="group" aria-label="Words">
+    {% for i, token in v.tokens %}
+    <button type="button" class="token" data-token="{{ i }}">{{ token | zh }}</button>
+    {% endfor %}
+  </div>
+
+  {% elif v.type == "sentence_order" %}
+  <ol class="sentence-list" data-sentences>
+    {% for i, sentence in v.sentences %}
+    <li class="sentence-list__item" data-index="{{ i }}">
+      <span class="sentence-list__text">{{ sentence | zh }}</span>
+      <span class="sentence-list__moves">
+        <button type="button" class="move" data-move="-1" aria-label="Move up">↑</button>
+        <button type="button" class="move" data-move="1" aria-label="Move down">↓</button>
+      </span>
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+
+  {% if v.translation %}<p class="exercise__translation small">{{ v.translation | bilingual }}</p>{% endif %}
+
+  <div class="exercise__actions">
+    <button type="submit" class="button" data-check>Check</button>
+    <button type="button" class="button button--secondary" data-retry hidden>Try again</button>
+    <button type="button" class="button button--secondary" data-show hidden>Show answer</button>
+  </div>
+  <div class="exercise__feedback" data-feedback role="status"></div>
+  <div class="exercise__solution" data-solution hidden></div>
+</form>
+{% endmacro %}
+
+{# Where LLM feedback is shown. llm.js fills it in from the JSON reply. #}
+{% macro feedback_panel(id) %}
+<section class="feedback" id="{{ id }}" data-feedback-panel hidden tabindex="-1" aria-labelledby="{{ id }}-title">
+  <h3 id="{{ id }}-title">Feedback</h3>
+  <p class="feedback__summary" data-fb-summary></p>
+  <div data-fb-goals hidden>
+    <h4>Your goals</h4>
+    <ul class="goal-list goal-list--result" data-fb-goal-list></ul>
+  </div>
+  <h4>Scores</h4>
+  <table class="feedback__scores">
+    <thead><tr><th scope="col">Criterion</th><th scope="col">Score</th><th scope="col">Comment</th></tr></thead>
+    <tbody data-fb-criteria></tbody>
+  </table>
+  <div data-fb-corrections-box hidden>
+    <h4>Corrections</h4>
+    <ul class="corrections" data-fb-corrections></ul>
+  </div>
+  <div data-fb-suggestions-box hidden>
+    <h4>To improve</h4>
+    <ul data-fb-suggestions></ul>
+  </div>
+  <p class="small feedback__note">Feedback is generated automatically by an AI model and may sometimes be wrong.
+    Scores run from 1 to 4; 3 is the level expected at this stage of the course.</p>
+</section>
+{% endmacro %}
+
+{% macro privacy_note() %}
+<p class="privacy-note small">Your text is not saved: only your score is kept. It stays in this browser tab until
+  you close it, so copy it if you want to keep it.</p>
+{% endmacro %}

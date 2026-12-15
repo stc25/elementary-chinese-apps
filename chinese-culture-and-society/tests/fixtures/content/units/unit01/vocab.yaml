@@ -1,0 +1,417 @@
+# Unit 1 vocabulary: 62 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 学术身份, en: "Academic roles"}
+    words:
+      - word: 博士后
+        pinyin: bóshìhòu
+        pos: n.
+        en: postdoctoral researcher
+        example: {zh: 她是剑桥大学的博士后。, en: "She is a postdoc at the University of Cambridge."}
+      - word: 博士
+        pinyin: bóshì
+        pos: n.
+        en: doctor (PhD); doctorate
+        example: {zh: 林晓正在读博士。, en: "Lin Xiao is doing a PhD."}
+      - word: 硕士
+        pinyin: shuòshì
+        pos: n.
+        en: master's degree; master's student
+        example: {zh: 小王和小张都是硕士生。, en: "Xiao Wang and Xiao Zhang are both master's students."}
+      - word: 本科
+        pinyin: běnkē
+        pos: n.
+        en: undergraduate (course)
+        example: {zh: 她本科学的是建筑。, en: "She studied architecture as an undergraduate."}
+      - word: 学位
+        pinyin: xuéwèi
+        pos: n.
+        en: (academic) degree
+        example: {zh: 他去年拿到了博士学位。, en: "He got his doctorate last year."}
+      - word: 学者
+        pinyin: xuézhě
+        pos: n.
+        en: scholar; academic
+        example: {zh: 很多学者对这个问题感兴趣。, en: "Many academics are interested in this question."}
+      - word: 教授
+        pinyin: jiàoshòu
+        pos: n.
+        en: professor
+        example: {zh: 陈教授在运河大学工作了二十年。, en: "Prof. Chen has worked at Grand Canal University for twenty years."}
+      - word: 秘书
+        pinyin: mìshū
+        pos: n.
+        en: secretary; administrator
+        example: {zh: 我给教授的秘书发了一封邮件。, en: "I sent an email to the professor's secretary."}
+      - word: 负责人
+        pinyin: fùzérén
+        pos: n.
+        en: person in charge; (project) leader
+        example: {zh: 陈教授是这个项目的负责人。, en: "Prof. Chen is the leader of this project."}
+      - word: 伙伴
+        pinyin: huǒbàn
+        pos: n.
+        en: partner
+        example: {zh: 运河大学是我们的合作伙伴。, en: "Grand Canal University is our partner institution."}
+      - word: 担任
+        pinyin: dānrèn
+        pos: v.
+        en: to hold (a post); to serve as
+        example: {zh: 陈教授担任这个项目的负责人。, en: "Prof. Chen serves as leader of this project."}
+      - word: 身份
+        pinyin: shēnfèn
+        pos: n.
+        en: identity; status; capacity
+        example: {zh: 你在中国的身份是学生还是老师？, en: "Is your status in China that of a student or a teacher?"}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [硕士, "master's degree"]
+          - [本科, "undergraduate course"]
+          - [学位, "academic degree"]
+          - [负责人, "person in charge"]
+          - [伙伴, "partner"]
+          - [身份, "identity; status"]
+      - id: v1-g1
+        type: gap_fill
+        text: "陈教授{1}项目的负责人。林晓是他的博士生，正在{2}博士。"
+        answers: {1: [担任], 2: [读]}
+        word_bank: [担任, 读, 秘书, 学者]
+
+  - id: v2
+    title: {zh: 研究工作, en: "Research"}
+    words:
+      - word: 研究
+        pinyin: yánjiū
+        pos: v./n.
+        en: to research; research
+        example: {zh: 我研究城市规划已经十年了。, en: "I have been researching urban planning for ten years."}
+      - word: 学术
+        pinyin: xuéshù
+        pos: n./adj.
+        en: academic (study); scholarship
+        example: {zh: 明年三月有一个学术会议。, en: "There is an academic conference next March."}
+      - word: 学科
+        pinyin: xuékē
+        pos: n.
+        en: (academic) discipline; subject
+        example: {zh: 城市规划和建筑是两个不同的学科。, en: "Urban planning and architecture are two different disciplines."}
+      - word: 学问
+        pinyin: xuéwen
+        pos: n.
+        en: learning; knowledge; scholarship
+        example: {zh: 陈教授很有学问。, en: "Prof. Chen is very learned."}
+      - word: 研究所
+        pinyin: yánjiūsuǒ
+        pos: n.
+        en: research institute
+        example: {zh: 她以前在一个研究所工作。, en: "She used to work at a research institute."}
+      - word: 研究方向
+        pinyin: yánjiū fāngxiàng
+        pos: n.
+        en: research area; research interests
+        example: {zh: 你的研究方向是什么？, en: "What is your research area?"}
+      - word: 课题
+        pinyin: kètí
+        pos: n.
+        en: research topic; research project
+        example: {zh: 我们的课题是城市规划。, en: "Our research topic is urban planning."}
+      - word: 课题组
+        pinyin: kètízǔ
+        pos: n.
+        en: research group; project team
+        example: {zh: 我们课题组一共有五个人。, en: "There are five people in our research group."}
+      - word: 论文
+        pinyin: lùnwén
+        pos: n.
+        en: (academic) paper; thesis
+        example: {zh: 她正在写博士论文。, en: "She is writing her PhD thesis."}
+      - word: 著作
+        pinyin: zhùzuò
+        pos: n.
+        en: (written) work; book
+        example: {zh: 这本书是陈教授的著作。, en: "This book is one of Prof. Chen's works."}
+      - word: 背景
+        pinyin: bèijǐng
+        pos: n.
+        en: background
+        example: {zh: 请简单介绍一下你的研究背景。, en: "Please briefly describe your research background."}
+      - word: 资料
+        pinyin: zīliào
+        pos: n.
+        en: materials; information; data
+        example: {zh: 我在网上找了很多资料。, en: "I found a lot of material online."}
+      - word: 机构
+        pinyin: jīgòu
+        pos: n.
+        en: organisation; institution
+        example: {zh: 这个项目有两个合作机构。, en: "This project has two partner institutions."}
+      - word: 主题
+        pinyin: zhǔtí
+        pos: n.
+        en: theme; topic
+        example: {zh: 这次会议的主题是城市发展。, en: "The theme of this conference is urban development."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [学科, "discipline"]
+          - [研究所, "research institute"]
+          - [课题组, "research group"]
+          - [论文, "academic paper; thesis"]
+          - [背景, "background"]
+          - [机构, "institution"]
+      - id: v2-g1
+        type: gap_fill
+        text: "你好！我的{1}是老旧小区改造。我正在写一篇{2}，需要找很多{3}。"
+        answers: {1: [研究方向], 2: [论文], 3: [资料]}
+        word_bank: [研究方向, 论文, 资料, 学问]
+
+  - id: v3
+    title: {zh: 项目与资助, en: "Projects and funding"}
+    words:
+      - word: 项目
+        pinyin: xiàngmù
+        pos: n.
+        en: project
+        example: {zh: 这个项目一共两年。, en: "The project lasts two years in total."}
+      - word: 申请
+        pinyin: shēnqǐng
+        pos: v./n.
+        en: to apply (for); application
+        example: {zh: 我们去年申请了这个项目的经费。, en: "Last year we applied for funding for this project."}
+      - word: 获得
+        pinyin: huòdé
+        pos: v.
+        en: to obtain; to receive; to win
+        example: {zh: 她获得了剑桥大学的博士学位。, en: "She received her doctorate from Cambridge."}
+      - word: 资助
+        pinyin: zīzhù
+        pos: v./n.
+        en: to fund; funding
+        example: {zh: 这个项目获得了资助。, en: "This project has received funding."}
+      - word: 经费
+        pinyin: jīngfèi
+        pos: n.
+        en: funds; budget (of a project)
+        example: {zh: 我们还需要一些经费。, en: "We still need some funding."}
+      - word: 基金
+        pinyin: jījīn
+        pos: n.
+        en: fund; foundation
+        example: {zh: 这个项目是一个英国基金资助的。, en: "This project is funded by a British foundation."}
+      - word: 规划
+        pinyin: guīhuà
+        pos: n./v.
+        en: plan; planning; to plan
+        example: {zh: 这个城市的规划做得很好。, en: "This city is well planned."}
+      - word: 建筑
+        pinyin: jiànzhù
+        pos: n.
+        en: building; architecture
+        example: {zh: 杭州有很多老建筑。, en: "Hangzhou has many old buildings."}
+      - word: 城市规划
+        pinyin: chéngshì guīhuà
+        pos: n.
+        en: urban planning
+        example: {zh: 她对城市规划很感兴趣。, en: "She is interested in urban planning."}
+      - word: 老旧小区
+        pinyin: lǎojiù xiǎoqū
+        pos: n.
+        en: older residential estate
+        example: {zh: 很多老人住在老旧小区里。, en: "Many elderly people live in older estates."}
+      - word: 改造
+        pinyin: gǎizào
+        pos: v./n.
+        en: to renovate; to regenerate; renovation
+        example: {zh: 这个小区明年要改造。, en: "This estate is going to be renovated next year."}
+      - word: 运河
+        pinyin: yùnhé
+        pos: n.
+        en: canal; the Grand Canal
+        example: {zh: 他们的项目就在运河边上。, en: "Their project is right beside the canal."}
+      - word: 运河大学
+        pinyin: Yùnhé Dàxué
+        pos: n.
+        en: Grand Canal University (fictional)
+        example: {zh: 运河大学在杭州。, en: "Grand Canal University is in Hangzhou."}
+      - word: 剑桥大学
+        pinyin: Jiànqiáo Dàxué
+        pos: n.
+        en: University of Cambridge
+        example: {zh: 她在剑桥大学工作。, en: "She works at the University of Cambridge."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [申请, "to apply for"]
+          - [获得, "to obtain; to receive"]
+          - [经费, "funds; budget"]
+          - [基金, "fund; foundation"]
+          - [建筑, "architecture"]
+          - [改造, "to renovate"]
+      - id: v3-g1
+        type: gap_fill
+        text: "我们去年{1}了经费，今年项目{2}了一个英国基金的资助。"
+        answers: {1: [申请], 2: [获得]}
+        word_bank: [申请, 获得, 改造, 规划]
+
+  - id: v4
+    title: {zh: 邮件与联络, en: "Emails and keeping in touch"}
+    words:
+      - word: 回复
+        pinyin: huífù
+        pos: v./n.
+        en: to reply; reply
+        example: {zh: 我还没回复他的邮件。, en: "I haven't replied to his email yet."}
+      - word: 附件
+        pinyin: fùjiàn
+        pos: n.
+        en: attachment
+        example: {zh: 资料在附件里，请看一下。, en: "The materials are in the attachment; please have a look."}
+      - word: 期待
+        pinyin: qīdài
+        pos: v.
+        en: to look forward to; to expect
+        example: {zh: 期待您的回复！, en: "I look forward to your reply!"}
+      - word: 邀请
+        pinyin: yāoqǐng
+        pos: v./n.
+        en: to invite; invitation
+        example: {zh: 陈教授邀请她去杭州工作一年。, en: "Prof. Chen invited her to work in Hangzhou for a year."}
+      - word: 名片
+        pinyin: míngpiàn
+        pos: n.
+        en: business card
+        example: {zh: 这是我的名片，上面有我的邮箱。, en: "Here is my card. My email address is on it."}
+      - word: 问候
+        pinyin: wènhòu
+        pos: v./n.
+        en: to send one's regards; greetings
+        example: {zh: 他在邮件里问候了大家。, en: "He sent his regards to everyone in the email."}
+      - word: 祝福
+        pinyin: zhùfú
+        pos: v./n.
+        en: to wish (someone) well; good wishes
+        example: {zh: 谢谢你的祝福！, en: "Thank you for your good wishes!"}
+      - word: 尊敬
+        pinyin: zūnjìng
+        pos: v./adj.
+        en: to respect; respected (尊敬的… = Dear… in formal letters)
+        example: {zh: 尊敬的陈教授：您好！, en: "Dear Prof. Chen, (greetings)"}
+      - word: 联络
+        pinyin: liánluò
+        pos: v.
+        en: to contact; to liaise
+        example: {zh: 林晓负责联络工作。, en: "Lin Xiao is in charge of liaison."}
+      - word: 沟通
+        pinyin: gōutōng
+        pos: v.
+        en: to communicate
+        example: {zh: 我们每周开一次视频会议，好好沟通一下。, en: "We hold a video call every week to keep each other informed."}
+      - word: 网址
+        pinyin: wǎngzhǐ
+        pos: n.
+        en: web address; URL
+        example: {zh: 项目网站的网址是什么？, en: "What is the address of the project website?"}
+      - word: 简历
+        pinyin: jiǎnlì
+        pos: n.
+        en: CV; résumé
+        example: {zh: 请把你的简历发给我。, en: "Please send me your CV."}
+      - word: 视频会议
+        pinyin: shìpín huìyì
+        pos: n.
+        en: video conference; video call
+        example: {zh: 我们下周二开视频会议。, en: "We are having a video call next Tuesday."}
+      - word: 此致
+        pinyin: cǐzhì
+        pos: phr.
+        en: (formal letter closing, first line; followed by 敬礼 on the next line)
+        example: {zh: 中文的正式邮件最后常常写“此致”和“敬礼”。, en: "Formal Chinese emails often end with 此致 and 敬礼."}
+      - word: 敬礼
+        pinyin: jìnglǐ
+        pos: phr./v.
+        en: with respect (formal letter closing, second line); to salute
+        example: {zh: 写完“此致”以后，下一行写“敬礼”。, en: "After writing 此致, write 敬礼 on the next line."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [回复, "to reply"]
+          - [附件, "attachment"]
+          - [邀请, "to invite"]
+          - [名片, "business card"]
+          - [沟通, "to communicate"]
+          - [简历, "CV"]
+      - id: v4-o1
+        type: sentence_order
+        prompt: {en: "Put the parts of this formal email in order."}
+        sentences: [尊敬的陈教授：, 您好！, 我的简历在附件里，请您看一下。, 期待您的回复！, 此致, 敬礼]
+
+  - id: v5
+    title: {zh: 介绍与评价, en: "Describing and evaluating"}
+    words:
+      - word: 作为
+        pinyin: zuòwéi
+        pos: prep.
+        en: as; in the role of
+        example: {zh: 作为博士后，她要做很多研究。, en: "As a postdoc, she has a lot of research to do."}
+      - word: 关于
+        pinyin: guānyú
+        pos: prep.
+        en: about; concerning; on (a topic)
+        example: {zh: 这是一篇关于老旧小区的论文。, en: "This is a paper about older residential estates."}
+      - word: 对于
+        pinyin: duìyú
+        pos: prep.
+        en: regarding; with respect to; for
+        example: {zh: 对于外国学者来说，学中文很重要。, en: "For foreign academics, learning Chinese is important."}
+      - word: 感兴趣
+        pinyin: gǎn xìngqù
+        pos: v.
+        en: to be interested (in)
+        example: {zh: 我对中国的城市很感兴趣。, en: "I am interested in Chinese cities."}
+      - word: 优秀
+        pinyin: yōuxiù
+        pos: adj.
+        en: excellent; outstanding
+        example: {zh: 林晓是一个很优秀的博士生。, en: "Lin Xiao is an excellent PhD student."}
+      - word: 出色
+        pinyin: chūsè
+        pos: adj.
+        en: outstanding; remarkable
+        example: {zh: 她的论文写得很出色。, en: "Her paper is outstandingly well written."}
+      - word: 了不起
+        pinyin: liǎobuqǐ
+        pos: adj.
+        en: amazing; terrific
+        example: {zh: 你一年就学会了这么多中文，真了不起！, en: "You learned so much Chinese in just one year. That's amazing!"}
+      - word: 难得
+        pinyin: nándé
+        pos: adj.
+        en: rare; hard to come by
+        example: {zh: 这是一个难得的机会。, en: "This is a rare opportunity."}
+    exercises:
+      - id: v5-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [优秀, "excellent"]
+          - [出色, "outstanding; remarkable"]
+          - [了不起, "amazing; terrific"]
+          - [难得, "rare; hard to come by"]
+      - id: v5-g1
+        type: gap_fill
+        text: "我{1}杭州的老城区很{2}。这次去杭州工作是一个很{3}的机会。"
+        answers: {1: [对], 2: [感兴趣], 3: [难得]}
+        word_bank: [对, 感兴趣, 难得, 关于]
+
+recognition:
+  - {word: 中方, pinyin: zhōngfāng, en: "the Chinese side (of a partnership)", text: r1}
+  - {word: 学者, pinyin: xuézhě, en: scholar, text: x1}

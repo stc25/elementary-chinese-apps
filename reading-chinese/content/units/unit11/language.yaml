@@ -1,0 +1,179 @@
+points:
+  - code: 六03
+    focus: 本、此
+    title: {zh: 指示代词“本”和“此”, en: "本 and 此: this"}
+    structure: 本 + 名词 (本文, 本研究); 此 = 这 (此外, 对此, 由此)
+    checked: [研究, 史, 访, 绿地]
+    explanation: |
+      Formal writing uses 「本」 and 「此」 where speech uses 「这」.
+
+      「本」 means "this (one of ours, the one here)". Before a noun, it refers to the text itself or the
+      writer's own side: 「本文」 (this article), 「本研究」 (this study), 「本刊」 (this journal), 「本校」
+      (this university), 「本法」 (this law, Unit 10).
+
+      「此」 means "this" and appears in fixed phrases:
+
+      | Phrase | Meaning |
+      |---|---|
+      | 此外 | in addition |
+      | 对此 | about this |
+      | 由此可见 | from this we can see |
+      | 因此 | therefore |
+      | 此为本研究之局限 | this is a limitation of the study |
+
+      「本文认为」 is how a Chinese author says "I argue": academic Chinese avoids 「我」, and uses 「本文」 or
+      「笔者」 (the writer) instead.
+    examples:
+      - {zh: 本文认为，研究市镇应当把经济史和社会生活史结合起来。, en: "This article argues that the study of market towns should combine economic and social history."}
+      - {zh: 此外，许多受访者表示较少前往绿地。, en: "In addition, many respondents said they seldom went to green spaces."}
+    exercises:
+      - id: l1-q1
+        type: matching
+        prompt: {en: "Match the phrases with their meanings."}
+        pairs:
+          - [本文, "this article"]
+          - [本刊, "this journal"]
+          - [此外, "in addition"]
+          - [由此可见, "from this we can see"]
+        checked: [本刊, 由此可见]
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "「本研究为横断式研究，无法推论因果关系，此为本研究之局限。」 What does 「此」 refer to?"}
+        options: ["that the study cannot show cause and effect", "the whole study", "the cause"]
+        answer: 0
+        checked: [横断式, 无法, 推论, 因果, 之, 局限]
+
+  - beyond: "以⋯⋯为例 / 以⋯⋯为对象"
+    title: {zh: 以⋯⋯为例、以⋯⋯为对象, en: "Taking … as an example, as the subject: 以⋯⋯为例 / 以⋯⋯为对象"}
+    structure: 以 + 名词 + 为例 / 为对象 / 为中心 / 为基础 / 为主要资料
+    checked: [以, 明, 清, 志, 文人, 为主, 沿线, 例]
+    explanation: |
+      Phrases built on 「以⋯⋯为例」 mean "to take … as …". In research writing they state the **case**, the
+      **subject** or the **basis** of a study:
+
+      | Pattern | Meaning | Example |
+      |---|---|---|
+      | 以A为例 | taking A as an example / a case | 以临江市三个老旧小区为例 |
+      | 以A为对象 | taking A as the subject (of study) | 以高龄者为对象 |
+      | 以A为中心 | centring on A | 以地方志和文人笔记为中心 |
+      | 以A为基础 | on the basis of A | 以运河航运为基础 |
+      | 以A为主要资料 | with A as the main source | 以地方志为主要资料 |
+
+      In titles, 「以⋯⋯为例」 often comes after a colon or a dash: 「⋯⋯：以南溪县为例」. It tells you the
+      **scope** of the study, and so how far its conclusions can be generalised.
+    examples:
+      - {zh: 本文以明清江南地方志和文人笔记为主要资料，以运河沿线的三个市镇为例。, en: "This article uses Ming and Qing local gazetteers and scholars' notes from Jiangnan as its main sources, and takes three towns along the canal as cases."}
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "「本研究以南溪县65岁以上的居民为对象。」 Who was studied?"}
+        options: ["residents of Nanxi County aged 65 and over", "all residents of Nanxi County", "researchers in Nanxi County"]
+        answer: 0
+        checked: [南溪县, 南溪, 县]
+      - id: l2-q2
+        type: word_order
+        prompt: {en: "Put the words in order: 'Taking Shanghai as an example, this article …'"}
+        tokens: [本文, 以, 上海, 为例]
+        checked: [为例]
+
+  - beyond: "通过⋯⋯; 基于⋯⋯"
+    focus: 通过、基于
+    title: {zh: 通过⋯⋯、基于⋯⋯, en: "Stating the method: 通过⋯⋯ and 基于⋯⋯"}
+    structure: 通过 + 方法, + 动词; 基于 + 理论 / 数据, + 动词; 基于⋯⋯的 + 名词
+    checked: [深度, 访谈, 参与, 基于, 问卷, 对于]
+    explanation: |
+      Two prepositions introduce the **method** or the **basis** of a study.
+
+      「通过」 (by means of, through) introduces what the researchers **did**: 「通过深度访谈和参与式观察，
+      对居民参与进行比较」 (through in-depth interviews and participant observation, … compared).
+
+      「基于」 (based on) introduces the **theory, data or framework** the study rests on: 「本文基于“参与阶梯”
+      理论，构建了⋯⋯分析框架」. It is very common in titles as 「基于⋯⋯的⋯⋯」: 「基于语料库的⋯⋯研究」 (a
+      corpus-based study of …), 「基于问卷调查的实证分析」.
+
+      Other method verbs: 「采用」 (to use: 采用问卷调查), 「运用」 (to apply: 运用回归分析), 「利用」 (to make
+      use of: 利用档案). The noun after them is what you need for your notes.
+    examples:
+      - {zh: 本文通过深度访谈和政府文件分析，对居民参与的方式进行比较。, en: "Through in-depth interviews and analysis of government documents, this article compares the ways residents take part."}
+      - {zh: 基于问卷调查的数据，本文分析了居民满意度的影响因素。, en: "Based on questionnaire data, this article analyses the factors affecting residents' satisfaction."}
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {en: "「基于语料库的汉语学术论文摘要语言特征研究」 What is the study based on?"}
+        options: ["a corpus (a large collection of texts)", "interviews", "a theory of language"]
+        answer: 0
+        checked: [语料库, 汉语, 摘要, 特征]
+      - id: l3-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "本文{1}访谈收集资料，并{2}社会网络理论进行分析。"
+        answers: {1: [通过], 2: [基于]}
+        word_bank: [通过, 基于, 对于]
+        checked: [访谈, 收集, 网络, 理论]
+
+  - beyond: "对⋯⋯进行 + two-syllable verb"
+    focus: 进行
+    title: {zh: 对⋯⋯进行⋯⋯, en: "对⋯⋯进行 + verb: carrying out an action on something"}
+    structure: 对 + 对象 + 进行 + 双音节动词
+    checked: [以, 多元, 参与]
+    explanation: |
+      「进行」 (to carry out) has little meaning of its own, like 「加以」 in Unit 9. The real action is
+      the **two-syllable verb after it**, and the thing acted on comes first, after 「对」:
+
+      「对数据进行分析」 = 「分析数据」 (to analyse the data)
+      「对居民参与的方式、程度和效果进行比较」 = to compare the ways, degree and effects of participation
+
+      The pattern lets a writer put a long object **before** the verb, which is why it is so common in
+      abstracts. To read it, find 「对」, find 「进行」, and read the verb after 「进行」 first.
+
+      Variants: 「对⋯⋯加以分析」, 「对⋯⋯作了分析」, 「对⋯⋯展开讨论」.
+    examples:
+      - {zh: 资料以多元回归分析进行检验。, en: "The data were tested by multiple regression analysis."}
+      - {zh: 本文对三个社区的居民参与进行了比较。, en: "This article compares resident participation in three communities."}
+    exercises:
+      - id: l4-q1
+        type: multiple_choice
+        prompt: {en: "「运用主成分分析对数据进行处理」 What was done to the data?"}
+        options: ["They were processed (using principal component analysis).", "They were collected.", "They were published."]
+        answer: 0
+        checked: [运用, 主成分, 成分, 处理]
+      - id: l4-q2
+        type: select_word
+        prompt: {en: "Which word carries the real action?"}
+        tokens: [对, 已有研究, 进行, 梳理]
+        answer: 3
+        checked: [已有, 研究, 梳理]
+        explanation: {en: "「梳理」 (to sort out, to review): 对已有研究进行梳理 = to review earlier research."}
+
+  - code: 六16
+    focus: 至于
+    title: {zh: 至于, en: "至于: as for"}
+    structure: ⋯⋯。至于 + 话题，+ 评论
+    checked: [至于, 未来, 研究, 可, 绿地, 品质, 对于]
+    explanation: |
+      「至于」 introduces a **new or secondary topic**, often one the writer has not yet covered or will
+      treat only briefly: "as for …".
+
+      「绿地与身体活动之关联在都市地区较为明显。至于乡村地区，未来研究可进一步探讨。」 (The link is clearer
+      in urban areas. As for rural areas, future research may explore it further.)
+
+      In abstracts, 「至于」 often marks a **limitation** or a question left open. It can also introduce a
+      special case: 「至于加装电梯等涉及利益分配的问题，协商机制的作用尤为明显」.
+
+      Do not confuse it with 「以至于」 (to the extent that) or with 「不至于」 (not go so far as to).
+    examples:
+      - {zh: 至于乡村地区，未来研究可进一步探讨绿地品质与使用习惯的影响。, en: "As for rural areas, future research could look further at the effects of green-space quality and patterns of use."}
+    exercises:
+      - id: l5-q1
+        type: multiple_choice
+        prompt: {en: "「本文讨论了城市社区。至于农村社区，将另文讨论。」 What will happen to rural communities?"}
+        options: ["They will be discussed in another article.", "They are not important.", "They were discussed first."]
+        answer: 0
+        checked: [另文, 另]
+      - id: l5-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gap."}
+        text: "我们已经收集了数据，{1}怎么分析，还要再讨论。"
+        answers: {1: [至于]}
+        word_bank: [至于, 由于, 对于]
+        checked: [收集, 由于]

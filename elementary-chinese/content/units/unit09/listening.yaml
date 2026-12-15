@@ -1,0 +1,131 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 在内科门诊, en: "In the outpatient clinic"}
+    lines:
+      - {speaker: doctor, zh: 请坐。哪儿不舒服？}
+      - {speaker: alex, zh: 医生，我从前天晚上开始发烧，嗓子很疼，还一直咳。}
+      - {speaker: doctor, zh: 量过体温吗？最高多少度？}
+      - {speaker: alex, zh: 昨天晚上最高三十八度五，今天早上三十八度。}
+      - {speaker: doctor, zh: 张开嘴，我看看嗓子。……嗯，有点红。呼吸有没有困难？肚子舒服吗？}
+      - {speaker: alex, zh: 呼吸还好，就是有点恶心，什么都不想吃。}
+      - {speaker: doctor, zh: 你对什么药物过敏吗？}
+      - {speaker: alex, zh: 没有。}
+      - {speaker: doctor, zh: 先去验血吧，结果出来以后再回来找我。}
+      - {speaker: linxiao, zh: 医生，验血结果出来了。}
+      - {speaker: doctor, zh: 我看看。……是病毒性感冒，不太严重，不用注射，也不用输液。我给你开点药，一种是退烧的，一种是止咳的，还有一点中药，对嗓子有好处。}
+      - {speaker: alex, zh: 我要休息多长时间？下个星期还有很多工作。}
+      - {speaker: doctor, zh: 至少在家休息三天，多喝水，别着急上班。如果三天以后还发烧，或者呼吸困难，就马上来看急诊。我给你开一张病假条。}
+      - {speaker: alex, zh: 好的，谢谢医生。}
+    glosses:
+      - [量, liáng, to measure]
+      - [体温, tǐwēn, (body) temperature]
+      - [度, dù, degree]
+      - [张开, zhāngkāi, to open]
+      - [嘴, zuǐ, mouth]
+      - [验血, yànxuè, blood test]
+      - [结果, jiéguǒ, result]
+      - [病毒性感冒, bìngdúxìng gǎnmào, viral flu]
+      - [输液, shūyè, to be put on a drip]
+      - [开药, kāi yào, to prescribe medicine]
+      - [退烧, tuìshāo, to bring down a fever]
+      - [止咳, zhǐké, to stop a cough]
+      - [好处, hǎochù, benefit]
+      - [至少, zhìshǎo, at least]
+      - [病假条, bìngjiàtiáo, sick note]
+    checked: [嗯]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "When did Alex's fever start?"}
+        options: [前天晚上, 昨天早上, 今天早上]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "What was her highest temperature?"}
+        options: [三十八度五, 三十八度, 三十九度]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: Alex对一种药物过敏。}
+        answer: false
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "What does the doctor diagnose?"}
+        options: [病毒性感冒, 胃病, 过敏]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "What treatment does the doctor give?"}
+        options: [两种西药和一点中药, 注射, 输液]
+        answer: 0
+      - id: l1-q6
+        type: true_false
+        statement: {zh: 医生说，如果三天以后还发烧，就去看急诊。}
+        answer: true
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 一个着急的电话, en: "A worried phone call"}
+    lines:
+      - {speaker: xiaozhang, zh: 喂，林老师，不好了！出大问题了！}
+      - {speaker: linxiao, zh: 小张？别慌，慢慢说，怎么了？}
+      - {speaker: xiaozhang, zh: 我早上打开电脑，问卷的数据文件竟然打不开了！电脑一直出现一个奇怪的窗口，我觉得是中病毒了。}
+      - {speaker: linxiao, zh: 你最近打开过什么奇怪的邮件吗？}
+      - {speaker: xiaozhang, zh: 上个星期五我收到一个邮件，说是学校发的通知，我就打开了附件……我真后悔！}
+      - {speaker: linxiao, zh: 数据有备份吗？}
+      - {speaker: xiaozhang, zh: 十一月一日以前的有，可是最近两个星期的，我一次也没有备份……都怪我。}
+      - {speaker: linxiao, zh: 先别怪自己。你现在马上关掉电脑，别再用了，万一病毒把别的文件也破坏了呢？我给信息技术中心打电话，让他们派人来看看。}
+      - {speaker: xiaozhang, zh: 好的。林老师，万一修不好怎么办？两个星期的数据，有一百多份问卷呢。}
+      - {speaker: linxiao, zh: 纸质问卷都还在吗？}
+      - {speaker: xiaozhang, zh: 都在，我放在办公室的柜子里了。}
+      - {speaker: linxiao, zh: 那就没什么好担心的。大不了我们一起再输入一遍，两三天就能输完。}
+      - {speaker: xiaozhang, zh: 谢谢林老师！要不要告诉陈老师？}
+      - {speaker: linxiao, zh: 当然要。不过先等技术人员看完，我们知道了情况，再跟陈老师说，顺便想好补救的办法。}
+    glosses:
+      - [喂, wéi, hello (on the phone)]
+      - [奇怪, qíguài, strange]
+      - [窗口, chuāngkǒu, window (on screen)]
+      - [通知, tōngzhī, notice]
+      - [附件, fùjiàn, attachment]
+      - [怪, guài, to blame]
+      - [关掉, guāndiào, to switch off]
+      - [破坏, pòhuài, to damage]
+      - [信息技术中心, xìnxī jìshù zhōngxīn, IT centre]
+      - [派, pài, to send (someone)]
+      - [纸质, zhǐzhì, paper]
+      - [柜子, guìzi, cupboard]
+      - [大不了, dàbuliǎo, at worst]
+      - [输入, shūrù, to enter (data)]
+      - [顺便, shùnbiàn, at the same time]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "What problem does Xiao Zhang report?"}
+        options: [数据文件打不开了, 电脑丢了, 问卷丢了]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "How did the virus probably get in?"}
+        options: [她打开了一个邮件的附件, 她用了别人的电脑, 她下载了一个游戏]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 最近两个星期的数据都有备份。}
+        answer: false
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "What does Lin Xiao tell her to do first?"}
+        options: [马上关掉电脑, 给陈老师打电话, 重新输入数据]
+        answer: 0
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {en: "Why does Lin Xiao say there is nothing to worry about?"}
+        options: [纸质问卷都还在, 技术人员一定能修好, 陈老师不会生气]
+        answer: 0
+      - id: l2-q6
+        type: true_false
+        statement: {zh: 林晓打算马上告诉陈老师。}
+        answer: false

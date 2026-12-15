@@ -1,0 +1,122 @@
+points:
+  - title: {zh: 找句子的主干, en: "Finding the core: subject, main verb, object"}
+    checked: [主干, 主语, 谓语, 宾语, 定语, 状语, 恒能电池, 实现, 营收, 了, 着, 过, 将, 能, 要, 不, 没, 是, 去年, 地, 正在, 已经, 计划, 青禾智能, 王立新, 表示, 接受, 采访, 订单, 明显, 增加, 记者, 有限公司, 公司, 临江市, 经济, 信息化, 局, 了解到, 作为, 本市, 产业链, 民营企业, 临江恒能电池科技有限公司, 营收86.5亿元, 同比, 净利润, 投入, 突破, 安全, 一代, 新一代, 方面, 研发, 重点]
+    explanation: |
+      Every sentence, however long, has a **core** (主干): who or what (subject), does what (main verb),
+      and usually to what (object). Find the core first, then add the rest back.
+
+      **Step 1: set aside everything before 的.** A phrase ending in 的 describes the noun after it;
+      it is not the core. Keep the noun, drop the description.
+
+      **Step 2: set aside the phrases before the verb.** Time (「去年」), place and circumstances
+      (「在⋯⋯中」, 「在⋯⋯下」), 「随着⋯⋯」, 「对⋯⋯」, 「作为⋯⋯」, and manner words ending in 地.
+
+      **Step 3: find the main verb.** These clues help:
+
+      - it often has 了, 着 or 过 after it;
+      - 不, 没, 将, 要, 能, 已经 or 正在 often come just before it;
+      - a verb **inside** a 的-phrase is never the main verb.
+
+      For example, the lead of Text 1:
+
+      > 作为本市新能源汽车产业链的龙头企业，民营企业临江恒能电池科技有限公司去年**实现**营收86.5亿元
+
+      Drop 「作为⋯⋯龙头企业」 (an "as …" phrase), 「民营企业」 (a description of the company) and
+      「去年」 (time), and the core is left: 「恒能电池　实现　营收」, "Hengneng achieved revenue".
+    examples:
+      - {zh: 公司总裁王立新在接受记者采访时表示，公司去年的订单明显增加。, en: "The chief executive, Wang Lixin, said in an interview that the company's orders rose markedly last year."}
+    exercises:
+      - id: sk-q1
+        type: select_word
+        prompt: {en: "Select the main verb."}
+        tokens: [公司总裁王立新, 在接受记者采访时, 表示, ，, 公司去年的订单明显增加]
+        answer: 2
+      - id: sk-q2
+        type: select_word
+        prompt: {en: "Select the main verb."}
+        tokens: [恒能电池, 今年, 将, 把营收的8%左右, 投入, 研发]
+        answer: 4
+      - id: sk-q3
+        type: select_word
+        prompt: {en: "「随着新能源汽车的快速普及，电池企业的订单明显增加了。」 Select the subject of the main clause."}
+        tokens: [随着, 新能源汽车的快速普及，, 电池企业的, 订单, 明显, 增加了。]
+        answer: 3
+        checked: [普及, 随着]
+
+  - title: {zh: “的”前面的长定语从哪里开始？, en: "Where does the phrase before 的 begin?"}
+    checked: [的, 一家, 专门, 为, 茶农, 研发, 采茶, 采茶机器人, 茶园, 管理, 软件, 茶园管理软件, 初创企业, 青禾智能, 是, 在, 浙江, 读完, 博士, 年轻, 学者, 两位, 由, 共同, 创办, 公司, 数量词, 量词, 动词, 介词, 开始, 结束, 位, 用户, 平台, 开发, 利用, 大数据, 提供, 信息, 等, 天气, 病虫害, 价格, 市场, 茶叶, 企业, 户, 地, 使用]
+    explanation: |
+      The noun right after 的 is the **head**: the thing the phrase is about. The hard part is to see
+      where the description **begins**. Look back from 的 until you reach one of these:
+
+      | The description starts after … | Example |
+      |---|---|
+      | a number + measure word | 一家 **[专门为茶农研发采茶机器人和茶园管理软件]** 的 初创企业 |
+      | 是, or the main verb | 青禾智能是 **[⋯⋯]** 的初创企业 |
+      | a preposition (由, 为, 在, 对) | 由两位 **[在浙江读完博士]** 的 年轻学者 创办 |
+      | the start of the sentence or clause | **[公司开发]** 的 管理平台 利用大数据 |
+
+      Inside the brackets there is often a **verb with its own object** (「研发⋯⋯软件」, 「读完博士」):
+      that is why it looks like a sentence. But because it ends in 的, it only describes the noun.
+
+      Long descriptions can contain smaller ones: 「[[公司开发]的 管理]平台」. Work from the head noun
+      outwards.
+    examples:
+      - {zh: 公司由两位在浙江读完博士的年轻学者共同创办。, en: "The company was founded by two young scholars who had done their PhDs in Zhejiang."}
+    exercises:
+      - id: sk-q4
+        type: select_word
+        prompt: {en: "「青禾智能是一家专门为茶农研发采茶机器人的初创企业。」 Where does the description of 初创企业 begin? Select its first word."}
+        tokens: [青禾智能, 是, 一家, 专门, 为茶农, 研发, 采茶机器人的, 初创企业。]
+        answer: 3
+      - id: sk-q5
+        type: select_word
+        prompt: {en: "「公司开发的茶园管理平台为用户提供天气和价格等信息。」 Select the main verb."}
+        tokens: [公司, 开发的, 茶园管理平台, 为用户, 提供, 天气和价格等信息。]
+        answer: 4
+        explanation: {en: "开发 is inside the 的-phrase (\"developed by the company\"); 提供 is the main verb."}
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "「由两位在浙江读完博士的年轻学者共同创办」 Who founded the company?"}
+        options: ["two young scholars who had done PhDs in Zhejiang", "two PhD students who are still in Zhejiang",
+                  "young scholars from all over Zhejiang"]
+        answer: 0
+
+  - title: {zh: 先缩句，再扩句, en: "Cut the sentence down, then build it back up"}
+    checked: [缩句, 扩句, 先, 再, 一系列, 经济活动, 是指, 以, 作为, 数字化, 知识, 信息, 关键, 生产要素, 现代, 信息网络, 载体, 信息通信技术, 有效, 使用, 效率, 提升, 经济结构, 优化, 推动力, 数字经济, 中, 主干, 修饰, 条, 产业链, 不仅, 而且, 也, 为, 本地, 创造, 就业岗位, 推动, 传统, 工业城市, 转型, 升级, 这条, 这座, 临江]
+    explanation: |
+      With a really long sentence, work in two passes:
+
+      1. **Cut it down** (缩句) to the core, and check that the core makes sense on its own.
+      2. **Build it back up** (扩句): add the pieces one at a time, asking what each one tells you
+         about the core (which? when? where? how? why?).
+
+      Text 3 does this with the G20 definition of the digital economy, 78 characters long. It has four
+      的, but only the **last** one, just before the head noun, matters for the core:
+
+      > 数字经济是指 **[以⋯⋯作为⋯⋯、以⋯⋯作为⋯⋯、以⋯⋯作为⋯⋯]** 的 一系列经济活动
+
+      - Core: 「数字经济是指⋯⋯经济活动」, "the digital economy means economic activities".
+      - Which activities? Three parallel 「以A作为B」 ("with A as B") phrases, separated by 「、」.
+        Each says one thing about them.
+
+      The 「、」 is a useful signal: it separates **parallel** pieces of the same kind. Split the
+      sentence at each 「、」 and read the pieces one by one.
+
+      For your English version, don't follow the Chinese order: in English the head comes first and
+      the description after it ("economic activities **that** use …").
+    examples:
+      - {zh: 这条产业链不仅为本地创造了一万多个就业岗位，也推动了临江这座传统工业城市的转型升级。, en: "The industrial chain has not only created over 10,000 jobs locally but has also driven the transformation of Linjiang, a traditional industrial city."}
+    exercises:
+      - id: sk-q7
+        type: sentence_order
+        prompt: {en: "Put the steps for a long sentence in order."}
+        sentences: ["Set aside the descriptions before 的.", "Set aside the phrases before the verb.",
+                    "Find the main verb and the core.", "Add the pieces back one at a time.",
+                    "Write the English with the head noun first."]
+      - id: sk-q8
+        type: multiple_choice
+        prompt: {en: "「这条产业链……推动了临江这座传统工业城市的转型升级。」 What did the chain drive?"}
+        options: ["the transformation of the city", "the city itself", "traditional industry"]
+        answer: 0
+        explanation: {en: "The head of the object is 转型升级 (transformation and upgrading); 临江这座传统工业城市的 says whose."}

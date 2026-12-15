@@ -1,0 +1,43 @@
+unit: 12
+title: {zh: 准备报告, en: "Preparing a talk"}
+hero: {image: unit12.jpg, alt: "Alex and Lin Xiao look at charts on a laptop while Professor Chen goes through a printed draft, with West Lake and a pagoda through the window."}
+
+can_do:
+  - {id: cd1, en: "I can structure a short presentation or argument."}
+  - {id: cd2, en: "I can describe data and trends (increase, decrease, proportions)."}
+  - {id: cd3, en: "I can give feedback and respond to feedback politely."}
+  - {id: cd4, en: "I can understand the abstract of a Chinese research article and presentation slides."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 第一次中文汇报, en: "My first presentation in Chinese"}
+  lines:
+    - {speaker: narrator, zh: 圣诞节前的一个星期，问卷数据总算全部整理好了。陈教授把Alex叫到办公室：“一月八号，运河区住建局要听我们课题的中期汇报。我想请你来讲。”}
+    - {speaker: narrator, zh: Alex吓了一跳：“用中文讲吗？”陈教授笑着说：“当然。你的中文没问题，而且你是英国的专家，你讲的话，区里会更重视。一共二十分钟，另外还有十分钟提问。”}
+    - {speaker: narrator, zh: 回到办公室，Alex马上开始写大纲。可是写来写去，她总觉得结构不够清楚：数据这么多，究竟先讲什么，后讲什么？}
+    - {speaker: narrator, zh: 林晓看了她的大纲，说：“中国的汇报一般是‘总—分—总’：首先概括主要的发现，其次一条一条地展开，最后再总结一下。此外，开头别忘了感谢各位领导。”}
+    - {speaker: narrator, zh: 他们花了两个晚上做幻灯片。林晓帮她把数据做成了图表：“一张图表比十句话都清楚。”}
+    - {speaker: narrator, zh: 星期五，Alex把初稿发给了陈教授。陈教授提了不少意见：有的图表信息太多，有的说法太直接，最后的建议也不够具体。}
+    - {speaker: narrator, zh: “即使数据再好，讲不清楚，也没有用。”陈教授说，“区里的领导都很忙。他们最关心的是两个问题：我们发现了什么？他们能做什么？”}
+    - {speaker: narrator, zh: Alex改了一遍又一遍。圣诞节那天晚上，她还在家里对着镜子练习。}
+    - {speaker: narrator, zh: 这时，林晓发来一条微信：“莫老师，圣诞快乐！别太累了，你讲得已经很好了。明天我再陪你练一次。”}
+  glosses:
+    - [中期, zhōngqī, interim; mid-term]
+    - [圣诞快乐, Shèngdàn kuàilè, Merry Christmas]
+    - [汇报, huìbào, report; presentation (to superiors)]
+    - [吓了一跳, xià le yí tiào, to be startled]
+    - [专家, zhuānjiā, expert]
+    - [重视, zhòngshì, to take seriously]
+    - [提问, tíwèn, questions]
+    - [总—分—总, zǒng—fēn—zǒng, overview—details—summary]
+    - [展开, zhǎnkāi, to develop; to expand on]
+    - [总结, zǒngjié, to sum up]
+    - [各位, gèwèi, all of you (polite)]
+    - [领导, lǐngdǎo, leader; official]
+    - [初稿, chūgǎo, first draft]
+    - [信息, xìnxī, information]
+    - [具体, jùtǐ, concrete; specific]
+    - [对着, duìzhe, facing]
+    - [镜子, jìngzi, mirror]
+  audio: ep.mp3

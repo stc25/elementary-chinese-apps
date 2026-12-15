@@ -1,0 +1,40 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[爆发, "to break out"], [抗议, "to protest"], [恢复, "to restore"], [贫困, poverty]]
+  - id: s-q2
+    type: matching
+    prompt: {zh: 把年份和事件连起来。}
+    pairs: [[1911年, 辛亥革命], [1919年, 五四运动], [1978年, 改革开放开始]]
+  - id: s-q3
+    type: gap_fill
+    prompt: {zh: 用下面的词完成句子。}
+    text: "改革开放{1}，中国的经济发展得非常快。在老师的帮助{2}，我读懂了这篇文章。"
+    answers: {1: [以来], 2: [下]}
+    word_bank: [以来, 下, 上]
+  - id: s-q4
+    type: gap_fill
+    prompt: {zh: 用下面的词完成句子。}
+    text: "他{1}不爱说话。{2}战争爆发，老百姓{3}会遭受很大的灾难。"
+    answers: {1: [一向], 2: [一旦], 3: [就]}
+    word_bank: [一向, 一旦, 就, 仍旧]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {zh: 新文化运动最重要的成果之一是什么？}
+    options: [用白话写文章, 恢复科举考试, 建立经济特区]
+    answer: 0
+  - id: s-q6
+    type: true_false
+    statement: {zh: 在计划经济时期，城市里买粮食除了钱以外，还要用粮票。}
+    answer: true
+  - id: s-q7
+    type: true_false
+    statement: {zh: 辛亥革命以后，中国马上有了和平与民主。}
+    answer: false
+  - id: s-q8
+    type: multiple_choice
+    prompt: {zh: 1977年发生了什么对不少年轻人很重要的事？}
+    options: [高考恢复了, 粮票取消了, 第一次办春节晚会]
+    answer: 0

@@ -1,0 +1,35 @@
+unit: 9
+title: {zh: 政策文件, en: "Policy documents"}
+hero:
+  image: unit09.jpg
+  alt: "Residents and planners looking at a renovation plan on a noticeboard in an old residential compound."
+
+can_do:
+  - {id: cd1, en: "I can find my way round an official notice or plan by its structure (一、（一）、1.; 第X条) and find what is required, of whom and by when."}
+  - {id: cd2, en: "I can follow the formal language of official documents: obligation and prohibition (要, 应, 须, 不得) and formal verbs (加强, 推进, 加以, 给予)."}
+  - {id: cd3, en: "I can decode number abbreviations such as 三农, 双减 and 十五五."}
+  - {id: cd4, en: "I can write a short English brief on what a policy wants to achieve and how."}
+
+intro:
+  id: in
+  genre: "Government notices, work reports and local policies"
+  theme: "Cities and the countryside: urban renewal, rural revitalisation, the environment"
+  skill: "Reading official documents by their structure"
+  overview: |
+    If you work with a Chinese partner on anything to do with cities, the environment or the
+    countryside, sooner or later you will need to read policy: a notice (通知) from a city government, a
+    plan (方案), a set of measures (办法), or the government work report (政府工作报告) that every level
+    of government gives each year.
+
+    Official documents look hard at first: long sentences, formal verbs (推进, 落实, 加以), slogans and
+    abbreviations (三农, 十五五). But they are also the most **predictable** texts you will read. They
+    follow fixed formats, number every section, and say plainly who must do what. Once you know the
+    shape, you can find the concrete measures quickly and skim the formulas around them.
+
+    This unit's texts are about urban renewal (renovating old residential compounds with the residents),
+    rural revitalisation and waste sorting. The city of 临江 and its documents are fictional; the
+    national policies they refer to are real.
+  questions:
+    - {en: "Have you ever read an official document in English (a university regulation, a government white paper)? What made it easy or hard?"}
+    - {en: "What do you expect a city government's notice on renovating old housing to contain?"}
+    - {en: "Why do you think official Chinese uses so many abbreviations like 三农?"}

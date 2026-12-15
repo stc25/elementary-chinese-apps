@@ -1,0 +1,148 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 中国的八大菜系, en: "China's eight great cuisines"}
+    lines:
+      - zh: 中国很大，各个地方的天气、出产的东西和风俗都不一样，所以人们的饮食习惯也很不一样。一般来说，中国菜可以分成八大菜系：鲁菜、川菜、粤菜、苏菜、浙菜、闽菜、湘菜和徽菜。下面介绍其中的四个。
+      - zh: 鲁菜来自山东，是北方菜的代表。北方出产小麦，所以人们的主食常常是馒头、面条和饺子。鲁菜的口味比较咸，也比较浓，做菜的时候极其讲究火候。北京的很多名菜，比如烤鸭，都受到了鲁菜的影响。
+      - zh: 川菜来自四川，最有名的特点是麻辣。川菜常用两种调料：辣椒让人觉得辣，花椒让人觉得“麻”。四川人说，天气又湿又冷的时候，吃一点儿辣的东西能让人有食欲。回锅肉和麻婆豆腐都是有名的川菜，四川人过年还喜欢做腊肉。不过，川菜并不都是辣的，也有不少清淡的菜。
+      - zh: 粤菜来自广东。跟川菜相比，粤菜清淡得多。广东在海边，海鲜很多。粤菜首先讲究原料要鲜，其次讲究保留原料本来的味道，所以常用蒸和煮，用的调料不多。一条蒸鱼，鱼肉鲜嫩，只放一点儿酱油就很好吃。
+      - zh: 江苏和浙江的菜口味有点儿甜，样子也格外好看。苏菜里最有名的是淮扬菜，它对刀工的要求非常高，一块豆腐可以切成很细很细的丝。杭州菜是浙菜的代表，东坡肉和西湖醋鱼都是来杭州的人一定要尝的菜。
+      - zh: 不管是哪个菜系，好的中国菜都讲究“色香味”：颜色好看，闻起来香，吃起来味道好。在中国旅行的时候，每到一个地方，都值得品尝一下当地的地道菜。
+    glosses:
+      - [出产, chūchǎn, "to produce (crops, goods)"]
+      - [苏菜, Sūcài, "Jiangsu cuisine"]
+      - [闽菜, Mǐncài, "Fujian cuisine"]
+      - [湘菜, Xiāngcài, "Hunan cuisine"]
+      - [徽菜, Huīcài, "Anhui cuisine"]
+      - [代表, dàibiǎo, "representative; typical example"]
+      - [麻婆豆腐, mápó dòufu, "mapo tofu (tofu in a spicy sauce)"]
+      - [保留, bǎoliú, "to keep; to preserve"]
+      - [切, qiē, "to cut"]
+      - [丝, sī, "thin strip; shred"]
+      - [麻, má, "numb; tingling"]
+    checked: [一般来说, 各个, 分成, 湿, 细, 不管, 面条]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "According to the text, why are eating habits so different across China?"}
+        options: [各地的天气、出产和风俗不一样, 人们喜欢不一样的饭馆, 每个地方的厨师都很有名]
+        answer: 0
+      - id: r1-q2
+        type: matching
+        prompt: {en: "Match each cuisine with its main feature in the text."}
+        pairs: [[鲁菜, "salty and rich; careful control of heat"], [川菜, "numbing and hot"], [粤菜, "light; fresh ingredients"], [淮扬菜, "fine knife skills"]]
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 所有的川菜都很辣。}
+        answer: false
+        explanation: {en: "The text says 川菜并不都是辣的，也有不少清淡的菜."}
+      - id: r1-q4
+        type: true_false
+        statement: {zh: 粤菜常用蒸和煮，是为了保留原料本来的味道。}
+        answer: true
+      - id: r1-q5
+        type: true_false
+        statement: {zh: 北京烤鸭是从四川来的。}
+        answer: false
+        explanation: {en: "The text says Beijing dishes such as roast duck were influenced by 鲁菜 (Shandong cuisine)."}
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "What does 色香味 refer to?"}
+        options: [颜色、香和味道, 三种调料, 三个菜系]
+        answer: 0
+
+  - id: r2
+    kind: article
+    title: {zh: 周末在杭州吃什么？, en: "What to eat on a weekend in Hangzhou"}
+    lines:
+      - zh: 上个周末，我去了一趟杭州。很多人去杭州是为了看西湖，可是对我这样的“吃货”来说，杭州菜比风景更有意思。
+      - zh: 第一天晚上，朋友带我去了一家老饭馆。我们点了三个最有名的杭州菜：东坡肉、西湖醋鱼和龙井虾仁。东坡肉是用带肥肉的猪肉做的。厨师首先把肉煮一下，然后放酱油、糖和黄酒，用小火慢慢炖两三个小时。做好的东坡肉颜色红红的，看起来很油腻，可是吃起来一点儿也不油腻，又香又软。西湖醋鱼是酸甜的，鱼肉很鲜。龙井虾仁是把虾和龙井茶叶一起炒，有一股淡淡的茶香，我觉得格外特别。
+      - zh: 第二天早上，我在路边的小店喝了一碗粥，吃了一笼小笼包。中午，我去了湖边的一家茶馆，一边喝龙井茶，一边吃点心。茶馆里有很多老人，有的聊天，有的下棋，非常热闹。跟北京的茶馆相比，这里安静一些，节奏也慢一些。
+      - zh: 有一位美食家说过，杭州菜就像杭州这个城市：不太浓，也不太淡，适合慢慢品尝。这次吃了这么多佳肴，我觉得为了杭州菜，也值得专门再来一次！
+    glosses:
+      - [吃货, chīhuò, "(slang) foodie"]
+      - [风景, fēngjǐng, "scenery"]
+      - [虾仁, xiārén, "shelled shrimp"]
+      - [肥肉, féiròu, "fat (of meat)"]
+      - [黄酒, huángjiǔ, "yellow (rice) wine"]
+      - [股, gǔ, "(measure word for smells)"]
+      - [笼, lóng, "steamer basket (measure word)"]
+      - [小笼包, xiǎolóngbāo, "small steamed buns with a soup filling"]
+      - [点心, diǎnxin, "dim sum; snacks"]
+      - [下棋, xià qí, "to play chess"]
+      - [节奏, jiézòu, "pace; rhythm"]
+      - [专门, zhuānmén, "specially; for that purpose"]
+      - [虾, xiā, "shrimp"]
+    checked: [热闹, 聊, 聊天, 趟, 软]
+    exercises:
+      - id: r2-q1
+        type: sentence_order
+        prompt: {en: "Put the steps for making 东坡肉 in order."}
+        sentences: [把肉煮一下, 放酱油、糖和黄酒, 用小火慢慢炖两三个小时]
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "How did the writer find 东坡肉?"}
+        options: [看起来油腻，吃起来不油腻, 看起来不油腻，吃起来很油腻, 太甜了，不好吃]
+        answer: 0
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 龙井虾仁里有茶叶。}
+        answer: true
+      - id: r2-q4
+        type: true_false
+        statement: {zh: 作者觉得杭州的茶馆比北京的茶馆热闹。}
+        answer: false
+        explanation: {en: "The writer says the Hangzhou teahouse is quieter and slower than teahouses in Beijing (安静一些，节奏也慢一些)."}
+      - id: r2-q5
+        type: true_false
+        statement: {zh: 作者第二天晚上去了一家很贵的饭馆。}
+        answer: not_mentioned
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {en: "What does the food writer quoted at the end say about Hangzhou food?"}
+        options: [它不太浓也不太淡，适合慢慢品尝, 它比川菜辣, 它是中国最贵的菜]
+        answer: 0
+
+  - id: r3
+    kind: article
+    title: {zh: 到中国朋友家吃饭, en: "Dinner at a Chinese friend's home"}
+    lines:
+      - zh: 中国人很好客。如果中国朋友请你吃饭，你可能会发现，有些习俗跟你们国家不太一样。
+      - zh: 首先，主人常常会准备很多菜，比客人能吃的多得多。这不是浪费，是为了表示主人的热情。不过，现在越来越多的人讲究节俭，在饭馆吃不完的菜，可以带回家。
+      - zh: 其次，在宴席上，主人会一次又一次地给客人夹菜，还会说：“多吃点儿！别客气！”如果你胃口不大，可以客气地说：“谢谢，我已经吃得很饱了，菜都非常好吃。”
+      - zh: 在比较正式的宴会上，大家常常喝白酒，有的主人还会劝酒。如果你不喝酒，可以先说明原因，然后用茶或者饮料敬酒。现在劝酒的人比以前少多了，很多人觉得喝多少应该自己决定。
+      - zh: 另外，很多年轻人越来越注意健康，讲究饮食均衡，不吃太油、太咸的东西，有的人只吃素食。所以，现在主人招待客人以前，常常会先问一问大家的口味，有什么不吃的东西。
+      - zh: 最后，说说餐具。吃饭的时候，不要把筷子直直地插在米饭里，因为在中国的习俗里，这样很不吉利。也不要用筷子敲碗，这样很不礼貌。
+    glosses:
+      - [夹菜, jiā cài, "to put food on someone's plate (with chopsticks)"]
+      - [敬酒, jìng jiǔ, "to propose a toast"]
+      - [插, chā, "to stick in"]
+      - [吉利, jílì, "lucky; auspicious"]
+      - [敲, qiāo, "to knock; to tap"]
+      - [礼貌, lǐmào, "polite; good manners"]
+    checked: [点儿, 很多, 客气, 饮料]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "Why does a host often order or cook far more food than the guests can eat?"}
+        options: [为了表示热情, 因为菜很便宜, 因为客人胃口很大]
+        answer: 0
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "You are full but the host keeps putting food on your plate. What does the text suggest you say?"}
+        options: [谢谢，我已经吃得很饱了，菜都非常好吃。, 我不喜欢这个菜。, 别给我夹菜了！]
+        answer: 0
+      - id: r3-q3
+        type: true_false
+        statement: {zh: 跟以前相比，现在劝酒的人更多了。}
+        answer: false
+      - id: r3-q4
+        type: true_false
+        statement: {zh: 现在有的主人会先问客人有什么不吃的东西。}
+        answer: true
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "Which of these should you avoid doing at the table?"}
+        options: [把筷子插在米饭里, 用茶敬酒, 说菜很好吃]
+        answer: 0

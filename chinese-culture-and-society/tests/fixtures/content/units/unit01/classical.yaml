@@ -1,0 +1,14 @@
+items:
+  - id: cl1
+    zh: 有朋自远方来，不亦乐乎？
+    source: {zh: 《论语·学而》, en: "The Analects, Book 1"}
+    modern: {zh: 有朋友从远方来，不是很快乐吗？, en: "Isn't it a joy to have friends come from afar?"}
+    note: |
+      「乎」 ends a question in classical Chinese, like 「吗」.
+    words: [[乎, hū, question particle (classical)], [亦, yì, also (classical)]]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "Which modern word is closest to 「乎」 here?"}
+    options: [吗, 的, 了]
+    answer: 0

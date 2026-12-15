@@ -1,0 +1,33 @@
+unit: 12
+title: {zh: 电影与流行文化, en: Cinema and popular culture}
+hero: {image: unit12.jpg, alt: "Audience silhouettes in an old cinema watching a martial-arts scene in a bamboo forest."}
+
+can_do:
+  - {id: cd1, en: "I can understand film reviews and articles on Chinese cinema and popular culture."}
+  - {id: cd2, en: "I can follow a podcast discussion about films and a radio feature about pop music."}
+  - {id: cd3, en: "I can give and justify opinions with 在⋯⋯看来, 与其⋯⋯不如, 不但不⋯⋯反而 and 的确, 究竟."}
+  - {id: cd4, en: "I can write a short review of a film I have seen."}
+
+intro:
+  id: in
+  overview: |
+    China is now one of the two largest film markets in the world, and in some years the largest. Chinese
+    audiences have turned increasingly to Chinese films: in recent years most of the highest-grossing
+    films in China have been domestic productions, from the science-fiction epic *The Wandering Earth* to
+    the animated *Ne Zha* films. At the same time, Chinese popular culture is reaching audiences abroad,
+    through films, television dramas, music and, since 2024, a hugely successful video game based on
+    *Journey to the West*.
+
+    The readings give a short history of Chinese cinema from the first film in 1905 to the "Fifth
+    Generation" directors and Hong Kong action films, a review of *The Wandering Earth*, and an article on
+    the "national trend" (国潮) in fashion and design. The extensive reading is a profile of the director
+    Zhang Yimou. You hear a film critic discussing the Spring Festival film season, and a feature on
+    Mandarin and Cantonese pop music.
+
+    The grammar is the language of opinion and evaluation: 「在⋯⋯看来」, 「与其⋯⋯，不如⋯⋯」,
+    「不但不⋯⋯，反而⋯⋯」 and the adverbs 「的确」, 「究竟」 and 「竟然」. From this unit, most
+    instructions are in Chinese.
+  questions:
+    - {en: "What made the 'Fifth Generation' directors different from those before them?"}
+    - {en: "Why do Chinese audiences now prefer Chinese films to Hollywood ones, and will it last?"}
+    - {en: "What is the 'national trend', and is it about culture, business or national pride?"}

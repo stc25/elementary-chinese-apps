@@ -1,0 +1,53 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: multiple_choice
+    prompt: {en: "「诚然，考研有很多好处。但是，……」 Where is the writer's main point?"}
+    options: ["after 但是", "after 诚然", "in both equally"]
+    answer: 0
+    checked: [诚然, 好处]
+  - id: s-q2
+    type: multiple_choice
+    prompt: {en: "「他不是不努力，而是方法不对。」 What is the problem?"}
+    options: ["his method", "his effort", "both"]
+    answer: 0
+    checked: [方法]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「与其抱怨，不如行动。」 What does the writer recommend?"}
+    options: ["taking action", "complaining", "neither"]
+    answer: 0
+    checked: [抱怨, 行动]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "「在很多人看来，学历就是一切。」 What does the sentence give?"}
+    options: ["many people's view", "the writer's view", "a fact"]
+    answer: 0
+    checked: [学历, 一切]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "「没有一个学生不怕考试。」 What does it mean?"}
+    options: ["Every student is afraid of exams.", "No student is afraid of exams.", "Some students are afraid of exams."]
+    answer: 0
+    checked: [怕]
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [立场, "position"]
+      - [未必, "not necessarily"]
+      - [片面, "one-sided"]
+      - [招聘, "to recruit"]
+      - [否则, "otherwise"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "Which is most likely a fact, not an opinion?"}
+    options: ["2025年考研报名人数是388万。", "考研已经没有意义了。", "年轻人应该先工作。"]
+    answer: 0
+    checked: [考研, 意义]
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "「难道分数是衡量学生的唯一标准吗？」 What does the writer mean?"}
+    options: ["Marks are not the only measure of a student.", "Marks are the only measure.", "The writer is unsure."]
+    answer: 0
+    checked: [分数, 唯一, 标准]

@@ -1,0 +1,135 @@
+points:
+  - code: 四20
+    title: {zh: 此外、总之, en: "此外 'in addition' and 总之 'in short'"}
+    structure: |
+      point 1。此外，point 2。
+      point 1，point 2⋯⋯ 总之，conclusion。
+    explanation: |
+      Two linking words for building and closing an argument:
+
+      - **此外** "besides, in addition": adds another point, usually at the start of a new sentence. It is
+        more formal than 「另外」 or 「还有」: 「李约瑟研究了中国的科学。此外，他还研究了中国的哲学。」
+      - **总之** "in short, all in all": sums up what has been said, usually at the start of the last
+        sentence: 「总之，一首诗能把两个国家的人连在一起。」 Similar expressions are 「总的来说」 and
+        「总而言之」.
+    examples:
+      - {zh: 剑桥有很多中国学生。此外，还有不少中国学者在这里工作。, en: "There are many Chinese students in Cambridge. In addition, quite a few Chinese scholars work here."}
+      - {zh: 这门课我学到了很多：文化、经济、政治⋯⋯总之，我很满意。, en: "I learned a lot on this course: culture, economics, politics… All in all, I'm very pleased."}
+      - {zh: 总之，学一种语言，也是认识一种文化。, en: "In short, learning a language also means getting to know a culture."}
+    exercises:
+      - id: g-四20-p1
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "中国菜很好吃。{1}，中国的茶也很有名。{2}，我很喜欢中国的饮食文化。"
+        answers: {1: [此外], 2: [总之]}
+        word_bank: [此外, 总之, 可是]
+      - id: g-四20-p2
+        type: sentence_order
+        prompt: {zh: 把句子排成一段话。}
+        sentences: [这门课让我知道了很多中国文化。, 此外，我还能看懂一些中文新闻了。, 总之，我觉得这门课非常有用。]
+
+  - code: 五29
+    title: {zh: 拿⋯⋯来说, en: "拿⋯⋯来说: 'take… for example'"}
+    structure: 拿 + example + 来说，⋯⋯
+    explanation: |
+      「拿⋯⋯来说」 introduces a concrete example of a general statement: "take… for example", "as far as…
+      is concerned". It usually comes after the general statement:
+
+      「中国古代的发明很多。拿造纸来说，比欧洲早了一千多年。」
+
+      It is close to 「比如」, but makes the example the topic of what follows. A similar form is
+      「就拿⋯⋯来说吧」, which sounds more spoken.
+    examples:
+      - {zh: 中文里有很多外来的词。拿“咖啡”来说，就是从英文来的。, en: "Chinese has many loanwords. Take 'kafei', which comes from English."}
+      - {zh: 海外华人很多。拿英国来说，就有四十多万。, en: "There are many people of Chinese descent abroad. Take the UK: there are over 400,000."}
+      - {zh: 学中文很难。就拿汉字来说吧，我学了一年还常常写错。, en: "Learning Chinese is hard. Take characters: after a year I still often write them wrong."}
+    exercises:
+      - id: g-五29-p1
+        type: word_order
+        prompt: {zh: 把词语排成句子。}
+        tokens: [拿, 剑桥, 来说, 中国学生, 就有很多]
+        translation: {en: "Take Cambridge: there are lots of Chinese students there."}
+      - id: g-五29-p2
+        type: multiple_choice
+        prompt: {zh: 哪个句子是对的？}
+        options: [拿我来说，我每天都喝茶。, 拿我说来，我每天都喝茶。, 我拿来说，我每天都喝茶。]
+        answer: 0
+
+  - code: 四42
+    title: {zh: “是⋯⋯的”表示强调, en: "是⋯⋯的 for emphasis: the speaker's view"}
+    structure: 主语 + 是 + adjective / verb phrase + 的
+    explanation: |
+      Besides marking the time or place of a past action (「我是去年来的」), 「是⋯⋯的」 can wrap a whole
+      statement to make it sound firm and certain: "it really is…", "it is certainly…". It expresses the
+      speaker's judgement:
+
+      「这首诗是很美的，也是很伤感的。」
+      「这个问题是可以解决的。」
+      「文化交流是非常重要的。」
+
+      Without 「是⋯⋯的」, the sentences are neutral; with it, they sound like a considered opinion.
+    examples:
+      - {zh: 学好一种语言是需要时间的。, en: "Learning a language well certainly takes time."}
+      - {zh: 我相信，这些误解是可以解决的。, en: "I believe these misunderstandings can be cleared up."}
+      - {zh: 他的看法是有道理的。, en: "His view does make sense."}
+    exercises:
+      - id: g-四42-p1
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "两国的问题{1}可以通过会谈解决{2}。"
+        answers: {1: [是], 2: [的]}
+        word_bank: [是, 的, 了]
+      - id: g-四42-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence sounds the most certain?"}
+        options: [这样做是不对的。, 这样做不对吗？, 这样做也许不对。]
+        answer: 0
+
+  - code: 六15
+    title: {zh: 同、与, en: "同 and 与: formal 'and; with'"}
+    structure: |
+      A + 同 / 与 + B（名词）
+      同 / 与 + 人 + 动词（跟⋯⋯一起）
+    explanation: |
+      「同」 and 「与」 are formal equivalents of 「和」 and 「跟」:
+
+      - linking two nouns: 「中国与世界」, 「历史与文化」; titles use 「与」 very often.
+      - "with" before a verb: 「同他们合作」, 「与英国签订协议」.
+
+      「与」 is typical of written Chinese and titles; 「同」 is also used in speech in some regions,
+      especially in the south. In everyday Mandarin, 「和」 and 「跟」 are more common.
+    examples:
+      - {zh: 这门课的最后一个单元叫“中国与世界”。, en: "The last unit of the course is called 'China and the world'."}
+      - {zh: 中国同很多国家签订了合作协议。, en: "China has signed cooperation agreements with many countries."}
+      - {zh: 我想与大家分享一首诗。, en: "I'd like to share a poem with everyone."}
+    exercises:
+      - id: g-六15-p1
+        type: multiple_choice
+        prompt: {zh: 哪个最适合做一本书的书名？}
+        options: [中国与世界, 中国跟世界, 中国和那个世界]
+        answer: 0
+      - id: g-六15-p2
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "两国领导人{1}对方进行了会谈。"
+        answers: {1: [与, 同, 跟, 和]}
+        word_bank: [与, 对, 给]
+reviews:
+  - code: 五09
+    note: |
+      「随着」 + noun phrase "with, as (something changes)": 「随着中国和世界的联系越来越多，⋯⋯」. It
+      introduces a change that causes another change.
+    examples:
+      - {zh: 随着经济的发展，出国留学的人越来越多。, en: "As the economy has developed, more and more people study abroad."}
+  - code: 六13
+    note: |
+      「于」 is a classical preposition still used in written Chinese: "at, in" (「写于中国海上」,
+      「出生于1897年」), "than" (「苛政猛于虎」), and "to" in some fixed words (「属于」, 「有利于」).
+    examples:
+      - {zh: 这首诗写于1928年。, en: "This poem was written in 1928."}
+  - code: 四30
+    note: |
+      「（自）⋯⋯以来」 "since…": a period from a point in the past up to now. 「自改革开放以来」,
+      「两千多年以来」.
+    examples:
+      - {zh: 自1972年以来，中国和英国一直有大使级外交关系。, en: "Since 1972, China and the UK have had ambassador-level diplomatic relations."}

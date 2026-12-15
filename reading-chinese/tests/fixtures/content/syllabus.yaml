@@ -1,0 +1,18 @@
+# Test fixture: a small syllabus in the course format. Not course content.
+units:
+  - unit: 1
+    title_zh: 公共文字
+    title_en: "Public texts: signs, notices and slogans"
+    core: 禁止 遵守 罚款 暂停 维修
+    beyond_theme:
+      - [横幅, héngfú, "horizontal banner (with a slogan)"]
+    theme: 标语
+    structures:
+      - {code: 六51}
+  - unit: 2
+    title_zh: 新闻标题与短讯
+    title_en: News headlines and short news
+  - unit: 16
+    title_zh: 回顾
+    title_en: Review
+    assessment: true

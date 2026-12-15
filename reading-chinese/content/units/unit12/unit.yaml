@@ -1,0 +1,37 @@
+unit: 12
+title: {zh: 学术论文, en: "The academic article"}
+hero:
+  image: unit12.jpg
+  alt: "A neighbourhood canteen in an older residential area of a Chinese city at lunchtime, where older residents and young delivery riders share tables."
+
+can_do:
+  - {id: cd1, en: "I can find my way around a Chinese academic article by its sections (introduction, literature review, research design, findings, discussion, conclusion) and decide which parts to read closely."}
+  - {id: cd2, en: "I can read footnotes and reference lists, including 转引自, 同上, 前引文 and the [M] and [J] labels."}
+  - {id: cd3, en: "I can tell whose view a sentence gives (the author's or another scholar's) and how strongly it is stated: 笔者认为, 学界一般认为, 在一定程度上, 有待进一步研究."}
+  - {id: cd4, en: "I can identify an article's main claim and judge how far its evidence supports it."}
+
+intro:
+  id: in
+  genre: "A full academic article, a book review and a scholarly response"
+  theme: "Urban life: migrants, neighbourhoods and belonging"
+  skill: "Reading an article strategically; notes and references; claims and evidence"
+  overview: |
+    In Unit 11 you read abstracts. In this unit you read a whole article: a social-science study of how
+    "new urban residents" (「新市民」), people who have moved to a city for work and settled there,
+    come to feel at home in their neighbourhood. The article is about 5,000 characters long, and you
+    read it in three parts: the introduction and literature review; the research design and findings;
+    and the discussion, conclusion, notes and references.
+
+    You will not read every article you find this closely. The reading-skill section shows how to read an
+    article **strategically**: which sections to read first, how to use the notes and references, and how
+    to separate the author's claim from the evidence for it and from other scholars' views. Chinese
+    academic prose signals all of this with a small set of phrases (「笔者认为」, 「一般认为」,
+    「有待进一步研究」, 「而」, 「则」), which are the language points of the unit.
+
+    The extensive reading is a book review from a journal and a short response to the article by a Taiwan
+    scholar, in traditional characters. The article, the book, the authors and the journals are
+    fictional; 临江 is a fictional city.
+  questions:
+    - {en: "When you read an article in your own field, in what order do you read its sections?"}
+    - {en: "What makes a migrant feel at home in a new city? What would you measure to find out?"}
+    - {en: "How can a study of two neighbourhoods support a general claim, and where are its limits?"}

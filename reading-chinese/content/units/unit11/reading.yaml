@@ -1,0 +1,550 @@
+texts:
+  - id: r1
+    kind: abstract
+    genre: "Journal article abstracts (摘要): history and the social sciences"
+    title: {zh: 两篇论文的摘要, en: "The abstracts of two journal articles"}
+    source: "Written for the course, modelled on abstracts in Chinese university journals. The authors, the journal and 临江大学 are fictional."
+    before: |
+      Two abstracts as they appear at the head of an article in a Chinese journal: title, authors and
+      their institution, abstract, keywords, classification numbers and funding. The first is from
+      history, the second from the social sciences. Before you read the abstracts, look at the titles
+      and the keywords: what is each article about, and what kind of sources or data do you expect?
+    pre_exercises:
+      - id: r1-pre
+        type: matching
+        prompt: {en: "Read only the titles and keywords. Which article …"}
+        pairs:
+          - ["uses local gazetteers and scholars' notes", "Article 1"]
+          - ["compares three residential compounds", "Article 2"]
+        checked: []
+    lines:
+      - {zh: 明清江南运河市镇的商业网络与日常生活——以地方志和文人笔记为中心, heading: true}
+      - zh: 张文涛（临江大学　历史学院）
+      - zh: 摘要：明清时期，江南运河沿线兴起了大批市镇。学界对市镇的经济功能已有较多研究，但对市镇居民日常生活的关注仍显不足。本文以明清江南地方志和文人笔记为主要资料，以运河沿线的三个市镇为例，考察市镇商业网络的形成及其对居民日常生活的影响。研究发现：第一，市镇的商业网络以运河航运为基础，形成了“镇—乡—村”三个层次的结构；第二，商业的发展改变了居民的时间观念和消费习惯，茶馆、书场等公共空间成为日常生活的重要场所；第三，市镇的兴衰与运河的通航状况密切相关。本文认为，江南市镇不仅是经济中心，也是普通人生活方式发生变化的地方，因此研究市镇应当把经济史和社会生活史结合起来。
+      - zh: 关键词：明清；江南；运河；市镇；日常生活
+      - zh: 中图分类号：K248　　文献标识码：A
+      - zh: 基金项目：国家社会科学基金一般项目“明清运河市镇社会生活研究”
+      - {zh: 老旧小区改造中的居民参与：基于临江市三个社区的案例研究, heading: true}
+      - zh: 李晓　王海（临江大学　公共管理学院）
+      - zh: 摘要：居民参与是老旧小区改造能否成功的关键。已有研究多从政府治理的视角讨论改造政策，对居民参与的过程和影响因素关注较少。本文基于“参与阶梯”理论，构建了包括信息、协商和决策三个维度的分析框架，以临江市三个老旧小区为案例，通过深度访谈（46人）、参与式观察和政府文件分析，对居民参与的方式、程度和效果进行比较。研究表明，三个社区的居民参与程度存在明显差异：在议事会运作规范、业主委员会较为活跃的社区，居民在方案制定阶段就能参与协商，对改造的满意度较高；而在主要依靠街道和施工单位推动的社区，居民参与多停留在“被告知”的层面。至于加装电梯等涉及利益分配的问题，协商机制的作用尤为明显。本文认为，提高居民参与的关键在于建立制度化的协商平台，并在改造完成后继续发挥居民自治的作用。
+      - zh: 关键词：城市更新；老旧小区改造；居民参与；协商治理；案例研究
+      - zh: 中图分类号：C912.81　　文献标识码：A
+      - zh: 基金项目：教育部人文社会科学研究青年基金项目“城市更新中的居民参与机制研究”
+      - {zh: 城市河道水质的季节变化及其影响因素——以临江市运河段为例, heading: true}
+      - zh: 周洁　孙伟（临江大学　环境科学与工程学院）
+      - zh: 摘要：［目的］了解城市河道水质的季节变化规律，为河道治理提供依据。［方法］2024年1月至12月，在临江市运河段设置8个监测点，每月采样一次，测定水温、溶解氧、氨氮和总磷等指标，并运用相关分析和主成分分析对数据进行处理。［结果］氨氮和总磷的浓度夏季较高、冬季较低；位于老城区的监测点水质明显差于新城区；降雨量和周边人口密度是影响水质的主要因素。［结论］城市河道的水质与雨水排放和生活污水关系密切，治理的重点应当放在老城区的管网改造上。
+      - zh: 关键词：城市河道；水质；季节变化；运河；临江
+      - zh: 中图分类号：X522　　文献标识码：A
+    glosses:
+      - [明, "Míng", "the Ming dynasty (1368–1644) (明清: Ming and Qing)"]
+      - [清, "Qīng", "the Qing dynasty (1644–1911)"]
+      - [以, "yǐ", "(以⋯⋯为中心 / 为例 / 为基础) taking … as the centre / an example / the basis"]
+      - [志, "zhì", "(地方志) local gazetteer"]
+      - [文人, "wénrén", "scholar, man of letters (文人笔记: scholars' notes)"]
+      - [文, "wén", "(文献标识码) document code"]
+      - [涛, "Tāo", "(张文涛) Zhang Wentao, a name"]
+      - [历史, "lìshǐ", "history"]
+      - [沿线, "yánxiàn", "along (a line, a river)"]
+      - [兴起, "xīngqǐ", "to rise, to spring up"]
+      - [大批, "dàpī", "large numbers of"]
+      - [界, "jiè", "(学界) academic circles"]
+      - [研究, "yánjiū", "research; to study"]
+      - [显, "xiǎn", "to appear (显不足: seems insufficient)"]
+      - [为主, "wéizhǔ", "(为主要资料) as the main sources"]
+      - [例, "lì", "example (为例: as examples, as cases)"]
+      - [及其, "jí qí", "and its"]
+      - [航运, "hángyùn", "shipping"]
+      - [馆, "guǎn", "(茶馆) teahouse"]
+      - [空间, "kōngjiān", "space"]
+      - [兴衰, "xīngshuāi", "rise and fall"]
+      - [航, "háng", "(通航) to be open to navigation"]
+      - [密切, "mìqiè", "close(ly)"]
+      - [普通人, "pǔtōngrén", "ordinary people"]
+      - [史, "shǐ", "history (经济史: economic history)"]
+      - [标, "biāo", "(标识码) identification code"]
+      - [识, "shí", "(标识码) identification code"]
+      - [码, "mǎ", "code"]
+      - [项目, "xiàngmù", "project"]
+      - [参与, "cānyù", "participation; to take part"]
+      - [基于, "jīyú", "based on"]
+      - [李晓, "Lǐ Xiǎo", "Li Xiao, a name"]
+      - [王, "Wáng", "Wang, a surname"]
+      - [能否, "néngfǒu", "whether … can"]
+      - [阶梯, "jiētī", "ladder (参与阶梯: ladder of participation)"]
+      - [包括, "bāokuò", "to include"]
+      - [决策, "juécè", "decision-making"]
+      - [深度, "shēndù", "in-depth"]
+      - [访谈, "fǎngtán", "interview"]
+      - [式, "shì", "style, type (参与式观察: participant observation)"]
+      - [议, "yì", "(议事会) residents' council"]
+      - [业, "yè", "(业主委员会) owners' committee"]
+      - [主, "zhǔ", "(业主) owner (of a flat)"]
+      - [委员会, "wěiyuánhuì", "committee"]
+      - [活跃, "huóyuè", "active"]
+      - [阶段, "jiēduàn", "stage"]
+      - [而, "ér", "whereas"]
+      - [依靠, "yīkào", "to rely on"]
+      - [街道, "jiēdào", "(街道办事处) sub-district office"]
+      - [停留, "tíngliú", "to remain, to stay"]
+      - [知, "zhī", "(被告知) to be informed"]
+      - [至于, "zhìyú", "as for"]
+      - [电梯, "diàntī", "lift"]
+      - [利益, "lìyì", "interests, benefits (利益分配: sharing out costs and benefits)"]
+      - [尤为, "yóuwéi", "especially"]
+      - [发挥, "fāhuī", "to bring into play (发挥作用: to play a role)"]
+      - [自, "zì", "(自治) self-government"]
+      - [治, "zhì", "(自治) self-government; (治理) governance"]
+      - [人文, "rénwén", "humanities"]
+      - [质, "zhì", "(水质) water quality"]
+      - [季节, "jìjié", "season"]
+      - [洁, "Jié", "(周洁) Zhou Jie, a name"]
+      - [孙伟, "Sūn Wěi", "Sun Wei, a name"]
+      - [工程, "gōngchéng", "engineering"]
+      - [了解, "liǎojiě", "to understand"]
+      - [提供, "tígōng", "to provide"]
+      - [至, "zhì", "to, until"]
+      - [设置, "shèzhì", "to set up"]
+      - [采, "cǎi", "(采样) to take samples"]
+      - [样, "yàng", "(采样) sample"]
+      - [水温, "shuǐwēn", "water temperature"]
+      - [溶解, "róngjiě", "to dissolve (溶解氧: dissolved oxygen)"]
+      - [氧, "yǎng", "oxygen"]
+      - [氨氮, "ān dàn", "ammonia nitrogen"]
+      - [磷, "lín", "phosphorus (总磷: total phosphorus)"]
+      - [浓, "nóng", "(浓度) concentration"]
+      - [夏季, "xiàjì", "summer"]
+      - [冬季, "dōngjì", "winter"]
+      - [于, "yú", "than (差于: worse than)"]
+      - [降, "jiàng", "(降雨量) rainfall"]
+      - [量, "liàng", "amount"]
+      - [周边, "zhōubiān", "surrounding"]
+      - [密度, "mìdù", "density"]
+      - [雨水, "yǔshuǐ", "rainwater"]
+    exercises:
+      - id: r1-q1
+        type: matching
+        prompt: {en: "Article 1 (history): match each part of the abstract with its content."}
+        pairs:
+          - ["gap in research", "daily life in the towns has had little attention"]
+          - ["sources", "local gazetteers and scholars' notes"]
+          - ["method", "a study of three towns along the canal"]
+          - ["conclusion", "economic and social history should be combined"]
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "Article 1: what were the three levels of the commercial network?"}
+        options: ["town, township and village", "city, province and nation", "shop, market and port"]
+        answer: 0
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "Article 2: what data does the study use?"}
+        options: ["46 in-depth interviews, participant observation and government documents", "a survey of 612 residents", "national statistics"]
+        answer: 0
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "Article 2: in which communities were residents most satisfied?"}
+        options: ["where the residents' council worked well and the owners' committee was active",
+                  "where the sub-district office and the builders drove the project", "where no lifts were added"]
+        answer: 0
+      - id: r1-q5
+        type: true_false
+        statement: {en: "Article 2 finds that consultation mattered most on questions of who gains and who pays, such as adding lifts."}
+        answer: true
+        explanation: {en: "「至于加装电梯等涉及利益分配的问题，协商机制的作用尤为明显」."}
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "What does 「基金项目」 tell you?"}
+        options: ["which research grant funded the article", "the journal's price", "the author's university"]
+        answer: 0
+
+      - id: r1-q7
+        type: matching
+        prompt: {en: "Article 3 (environmental science) uses a structured abstract. Match each heading with its content."}
+        pairs:
+          - [目的, "to understand seasonal changes in water quality"]
+          - [方法, "monthly samples from 8 monitoring points in 2024"]
+          - [结果, "worse water quality in the old town; rainfall and population density matter"]
+          - [结论, "focus on renewing the old town's pipe network"]
+        checked: [目的, 方法, 结果, 结论]
+  - id: r2
+    kind: abstract
+    genre: "Taiwan master's thesis record (學位論文)"
+    title: {zh: 社區綠地可及性對高齡者身體活動與憂鬱症狀之影響：以南溪縣為例, en: "The effect of access to community green space on older people's physical activity and depressive symptoms: the case of Nanxi County"}
+    script: trad
+    source: "Written for the course in the format of a record in Taiwan's national thesis database. 南溪大學, the student, the supervisor and all figures are fictional; the scales named (IPAQ and the Geriatric Depression Scale) are real."
+    before: |
+      A record for a master's thesis from a Taiwan university, in traditional characters, as it
+      appears in a thesis database. Taiwan thesis abstracts are longer than journal abstracts and often
+      set out the purpose, method, results and recommendations in separate paragraphs. Taiwan usage
+      differs from the mainland in some research terms: 變項 (variable; mainland 变量), 公尺 (metre;
+      mainland 米), 學年度 (academic year, counted in 民國 years).
+    lines:
+      - {zh: 社區綠地可及性對高齡者身體活動與憂鬱症狀之影響：以南溪縣為例, heading: true}
+      - zh: 研究生：陳怡君　　指導教授：林志明 博士
+      - zh: 學位類別：碩士　　校院名稱：南溪大學　　系所名稱：公共衛生學系
+      - zh: 學年度：113　　語文別：中文　　論文頁數：98
+      - zh: 關鍵詞：綠地可及性、高齡者、身體活動、憂鬱症狀、迴歸分析
+      - zh: 摘要
+      - zh: 臺灣已於民國107年進入高齡社會，如何促進高齡者的身心健康，已成為公共衛生的重要課題。據統計，至113年底，臺灣65歲以上人口已佔總人口的19%以上，預計將於114年進入超高齡社會。規律的身體活動可以降低慢性病與失能的風險，也有助於維持心理健康；而住家附近是否有方便、安全的綠地，可能影響高齡者是否願意外出活動。過去研究指出，綠地對居民健康有正面影響，然而針對高齡者的研究仍然有限，且多以大都市為對象，較少探討城鄉之間的差異。
+      - zh: 本研究旨在探討社區綠地可及性與高齡者身體活動及憂鬱症狀之關聯，並比較都市與鄉村地區的差異。研究採用橫斷式研究設計，於民國112年9月至12月在南溪縣12個社區以面訪問卷收集資料，共得有效樣本612人，年齡介於65至89歲之間。綠地可及性以住家至最近公園的步行距離及住家周圍500公尺內的綠地面積測量；身體活動以國際身體活動量表測量；憂鬱症狀則採用老人憂鬱量表測定。資料以多元迴歸分析進行檢驗，並控制年齡、性別、教育程度及慢性病等變項。
+      - zh: 研究結果顯示：（1）住家周圍綠地面積較大者，每週身體活動量顯著較高（p<0.01）；（2）步行至公園距離在500公尺以內者，憂鬱症狀分數顯著較低（p<0.05）；（3）綠地與身體活動之關聯在都市地區較為明顯，在鄉村地區則未達統計顯著；（4）綠地使用頻率較高者，其憂鬱症狀分數亦較低，且此關聯在獨居高齡者中更為明顯。此外，許多受訪者表示，因擔心道路安全或公園缺乏遮蔭與座椅而較少前往綠地。
+      - zh: 本研究結果顯示，綠地不僅是城市景觀的一部分，也是促進高齡者健康的環境資源。建議地方政府在社區規劃中，優先改善高齡者步行可及的小型綠地，並結合社區活動，提高綠地的使用率；同時也應改善綠地周邊的步行環境，因為綠地的設計與通往綠地的道路同樣重要。至於鄉村地區，未來研究可進一步探討綠地品質與使用習慣的影響。本研究為橫斷式研究，無法推論因果關係，此為本研究之局限，未來可採用追蹤研究設計，進一步檢驗綠地與高齡者健康之因果關係。
+      - {zh: 目次, heading: true}
+      - zh: 第一章　緒論 ⋯⋯ 1
+      - zh: 第一節　研究背景與動機 ⋯⋯ 1
+      - zh: 第二節　研究目的與問題 ⋯⋯ 4
+      - zh: 第二章　文獻探討 ⋯⋯ 6
+      - zh: 第一節　綠地與健康之相關研究 ⋯⋯ 6
+      - zh: 第二節　高齡者身體活動之影響因素 ⋯⋯ 15
+      - zh: 第三章　研究方法 ⋯⋯ 24
+      - zh: 第一節　研究架構與假設 ⋯⋯ 24
+      - zh: 第二節　研究對象與抽樣 ⋯⋯ 27
+      - zh: 第三節　研究工具 ⋯⋯ 30
+      - zh: 第四章　研究結果 ⋯⋯ 38
+      - zh: 第五章　討論 ⋯⋯ 62
+      - zh: 第六章　結論與建議 ⋯⋯ 75
+      - zh: 參考文獻 ⋯⋯ 80
+      - zh: 附錄　研究問卷 ⋯⋯ 92
+      - {zh: 參考文獻（節選）, heading: true}
+      - zh: 王美華（2019）。都市綠地與居民健康：文獻回顧。南溪公共衛生學刊，38（2），115-128。
+      - zh: 李俊傑、張淑芬（2021）。社區環境對高齡者身體活動之影響：以臺北市為例。南溪大學學報，48（3），201-224。
+    glosses:
+      - [綠地, "lǜdì", "green space"]
+      - [可, "kě", "(可及性) accessibility"]
+      - [高齡, "gāolíng", "elderly (高齡者: older people)"]
+      - [憂鬱, "yōuyù", "depressed (憂鬱症狀: depressive symptoms)"]
+      - [之, "zhī", "of (= 的)"]
+      - [以, "yǐ", "(以⋯⋯為例) taking … as an example; by (以⋯⋯測量: measured by)"]
+      - [溪, "xī", "stream (南溪: Nanxi, a fictional county)"]
+      - [例, "lì", "example"]
+      - [陳怡君, "Chén Yíjūn", "Chen Yijun, a name"]
+      - [林志明, "Lín Zhìmíng", "Lin Zhiming, a name"]
+      - [類別, "lèibié", "category"]
+      - [校, "xiào", "(校院) university and college"]
+      - [學年, "xuénián", "(學年度) academic year"]
+      - [語, "yǔ", "(語文別) language"]
+      - [文, "wén", "(語文別) language"]
+      - [於, "yú", "in, at"]
+      - [民, "mín", "(民國) the Republic of China (民國107年 = 2018)"]
+      - [身心, "shēnxīn", "body and mind"]
+      - [至, "zhì", "to, until"]
+      - [超, "chāo", "(超高齡社會) super-aged society"]
+      - [失, "shī", "(失能) disability"]
+      - [有助於, "yǒuzhùyú", "to help, to contribute to"]
+      - [維持, "wéichí", "to maintain"]
+      - [而, "ér", "and, while"]
+      - [附近, "fùjìn", "nearby"]
+      - [是否, "shìfǒu", "whether"]
+      - [外出, "wàichū", "to go out"]
+      - [研究, "yánjiū", "research; study"]
+      - [正面, "zhèngmiàn", "positive"]
+      - [有限, "yǒuxiàn", "limited"]
+      - [且, "qiě", "and, moreover"]
+      - [大都, "dàdū", "(大都市) big city"]
+      - [之間, "zhījiān", "between"]
+      - [關聯, "guānlián", "connection, association"]
+      - [橫, "héng", "(橫斷式) cross-sectional"]
+      - [式, "shì", "type, style"]
+      - [面, "miàn", "(面訪) face-to-face"]
+      - [卷, "juàn", "(問卷) questionnaire"]
+      - [共, "gòng", "in total"]
+      - [介於, "jièyú", "to lie between"]
+      - [步行, "bùxíng", "to walk"]
+      - [距離, "jùlí", "distance"]
+      - [公, "gōng", "(公尺) metre"]
+      - [尺, "chǐ", "(公尺) metre"]
+      - [量, "liàng", "(量表) scale; (活動量) amount"]
+      - [則, "zé", "while, on the other hand"]
+      - [多元, "duōyuán", "multiple (多元迴歸: multiple regression)"]
+      - [控制, "kòngzhì", "to control"]
+      - [項, "xiàng", "(變項) variable (Taiwan usage)"]
+      - [以內, "yǐnèi", "within"]
+      - [未, "wèi", "not"]
+      - [頻率, "pínlǜ", "frequency"]
+      - [其, "qí", "their"]
+      - [亦, "yì", "also"]
+      - [此, "cǐ", "this"]
+      - [訪, "fǎng", "(受訪者) respondent"]
+      - [因, "yīn", "because of"]
+      - [擔心, "dānxīn", "to worry"]
+      - [缺乏, "quēfá", "to lack"]
+      - [遮, "zhē", "(遮蔭) shade"]
+      - [蔭, "yìn", "(遮蔭) shade"]
+      - [椅, "yǐ", "(座椅) seat, bench"]
+      - [景觀, "jǐngguān", "landscape"]
+      - [優先, "yōuxiān", "as a priority"]
+      - [小型, "xiǎoxíng", "small"]
+      - [率, "lǜ", "rate (使用率: rate of use)"]
+      - [周邊, "zhōubiān", "surrounding"]
+      - [通往, "tōngwǎng", "to lead to"]
+      - [至於, "zhìyú", "as for"]
+      - [未來, "wèilái", "future"]
+      - [品質, "pǐnzhì", "quality"]
+      - [無法, "wúfǎ", "unable to"]
+      - [論, "lùn", "(推論) to infer"]
+      - [果, "guǒ", "(因果) cause and effect"]
+      - [追蹤, "zhuīzōng", "to follow up (追蹤研究: longitudinal study)"]
+      - [目, "mù", "(目次) table of contents"]
+      - [章, "zhāng", "chapter"]
+      - [緒論, "xùlùn", "introduction"]
+      - [背景, "bèijǐng", "background"]
+      - [動機, "dòngjī", "motivation"]
+      - [構, "gòu", "(架構) framework"]
+      - [抽, "chōu", "(抽樣) sampling"]
+      - [樣, "yàng", "(抽樣) sampling"]
+      - [附, "fù", "(附錄) appendix"]
+      - [問卷, "wènjuàn", "questionnaire"]
+      - [王, "Wáng", "Wang, a surname"]
+      - [華, "huá", "(王美華) Wang Meihua, a name"]
+      - [回顧, "huígù", "review"]
+      - [刊, "kān", "journal (學刊)"]
+      - [李, "Lǐ", "Li, a surname"]
+      - [俊, "jùn", "(李俊傑) Li Junjie, a name"]
+      - [傑, "jié", "(李俊傑) Li Junjie, a name"]
+      - [淑芬, "Shūfēn", "(張淑芬) Zhang Shufen, a name"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What gap in earlier research does the thesis address?"}
+        options: ["Few studies looked at older people, and most were about big cities.", "No one had studied green space at all.", "Earlier studies used too many interviews."]
+        answer: 0
+      - id: r2-q2
+        type: matching
+        prompt: {en: "How was each variable measured?"}
+        pairs:
+          - ["access to green space", "walking distance to the nearest park, and green area within 500 m of home"]
+          - ["physical activity", "the International Physical Activity Questionnaire"]
+          - ["depressive symptoms", "the Geriatric Depression Scale"]
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "How many people were in the sample, and how were the data collected?"}
+        options: ["612 people aged 65–89, by face-to-face questionnaire", "12 communities, by observation", "98 people, by telephone"]
+        answer: 0
+      - id: r2-q4
+        type: true_false
+        statement: {en: "In rural areas, the link between green space and physical activity was statistically significant."}
+        answer: false
+        explanation: {en: "「在鄉村地區則未達統計顯著」: it did not reach statistical significance."}
+        checked: [鄉村, 地區, 則, 未, 達, 統計, 顯著, 统计, 显著]
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What limitation does the author name?"}
+        options: ["A cross-sectional design cannot show cause and effect.", "The sample was too small.", "Only one community was studied."]
+        answer: 0
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {en: "「學年度：113」 When was the thesis completed?"}
+        options: ["in the 2024–25 academic year", "in 2013", "in 113 days"]
+        answer: 0
+        checked: [學年度, 学年度]
+
+      - id: r2-q7
+        type: multiple_choice
+        prompt: {en: "Look at the thesis's table of contents (目次). On which page does the literature review start?"}
+        options: ["6", "24", "80"]
+        answer: 0
+  - id: r3
+    kind: list
+    genre: "A journal's table of contents (目录) and a library catalogue record"
+    title: {zh: 期刊目录和图书馆目录, en: "A journal's table of contents and a library catalogue record"}
+    source: "Written for the course in the format of a Chinese journal's table of contents and a university library catalogue. The journal, the articles, the book and the library are fictional."
+    before: |
+      Two texts you scan rather than read. The first is the table of contents of one issue of a
+      university journal, divided into sections (栏目). The second is a catalogue record for a book
+      reviewed in that issue, from a university library's online catalogue. Look for the information
+      you need and skip the rest.
+    lines:
+      - {zh: 临江大学学报（哲学社会科学版）2026年第3期（总第215期）目录, heading: true}
+      - {zh: 【城市与社会】, heading: true}
+      - zh: 老旧小区改造中的居民参与：基于临江市三个社区的案例研究　⋯⋯　李晓　王海（1）
+      - zh: 数字平台与社区治理：以社区微信群为例　⋯⋯　赵明（15）
+      - zh: 城市更新中的历史街区保护：问题与路径　⋯⋯　周雨（27）
+      - {zh: 【历史与文化】, heading: true}
+      - zh: 明清江南运河市镇的商业网络与日常生活　⋯⋯　张文涛（38）
+      - zh: 近代上海报刊中的“卫生”观念（1872—1911）　⋯⋯　刘佳（52）
+      - {zh: 【语言与传播】, heading: true}
+      - zh: 基于语料库的汉语学术论文摘要语言特征研究　⋯⋯　孙丽　何平（63）
+      - zh: 国际中文教育中的阅读策略研究综述　⋯⋯　黄蕾（75）
+      - {zh: 【书评】, heading: true}
+      - zh: 运河城市的“长时段”——评周建华《城市的记忆：一个运河城市的社会史》　⋯⋯　吴青（86）
+      - {zh: 【学术动态】, heading: true}
+      - zh: 第五届运河城市研究国际学术研讨会综述　⋯⋯　本刊记者（93）
+      - zh: 本刊已被中国知网、万方数据等数据库全文收录。本刊所发表的论文仅代表作者本人的观点。
+      - {zh: 本刊投稿须知（节选）, heading: true}
+      - zh: 一、本刊主要发表哲学社会科学方面的学术论文，欢迎原创性的理论研究和实证研究。论文一般不超过15000字。
+      - zh: 二、来稿须附中文摘要（200—300字）和3—5个关键词。摘要应当客观地概括论文的研究目的、方法、结果和结论，一般不用“我们”“笔者”等第一人称，也不要对论文本身进行评价。
+      - zh: 三、来稿请注明作者姓名、单位、通讯地址和电子邮箱。属于基金项目的，请注明项目名称和编号。
+      - zh: 四、参考文献列于文后，著录格式按照国家标准GB/T 7714—2015执行。例如：
+      - zh: 张文涛．明清江南运河市镇的商业网络与日常生活［J］．临江大学学报（哲学社会科学版），2026（3）：38-51．
+      - zh: 周建华．城市的记忆：一个运河城市的社会史［M］．临江：临江大学出版社，2025．
+      - zh: 五、本刊实行双向匿名审稿制度，审稿期一般为三个月。三个月内未收到录用通知的，作者可以自行处理稿件。本刊不收取任何费用。
+      - {zh: 临江大学图书馆　书目信息, heading: true}
+      - {zh: 中国知网　检索结果, heading: true}
+      - zh: 检索条件：主题＝“居民参与”并且关键词＝“老旧小区”；时间：2020—2026；来源类别：全部期刊。共找到86条结果，按被引次数排序。
+      - figure:
+          type: table
+          title: 检索结果（前5条）
+          columns: [题名, 作者, 来源, 发表时间, 被引, 下载]
+          rows: [[老旧小区改造中居民参与的困境与出路, 陈立新, 临江社会科学, 2021, 215, 6830], [协商治理视角下的老旧小区加装电梯研究, 刘芳; 杨帆, 临江行政学院学报, 2022, 167, 5214], [老旧小区改造的居民满意度及其影响因素——基于问卷调查的实证分析, 赵磊, 临江城市研究, 2023, 98, 4102], [社区规划师制度与居民参与：上海的经验, 何静, 临江规划, 2021, 87, 3655], [老旧小区改造中的居民参与：基于临江市三个社区的案例研究, 李晓; 王海, 临江大学学报（哲学社会科学版）, 2026, 0, 312]]
+      - zh: 题名/责任者：城市的记忆：一个运河城市的社会史 / 周建华著
+      - zh: 出版发行项：临江：临江大学出版社，2025
+      - zh: 载体形态项：326页：图；24厘米
+      - zh: 丛编项：运河城市研究丛书
+      - zh: 学科主题：城市史—研究—临江
+      - zh: 中图法分类号：K295.5
+      - zh: 提要文摘附注：本书以临江为例，利用档案、地方志和口述史料，考察了这座运河城市从明代到当代的社会变迁，重点讨论了运河航运、移民和城市空间之间的关系。书后附有参考文献和索引。
+      - figure:
+          type: table
+          title: 馆藏信息
+          columns: [索书号, 馆藏地点, 书刊状态]
+          rows: [[K295.5/127, 社科阅览室（三楼）, 仅供阅览], [K295.5/127:2, 中文图书借阅区（二楼）, 已借出（应还日期：2026-12-20）], [K295.5/127:3, 中文图书借阅区（二楼）, 可借]]
+    glosses:
+      - [哲学, "zhéxué", "philosophy (哲学社会科学: philosophy and social sciences)"]
+      - [版, "bǎn", "edition (哲学社会科学版: humanities and social sciences edition)"]
+      - [参与, "cānyù", "participation"]
+      - [基于, "jīyú", "based on"]
+      - [研究, "yánjiū", "research"]
+      - [李晓, "Lǐ Xiǎo", "Li Xiao, a name"]
+      - [王, "Wáng", "Wang, a surname"]
+      - [以, "yǐ", "(以⋯⋯为例) taking … as an example"]
+      - [微信, "Wēixìn", "WeChat"]
+      - [例, "lì", "example"]
+      - [赵明, "Zhào Míng", "Zhao Ming, a name"]
+      - [历史, "lìshǐ", "history"]
+      - [明, "Míng", "the Ming dynasty"]
+      - [清, "Qīng", "the Qing dynasty"]
+      - [文, "wén", "(张文涛) Zhang Wentao, a name"]
+      - [涛, "tāo", "(张文涛) Zhang Wentao, a name"]
+      - [刘佳, "Liú Jiā", "Liu Jia, a name"]
+      - [语, "yǔ", "(语料库) corpus"]
+      - [料, "liào", "(语料库) corpus"]
+      - [库, "kù", "(语料库) corpus"]
+      - [孙丽, "Sūn Lì", "Sun Li, a name"]
+      - [何, "Hé", "He, a surname"]
+      - [阅读, "yuèdú", "reading"]
+      - [蕾, "lěi", "(黄蕾) Huang Lei, a name"]
+      - [评, "píng", "to review (书评: book review)"]
+      - [时段, "shíduàn", "period (长时段: the long term, longue durée)"]
+      - [华, "huá", "(周建华) Zhou Jianhua, a name"]
+      - [记忆, "jìyì", "memory"]
+      - [史, "shǐ", "history (社会史: social history)"]
+      - [吴, "Wú", "Wu, a surname"]
+      - [青, "Qīng", "(吴青) Wu Qing, a name"]
+      - [动态, "dòngtài", "news, developments (学术动态: academic news)"]
+      - [研讨, "yántǎo", "(研讨会) symposium"]
+      - [刊, "kān", "journal (本刊: this journal)"]
+      - [方, "fāng", "(万方数据) Wanfang Data"]
+      - [数据库, "shùjùkù", "database"]
+      - [全文, "quánwén", "full text"]
+      - [本人, "běnrén", "oneself (作者本人: the author)"]
+      - [投稿, "tóugǎo", "to submit (an article)"]
+      - [知, "zhī", "(知网) CNKI"]
+      - [原创, "yuánchuàng", "original"]
+      - [稿, "gǎo", "manuscript (来稿: submissions)"]
+      - [附, "fù", "to attach"]
+      - [注, "zhù", "(注明) to state"]
+      - [通讯, "tōngxùn", "(通讯地址) postal address"]
+      - [地址, "dìzhǐ", "address"]
+      - [项目, "xiàngmù", "project"]
+      - [编号, "biānhào", "number"]
+      - [列, "liè", "to list"]
+      - [于, "yú", "at (列于文后: listed at the end)"]
+      - [著, "zhù", "(著录) to record; (著) written by"]
+      - [格式, "géshì", "format"]
+      - [出版社, "chūbǎnshè", "publisher"]
+      - [双向, "shuāngxiàng", "two-way (双向匿名审稿: double-blind review)"]
+      - [匿名, "nìmíng", "anonymous"]
+      - [审, "shěn", "(审稿) to review (a manuscript)"]
+      - [未, "wèi", "not"]
+      - [自行, "zìxíng", "by oneself"]
+      - [收取, "shōuqǔ", "to charge"]
+      - [目, "mù", "(目录) table of contents"]
+      - [主题, "zhǔtí", "subject"]
+      - [类别, "lèibié", "category"]
+      - [共, "gòng", "in total"]
+      - [次数, "cìshù", "number of times"]
+      - [序, "xù", "(排序) to sort"]
+      - [下载, "xiàzài", "to download"]
+      - [困境, "kùnjìng", "difficulties, predicament"]
+      - [出路, "chūlù", "way out"]
+      - [陈, "Chén", "Chen, a surname"]
+      - [立, "lì", "(陈立新) Chen Lixin, a name"]
+      - [电梯, "diàntī", "lift"]
+      - [刘芳, "Liú Fāng", "Liu Fang, a name"]
+      - [杨, "Yáng", "Yang, a surname"]
+      - [帆, "fān", "(杨帆) Yang Fan, a name"]
+      - [及其, "jí qí", "and its"]
+      - [问卷, "wènjuàn", "questionnaire"]
+      - [赵磊, "Zhào Lěi", "Zhao Lei, a name"]
+      - [师, "shī", "(规划师) planner"]
+      - [华著, "huá zhù", "(周建华著) written by Zhou Jianhua"]
+      - [发行, "fāxíng", "to distribute (出版发行项: publication details)"]
+      - [项, "xiàng", "item, field (in a catalogue record)"]
+      - [载体, "zàitǐ", "medium (载体形态项: physical description)"]
+      - [厘米, "límǐ", "centimetre"]
+      - [丛, "cóng", "(丛书) book series"]
+      - [编, "biān", "(丛编项) series"]
+      - [法, "fǎ", "(中图法) Chinese Library Classification"]
+      - [摘, "zhāi", "(文摘) abstract"]
+      - [档案, "dàng'àn", "archives"]
+      - [志, "zhì", "(地方志) local gazetteer"]
+      - [述史, "shù shǐ", "(口述史料) oral-history sources"]
+      - [变迁, "biànqiān", "change"]
+      - [航运, "hángyùn", "shipping"]
+      - [移民, "yímín", "migrants, migration"]
+      - [空间, "kōngjiān", "space"]
+      - [之间, "zhījiān", "between"]
+      - [索, "suǒ", "(索引) index"]
+      - [引, "yǐn", "(索引) index"]
+      - [社, "shè", "(社科) social sciences"]
+      - [阅览室, "yuèlǎnshì", "reading room"]
+      - [供, "gōng", "for (仅供阅览: for reference only)"]
+      - [阅览, "yuèlǎn", "to read (in the library)"]
+      - [图书, "túshū", "books"]
+      - [阅, "yuè", "(借阅) to borrow and read"]
+      - [可, "kě", "can (可借: available)"]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "On which page does the literature review on reading strategies start?"}
+        options: ["75", "63", "86"]
+        answer: 0
+      - id: r3-q2
+        type: matching
+        prompt: {en: "In which section would you look for …"}
+        pairs:
+          - ["an article on a historic street district", 城市与社会]
+          - ["an article on ideas of hygiene in Shanghai newspapers", 历史与文化]
+          - ["a study of the language of abstracts", 语言与传播]
+        checked: [传播]
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "Which of the articles is a review of earlier research?"}
+        options: ["国际中文教育中的阅读策略研究综述", "城市更新中的历史街区保护：问题与路径", "数字平台与社区治理：以社区微信群为例"]
+        answer: 0
+        checked: [国际中文教育, 策略, 数字, 平台, 治理, 微信群, 微信, 群, 历史街区, 街区, 保护, 路径, 阅读]
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "You want to take the book home today. Which copy can you borrow?"}
+        options: ["K295.5/127:3 on the second floor", "K295.5/127 in the social-science reading room", "K295.5/127:2 on the second floor"]
+        answer: 0
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "What sources does the book use?"}
+        options: ["archives, local gazetteers and oral history", "questionnaires and statistics", "newspapers only"]
+        answer: 0
+
+      - id: r3-q6
+        type: multiple_choice
+        prompt: {en: "The CNKI search results are sorted by citations. Why has the last article not been cited yet?"}
+        options: ["It was published in 2026, so it is still new.", "It is a poor article.", "It is not in a core journal."]
+        answer: 0
+      - id: r3-q7
+        type: true_false
+        statement: {en: "According to the notes for contributors, the abstract should say what the article is about but not praise or judge it."}
+        answer: true
+        explanation: {en: "「摘要应当客观地概括⋯⋯也不要对论文本身进行评价」."}
+      - id: r3-q8
+        type: multiple_choice
+        prompt: {en: "In the reference 「周建华．城市的记忆⋯⋯［M］」, what does ［M］ mean?"}
+        options: ["a book", "a journal article", "a thesis"]
+        answer: 0

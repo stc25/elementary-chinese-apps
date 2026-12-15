@@ -1,0 +1,165 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 播客：聊聊春节档, en: "Podcast: talking about the Spring Festival film season"}
+    audio: l1.mp3
+    lines:
+      - {speaker: yeqing, zh: 大家好，欢迎收听《周末看什么》。春节刚过，今天我们请来了老朋友、影评人梁先生，跟大家聊聊今年的春节档。梁先生，过年这几天，您看了几部电影？}
+      - {speaker: liangxiansheng, zh: 一共看了五部，几乎每天一部。说实话，看到最后有点儿累了。不过这是我的工作，不能不看。}
+      - {speaker: yeqing, zh: 在您看来，现在的春节档跟十年前比，有什么不同？}
+      - {speaker: liangxiansheng, zh: 最大的不同是，好莱坞电影几乎看不到了。十年前，很多年轻人觉得，看大片就要看好莱坞的；现在不一样了，春节档的前几名基本上都是国产电影。观众的口味变了，国产电影的质量也的确提高了，特别是视觉效果。另外，还有一个变化：续集越来越多。今年票房前三名里，有两部是续集。}
+      - {speaker: yeqing, zh: 为什么续集这么多呢？}
+      - {speaker: liangxiansheng, zh: 原因很简单：风险小。第一部成功了，观众已经认识这些人物了，投资的公司当然愿意再拍一部。可是问题是，续集难免会重复，有的电影公司与其花时间去找新的故事，不如把老故事再讲一遍。我担心，长期下去，观众会越来越没有新鲜感。}
+      - {speaker: yeqing, zh: 现在很多观众看电影之前，会先上网看评分。您觉得影评人的意见还重要吗？}
+      - {speaker: liangxiansheng, zh: 这是个好问题。现在每个观众都可以在网上打分、写短评，有的短评写得比我们还好！不过，网上的评分有时候也不太可靠。有的电影上映第一天就有几万个一星，大部分人可能根本没看过；也有的公司花钱买好评。所以我觉得，影评人的作用不是告诉大家“这部电影几分”，而是帮观众看懂一部电影究竟好在哪里，不好在哪里。}
+      - {speaker: yeqing, zh: 说到外国电影，有听众问：看外国电影，是看原声加字幕好，还是看配音好？}
+      - {speaker: liangxiansheng, zh: 我个人喜欢看原声的，因为演员的声音也是演技的一部分。不过，配音也是一门艺术。八十年代，上海电影译制厂给很多外国电影配音，配得特别好，有的观众到今天还记得里面的对白。现在城市里的电影院大多放原声片，可是在小城市，配音版还是很受欢迎。}
+      - {speaker: yeqing, zh: 最后一个问题：很多人现在在手机上看电影，您觉得电影院会不会越来越少？}
+      - {speaker: liangxiansheng, zh: 我不太担心。春节的时候，一家人一起去电影院，已经成了一种新的过年习俗，就像以前看春节晚会一样。手机上看得再方便，也代替不了在大银幕前跟几百个人一起笑、一起哭的感觉。当然，电影本身要好看，不然观众不但不会来，反而会在网上骂你！}
+      - {speaker: yeqing, zh: 哈哈，谢谢梁先生！听众朋友们，你们今年春节看了什么电影？欢迎给我们留言。我们下周见！}
+    pinyin_overrides: {播客: bō kè, 说实话: shuō shí huà, 口味: kǒu wèi, 长期下去: cháng qī xià qù, 一星: yì xīng, 打分: dǎ fēn, 几分: jǐ fēn, 原声: yuán shēng, 译制厂: yì zhì chǎng, 一门: yì mén, 配得: pèi de, 大银幕: dà yín mù, 不好在哪里: bù hǎo zài nǎ lǐ}
+    glosses:
+      - [播客, bōkè, podcast]
+      - [说实话, shuō shíhuà, "to be honest"]
+      - [基本上, jīběnshang, basically]
+      - [口味, kǒuwèi, taste]
+      - [质量, zhìliàng, quality]
+      - [视觉效果, shìjué xiàoguǒ, "visual effects"]
+      - [风险, fēngxiǎn, risk]
+      - [重复, chóngfù, "to repeat"]
+      - [长期, chángqī, "long-term"]
+      - [新鲜感, xīnxiāngǎn, "sense of novelty"]
+      - [评分, píngfēn, "rating; score"]
+      - [打分, dǎfēn, "to give a score"]
+      - [短评, duǎnpíng, "short review"]
+      - [可靠, kěkào, reliable]
+      - [好评, hǎopíng, "positive review"]
+      - [作用, zuòyòng, role]
+      - [原声, yuánshēng, "original soundtrack (not dubbed)"]
+      - [上海电影译制厂, Shànghǎi Diànyǐng Yìzhìchǎng, "Shanghai Film Dubbing Studio"]
+      - [门, mén, "(measure word for arts and subjects)"]
+      - [版, bǎn, version]
+      - [习俗, xísú, custom]
+      - [代替, dàitì, "to replace"]
+      - [本身, běnshēn, itself]
+      - [留言, liúyán, "to leave a message"]
+    checked: [大家聊聊, 大家聊, 聊聊, 不能不, 看来, 年前, 多年, 看好, 看好莱坞, 的确, 投资, 与其, 担心, 之前, 一星, 好在, 大多, 一家人, 要好, 不然, 政府]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: 梁先生说，现在的春节档跟十年前比，最大的不同是什么？}
+        options: [好莱坞电影几乎看不到了, 电影票便宜多了, 观众少多了]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {zh: 为什么现在续集这么多？}
+        options: [风险小，观众已经认识里面的人物, 观众要求拍续集, 政府规定要拍续集]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 梁先生认为，网上的评分总是很可靠。}
+        answer: false
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {zh: 在梁先生看来，影评人的作用是什么？}
+        options: [帮观众看懂一部电影究竟好在哪里、不好在哪里, 告诉观众一部电影几分, 帮电影公司卖票]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {zh: 梁先生为什么喜欢看原声片？}
+        options: [演员的声音也是演技的一部分, 他听不懂配音, 原声片比较便宜]
+        answer: 0
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {zh: 为什么梁先生不太担心电影院会越来越少？}
+        options: [春节一家人去电影院已经成了一种新的过年习俗, 手机上不能看电影, 电影票越来越便宜]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 广播特写：从邓丽君到周杰伦, en: "Radio feature: from Teresa Teng to Jay Chou"}
+    audio: l2.mp3
+    lines:
+      - {speaker: yeqing, zh: 听众朋友们好！今天的节目我们来聊聊华语流行音乐。我们请来的嘉宾是香港的音乐记者黎先生。黎先生写了三十多年的乐评，采访过很多歌星。黎先生，您好！}
+      - {speaker: lixiansheng, zh: 你好！很高兴来做节目。我的普通话不太标准，请大家原谅啊。}
+      - {speaker: yeqing, zh: 哪里哪里！我们从哪儿说起呢？}
+      - {speaker: lixiansheng, zh: 我想从一个人说起：邓丽君。她是台湾歌手，七十年代在港台和东南亚已经非常有名了。七十年代末，她的歌通过录音带传到了内地。那时候，大家听惯了革命歌曲，突然听到这么温柔的声音，都觉得很新鲜。一开始，有人批评她的歌是“靡靡之音”，不让在电台里播，可是年轻人还是偷偷地听。当时有一句话：“白天听老邓，晚上听小邓。”“老邓”是邓小平，“小邓”就是邓丽君。}
+      - {speaker: yeqing, zh: 那粤语歌是什么时候开始流行的？}
+      - {speaker: lixiansheng, zh: 粤语流行曲，我们叫“Cantopop”。七十年代以前，香港流行的主要是英文歌和国语歌，很多人觉得粤语歌“土”。七十年代，许冠杰用粤语写了很多歌，歌词讲的是香港普通人的生活，很受欢迎。到了八十年代，张国荣、梅艳芳这些巨星出现了，九十年代又有“四大天王”，那是粤语歌最辉煌的时候。我上大学的时候，一张专辑能卖几十万张。广东和广西很多听不太懂粤语的年轻人，也跟着录音带学唱粤语歌。}
+      - {speaker: yeqing, zh: 内地自己的流行音乐呢？}
+      - {speaker: lixiansheng, zh: 八十年代，内地出现了摇滚乐。1986年，崔健在北京的一场演出上唱了一首歌，被很多人看作中国摇滚的开始。他的歌很直接，很有力量，跟邓丽君完全不一样。同时，台湾的校园民歌和罗大佑的歌也影响了一代人。}
+      - {speaker: yeqing, zh: 再后来，就是周杰伦了吧？}
+      - {speaker: lixiansheng, zh: 对。2000年，周杰伦出了第一张专辑。他的歌把节奏布鲁斯、说唱跟中国的元素结合在一起，有的歌用了古筝、二胡来演奏，歌词也很有古诗的味道，大家把这种风格叫作“中国风”。在我看来，他的成功跟内地市场越来越大有很大的关系。说来也有意思，内地的市场越来越大以后，香港歌手不但没有更多地唱粤语歌，反而越来越多地唱普通话的歌。现在，粤语歌的市场比九十年代小多了。}
+      - {speaker: yeqing, zh: 您觉得可惜吗？}
+      - {speaker: lixiansheng, zh: 有一点儿可惜。不过音乐总是在变的。现在年轻人在网上听歌，喜欢什么就听什么：有的喜欢说唱，有的喜欢民谣，也有人把戏曲和流行音乐放在一起。综艺节目也让很多新歌手一夜成名。我相信，好听的歌，不管用什么语言唱，总会有人喜欢。}
+      - {speaker: yeqing, zh: 谢谢黎先生！下面，我们就来听一首邓丽君的老歌。}
+    pinyin_overrides: {乐评: yuè píng, 靡靡之音: mǐ mǐ zhī yīn, 老邓: Lǎo Dèng, 小邓: Xiǎo Dèng, 许冠杰: Xǔ Guàn jié, 张国荣: Zhāng Guó róng, 梅艳芳: Méi Yàn fāng, 四大天王: Sì Dà Tiān wáng, 辉煌: huī huáng, 一张专辑: yì zhāng zhuān jí, 崔健: Cuī Jiàn, 摇滚乐: yáo gǔn yuè, 罗大佑: Luó Dà yòu, 周杰伦: Zhōu Jié lún, 节奏布鲁斯: jié zòu bù lǔ sī, 说唱: shuō chàng, 古筝: gǔ zhēng, 民谣: mín yáo, 一夜成名: yí yè chéng míng, 国语歌: guó yǔ gē, 听惯了: tīng guàn le, 一首歌: yì shǒu gē}
+    glosses:
+      - [特写, tèxiě, feature]
+      - [华语, Huáyǔ, "Chinese-language"]
+      - [记者, jìzhě, journalist]
+      - [乐评, yuèpíng, "music criticism"]
+      - [标准, biāozhǔn, standard]
+      - [原谅, yuánliàng, "to forgive"]
+      - [哪里哪里, nǎli nǎli, "not at all (modest reply)"]
+      - [邓丽君, Dèng Lìjūn, "Teresa Teng (1953–1995)"]
+      - [东南亚, Dōngnányà, "South-East Asia"]
+      - [录音带, lùyīndài, "cassette tape"]
+      - [内地, nèidì, "the mainland"]
+      - [温柔, wēnróu, "gentle; tender"]
+      - [靡靡之音, mǐmǐ zhī yīn, "decadent music"]
+      - [电台, diàntái, "radio station"]
+      - [流行曲, liúxíngqǔ, "pop song"]
+      - [国语歌, guóyǔ gē, "Mandarin song"]
+      - [许冠杰, Xǔ Guànjié, "Sam Hui (b. 1948)"]
+      - [张国荣, Zhāng Guóróng, "Leslie Cheung (1956–2003)"]
+      - [梅艳芳, Méi Yànfāng, "Anita Mui (1963–2003)"]
+      - [四大天王, Sì Dà Tiānwáng, "the 'Four Heavenly Kings' of Cantopop"]
+      - [辉煌, huīhuáng, "glorious; brilliant"]
+      - [摇滚乐, yáogǔnyuè, "rock music"]
+      - [崔健, Cuī Jiàn, "Cui Jian (b. 1961)"]
+      - [演出, yǎnchū, performance]
+      - [直接, zhíjiē, direct]
+      - [校园民歌, xiàoyuán mín'gē, "campus folk songs"]
+      - [罗大佑, Luó Dàyòu, "Lo Ta-yu (b. 1954)"]
+      - [周杰伦, Zhōu Jiélún, "Jay Chou (b. 1979)"]
+      - [节奏布鲁斯, jiézòu bùlǔsī, "R&B"]
+      - [说唱, shuōchàng, "rap"]
+      - [元素, yuánsù, element]
+      - [结合, jiéhé, "to combine"]
+      - [古筝, gǔzhēng, "guzheng (zither)"]
+      - [二胡, èrhú, "erhu (two-string fiddle)"]
+      - [中国风, Zhōngguó fēng, "'Chinese style' (in pop music)"]
+      - [市场, shìchǎng, market]
+      - [民谣, mínyáo, "folk music"]
+      - [一夜成名, yí yè chéng míng, "to become famous overnight"]
+    checked: [来聊聊, 来聊, 聊聊, 多年, 年代末, 听惯, 新鲜, 一句话, 老邓, 小邓, 普通人, 和广, 看作, 摇滚, 有力, 有力量, 看来, 可惜, 不管, 不再]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: 七十年代末，邓丽君的歌是怎么传到内地的？}
+        options: [通过录音带, 通过电视, 她到内地开了演唱会]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {zh: “白天听老邓，晚上听小邓”是什么意思？}
+        options: [白天听邓小平的讲话，晚上听邓丽君的歌, 白天和晚上都听邓丽君的歌, 老人和年轻人喜欢的歌不一样]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 七十年代以前，粤语歌在香港就已经最受欢迎了。}
+        answer: false
+      - id: l2-q4
+        type: matching
+        prompt: {zh: 把歌手和他们的特点连起来。}
+        pairs: [[许冠杰, "Cantonese songs about ordinary Hong Kong life"], [崔健, "the start of Chinese rock"], [周杰伦, "R&B and rap with Chinese elements"]]
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {zh: 内地市场越来越大以后，香港歌手有什么变化？}
+        options: [越来越多地唱普通话的歌, 只唱粤语歌, 不再唱歌了]
+        answer: 0
+      - id: l2-q6
+        type: multiple_choice
+        prompt: {zh: 黎先生对流行音乐的将来怎么看？}
+        options: [好听的歌不管用什么语言唱，总会有人喜欢, 粤语歌会完全消失, 年轻人不再听音乐了]
+        answer: 0

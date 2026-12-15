@@ -1,0 +1,74 @@
+# Corrections to the automatic pinyin, used everywhere in the app (texts, examples, exercises).
+# One syllable per character, separated by spaces. A longer phrase can fix a reading that depends on
+# context, such as 得 = děi ("must") before a verb. For a fix in one text only, use pinyin_overrides
+# in that text block instead (see docs/content-format.md).
+#
+# Started from the general corrections found while writing Elementary Chinese.
+phrases:
+  # Neutral tones, as in the vocabulary lists
+  收拾: shōu shi
+  豆腐: dòu fu
+  月饼: yuè bing
+  热闹: rè nao
+  招呼: zhāo hu
+  葡萄: pú tao
+  讲究: jiǎng jiu
+  客气: kè qi
+  大方: dà fang
+  痛快: tòng kuai
+  在乎: zài hu
+  恶心: ě xin
+  嗓子: sǎng zi
+  护士: hù shi
+  商量: shāng liang
+  关系: guān xi
+  师傅: shī fu
+  窗户: chuāng hu
+  道理: dào li
+  意识: yì shi
+  说法: shuō fa
+  位置: wèi zhi
+  有道理: yǒu dào li
+  扎实: zhā shi
+  大爷: dà ye
+  街坊: jiē fang
+  # Readings the segmenter gets wrong in context
+  舍不得: shě bu de
+  说不定: shuō bu dìng
+  怪不得: guài bu de
+  不得了: bù dé liǎo
+  也得: yě děi
+  得先: děi xiān
+  得去: děi qù
+  倒是: dào shì
+  都会: dōu huì
+  一部: yí bù
+  相关: xiāng guān
+  一草一木: yì cǎo yí mù
+  一点一滴: yì diǎn yì dī
+  一问一答: yí wèn yì dá
+  多长时间: duō cháng shí jiān
+  地道: dì dao
+  # Found in Chinese Culture and Society, Unit 1
+  切成: qiē chéng
+  时间长: shí jiān cháng
+  越长: yuè cháng
+  火候: huǒ hou
+  种茶: zhòng chá
+  # Unit 3
+  不亦说乎: bú yì yuè hū
+  很长: hěn cháng
+  长时间: cháng shí jiān
+  比得上: bǐ de shàng
+  # Units 4–5
+  干垃圾: gān lā jī
+  长度: cháng dù
+  总长度: zǒng cháng dù
+  全长: quán cháng
+  游子: yóu zǐ
+  长篇: cháng piān
+  短篇: duǎn piān
+  擦干: cā gān
+  没过多久: méi guò duō jiǔ
+  戴着: dài zhe
+  点着油灯: diǎn zhe yóu dēng

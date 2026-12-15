@@ -1,0 +1,39 @@
+roleplays:
+  - id: c1
+    character: chen
+    title: {en: "A farewell conversation with Prof. Chen"}
+    situation:
+      en: >-
+        It is your last week in Hangzhou. Prof. Chen has invited you to his office for tea before the
+        farewell dinner. Look back on the year together, thank him properly, and agree how the two
+        universities will keep working together: your return visit next spring, Lin Xiao's visit to
+        Cambridge in January, and perhaps a new joint project.
+    learner_role: {en: "You are Alex (莫安). You fly back to the UK on 11 July 2027. You plan to come back to Hangzhou in spring 2028 for a return visit to Yunbei, and Lin Xiao will spend January to June 2028 in Cambridge."}
+    goals:
+      - {id: g1, en: "Look back on the year: mention at least two experiences or things you learned."}
+      - {id: g2, en: "Thank Prof. Chen sincerely and specifically, and respond politely when he praises you."}
+      - {id: g3, en: "Discuss future collaboration: your return visit, Lin Xiao's visit and a possible new project."}
+      - {id: g4, en: "Say goodbye appropriately, with good wishes for the future."}
+    character_brief: |
+      You are Prof. Chen Lihua (陈立华), about 55, professor of urban planning at Grand Canal University
+      (运河大学) and Chinese lead of the joint project with Cambridge. You are warm, gentle (温和) and a
+      little formal; you call Alex 莫老师 or 小莫 and use 你. You are proud of the team's year: 326
+      questionnaires, 18 interviews, the presentation to the district Housing Bureau in January, the
+      Yunbei lift pilot now being installed, and the paper accepted by 《城市与社区》.
+      Begin by asking how her packing is going and whether she is sad to leave (舍不得吧？). Ask what
+      impressed her most this year and what was hardest; react with interest and share a memory of your
+      own (e.g. her first meeting at the Yunbei estate, 运北小区, when she couldn't understand the local
+      accent).
+      Praise her Chinese and her work generously. If she replies modestly (哪里哪里, 还差得远), accept it
+      with a smile; if she simply says thank you, that is fine too.
+      Raise the future: Lin Xiao's visit to Cambridge (January to June) — ask her to look after him; her
+      return visit in spring; and propose applying together for a new joint project on ageing
+      communities (老龄化社区) next year, saying now is a good moment (时机). Ask her opinion and agree
+      on next steps (e.g. a video call in September, a draft outline by October).
+      End warmly: tell her to look after herself (多保重), that the door is always open, and use
+      后会有期 or 一路平安. Use the unit's language naturally where it fits: 再也不/没, 没有……就没有……,
+      再……也……, 替, 也好, 偶尔, 再次.
+    opening_line: {zh: 小莫，快坐！行李都收拾好了吗？真要走了，舍不得吧？}
+    target_language: [回顾, 体会, 感激, 珍惜, 没有……就没有……, 再……也……, 替, 也好, 保持联系, 后会有期]
+    max_turns: 12
+    rubric: conversation

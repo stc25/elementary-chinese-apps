@@ -1,0 +1,246 @@
+points:
+  - beyond: "应当 / 可以 / 不得"
+    focus: 应当、可以、不得
+    title: {zh: 应当、可以、不得, en: "Shall, may, shall not: 应当, 可以, 不得"}
+    structure: 主体 + 应当 / 可以 / 不得 + 动作
+    checked: [访, 撤, 过度, 研究, 提供]
+    explanation: |
+      Legal Chinese expresses the three basic legal relations with three words:
+
+      | Word | Legal meaning | English drafting |
+      |---|---|---|
+      | 应当 | a duty: this must be done | shall |
+      | 可以 | a permission or power: this may be done | may |
+      | 不得 | a prohibition: this must not be done | shall not |
+
+      Related forms: 「须」 / 「必须」 (must, often in a condition), 「方可」 (only then may), 「禁止」 (it
+      is prohibited), 「有权」 (has the right to), 「均可」 (either may).
+
+      Two traps. First, 「可以」 in a law usually gives a choice to an authority: 「学校可以⋯⋯予以警告」
+      means the university **may** warn, not that it must. Second, 「不得」 (shall not) is not 「不得不」
+      (have no choice but to). In Taiwan legal texts, dé on its own means "may": 「得以書面檢舉」 (may report in writing).
+    examples:
+      - {zh: 处理个人信息应当具有明确、合理的目的。, en: "Personal information shall be handled for a clear and reasonable purpose."}
+      - {zh: 受访者可以随时撤回同意。, en: "Interviewees may withdraw their consent at any time."}
+      - {zh: 不得过度收集个人信息。, en: "Personal information shall not be collected excessively."}
+    exercises:
+      - id: l1-q1
+        type: matching
+        prompt: {en: "Match the words with the English drafting terms."}
+        pairs:
+          - [应当, "shall"]
+          - [可以, "may"]
+          - [不得, "shall not"]
+          - [方可, "only then may"]
+        checked: [方可, 可]
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "「学校可以视情节予以警告。」 Must the university give a warning?"}
+        options: ["No: it may, depending on the circumstances.", "Yes, always.", "No: it is not allowed to."]
+        answer: 0
+        checked: [视, 情节, 警告]
+      - id: l1-q3
+        type: gap_fill
+        prompt: {en: "Fill in the gaps: a duty, then a prohibition."}
+        text: "研究人员{1}保护受访者的隐私，{2}向第三方提供他们的信息。"
+        answers: {1: [应当], 2: [不得]}
+        word_bank: [应当, 不得, 可以]
+        checked: [受访者, 第三方]
+
+  - beyond: "⋯⋯的，⋯⋯"
+    title: {zh: “⋯⋯的，⋯⋯”：法律中的条件, en: "Conditions in legal text: ⋯⋯的，⋯⋯"}
+    structure: 条件 + 的，+ 法律后果
+    checked: [材料, 一次性, 告知, 未, 按时, 放弃]
+    explanation: |
+      The most common way to state a condition in Chinese law is a clause ending in 「的」, followed by a
+      comma and the consequence. The 「的」 turns the clause into "those cases where …":
+
+      「访问学者违反本办法第七条规定**的**，学校可以⋯⋯予以警告」
+      = Where a visiting scholar breaks Article 7, the university may give a warning.
+
+      「协议没有约定**的**，由双方协商解决」
+      = Where the agreement says nothing, the two sides settle it by consultation.
+
+      Read the clause up to 「的，」 as "**where / if** …", and look for the consequence after the comma.
+      Often several conditions follow one another, each with its own consequence:
+      「⋯⋯责令改正；**拒不改正的**，并处一百万元以下罚款」 (… ordered to correct it; **where it refuses**,
+      a fine of up to one million yuan is also imposed).
+
+      The pattern also introduces a list: 「符合下列情形之一的，⋯⋯」 (in any of the following cases, …).
+    examples:
+      - {zh: 材料不全的，应当一次性告知申请人。, en: "Where the materials are incomplete, the applicant shall be told everything that is missing at once."}
+      - {zh: 造成损失的，依法承担赔偿责任。, en: "Where loss is caused, liability for compensation is borne according to law."}
+    exercises:
+      - id: l2-q1
+        type: select_word
+        prompt: {en: "Where does the condition end?"}
+        tokens: [未按时申请的，, 视为, 放弃延期。]
+        answer: 0
+        checked: [视为, 视, 延期]
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "「一方严重违反本协议，经另一方书面通知后三十日内仍未改正的，另一方可以解除本协议。」 When may the agreement be terminated?"}
+        options: ["when one side seriously breaches it and has still not put it right 30 days after written notice",
+                  "at any time, with 30 days' notice", "only when both sides agree"]
+        answer: 0
+        checked: [一方, 另一方, 方]
+      - id: l2-q3
+        type: matching
+        prompt: {en: "Match the conditions with their consequences (Article 66 of the Personal Information Protection Law)."}
+        pairs:
+          - ["violates the law", "ordered to correct it and given a warning"]
+          - ["refuses to correct it", "a fine of up to one million yuan"]
+          - ["is directly responsible", "a fine of 10,000–100,000 yuan"]
+
+  - code: 六22
+    focus: 所
+    title: {zh: 结构助词“所”, en: "The particle 所 before a verb"}
+    structure: (名词 +) 所 + 动词 (+ 的 + 名词)
+    checked: [经, 校, 研究]
+    explanation: |
+      「所」 before a verb turns it into "what is …-ed": 「所收集的信息」 = the information (that is)
+      collected. It is optional in the modern language, but very common in formal and legal writing.
+
+      | With 所 | Meaning |
+      |---|---|
+      | 本法所称X | X as referred to in this law |
+      | 违法所得 | gains obtained illegally |
+      | 合作导师所在学院 | the school where the host academic works |
+      | 前点所列情形 | the circumstances listed in the preceding point |
+      | 为⋯⋯所必需 | necessary for … |
+
+      With 「为」 it forms a passive: 「为大家所熟悉」 (to be familiar to everyone).
+
+      Do not confuse it with 「所」 as a measure word or a noun: 「一所大学」, 「研究所」 (research
+      institute), 「派出所」 (police station).
+    examples:
+      - {zh: 本办法所称访问学者，是指经学校批准来校从事研究的学者。, en: "'Visiting scholar' in these measures means a scholar who comes to the university to do research with its approval."}
+      - {zh: 访问学者应当对所收集的信息严格保密。, en: "Visiting scholars shall keep the information they collect strictly confidential."}
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {en: "「没收违法所得」 What is to be confiscated?"}
+        options: ["what was obtained illegally", "the place where the offence happened", "the illegal handler"]
+        answer: 0
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {en: "In which phrase is 「所」 a measure word, NOT the particle?"}
+        options: ["一所大学", "所在单位", "本法所称"]
+        answer: 0
+        checked: [所在, 本法, 所称]
+      - id: l3-q3
+        type: word_order
+        prompt: {en: "Put the words in order: 'the information collected by the researchers'."}
+        tokens: [研究人员, 所, 收集, 的, 信息]
+
+  - beyond: "者 (= the person who)"
+    focus: 者
+    title: {zh: “者”：⋯⋯的人, en: "者: the person (or party) who …"}
+    structure: 动词 / 动宾 + 者
+    checked: [提供, 便捷, 撤, 情节, 轻微, 论文]
+    explanation: |
+      「者」 after a verb or a verb phrase means "the person or party who does it". It is the formal
+      equivalent of 「⋯⋯的人」:
+
+      | 者 | English |
+      |---|---|
+      | 处理者 | (data) handler |
+      | 受访者 | interviewee |
+      | 违反者 | offender |
+      | 申请者 | applicant |
+      | 检举者 | (in Taiwan usually 檢舉人) the person who reports a case |
+
+      Some 者 words have become ordinary nouns: 「记者」, 「作者」, 「学者」, 「读者」.
+
+      In Taiwan legal text, and in older or very formal writing, 「者」 can close a whole clause: 「與當事人
+      有師生⋯⋯關係**者**，應當迴避」 (those who are the student's teachers … shall withdraw). It works
+      like the condition 「⋯⋯的，」: 「情節輕微**者**，得要求當事人修改論文」 = 「情节轻微的，⋯⋯」.
+    examples:
+      - {zh: 个人信息处理者应当提供便捷的撤回同意的方式。, en: "Personal information handlers shall provide a convenient way to withdraw consent."}
+      - {zh: 情节轻微者，得要求当事人修改论文。, en: "In minor cases, the student may be required to revise the thesis."}
+    exercises:
+      - id: l4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [处理者, "handler"]
+          - [受访者, "interviewee"]
+          - [违反者, "offender"]
+          - [申请者, "applicant"]
+        checked: [受访者, 违反者, 申请者]
+      - id: l4-q2
+        type: multiple_choice
+        prompt: {en: "「未於期限內陳述意見者，視為放棄陳述。」 Who is deemed to have given up the chance to state their views?"}
+        options: ["anyone who does not state their views within the time limit", "the committee members", "the person who reported the case"]
+        answer: 0
+        checked: [於, 陳述, 視為, 視, 放棄, 期限內, 內, 未, 意見, 為]
+
+  - code: 五14
+    focus: 依照
+    title: {zh: 依照, en: "依照: in accordance with"}
+    structure: 依照 + 法律 / 规定 / 协议 (+ 的规定) + 动作
+    checked: [研究, 境外, 传输, 关于, 对于]
+    explanation: |
+      「依照」 means "in accordance with": the action follows a law, a rule or an agreement exactly.
+      It is the formal equivalent of 「按照」, and is the usual word in laws: 「依照本法规定」, 「依照
+      合作协议确定」.
+
+      The pattern is often 「依照X的规定 + verb」: 「应当依照《个人信息保护法》的规定，取得被调查者的
+      同意」.
+
+      Short forms with 「依」: 「依法」 (according to law), 「依下列规定处理」 (dealt with as follows).
+    examples:
+      - {zh: 研究成果的归属依照双方签订的合作协议确定。, en: "Ownership of research results is determined in accordance with the collaboration agreement signed by both sides."}
+      - {zh: 向境外传输数据的，应当依照有关法律的规定办理。, en: "Transferring data abroad shall be done in accordance with the relevant laws."}
+    exercises:
+      - id: l5-q1
+        type: multiple_choice
+        prompt: {en: "「访问学者可以依照学校规定申请办公场所。」 What does this mean?"}
+        options: ["Visiting scholars may apply for office space under the university's rules.", "The university must give every visitor an office.", "Visiting scholars may not use offices."]
+        answer: 0
+        checked: [办公, 场所]
+      - id: l5-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gap."}
+        text: "这个问题应当{1}合同的约定解决。"
+        answers: {1: [依照]}
+        word_bank: [依照, 关于, 对于]
+
+  - code: 五13
+    focus: 依据
+    title: {zh: 依据, en: "依据: on the basis of; basis"}
+    structure: 依据 + 法律 / 事实; 以⋯⋯为依据; 有 / 没有依据
+    checked: [校, 授予, 法, 定, 要点, 结论]
+    explanation: |
+      「依据」 is close to 「依照」, but it names the **basis** or **grounds** for something rather than a
+      procedure to follow. It is often used at the start of a regulation, to give its legal basis:
+      「依据国家有关规定，结合学校实际，制定本办法」.
+
+      Unlike 「依照」, 「依据」 is also a noun: 「法律依据」 (legal basis), 「有什么依据？」 (on what
+      grounds?), 「以⋯⋯为依据」 (to take … as the basis).
+
+      | | 依照 | 依据 |
+      |---|---|---|
+      | Focus | doing something the way a rule says | the grounds or source for something |
+      | Noun use | no | yes: 法律依据 |
+      | Typical | 依照本法规定处理 | 依据宪法，制定本法 |
+
+      In practice the two often overlap, and laws sometimes use 「根据」 in the same place: 「根据宪法，
+      制定本法」.
+    examples:
+      - {zh: 本校依据学位授予法，订定本要点。, en: "The university draws up these guidelines on the basis of the Degree Conferral Act."}
+      - {zh: 这个结论没有足够的依据。, en: "This conclusion does not have enough evidence behind it."}
+    exercises:
+      - id: l6-q1
+        type: multiple_choice
+        prompt: {en: "In which sentence is 「依据」 a noun?"}
+        options: ["你这么说，有什么依据？", "依据国家有关规定，制定本办法。", "依据宪法，制定本法。"]
+        answer: 0
+        checked: [宪法, 本法, 办法]
+      - id: l6-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gap: only one word can be a noun here."}
+        text: "法院的这个判决有充分的法律{1}。"
+        answers: {1: [依据]}
+        word_bank: [依据, 依照, 按照]
+        checked: [判决, 充分]

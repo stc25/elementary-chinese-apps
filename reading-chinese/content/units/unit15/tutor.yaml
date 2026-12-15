@@ -1,0 +1,23 @@
+sessions:
+  - id: tu1
+    title: {en: "Reading a research article: city diplomacy"}
+    text: r2
+    focus: {en: "Following the structure of an academic article: definition, history, classification, limits and conclusion; reading long definitions and noun phrases."}
+    opening:
+      en: "Let's read the article on city diplomacy together. Start with the first section: how does the writer define 城市外交, and how is it different from the diplomacy of states?"
+    questions:
+      - "How does the article define city diplomacy? Find the main structure of the definition sentence."
+      - "Why does the writer say city diplomacy supplements, rather than replaces, state diplomacy?"
+      - "How did city diplomacy develop from sister cities to city alliances?"
+      - "What are the three types, and which does the writer think is most effective?"
+      - "What limits does the writer name? How does public opinion come in?"
+      - "What is the writer's overall conclusion?"
+    goals:
+      - {id: g1, en: "Definition: exchange and co-operation carried out by city governments, in the city's name, with cities in other countries or international organisations, to achieve local interests and goals; the head of the long phrase is 交往与合作."}
+      - {id: g2, en: "Foreign affairs belong to central government and cities cannot sign treaties; cities supplement state diplomacy, being more flexible and practical where talks between states stall."}
+      - {id: g3, en: "After 1945 European cities formed sister/friendship cities for reconciliation; Chinese cities followed from the 1970s; in the 21st century, multilateral networks (e.g. C40, 2005) and a focus on climate change, because cities hold most people and emissions."}
+      - {id: g4, en: "Economic (investment, markets, tourism; exchange-rate risk), cultural (festivals, education) and policy (sharing experience, standards); policy co-operation is most effective but least visible."}
+      - {id: g5, en: "Limits: small cities lack resources ('big-city club'); costs fall on local taxpayers, so public support depends on relevance (survey: support for sharing governance experience, divided on spending on conferences); commitments are not binding."}
+      - {id: g6, en: "Conclusion: neither overestimate nor ignore it; a bottom-up route to global problems whose effectiveness depends on linking international co-operation to residents' real needs."}
+    rubric: tutor
+    max_turns: 10

@@ -1,0 +1,64 @@
+unit: 16
+assessment: true
+title: {zh: 回访, en: "Return visit"}
+hero: {image: unit16.jpg, alt: "Mr Zhou and his wife step out of a new glass lift and wave to Alex, who arrives with a gift bag while Director He smiles at the entrance."}
+
+intro:
+  en: |
+    This unit is a **formative assessment**: it helps you see what you can do after the course and what to
+    revise. There is no pass mark and no certificate, and nobody else sees your results.
+
+    You are Alex, back in Hangzhou in April 2028 for a two-week follow-up visit. The tasks draw on all
+    fifteen units:
+
+    - **Reading** and **Listening:** four texts and three recordings, marked automatically.
+    - **Writing:** a formal email and a short report, with automatic feedback.
+    - **Conversation:** one social and one professional role-play, with automatic feedback.
+    - **Can-do review:** rate yourself against the course aims.
+
+    Work without the vocabulary lists and grammar notes if you can, and do the tasks in any order. Your
+    **profile** at the end shows your results by skill and by unit, with links to the units and grammar
+    points worth revising. Your best score for each task counts, so you can try again later.
+
+can_do:
+  - id: ca1
+    en: "I can deal with most situations likely to arise while living and working at a Chinese university."
+    units: [2, 3, 4, 6, 8, 9]
+    skills: [reading, listening, speaking]
+  - id: ca2
+    en: "I can take part in work meetings and fieldwork conversations on familiar topics, give opinions and briefly explain the reasons for them."
+    units: [5, 7, 10, 13]
+    skills: [listening, speaking]
+  - id: ca3
+    en: "I can understand the main points of clear standard speech and of straightforward texts on familiar work and research topics."
+    units: [6, 11, 12, 14]
+    skills: [reading, listening]
+  - id: ca4
+    en: "I can write connected texts on familiar topics, including formal emails, short reports and summaries of other people's views."
+    units: [1, 2, 10, 13, 14, 15]
+    skills: [writing]
+  - id: ca5
+    en: "I can give a short prepared presentation and handle simple follow-up questions."
+    units: [12, 13]
+    skills: [speaking]
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 又回到了杭州, en: "Back in Hangzhou"}
+  lines:
+    - {speaker: narrator, zh: 2028年4月，Alex又回到了杭州。这次她要在运河大学访问两个星期，一方面回访运北小区，一方面跟陈教授商量新项目的申请。}
+    - {speaker: narrator, zh: 飞机降落的时候，正下着小雨。西湖边的柳树绿了，一切都还是那么熟悉。林晓这时候正在剑桥访问，可是他早就在微信上给她发了一长串“杭州回访须知”。}
+    - {speaker: narrator, zh: 这两个星期，她的日程排得满满的：去国际处办手续，到运北小区看新电梯，访问周大爷和别的居民，去住建局开会，还要写一份试点的报告。}
+    - {speaker: narrator, zh: 一年以前，她连菜单都看不懂；现在，她要用中文完成这些事情。她的中文到底怎么样了？这次回访就是一个好机会。}
+    - {speaker: narrator, zh: 现在，你就是Alex。}
+  glosses:
+    - [降落, jiàngluò, to land]
+    - [柳树, liǔshù, willow]
+    - [熟悉, shúxī, familiar]
+    - [一长串, yì cháng chuàn, a long string of]
+    - [须知, xūzhī, notes; things to know]
+    - [日程, rìchéng, schedule]
+    - [排, pái, to arrange]
+    - [菜单, càidān, menu]
+  audio: ep.mp3

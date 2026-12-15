@@ -1,0 +1,24 @@
+tasks:
+  - id: w1
+    title: {en: "A museum label", zh: 博物馆展品说明}
+    situation:
+      en: >-
+        A museum in Cambridge (or in your own town) is preparing Chinese labels for visitors from China. You
+        have been asked to write the label for one object.
+      zh: 剑桥（或者你所在城市）的一个博物馆正在为中国游客准备中文说明。博物馆请你为一件展品写说明。
+    task:
+      en: >-
+        Choose an object you know, real or from this unit (for example a terracotta soldier, a Song bowl or
+        a Roman coin). Write a label: what it is, when and where it was made, how it was found or reached
+        the museum, and why it is interesting or important. Use a written style with at least two of 于,
+        便, 于是, 当时, 此后 or 为⋯⋯所⋯⋯.
+      zh: 选一件你知道的展品（真实的，或者这个单元学过的，比如兵马俑、宋朝的碗、古罗马的钱币）。写一段说明：它是什么，什么时候、在哪里做的，是怎么被发现或者来到博物馆的，为什么有意思或者很重要。用书面语，至少用两个下面的词语：于、便、于是、当时、此后、为⋯⋯所⋯⋯。
+    length: {min: 120, max: 200}
+    rubric: response
+    target_language: [于, 便, 于是, 当时, 此后, 为⋯⋯所⋯⋯, 珍贵, 博物馆, 时期, 记载, 流传]
+    model_answer:
+      zh: |-
+        跪射俑
+        秦代（公元前221—前206年）
+        陶制，高一百二十厘米
+        这件陶俑出土于陕西西安附近的秦始皇陵兵马俑二号坑。他是一名弓箭手，单腿跪地，双手做出拿弓的样子，可惜弓已经没有了。当时，他身上画着鲜艳的颜色，出土以后，颜色一接触空气便掉了。他的发型和衣服都非常清楚，连鞋底上的花纹都能看到，可以看出秦代工匠的技术有多高。1974年，兵马俑被农民发现，此后便为世人所知。这件陶俑于2014年来到本馆展出。

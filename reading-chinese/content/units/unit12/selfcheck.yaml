@@ -1,0 +1,50 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: sentence_order
+    prompt: {en: "Put the sections of an empirical article in the usual order."}
+    sentences: [引言, 文献回顾, 研究设计, 研究发现, 讨论, 结语]
+    checked: [引言, 回顾, 设计, 研究发现, 结语, 研究]
+  - id: s-q2
+    type: matching
+    prompt: {en: "Match the forms with their meanings."}
+    pairs:
+      - [转引自, "quoted in"]
+      - [同上, "ibid."]
+      - ["［J］", "journal article"]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「有学者认为，户籍是主要障碍。」 Whose view is this?"}
+    options: ["another scholar's", "the author's", "the government's"]
+    answer: 0
+    checked: [户籍, 障碍]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "「这一观点不无道理。」 What is the writer's attitude?"}
+    options: ["partial agreement", "complete rejection", "no opinion"]
+    answer: 0
+    checked: [观点]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "「老城区房租较低，新区则较高。」 What does 则 do?"}
+    options: ["It contrasts the new district with the old town.", "It gives a reason.", "It means 'then' in a condition."]
+    answer: 0
+    checked: [城区, 新区]
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "「从访谈资料来看，⋯⋯」 What is the claim based on?"}
+    options: ["interviews", "a questionnaire", "earlier research"]
+    answer: 0
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "A survey at one point in time finds that A and B go together. Which conclusion is justified?"}
+    options: ["A and B are correlated.", "A causes B.", "B causes A."]
+    answer: 0
+  - id: s-q8
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [融入, "to fit in"]
+      - [归属感, "sense of belonging"]
+      - [面临, "to face"]
+      - [前提, "precondition"]

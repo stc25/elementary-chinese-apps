@@ -1,0 +1,96 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 租房信息, en: "Flat listings"}
+    lines:
+      - zh: 房子一：运河大学东门，桂花小区，两室一厅，面积七十平方，朝南，光线极好。去年刚装修，家具家电都有。小区安静，有电梯，门口二十四小时有保安。月租4500元，水电费另付。联系：孙先生（房东）。
+      - zh: 房子二：市中心，一室一厅，四十五平方，八楼，有电梯。交通极其方便，走到地铁站只要三分钟。房子比较旧，厨房小，没有冰箱。月租3800元，包水电费。
+      - zh: 房子三：郊区，三室两厅，一百二十平方，有两个大阳台，环境宁静。离运河大学坐公交车四十分钟。家具都是二手的，可以自己布置。月租3500元。通过中介租房，要交一个月房租做中介费。
+    glosses:
+      - [家电, jiādiàn, household appliances]
+      - [月租, yuèzū, monthly rent]
+      - [另付, lìng fù, paid separately]
+      - [包, bāo, to include]
+      - [一室一厅, yí shì yì tīng, one bedroom and a living room]
+      - [三室两厅, sān shì liǎng tīng, three bedrooms and two living rooms]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "Which flat is closest to the university?"}
+        options: [房子一, 房子二, 房子三]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 房子二的房租里有水电费。}
+        answer: true
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 房子二有一个很大的冰箱。}
+        answer: false
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "Which flat has the most space for the lowest rent, but costs an agent's fee?"}
+        options: [房子三, 房子一, 房子二]
+        answer: 0
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "What is the main advantage of flat 2?"}
+        options: [交通方便, 面积大, 刚装修过]
+        answer: 0
+
+  - id: r2
+    kind: notice
+    title: {zh: 租房合同（简化版）, en: "Rental contract (simplified)"}
+    lines:
+      - zh: 租房合同
+      - zh: 甲方（房东）：孙先生　　乙方（租客）：莫安（Alex Morgan）
+      - zh: 一、房子：杭州市桂花小区5号楼602室，两室一厅，面积七十平方。
+      - zh: 二、租期：一年，从九月十五日到明年九月十四日。
+      - zh: 三、房租：每月4200元，每三个月付一次。签合同时，乙方交一个月房租做押金。合同到期后，甲方把押金退还给乙方。
+      - zh: 四、水电费、煤气费、网费由乙方付；物业费由甲方付。
+      - zh: 五、维修：房子里的家具和设施坏了，由甲方负责修理；如果是乙方弄坏的，由乙方负责。乙方发现问题，要及时告诉甲方。
+      - zh: 六、乙方不能把房子再租给别人。乙方要是想提前搬走，得提前一个月告诉甲方。
+      - zh: 七、租期内甲方不能涨价。
+      - zh: 甲方签字：　　　　乙方签字：　　　　日期：
+    glosses:
+      - [简化版, jiǎnhuàbǎn, simplified version]
+      - [甲方, jiǎfāng, Party A (here: the landlord)]
+      - [乙方, yǐfāng, Party B (here: the tenant)]
+      - [租客, zūkè, tenant]
+      - [租期, zūqī, rental period]
+      - [押金, yājīn, deposit]
+      - [到期, dàoqī, to expire; come to an end]
+      - [退还, tuìhuán, to give back]
+      - [由, yóu, by (someone)]
+      - [网费, wǎngfèi, internet charges]
+      - [物业费, wùyèfèi, property management fee]
+    exercises:
+      - id: r2-q1
+        type: true_false
+        statement: {zh: 房租每个月付一次。}
+        answer: false
+        explanation: {en: "Point 3: 每三个月付一次, every three months."}
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "How much is the deposit?"}
+        options: [4200元, 8400元, 12600元]
+        answer: 0
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Who pays the property management fee?"}
+        options: [孙先生, 莫安, 中介]
+        answer: 0
+      - id: r2-q4
+        type: true_false
+        statement: {zh: 热水器自己坏了，应该由孙先生负责修理。}
+        answer: true
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "Alex wants to move out early. What must she do?"}
+        options: [提前一个月告诉孙先生, 把房子租给别人, 多付一个月房租]
+        answer: 0
+      - id: r2-q6
+        type: true_false
+        statement: {zh: 明年三月，孙先生可以把房租改成四千五。}
+        answer: false
+        explanation: {en: "Point 7: the landlord can't raise the rent during the rental period."}

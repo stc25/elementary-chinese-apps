@@ -1,0 +1,274 @@
+sets:
+  - id: v1
+    title: {zh: 考试和升学, en: "Exams and admission"}
+    words:
+      - word: 高考
+        pinyin: gāokǎo
+        pos: n.
+        en: "national university entrance exam"
+        example: {zh: 每年六月七号，全国的高中生参加高考。, en: "Every year on 7 June, high-school students all over the country sit the gaokao."}
+      - word: 报考
+        pinyin: bàokǎo
+        pos: v.
+        en: "to apply to sit an exam (for a school or university)"
+        example: {zh: 她打算报考北京的大学。, en: "She plans to apply to universities in Beijing."}
+      - word: 考场
+        pinyin: kǎochǎng
+        pos: n.
+        en: "examination hall; exam room"
+        example: {zh: 进考场的时候，不能带手机。, en: "You may not take a mobile phone into the exam room."}
+      - word: 笔试
+        pinyin: bǐshì
+        pos: n.
+        en: "written exam"
+        example: {zh: 笔试通过以后，还要参加面试。, en: "After passing the written exam, you also have to take an interview."}
+      - word: 面试
+        pinyin: miànshì
+        pos: n./v.
+        en: "interview (for a job or a place); to interview"
+        example: {zh: 明天上午我有一个面试，有点儿紧张。, en: "I have an interview tomorrow morning and I'm a bit nervous."}
+      - word: 试卷
+        pinyin: shìjuàn
+        pos: n.
+        en: "exam paper"
+        example: {zh: 老师把试卷发给了大家。, en: "The teacher handed out the exam papers."}
+      - word: 及格
+        pinyin: jígé
+        pos: v.
+        en: "to pass (a test, an exam)"
+        example: {zh: 上个星期的数学考试，全班同学都及格了。, en: "The whole class passed last week's maths test."}
+      - word: 录取
+        pinyin: lùqǔ
+        pos: v.
+        en: "to admit (to a school or university); to accept"
+        example: {zh: 他被一所有名的大学录取了。, en: "He was admitted to a famous university."}
+      - word: 招生
+        pinyin: zhāoshēng
+        pos: v.
+        en: "to recruit students; admissions"
+        example: {zh: 今年这所大学招生的人数比去年多。, en: "This university is taking more students this year than last year."}
+      - word: 升学
+        pinyin: shēngxué
+        pos: v.
+        en: "to go on to a higher school"
+        example: {zh: 在中国，升学的压力从小学就开始了。, en: "In China, the pressure to get into a good school starts in primary school."}
+      - word: 竞争
+        pinyin: jìngzhēng
+        pos: v./n.
+        en: "to compete; competition"
+        example: {zh: 好大学录取的人不多，竞争非常大。, en: "Good universities admit few students, so competition is fierce."}
+      - word: 激烈
+        pinyin: jīliè
+        pos: adj.
+        en: "fierce; intense"
+        example: {zh: 申请这个奖学金的人很多，竞争很激烈。, en: "Many people apply for this scholarship, so competition is intense."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[录取, "to admit (to university)"], [及格, "to pass (an exam)"], [笔试, "written exam"], [激烈, "fierce; intense"], [考场, "exam room"]]
+
+  - id: v2
+    title: {zh: 学位和课程, en: "Degrees and courses"}
+    words:
+      - word: 本科
+        pinyin: běnkē
+        pos: n.
+        en: "undergraduate (course or degree)"
+        example: {zh: 她本科在杭州读，硕士在英国读。, en: "She did her undergraduate degree in Hangzhou and her master's in Britain."}
+      - word: 研究生
+        pinyin: yánjiūshēng
+        pos: n.
+        en: "postgraduate student"
+        example: {zh: 他现在是中文系的研究生。, en: "He is now a postgraduate student in the Chinese department."}
+      - word: 硕士
+        pinyin: shuòshì
+        pos: n.
+        en: "master's degree; holder of a master's"
+        example: {zh: 在英国读硕士一般只要一年。, en: "A master's degree in Britain usually takes only one year."}
+      - word: 博士
+        pinyin: bóshì
+        pos: n.
+        en: "doctorate; PhD; doctor"
+        example: {zh: 读博士要写一篇很长的论文。, en: "For a PhD you have to write a very long thesis."}
+      - word: 学位
+        pinyin: xuéwèi
+        pos: n.
+        en: "(academic) degree"
+        example: {zh: 他在剑桥大学拿到了博士学位。, en: "He got his doctorate at the University of Cambridge."}
+      - word: 学分
+        pinyin: xuéfēn
+        pos: n.
+        en: "(course) credit"
+        example: {zh: 上本科一共要修一百六十个学分。, en: "An undergraduate degree requires 160 credits in all."}
+      - word: 必修
+        pinyin: bìxiū
+        pos: adj.
+        en: "compulsory (course)"
+        example: {zh: 这门课是必修课，每个学生都要上。, en: "This is a compulsory course, which every student must take."}
+      - word: 选修
+        pinyin: xuǎnxiū
+        pos: v./adj.
+        en: "to take as an elective; optional (course)"
+        example: {zh: 我这个学期选修了一门中国文化课。, en: "This term I'm taking an optional course in Chinese culture."}
+      - word: 申请
+        pinyin: shēnqǐng
+        pos: v./n.
+        en: "to apply (for); application"
+        example: {zh: 她申请了三所英国大学。, en: "She applied to three British universities."}
+      - word: 奖学金
+        pinyin: jiǎngxuéjīn
+        pos: n.
+        en: scholarship
+        example: {zh: 他拿到了奖学金，不用自己交学费。, en: "He got a full scholarship, so he doesn't have to pay fees himself."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[本科, undergraduate], [硕士, "master's degree"], [学分, credit], [必修, compulsory], [奖学金, scholarship]]
+
+  - id: v3
+    title: {zh: 学习和研究, en: "Study and research"}
+    words:
+      - word: 学科
+        pinyin: xuékē
+        pos: n.
+        en: "academic subject; discipline"
+        example: {zh: 中文和数学都是重要的学科。, en: "Chinese and maths are both important subjects."}
+      - word: 学术
+        pinyin: xuéshù
+        pos: n.
+        en: "learning; scholarship; academic"
+        example: {zh: 这本杂志只发表学术文章。, en: "This journal only publishes academic articles."}
+      - word: 讲座
+        pinyin: jiǎngzuò
+        pos: n.
+        en: "lecture (talk)"
+        example: {zh: 今天晚上有一个讲座，讲中国的教育。, en: "This evening there is a lecture on Chinese education."}
+      - word: 论文
+        pinyin: lùnwén
+        pos: n.
+        en: "thesis; dissertation; academic paper"
+        example: {zh: 他的论文写的是中国的教育改革。, en: "His dissertation is about education reform in China."}
+      - word: 学者
+        pinyin: xuézhě
+        pos: n.
+        en: scholar
+        example: {zh: 很多学者对这个问题有不同的看法。, en: "Many scholars have different views on this question."}
+      - word: 积累
+        pinyin: jīlěi
+        pos: v.
+        en: "to accumulate; to build up"
+        example: {zh: 学语言要每天积累新词。, en: "To learn a language you need to build up new words every day."}
+      - word: 专心
+        pinyin: zhuānxīn
+        pos: adj.
+        en: "concentrating; absorbed"
+        example: {zh: 他学习的时候很专心，别人叫他，他也没听到。, en: "He concentrates so hard when he studies that he doesn't hear people calling him."}
+      - word: 勤奋
+        pinyin: qínfèn
+        pos: adj.
+        en: "diligent; hard-working"
+        example: {zh: 她很勤奋，每天早上六点就起来读书。, en: "She is very hard-working and gets up at six every morning to study."}
+      - word: 补习
+        pinyin: bǔxí
+        pos: v.
+        en: "to take extra lessons; to have private tutoring"
+        example: {zh: 以前，很多孩子周末都要去补习。, en: "In the past, many children had to go to extra classes at the weekend."}
+      - word: 识字
+        pinyin: shízì
+        pos: v.
+        en: "to be able to read; to learn characters"
+        example: {zh: 在一百年以前，中国大多数人不识字。, en: "A hundred years ago, most people in China could not read."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[讲座, lecture], [论文, "thesis; paper"], [勤奋, diligent], [积累, "to build up"], [识字, "to be able to read"]]
+
+  - id: v4
+    title: {zh: 教育的目的和方法, en: "The aims and methods of education"}
+    words:
+      - word: 培养
+        pinyin: péiyǎng
+        pos: v.
+        en: "to train; to develop; to bring up"
+        example: {zh: 学校应该培养学生自己想问题的能力。, en: "Schools should develop students' ability to think for themselves."}
+      - word: 素质
+        pinyin: sùzhì
+        pos: n.
+        en: "quality; overall ability (of a person)"
+        example: {zh: 好的教育不只是考试，还要提高学生的素质。, en: "Good education isn't only about exams: it should also develop students as people."}
+      - word: 智力
+        pinyin: zhìlì
+        pos: n.
+        en: "intelligence; intellect"
+        example: {zh: 考试成绩不能完全说明一个孩子的智力。, en: "Exam results can't fully show a child's intelligence."}
+      - word: 鼓励
+        pinyin: gǔlì
+        pos: v.
+        en: "to encourage"
+        example: {zh: 老师鼓励我们多提问题。, en: "The teacher encourages us to ask lots of questions."}
+      - word: 教训
+        pinyin: jiàoxun
+        pos: n./v.
+        en: "lesson (learned from a mistake); to lecture, to tell off"
+        example: {zh: 这次没考好，是一个很好的教训。, en: "Doing badly in this exam was a good lesson."}
+      - word: 挑战
+        pinyin: tiǎozhàn
+        pos: n./v.
+        en: "challenge; to challenge"
+        example: {zh: 去国外读书对她来说是一个很大的挑战。, en: "Studying abroad is a big challenge for her."}
+      - word: 考核
+        pinyin: kǎohé
+        pos: v./n.
+        en: "to assess; to examine; assessment"
+        example: {zh: 公司每年都要考核员工的工作。, en: "The company assesses its staff's work every year."}
+      - word: 改革
+        pinyin: gǎigé
+        pos: v./n.
+        en: "to reform; reform"
+        example: {zh: 这几年，高考一直在改革。, en: "The gaokao has been reformed again and again in recent years."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[培养, "to develop; to train"], [鼓励, "to encourage"], [挑战, challenge], [改革, reform], [教训, "lesson (from a mistake)"]]
+
+recognition:
+  - {word: 科举, pinyin: kējǔ, en: "imperial civil-service examinations", text: r1}
+  - {word: 秀才, pinyin: xiùcai, en: "licentiate (lowest degree in the imperial exams); scholar", text: r1}
+  - {word: 举人, pinyin: jǔrén, en: "provincial graduate (second degree in the imperial exams)", text: r1}
+  - {word: 进士, pinyin: jìnshì, en: "metropolitan graduate (highest degree in the imperial exams)", text: r1}
+  - {word: 状元, pinyin: zhuàngyuan, en: "top scorer (in the imperial exams, now in the gaokao)", text: r1}
+  - {word: 八股文, pinyin: bāgǔwén, en: "eight-legged essay; rigid formulaic writing", text: r1}
+  - {word: 私塾, pinyin: sīshú, en: "old-style private school", text: r1}
+  - {word: 书院, pinyin: shūyuàn, en: "academy (traditional)", text: r1}
+  - {word: 金榜题名, pinyin: jīnbǎng tí míng, en: "to pass the imperial exams (name on the golden list)", text: r1}
+  - {word: 名落孙山, pinyin: míng luò Sūn Shān, en: "to fail an exam", text: r1}
+  - {word: 填报, pinyin: tiánbào, en: "to fill in and submit (e.g. university choices)", text: r1}
+  - {word: 应试教育, pinyin: yìngshì jiàoyù, en: "exam-oriented education", text: r1}
+  - {word: 素质教育, pinyin: sùzhì jiàoyù, en: "all-round (quality-oriented) education", text: r1}
+  - {word: 冲刺, pinyin: chōngcì, en: "to sprint; final push", text: r2}
+  - {word: 班主任, pinyin: bānzhǔrèn, en: "class teacher; form tutor", text: r2}
+  - {word: 题海, pinyin: tíhǎi, en: "a 'sea' of practice questions", text: r2}
+  - {word: 刷题, pinyin: shuātí, en: "to grind through practice questions", text: r2}
+  - {word: 学霸, pinyin: xuébà, en: "top student; swot", text: r2}
+  - {word: 科目, pinyin: kēmù, en: "(school) subject", text: r1}
+  - {word: 辅导, pinyin: fǔdǎo, en: "to coach; to tutor", text: r2}
+  - {word: 求学, pinyin: qiúxué, en: "to pursue one's studies", text: r3}
+  - {word: 攻读, pinyin: gōngdú, en: "to study for (a degree)", text: r3}
+  - {word: 就读, pinyin: jiùdú, en: "to attend (a school); to study at", text: r3}
+  - {word: 导师, pinyin: dǎoshī, en: "supervisor; tutor", text: r3}
+  - {word: 公立, pinyin: gōnglì, en: "public; state-run (school, university)", text: r3}
+  - {word: 文凭, pinyin: wénpíng, en: "diploma; qualification", text: r3}
+  - {word: 海归, pinyin: hǎiguī, en: "returnee from study or work abroad", text: r3}
+  - {word: 岳父, pinyin: yuèfù, en: "father-in-law (wife's father)", text: x1}
+  - {word: 功名, pinyin: gōngmíng, en: "official rank and fame (from passing the exams)", text: x1}
+  - {word: 重点学校, pinyin: zhòngdiǎn xuéxiào, en: "key (elite) school", text: l1}
+  - {word: 学区房, pinyin: xuéqūfáng, en: "flat in a good school's catchment area", text: l1}
+  - {word: 课外班, pinyin: kèwàibān, en: "after-school class", text: l1}
+  - {word: 双减, pinyin: shuāngjiǎn, en: "'double reduction' (less homework and tutoring), 2021 policy", text: l1}
+  - {word: 内卷, pinyin: nèijuǎn, en: "'involution'; pointless over-competition", text: l1}
+  - {word: 鸡娃, pinyin: jīwá, en: "to push one's children hard; pushy parenting", text: l1}
+  - {word: 寒窗, pinyin: hánchuāng, en: "(lit.) cold window; years of hard study", text: l2}

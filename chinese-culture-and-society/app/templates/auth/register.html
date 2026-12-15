@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Create an account{% endblock %}
+{% block content %}
+<section class="card card--narrow">
+  <h1>Create an account</h1>
+  <form method="post" class="form">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label for="name">Your name</label>
+    <input id="name" name="name" type="text" autocomplete="name" value="{{ form.name }}" required autofocus>
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" value="{{ form.email }}" required>
+    <label for="password">Password</label>
+    <p class="form__hint" id="password-hint">At least {{ min_length }} characters.</p>
+    <input id="password" name="password" type="password" autocomplete="new-password"
+           minlength="{{ min_length }}" aria-describedby="password-hint" required>
+    <label for="password2">Repeat the password</label>
+    <input id="password2" name="password2" type="password" autocomplete="new-password" required>
+    <button type="submit" class="button">Create account</button>
+  </form>
+  <p class="small">Only your name, email address and course progress are stored. Your writing and conversations
+    are used to give you feedback and are not kept.</p>
+  <p>Already registered? <a href="{{ url_for('auth.login') }}">Sign in</a>.</p>
+</section>
+{% endblock %}

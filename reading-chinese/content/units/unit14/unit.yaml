@@ -1,0 +1,36 @@
+unit: 14
+title: {zh: 文言在现代文中, en: "Classical Chinese inside modern texts"}
+hero:
+  image: unit14.jpg
+  alt: "An old thread-bound classic printed in vertical columns lies open beside a modern book with a quotation set off in its text, with a brush, an ink stone and a cup of tea."
+
+can_do:
+  - {id: cd1, en: "I can recognise a quotation from the classics (《论语》, 《孟子》, 《史记》) in a modern text and find out where it comes from."}
+  - {id: cd2, en: "I can read a short classical passage with the help of a modern Chinese translation and notes."}
+  - {id: cd3, en: "I can understand common chengyu in news and academic prose, and see how they are built."}
+  - {id: cd4, en: "I can explain why a modern writer quotes a classical text, and whether the quotation is used in its original sense."}
+
+intro:
+  id: in
+  genre: "Modern essays that quote the classics; classical passages with modern translations; chengyu"
+  theme: "Thought and history: Confucius, Mencius and the Records of the Grand Historian"
+  skill: "Recognising classical quotations and chengyu; reading with a translation and notes"
+  overview: |
+    Modern Chinese writing is full of Classical Chinese. Academic articles, speeches, newspaper
+    editorials and policy documents quote 《论语》 and 《孟子》, use four-character chengyu (成语) that come
+    from old stories, and borrow classical phrases such as 「以人为本」 or 「古为今用」. A reader who misses a
+    quotation misses part of the argument: the writer is appealing to an authority, or giving an old saying
+    a new meaning.
+
+    You do not need to learn Classical Chinese to read these passages. You need to **recognise** a quotation
+    when you see one (「子曰」, 「古人云」, quotation marks, a sudden change of style), and to use the tools that
+    Chinese readers use: a modern translation (译文), notes (注释) and dictionaries of chengyu.
+
+    The first text is a modern essay on 「和而不同」 that quotes the Analects and Mencius. The second puts
+    short passages from both books beside modern Chinese translations. The third collects chengyu from news
+    reports and academic prose. The extensive reading retells two stories from Sima Qian's 《史记》 and
+    introduces the historian himself.
+  questions:
+    - {en: "Do writers in your field quote classical or canonical texts? Why do they do it?"}
+    - {en: "What do you know about Confucius (孔子) and Mencius (孟子)?"}
+    - {en: "Do you know any chengyu? Where did you meet them?"}

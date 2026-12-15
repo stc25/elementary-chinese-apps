@@ -1,0 +1,91 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 在银行开户, en: "Opening an account at the bank"}
+    lines:
+      - {speaker: clerk, zh: 您好！请问您要办什么？}
+      - {speaker: alex, zh: 你好，我想开一个账户。}
+      - {speaker: clerk, zh: 好的。请把护照给我看一下。您有中国的手机号吗？}
+      - {speaker: alex, zh: 有，昨天刚办的。}
+      - {speaker: clerk, zh: 好。请先把这张表填一填。姓名、地址、手机号码都要填，地址写您现在住的地方就行。}
+      - {speaker: alex, zh: 好的……对不起，“工作单位”是什么意思？您能解释一下吗？}
+      - {speaker: clerk, zh: 就是您工作的地方，写“运河大学”就可以。另外，根据规定，外国人开户还得提供工作证明或者居留许可。}
+      - {speaker: alex, zh: 居留许可还在办，要等三个星期。工作证明……我没带。}
+      - {speaker: linxiao, zh: 不好意思，请问学校的邀请函可以吗？}
+      - {speaker: clerk, zh: 邀请函暂时不行，得是单位开的工作证明，上面要有学校的章。}
+      - {speaker: alex, zh: 那我明天去国际处开一个，再来办。}
+      - {speaker: clerk, zh: 好的。这张表您可以带回去，填好了明天直接交给我。我们营业到下午五点。}
+      - {speaker: alex, zh: 谢谢！还有一个问题：在你们银行往英国汇款方便吗？}
+      - {speaker: clerk, zh: 可以汇款，不过每次都要交手续费，一年共计也不能超过一定的数目。}
+      - {speaker: alex, zh: 明白了，谢谢您的解释。}
+    glosses:
+      - [单位, dānwèi, work unit; employer]
+      - [证明, zhèngmíng, certificate; proof]
+      - [章, zhāng, official stamp; seal]
+      - [手续费, shǒuxùfèi, handling fee]
+      - [超过, chāoguò, to exceed]
+      - [一定, yídìng, a certain]
+      - [数目, shùmù, amount]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "Why can't Alex open the account today?"}
+        options: [她没有工作证明, 她没有中国手机号, 她没带护照]
+        answer: 0
+      - id: l1-q2
+        type: true_false
+        statement: {zh: 地址要写Alex在英国的地址。}
+        answer: false
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "What did Lin Xiao suggest using instead?"}
+        options: [学校的邀请函, 居留许可, 校园卡]
+        answer: 0
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "Where will Alex get the document she needs?"}
+        options: [国际处, 银行, 派出所]
+        answer: 0
+      - id: l1-q5
+        type: true_false
+        statement: {zh: 银行营业到下午五点。}
+        answer: true
+      - id: l1-q6
+        type: true_false
+        statement: {zh: 往英国汇款不用交手续费。}
+        answer: false
+
+  - id: l2
+    kind: message
+    title: {zh: 赵老师的电话留言, en: "A phone message from Ms Zhao"}
+    lines:
+      - {speaker: zhao, zh: 莫安博士，您好！我是国际处的赵老师。您昨天交的登记表我看了，有一个小失误：护照号码少写了一位数字，麻烦您明天来国际处改正一下。}
+      - {speaker: zhao, zh: 另外，您要的工作证明已经开好了，共两份，一份中文的，一份英文的，明天可以一起拿。}
+      - {speaker: zhao, zh: 您的校园卡也办好了。第一次办卡是免费的，卡里还有学校给新老师的二百元吃饭补贴。}
+      - {speaker: zhao, zh: 我明天上午九点到十一点半在办公室。假如有什么问题，可以给我回电话。谢谢！}
+    glosses:
+      - [留言, liúyán, (left) message]
+      - [位, wèi, (measure word for digits)]
+      - [证明, zhèngmíng, certificate; proof]
+      - [份, fèn, copy (measure word for documents)]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "What mistake was on Alex's form?"}
+        options: [护照号码少写了一位, 地址写错了, 她没有签字]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 工作证明只有中文的。}
+        answer: false
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "How much meal allowance is on the campus card?"}
+        options: [二百元, 一百元, 二十元]
+        answer: 0
+      - id: l2-q4
+        type: true_false
+        statement: {zh: 赵老师明天上午在办公室。}
+        answer: true

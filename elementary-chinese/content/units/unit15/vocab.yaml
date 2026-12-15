@@ -1,0 +1,276 @@
+# Unit 15 vocabulary: 51 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 告别, en: "Saying goodbye"}
+    words:
+      - word: 告别
+        pinyin: gàobié
+        pos: v.
+        en: to say goodbye, to bid farewell
+        example: {zh: 走以前，Alex去运北小区跟大家告别。, en: "Before leaving, Alex went to the Yunbei estate to say goodbye to everyone."}
+      - word: 舍不得
+        pinyin: shěbude
+        pos: v.
+        en: to hate to part with, to be reluctant to (leave, spend, etc.)
+        example: {zh: 在杭州住了一年，真舍不得走。, en: "After a year in Hangzhou, I really hate to leave."}
+      - word: 后会有期
+        pinyin: hòu huì yǒu qī
+        pos: phr.
+        en: until we meet again (we will meet again some day)
+        example: {zh: 别难过，我们后会有期！, en: "Don't be sad, we'll meet again!"}
+      - word: 保重
+        pinyin: bǎozhòng
+        pos: v.
+        en: to take care of oneself
+        example: {zh: 路上小心，多保重！, en: "Have a safe journey, and take care!"}
+      - word: 欢送会
+        pinyin: huānsònghuì
+        pos: n.
+        en: farewell party
+        example: {zh: 陈教授为Alex开了一个欢送会。, en: "Prof. Chen held a farewell party for Alex."}
+      - word: 拥抱
+        pinyin: yōngbào
+        pos: v.
+        en: to hug, to embrace
+        example: {zh: 在机场，两个好朋友拥抱了很久。, en: "At the airport the two good friends hugged for a long time."}
+      - word: 眼泪
+        pinyin: yǎnlèi
+        pos: n.
+        en: tears
+        example: {zh: 看到这张照片，她的眼泪差点儿流下来。, en: "When she saw the photo, she almost cried."}
+      - word: 泪水
+        pinyin: lèishuǐ
+        pos: n.
+        en: tears (more written)
+        example: {zh: 告别的时候，大家的脸上都是泪水。, en: "When we said goodbye, everyone's faces were wet with tears."}
+      - word: 悲伤
+        pinyin: bēishāng
+        pos: adj.
+        en: sad, sorrowful
+        example: {zh: 告别的时候，大家都有点儿悲伤。, en: "When it was time to say goodbye, everyone was a little sad."}
+      - word: 心疼
+        pinyin: xīnténg
+        pos: v.
+        en: to feel sorry for, to love dearly; to hate to waste
+        example: {zh: 看你每天工作到半夜，我真心疼。, en: "It really hurts me to see you working until midnight every day."}
+      - word: 默默
+        pinyin: mòmò
+        pos: adv.
+        en: silently, quietly
+        example: {zh: 小张一直在默默地帮大家整理数据。, en: "Xiao Zhang has always been quietly helping everyone sort out the data."}
+      - word: 保持联系
+        pinyin: bǎochí liánxì
+        pos: phr.
+        en: to keep in touch
+        example: {zh: 回国以后，我们要常常保持联系。, en: "After you go home, let's keep in touch regularly."}
+
+  - id: v2
+    title: {zh: 感情, en: "Feelings"}
+    words:
+      - word: 激动
+        pinyin: jīdòng
+        pos: adj.
+        en: excited, moved, emotional
+        example: {zh: 她激动得说不出话来。, en: "She was so moved that she couldn't speak."}
+      - word: 兴奋
+        pinyin: xīngfèn
+        pos: adj.
+        en: excited
+        example: {zh: 听说要去剑桥，林晓兴奋极了。, en: "Lin Xiao was thrilled to hear he would be going to Cambridge."}
+      - word: 自豪
+        pinyin: zìháo
+        pos: adj.
+        en: proud
+        example: {zh: 我为我们这一年的成绩感到自豪。, en: "I'm proud of what we've achieved this year."}
+      - word: 光荣
+        pinyin: guāngróng
+        pos: adj./n.
+        en: glorious, honourable; honour
+        example: {zh: 能参加这个项目，我觉得很光荣。, en: "I feel honoured to have taken part in this project."}
+      - word: 感激
+        pinyin: gǎnjī
+        pos: v./adj.
+        en: to be grateful, grateful
+        example: {zh: 我非常感激大家这一年对我的帮助。, en: "I'm very grateful to everyone for their help this year."}
+      - word: 难忘
+        pinyin: nánwàng
+        pos: adj.
+        en: unforgettable
+        example: {zh: 这是我最难忘的一年。, en: "This has been the most unforgettable year of my life."}
+      - word: 想念
+        pinyin: xiǎngniàn
+        pos: v.
+        en: to miss (someone or something)
+        example: {zh: 回到剑桥以后，她常常想念杭州的朋友。, en: "After going back to Cambridge she often misses her friends in Hangzhou."}
+      - word: 珍惜
+        pinyin: zhēnxī
+        pos: v.
+        en: to treasure, to cherish
+        example: {zh: 我们要珍惜在一起的时间。, en: "We should treasure the time we have together."}
+      - word: 珍贵
+        pinyin: zhēnguì
+        pos: adj.
+        en: precious, valuable
+        example: {zh: 这张照片对我来说非常珍贵。, en: "This photo is very precious to me."}
+      - word: 微笑
+        pinyin: wēixiào
+        pos: v./n.
+        en: to smile; smile
+        example: {zh: 陈教授总是微笑着听大家说话。, en: "Prof. Chen always listens to people with a smile."}
+      - word: 温和
+        pinyin: wēnhé
+        pos: adj.
+        en: gentle, mild
+        example: {zh: 陈教授说话很温和，大家都喜欢他。, en: "Prof. Chen speaks gently, and everyone likes him."}
+      - word: 深处
+        pinyin: shēnchù
+        pos: n.
+        en: depths, the deepest part
+        example: {zh: 这些朋友会一直在我心里的深处。, en: "These friends will always be deep in my heart."}
+
+  - id: v3
+    title: {zh: 回顾这一年, en: "Looking back on the year"}
+    words:
+      - word: 回顾
+        pinyin: huígù
+        pos: v.
+        en: to look back on, to review
+        example: {zh: 回顾这一年，我学到了很多东西。, en: "Looking back on this year, I've learned a lot."}
+      - word: 体会
+        pinyin: tǐhuì
+        pos: v./n.
+        en: to learn from experience, to realise; personal understanding
+        example: {zh: 在中国工作了一年，我体会到了沟通的重要。, en: "Working in China for a year, I came to realise how important communication is."}
+      - word: 积累
+        pinyin: jīlěi
+        pos: v.
+        en: to accumulate, to build up
+        example: {zh: 这一年，我积累了很多做研究的经验。, en: "This year I've built up a lot of research experience."}
+      - word: 熟练
+        pinyin: shúliàn
+        pos: adj.
+        en: skilled, proficient
+        example: {zh: 现在她已经能熟练地用中文开会了。, en: "Now she can hold meetings in Chinese with ease."}
+      - word: 发挥
+        pinyin: fāhuī
+        pos: v.
+        en: to bring into play, to make full use of
+        example: {zh: 在这个项目里，每个人都发挥了自己的长处。, en: "In this project everyone made good use of their strengths."}
+      - word: 尽力
+        pinyin: jìnlì
+        pos: v.
+        en: to do one's best
+        example: {zh: 结果怎么样不重要，重要的是我们都尽力了。, en: "The result isn't important; what matters is that we all did our best."}
+      - word: 心理
+        pinyin: xīnlǐ
+        pos: n.
+        en: psychology, mentality, state of mind
+        example: {zh: 刚到杭州的时候，她心理上有很大的压力。, en: "When she first arrived in Hangzhou, she was under a lot of psychological pressure."}
+      - word: 真理
+        pinyin: zhēnlǐ
+        pos: n.
+        en: truth
+        example: {zh: 陈教授常说：“真理越讨论越清楚。”, en: "Prof. Chen often says, 'The more you discuss the truth, the clearer it becomes.'"}
+      - word: 信念
+        pinyin: xìnniàn
+        pos: n.
+        en: belief, conviction
+        example: {zh: 她有一个信念：研究要对社区有用。, en: "She has a firm belief: research should be useful to the community."}
+      - word: 友谊
+        pinyin: yǒuyì
+        pos: n.
+        en: friendship
+        example: {zh: 这一年，我们之间有了很深的友谊。, en: "This year a deep friendship grew between us."}
+      - word: 离不开
+        pinyin: líbukāi
+        pos: v.
+        en: cannot do without, to depend on
+        example: {zh: 项目的成功离不开大家的努力。, en: "The project's success depended on everyone's hard work."}
+
+  - id: v4
+    title: {zh: 展望未来, en: "Looking ahead"}
+    words:
+      - word: 未来
+        pinyin: wèilái
+        pos: n.
+        en: future
+        example: {zh: 未来我们还会有更多的合作。, en: "In the future we'll work together even more."}
+      - word: 前途
+        pinyin: qiántú
+        pos: n.
+        en: prospects, future (career)
+        example: {zh: 林晓这么努力，前途一定很好。, en: "Lin Xiao works so hard, he's sure to have a bright future."}
+      - word: 梦想
+        pinyin: mèngxiǎng
+        pos: n./v.
+        en: dream; to dream of
+        example: {zh: 他的梦想是当一名大学老师。, en: "His dream is to become a university teacher."}
+      - word: 渴望
+        pinyin: kěwàng
+        pos: v.
+        en: to long for, to yearn for
+        example: {zh: 很多老人渴望家里早点儿装上电梯。, en: "Many older residents long to have a lift put in soon."}
+      - word: 好运
+        pinyin: hǎoyùn
+        pos: n.
+        en: good luck
+        example: {zh: 祝你好运！, en: "Good luck!"}
+      - word: 回访
+        pinyin: huífǎng
+        pos: v./n.
+        en: to pay a return visit; return visit
+        example: {zh: 明年春天，Alex打算回杭州回访运北小区。, en: "Next spring Alex plans to come back to Hangzhou for a return visit to Yunbei."}
+      - word: 时机
+        pinyin: shíjī
+        pos: n.
+        en: opportunity, (right) moment
+        example: {zh: 现在是开始合作的好时机。, en: "Now is a good moment to start working together."}
+      - word: 此后
+        pinyin: cǐhòu
+        pos: n.
+        en: after this, from then on
+        example: {zh: 第一次议事会很成功，此后居民来得越来越多。, en: "The first residents' meeting went well; after that more and more residents came."}
+      - word: 从此
+        pinyin: cóngcǐ
+        pos: adv.
+        en: from then on, since then
+        example: {zh: 那次以后，她从此爱上了杭州。, en: "After that she fell in love with Hangzhou for good."}
+      - word: 依然
+        pinyin: yīrán
+        pos: adv.
+        en: still, as before
+        example: {zh: 过了这么久，西湖依然那么美。, en: "After all this time, West Lake is still as beautiful as ever."}
+
+  - id: v5
+    title: {zh: 虚词, en: "Function words"}
+    words:
+      - word: 再也
+        pinyin: zàiyě
+        pos: adv.
+        en: (with 不/没) never again, no longer
+        example: {zh: 学会用筷子以后，她再也不用叉子了。, en: "Once she learned to use chopsticks, she never used a fork again."}
+      - word: 再次
+        pinyin: zàicì
+        pos: adv.
+        en: once more, a second time
+        example: {zh: 我们希望明年再次见面。, en: "We hope to meet again next year."}
+      - word: 偶尔
+        pinyin: ǒu'ěr
+        pos: adv.
+        en: occasionally, once in a while
+        example: {zh: 她偶尔还会想起在运北小区的日子。, en: "Every now and then she still thinks of her days at Yunbei."}
+      - word: 替
+        pinyin: tì
+        pos: prep./v.
+        en: for, on behalf of; to take the place of
+        example: {zh: 请替我向周大爷问好。, en: "Please say hello to Mr Zhou for me."}
+      - word: 也好
+        pinyin: yěhǎo
+        pos: part.
+        en: may as well; (也好……也好) whether … or …
+        example: {zh: 不能见面，打个电话也好。, en: "If we can't meet, a phone call will do."}
+      - word: 难以
+        pinyin: nányǐ
+        pos: adv.
+        en: hard to, difficult to
+        example: {zh: 这一年的经历让人难以忘记。, en: "This year's experiences are hard to forget."}

@@ -1,0 +1,25 @@
+tasks:
+  - id: w1
+    title: {en: "Email to the team: action points"}
+    situation: {en: "After the first group meeting, Xiao Zhang is ill, so Prof. Chen asks you to send the team a short summary of what was agreed (see Reading 2 and Listening 1)."}
+    task:
+      en: >-
+        Write a short email to the research group. Say what the meeting decided about the research plan,
+        then list who is responsible for each task and the deadlines. Mention the change to the meeting
+        time, and end by inviting people to tell you if anything is missing or wrong.
+      zh: 给课题组写一封短邮件：说说会议对调研方案的决定，写清楚每项工作由谁负责、截止日期是哪天，说明组会时间的变化，最后请大家看看有没有漏掉或者写错的地方。
+    length: {min: 100, max: 180}
+    rubric: email
+    target_language: [由……负责, 并, 以及, 既……又……, 分为, 截止日期]
+    model_answer:
+      zh: |-
+        各位老师、同学：
+        大家好！今天的组会讨论并通过了调研方案。项目分为三个阶段，第一阶段我们先采访居民，再设计问卷，这样既能节约时间，又能让问卷更有针对性。
+        分工如下：
+        1. 联系社区、安排考察由陈老师负责，10月9日以前落实时间；
+        2. 采访居民由我负责，林晓协助，10月20日以前完成；
+        3. 问卷设计由林晓和小王负责，截止日期是10月31日；
+        4. 数据统计以及会议纪要由小张负责。
+        另外，从下周起，组会改为每周二上午九点。
+        如果有漏掉或者写错的地方，请告诉我。谢谢！
+        莫安

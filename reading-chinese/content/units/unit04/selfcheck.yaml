@@ -1,0 +1,51 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: multiple_choice
+    prompt: {en: "「所谓A，是指B」 What does B give you?"}
+    options: ["the meaning of A", "the cause of A", "an example of A"]
+    answer: 0
+    checked: [所谓, 是指]
+  - id: s-q2
+    type: multiple_choice
+    prompt: {en: "「这种病是由细菌引起的。」 What causes the illness?"}
+    options: ["bacteria", "a virus", "the weather"]
+    answer: 0
+  - id: s-q3
+    type: select_word
+    prompt: {en: "「由于睡眠不足，他白天常常很困，因此工作效率很低。」 Which word introduces the result?"}
+    tokens: [由于, 睡眠不足，, 他白天常常很困，, 因此, 工作效率很低。]
+    answer: 3
+    checked: [不足, 困, 效率]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "「脑炎」 What is it most likely to be?"}
+    options: ["inflammation of the brain", "a brain doctor", "a brain cell"]
+    answer: 0
+    checked: [脑炎]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "A character with 钅 on the left is probably about …"}
+    options: ["a metal", "an illness", "water"]
+    answer: 0
+    checked: [钅]
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [维生素, "vitamin"]
+      - [污染, "pollution"]
+      - [导致, "to lead to"]
+      - [患者, "patient"]
+      - [改善, "to improve"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "「人体需要的微量元素，如铁、锌等」 What do 如 and 等 tell you about 微量元素?"}
+    options: ["Iron and zinc are examples of them.", "They are the opposite of iron and zinc.", "Iron and zinc cause them."]
+    answer: 0
+    checked: [微量元素, 如, 铁, 锌, 人体]
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "You guessed a word's meaning from its parts. What should you do next?"}
+    options: ["Check that the guess fits the sentence and the rest of the text.", "Always look it up at once.", "Ignore the context."]
+    answer: 0

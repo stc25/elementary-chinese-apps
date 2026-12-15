@@ -1,0 +1,138 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 征稿通知, en: "Call for papers"}
+    lines:
+      - zh: 《城市与社区》2027年专刊征稿通知
+      - zh: 专刊主题：社区更新中的居民参与
+      - zh: 近年来，老旧小区改造在全国各地推行，居民参与成为一个重要的研究题材。为了促进学术交流，本刊将于2027年9月出版专刊，欢迎各位学者投稿。
+      - zh: 一、征稿范围：居民参与的模式和机制；社区协商与治理；老龄化与社区更新；国内外案例研究和比较研究。
+      - zh: 二、稿件要求：论文须为没有发表过的原创成果，字数一般为一万到一万五千字。请附中文摘要（300字左右）和三到五个关键词。参考文献的格式请参考本刊网站。
+      - zh: 三、学术规范：本刊坚持学术诚信，所有稿件都要经过查重。一旦发现抄袭等违规行为，将立即退稿。
+      - zh: 四、审稿：本刊实行双向匿名审稿，审稿时间一般为六到八周。
+      - zh: 五、截稿时间：2027年4月30日。请通过本刊网站在线投稿，以便编辑部及时处理。
+      - zh: 《城市与社区》编辑部　2027年2月
+    glosses:
+      - [征稿通知, zhēnggǎo tōngzhī, call for papers]
+      - [征稿, zhēnggǎo, to call for papers]
+      - [专刊, zhuānkān, special issue]
+      - [主题, zhǔtí, theme]
+      - [社区更新, shèqū gēngxīn, community renewal]
+      - [近年来, jìnnián lái, in recent years]
+      - [全国各地, quánguó gèdì, all over the country]
+      - [学术交流, xuéshù jiāoliú, academic exchange]
+      - [本刊, běn kān, this journal]
+      - [将于, jiāng yú, will (on a date)]
+      - [学者, xuézhě, scholar]
+      - [范围, fànwéi, scope]
+      - [与, yǔ, and]
+      - [比较研究, bǐjiào yánjiū, comparative study]
+      - [稿件, gǎojiàn, manuscript]
+      - [须, xū, must]
+      - [原创, yuánchuàng, original]
+      - [成果, chéngguǒ, research output]
+      - [附, fù, to attach]
+      - [关键词, guānjiàncí, key words]
+      - [格式, géshi, format]
+      - [网站, wǎngzhàn, website]
+      - [学术规范, xuéshù guīfàn, academic standards]
+      - [坚持, jiānchí, to uphold]
+      - [查重, cháchóng, plagiarism check]
+      - [抄袭, chāoxí, plagiarism]
+      - [行为, xíngwéi, behaviour]
+      - [立即, lìjí, immediately]
+      - [退稿, tuìgǎo, to reject a manuscript]
+      - [实行, shíxíng, to practise]
+      - [双向匿名, shuāngxiàng nìmíng, double-blind]
+      - [截稿, jiégǎo, deadline (for submissions)]
+      - [在线, zàixiàn, online]
+      - [编辑部, biānjíbù, editorial office]
+      - [处理, chǔlǐ, to handle]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What is the theme of the special issue?"}
+        options: [社区更新中的居民参与, 城市交通, 古镇旅游]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "How long should the abstract be?"}
+        options: [三百字左右, 一万字, 三到五个字]
+        answer: 0
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 已经发表过的论文也可以投稿。}
+        answer: false
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "What happens if plagiarism is found?"}
+        options: [马上退稿, 让作者修改, 先发表再说]
+        answer: 0
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "When is the deadline?"}
+        options: [2027年4月30日, 2027年9月, 2027年2月]
+        answer: 0
+
+  - id: r2
+    kind: article
+    title: {zh: 审稿意见, en: "Reviewers' comments"}
+    lines:
+      - zh: 稿件编号：CS-2027-0418　题目：老旧小区改造中居民参与的差距：基于杭州运北小区的案例研究
+      - zh: 编辑部意见：修改后录用。请作者依据审稿人的意见认真修改，并在三十天内提交修改稿和修改说明。
+      - zh: 审稿人一：本文题目有意义，数据扎实，结构清楚。作者把问卷和访谈结合起来，从而比较全面地呈现了居民参与的现状。建议：一、文献部分需要更新，最近三年国内的相关研究引用得太少；二、第四部分对“愿意参与和实际参与之间的差距”的原因分析还不够深入，建议加以补充。
+      - zh: 审稿人二：本文的发现对社区治理有一定的参考价值，特别是关于租房居民参与的讨论很有启发。然而，研究只依据一个小区的数据，因而结论的代表性有限，建议作者在讨论部分说明这一点。此外，图三和表二的数据似乎没有对应起来，请作者核对。参考文献的格式也需要按照本刊的要求修改。
+    glosses:
+      - [稿件编号, gǎojiàn biānhào, manuscript number]
+      - [题目, tímù, title]
+      - [基于, jīyú, based on]
+      - [本文, běnwén, this paper]
+      - [修改后录用, xiūgǎi hòu lùyòng, accept with revisions]
+      - [天内, tiān nèi, within … days]
+      - [提交, tíjiāo, to submit]
+      - [修改稿, xiūgǎigǎo, revised manuscript]
+      - [修改说明, xiūgǎi shuōmíng, response to reviewers]
+      - [意义, yìyì, significance]
+      - [扎实, zhāshi, solid]
+      - [结合, jiéhé, to combine]
+      - [全面, quánmiàn, comprehensive(ly)]
+      - [现状, xiànzhuàng, current situation]
+      - [相关, xiāngguān, related]
+      - [实际, shíjì, actual]
+      - [深入, shēnrù, in-depth]
+      - [补充, bǔchōng, to add to]
+      - [价值, jiàzhí, value]
+      - [代表性, dàibiǎoxìng, representativeness]
+      - [有限, yǒuxiàn, limited]
+      - [图三, tú sān, Figure 3]
+      - [表二, biǎo èr, Table 2]
+      - [核对, héduì, to check]
+      - [格式, géshi, format]
+      - [按照, ànzhào, according to]
+      - [本刊, běn kān, this journal]
+    checked: [CS, "0418"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What is the editors' decision?"}
+        options: [修改后录用, 直接录用, 不能发表]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "What does Reviewer 1 say about the literature section?"}
+        options: [需要更新，引用最近的国内研究太少, 写得太长, 没有问题]
+        answer: 0
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 审稿人二觉得关于租房居民的讨论很有启发。}
+        answer: true
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "What limitation does Reviewer 2 point out?"}
+        options: [只依据一个小区的数据, 问卷太少, 访谈太多]
+        answer: 0
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What problem is there with Figure 3 and Table 2?"}
+        options: [数据似乎没有对应起来, 颜色太多, 没有标题]
+        answer: 0

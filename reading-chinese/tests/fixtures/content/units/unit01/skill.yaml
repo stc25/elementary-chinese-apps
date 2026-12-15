@@ -1,0 +1,12 @@
+points:
+  - title: {zh: 固定格式, en: "Reading set formulas"}
+    explanation: |
+      Public texts use a small set of formulas such as 「请勿」 (please do not).
+    examples:
+      - {zh: 请勿吸烟。, en: "Please do not smoke."}
+    exercises:
+      - id: sk-q1
+        type: multiple_choice
+        prompt: {en: "A sign says 请勿拍照. What should you not do?"}
+        options: ["take photos", "eat", "talk"]
+        answer: 0

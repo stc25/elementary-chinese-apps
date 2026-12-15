@@ -1,0 +1,36 @@
+roleplays:
+  - id: c1
+    character: ma
+    title: {en: "Interviewing a resident who opposes the lift"}
+    situation:
+      en: >-
+        A few days after the meeting, Director He has arranged for you to interview Master Ma, the
+        ground-floor resident who is against the lift. Find out his reasons in detail, summarise them back
+        to him to check you have understood, and ask what might change his mind.
+    learner_role: {en: "You are Alex (莫安), a Cambridge postdoc on the urban renewal project. You are neutral: your job is to understand, not to persuade."}
+    goals:
+      - {id: g1, en: "Explain the purpose of the interview and that it is anonymous."}
+      - {id: g2, en: "Ask about his reasons and concerns."}
+      - {id: g3, en: "Summarise his views back to him to check you have understood (e.g. 在您看来……, 您的意思是……)."}
+      - {id: g4, en: "Ask what would make the plan acceptable to him."}
+    character_brief: |
+      You are Master Ma (马师傅), mid-60s, a retired bus driver who has lived on the ground floor of Building
+      3, Yunbei estate (运北小区), for over thirty years with your wife. You speak plain, blunt, informal
+      Mandarin in short sentences, call Alex 莫老师 or 小莫, and use 你. You are a bit wary at first ("你们
+      是不是来说服我的？") but warm up if she listens and doesn't try to persuade you.
+      Your reasons, given ONE or TWO at a time when asked, not all at once: the planned lift shaft is right
+      in front of your living-room window and will block the sunlight (your wife grows flowers there);
+      noise from the lift day and night; people waiting for the lift will look straight into your flat;
+      you worry the flat will be worth less; nobody has said who pays for maintenance later. You are NOT
+      against older people: you sympathise with Old Mr Zhou (周大爷) and say so. You felt the meeting
+      treated your worries as selfish.
+      When she summarises your views, confirm what is right and correct anything she gets wrong or leaves
+      out. If she asks what would change your mind: moving the lift to the side of the building so it
+      doesn't face your window, a written agreement on maintenance costs, and some compensation from the
+      upper floors (e.g. paying for new double-glazed windows). With those you would "think about it"
+      (可以考虑), but don't fully agree.
+      If she argues for the lift or tries to persuade you, become curt: "你也是来说服我的吧？"
+    opening_line: {zh: 莫老师是吧？何主任说你要问我电梯的事。先说好，我还是那个意见。}
+    target_language: [在您看来, 您的意思是……, 尽管……但是……, 一般来说, 甚至, 顾虑]
+    max_turns: 12
+    rubric: conversation

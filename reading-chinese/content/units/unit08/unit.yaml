@@ -1,0 +1,38 @@
+unit: 8
+title: {zh: 繁体字, en: "Traditional characters"}
+hero:
+  image: unit08.jpg
+  alt: "Three young people look at a book together on a rainy evening street in Taipei, with a steaming food stall, glowing shop signs and parked scooters."
+
+can_do:
+  - {id: cd1, en: "I can read a short news item or notice in traditional characters, using the simplification rules and the context."}
+  - {id: cd2, en: "I can recognise the commonest Taiwan and Hong Kong words (捷運, 軟體, 的士) and tell a Taiwan, Hong Kong or mainland text apart."}
+  - {id: cd3, en: "I can follow Taiwan and Hong Kong conventions: 「」 quotation marks, ROC years, and the commonest written Cantonese words (係, 唔, 嘅, 咗)."}
+  - {id: cd4, en: "I can compare two reports of the same story and describe the differences in English."}
+
+intro:
+  id: in
+  genre: "Taiwan and Hong Kong news, notices and articles"
+  theme: "Taiwan and Hong Kong: universities, cities, everyday life"
+  skill: "Reading traditional characters"
+  overview: |
+    Traditional characters (繁體字; in Taiwan 正體字) are used in Taiwan, Hong Kong and Macao, in many
+    overseas Chinese communities, and in most Chinese texts printed before the 1950s. If you want to read
+    Taiwan or Hong Kong news, older books or many academic sources, you need them.
+
+    The good news is that you already know most of them. Simplification was systematic: about a third
+    of common characters changed, and most of those changed in a regular way. A simplified component
+    stands for a fuller one: 「讠」 is 「言」 (说 → 說), 「门」 is 「門」, 「钅」 is 「金」, 「贝」 is
+    「貝」. Learn a dozen of these rules and a few hundred characters become readable at once.
+
+    Reading Taiwan and Hong Kong texts also means meeting different **words** (Taiwan 「捷運」 and Hong
+    Kong 「港鐵」 for the metro, 「軟體」 for software), different **conventions** (「」 for quotation
+    marks, years counted from 1912 in Taiwan) and, in informal Hong Kong writing, some **Cantonese**.
+
+    From this unit on, texts are sometimes written in traditional characters. The *Characters* switch in
+    the header shows any text in either form, but try to read as written first and use the switch only
+    to check.
+  questions:
+    - {en: "Which simplified components do you think stand for 言, 門 and 金?"}
+    - {en: "Why can't 发 always be converted back to one traditional character?"}
+    - {en: "What clues tell you that a text comes from Taiwan, Hong Kong or the mainland?"}

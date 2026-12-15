@@ -1,0 +1,282 @@
+texts:
+  - id: e1
+    kind: essay
+    genre: "Commentary 1 of 2"
+    title: {zh: “躺平”是对内卷的理性回应, en: "'Lying flat' is a rational response to involution"}
+    source: "Written for the course; the commentator is fictional. The two commentaries take opposite sides of the same question."
+    before: |
+      Two commentators answer the same question: is 「躺平」 ("lying flat", opting out of intense
+      competition) a reasonable choice? Read this one for its thesis and its reasons. Then read the
+      second, and compare.
+    lines:
+      - {zh: “躺平”是对内卷的理性回应, heading: true}
+      - {who: 评论员, zh: 苏晴}
+      - zh: 这几年，“内卷”和“躺平”成了中国年轻人最常说的两个词。所谓内卷，是指在资源有限的情况下，大家不得不付出越来越多的努力，但是每个人得到的回报并没有增加，甚至还减少了。比如，一个班的学生都去补课，结果大家的分数都提高了，可是考上好大学的人数并没有变；一个公司的员工都主动加班，结果加班成了“规矩”，谁不加班谁就显得不努力。
+      - zh: 在一些互联网公司，“996”——也就是早上九点上班、晚上九点下班、一周工作六天——一度成了普遍现象。2021年，人力资源和社会保障部和最高人民法院公布了一批典型案例，明确指出“996”违反了法律关于工作时间的规定。可见，内卷不只是一种感受，也有它的制度原因。
+      - zh: 2021年，一位网友在网上发帖说，自己不买房、不买车，只做一些简单的工作，过一种要求很低的生活。这个帖子很快引起了大量讨论，“躺平”一词从此流行起来。很多人指责躺平的年轻人消极、懒惰、没有责任感。笔者却认为，躺平在很大程度上是对内卷的一种理性回应。
+      - zh: 首先，躺平是一种对“无意义竞争”的拒绝。在内卷的环境中，个人的努力往往只是为了不被别人超过，而不是为了创造新的价值。当一个人发现，自己每天加班到深夜，换来的只是领导的一句“大家都这样”，他选择不再参加这场比赛，难道不是很正常的吗？换言之，躺平的人并不是不愿意工作，而是不愿意为没有意义的竞争付出健康和时间。
+      - zh: 其次，躺平反映了价值观的变化。上一代人经历过物质缺乏的年代，因而把买房、买车、升职视为成功的标准。然而，今天的很多年轻人在相对富足的环境中长大，他们更关心的是自己的感受：工作是否有意义，生活是否有时间留给家人、朋友和爱好。在他们看来，成功不只有一种样子。这种变化不应该被看成“堕落”，而应该被看成社会进步的一种表现。
+      - zh: 笔者认识一位年轻人，他在大城市的一家公司工作了五年，几乎每天加班，身体越来越差。后来，他辞职回到家乡的小城，找了一份收入不高、但很少加班的工作，周末可以陪父母、种菜、看书。他说：“我没有躺下，我只是换了一种活法。”
+      - zh: 再次，躺平也是对健康的保护。过度加班带来的身体和心理问题，近年来已经引起了越来越多的关注。不少年轻人在二三十岁就出现了失眠、焦虑等症状。与其拿健康去换一份看起来体面的工作，不如过一种简单而健康的生活。
+      - zh: 当然，躺平也有不同的样子。有人是完全退出竞争，有人只是不再追求“更多”，在工作和生活之间找到平衡。后一种，也许更接近大多数年轻人的真实想法：他们想要的不是不工作，而是一种有尊严、有余地的生活。
+      - zh: 有人会说，如果每个人都躺平，社会就无法发展了。这种担心是可以理解的，但是并没有足够的论据。事实上，大多数说自己“躺平”的年轻人仍然在工作，在纳税，在照顾家人。他们拒绝的不是工作本身，而是不合理的工作方式。
+      - zh: 因此，社会与其批评年轻人躺平，不如认真听一听他们的声音。躺平像一面镜子，照出的不是年轻人的问题，而是内卷的问题。只有减少无意义的竞争，让努力得到合理的回报，年轻人才会愿意“站起来”。
+    checked: [苏, 卷, 义, 职, 房, 帖, 在内, 无意, 有意, 多年, 一代, 一面, 法, 批, 感, 躺]
+    glosses:
+      - [看成, "kànchéng", "to regard as"]
+      - [几乎, "jīhū", "almost"]
+      - [苏晴, "Sū Qíng", "Su Qing (a fictional commentator)"]
+      - [回应, "huíyìng", "response"]
+      - [资源, "zīyuán", "resources"]
+      - [有限, "yǒuxiàn", "limited"]
+      - [不得不, "bùdébù", "to have to"]
+      - [付出, "fùchū", "to put in, to pay"]
+      - [回报, "huíbào", "return, reward"]
+      - [减少, "jiǎnshǎo", "to decrease"]
+      - [员工, "yuángōng", "staff"]
+      - [主动, "zhǔdòng", "voluntarily"]
+      - [规矩, "guīju", "rule, norm"]
+      - [显得, "xiǎnde", "to seem"]
+      - [互联网, "hùliánwǎng", "internet"]
+      - [一度, "yídù", "for a time"]
+      - [普遍, "pǔbiàn", "widespread"]
+      - [现象, "xiànxiàng", "phenomenon"]
+      - [人力资源和社会保障部, "Rénlì Zīyuán hé Shèhuì Bǎozhàng Bù", "Ministry of Human Resources and Social Security"]
+      - [最高人民法院, "Zuìgāo Rénmín Fǎyuàn", "Supreme People's Court"]
+      - [公布, "gōngbù", "to publish"]
+      - [批, "pī", "batch"]
+      - [典型案例, "diǎnxíng ànlì", "typical cases (as legal guidance)"]
+      - [明确, "míngquè", "clearly"]
+      - [违反, "wéifǎn", "to violate"]
+      - [法律, "fǎlǜ", "law"]
+      - [关于, "guānyú", "on, concerning"]
+      - [制度, "zhìdù", "institutional, system"]
+      - [网友, "wǎngyǒu", "internet user"]
+      - [发帖, "fā tiě", "to post (online)"]
+      - [帖子, "tiězi", "post"]
+      - [大量, "dàliàng", "a great deal of"]
+      - [讨论, "tǎolùn", "discussion"]
+      - [从此, "cóngcǐ", "from then on"]
+      - [流行, "liúxíng", "to become popular"]
+      - [消极, "xiāojí", "negative, passive"]
+      - [懒惰, "lǎnduò", "lazy"]
+      - [责任感, "zérèngǎn", "sense of responsibility"]
+      - [程度, "chéngdù", "extent, degree"]
+      - [无意义, "wú yìyì", "meaningless"]
+      - [拒绝, "jùjué", "refusal"]
+      - [往往, "wǎngwǎng", "often"]
+      - [超过, "chāoguò", "to overtake"]
+      - [创造, "chuàngzào", "to create"]
+      - [价值, "jiàzhí", "value"]
+      - [深夜, "shēnyè", "late at night"]
+      - [领导, "lǐngdǎo", "boss"]
+      - [难道, "nándào", "surely (in a rhetorical question)"]
+      - [健康, "jiànkāng", "health"]
+      - [反映, "fǎnyìng", "to reflect"]
+      - [价值观, "jiàzhíguān", "values"]
+      - [上一代, "shàng yí dài", "the previous generation"]
+      - [经历, "jīnglì", "to live through"]
+      - [物质, "wùzhì", "material"]
+      - [缺乏, "quēfá", "shortage"]
+      - [年代, "niándài", "era"]
+      - [升职, "shēngzhí", "to be promoted"]
+      - [相对, "xiāngduì", "relatively"]
+      - [富足, "fùzú", "well-off"]
+      - [感受, "gǎnshòu", "feelings"]
+      - [是否, "shìfǒu", "whether"]
+      - [看来, "kànlái", "in (someone's) view"]
+      - [样子, "yàngzi", "form, shape"]
+      - [堕落, "duòluò", "moral decline"]
+      - [进步, "jìnbù", "progress"]
+      - [表现, "biǎoxiàn", "sign, expression"]
+      - [家乡, "jiāxiāng", "home town"]
+      - [陪, "péi", "to keep company"]
+      - [活法, "huófǎ", "way of living"]
+      - [再次, "zàicì", "third (in a list), again"]
+      - [过度, "guòdù", "excessive"]
+      - [近年来, "jìnnián lái", "in recent years"]
+      - [关注, "guānzhù", "attention"]
+      - [症状, "zhèngzhuàng", "symptom"]
+      - [体面, "tǐmiàn", "respectable"]
+      - [退出, "tuìchū", "to withdraw from"]
+      - [追求, "zhuīqiú", "to pursue"]
+      - [之间, "zhījiān", "between"]
+      - [平衡, "pínghéng", "balance"]
+      - [尊严, "zūnyán", "dignity"]
+      - [余地, "yúdì", "room, leeway"]
+      - [无法, "wúfǎ", "unable"]
+      - [足够, "zúgòu", "enough"]
+      - [事实上, "shìshí shang", "in fact"]
+      - [纳税, "nàshuì", "to pay tax"]
+      - [照顾, "zhàogù", "to look after"]
+      - [本身, "běnshēn", "itself"]
+      - [合理, "hélǐ", "reasonable"]
+      - [方式, "fāngshì", "way"]
+      - [批评, "pīpíng", "to criticise"]
+      - [声音, "shēngyīn", "voice"]
+      - [镜子, "jìngzi", "mirror"]
+      - [照, "zhào", "to reflect"]
+      - [不再, "bú zài", "no longer"]
+      - [却, "què", "however"]
+      - [而是, "ér shì", "but rather"]
+      - [而, "ér", "and, but"]
+      - [担心, "dānxīn", "worry"]
+      - [选择, "xuǎnzé", "to choose; choice"]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "What is Su Qing's thesis?"}
+        options: ["Lying flat is largely a rational response to involution.", "Lying flat is laziness.",
+                  "Young people should work harder."]
+        answer: 0
+      - id: e1-q2
+        type: matching
+        prompt: {en: "Match each reason with its point."}
+        pairs:
+          - ["首先", "refusing pointless competition"]
+          - ["其次", "a change in values"]
+          - ["再次", "protecting health"]
+      - id: e1-q3
+        type: multiple_choice
+        prompt: {en: "How does she answer the objection that society cannot develop if everyone lies flat?"}
+        options: ["Most people who say they lie flat still work, pay tax and look after their families.",
+                  "She agrees with it.", "She says development is not important."]
+        answer: 0
+
+  - id: e2
+    kind: essay
+    genre: "Commentary 2 of 2"
+    title: {zh: 躺平解决不了内卷的问题, en: "Lying flat won't solve involution"}
+    source: "Written for the course; the commentator is fictional."
+    before: |
+      The second commentator takes the opposite side. Notice what this writer **agrees** with in the
+      first commentary (固然⋯⋯) before saying where they differ.
+    lines:
+      - {zh: 躺平解决不了内卷的问题, heading: true}
+      - {who: 评论员, zh: 高岩}
+      - zh: 最近，有评论认为，“躺平”是年轻人对内卷的理性回应。对于这种看法，笔者只能同意一半。
+      - zh: 内卷固然让人疲惫，无意义的竞争也确实应该减少。年轻人有权利选择自己的生活方式，社会也不应该用一种标准去衡量所有人。在这一点上，笔者和“躺平派”并没有分歧。分歧在于：躺平能不能解决内卷的问题？笔者的回答是：不能。
+      - zh: 第一，躺平只是个人的选择，改变不了竞争的规则。一个人躺平了，竞争并不会因此消失，只是把机会让给了别人。今天你选择不加班，明天公司就可能招一个愿意加班的人来代替你。由此可见，躺平最多只能让个人暂时离开竞争，却无法让竞争变得更合理。
+      - zh: 第二，躺平的代价往往要在很多年以后才会出现。二十五岁时选择一份简单、轻松的工作，也许感觉很自由；可是到了四十岁，如果没有积累起足够的技能和经验，一旦行业发生变化，可选择的路反而更少了。年轻时的“躺平”，很可能变成中年时的“被动”。
+      - zh: 何况，现在很多行业变化很快，人工智能正在代替一些简单的工作。在这样的时代，停止学习的人，面临的风险只会更大。躺平看起来安全，其实可能是最不安全的选择。
+      - zh: 第三，社会的发展离不开年轻人的创造力。中国这几十年的发展，靠的正是一代又一代人的努力。反之，如果年轻人普遍失去了奋斗的动力，受影响的不只是经济，还有每一个人的生活。
+      - zh: 当然，反对躺平，并不等于赞成内卷。努力和内卷不是一回事：内卷是大家在同一条路上拼命，结果谁也没有得到更多；真正的努力，是去学新的东西，做新的事情，创造新的价值。值得注意的是，很多人嘴上说“躺平”，其实只是一种自嘲，是在压力之下给自己找一点儿轻松，并不是真的放弃了。
+      - zh: 笔者的一位朋友在一家设计公司工作。几年前，公司里也是天天加班。后来，几位年轻的设计师一起向公司提出建议：用新的软件提高效率，把不必要的会议减少一半。结果，加班少了，作品的质量反而提高了。这说明，改变规则并不一定要等别人来做。
+      - zh: 那么，内卷的问题应该怎么解决？笔者认为，关键在于改变规则，而不是退出比赛。根据《劳动法》，劳动者每天的工作时间不超过八小时，平均每周不超过四十四小时。企业应该遵守这些规定，不能把加班当成理所当然；学校和用人单位应该建立更多元的评价标准，让不同类型的人才都有发展的机会。这些改变不会自己发生，需要年轻人去争取。
+      - zh: 苏晴在文章中说，躺平是一面镜子。这个比喻很好，但是从论证的角度看，她的论点只说明了问题在哪里，并没有说明问题应该怎么解决。照镜子只是第一步。看到了问题，还要有人去解决问题，否则镜子里的样子永远不会改变。
+      - zh: 总之，与其躺平，不如站起来，用合理的方式推动规则的改变。躺下很容易，可是要改变内卷，还得靠站着的人。
+    checked: [岩, 苏, 义, 可, 自, 嘲, 招, 法, 无意, 多年, 年前, 一代, 一面, 用人, 躺]
+    glosses:
+      - [高岩, "Gāo Yán", "Gao Yan (a fictional commentator)"]
+      - [回应, "huíyìng", "response"]
+      - [对于, "duìyú", "as for"]
+      - [疲惫, "píbèi", "exhausted"]
+      - [无意义, "wú yìyì", "meaningless"]
+      - [确实, "quèshí", "indeed"]
+      - [减少, "jiǎnshǎo", "to reduce"]
+      - [权利, "quánlì", "right"]
+      - [方式, "fāngshì", "way"]
+      - [躺平派, "tǎngpíng pài", "the 'lying flat' camp"]
+      - [分歧, "fēnqí", "disagreement"]
+      - [在于, "zàiyú", "to lie in"]
+      - [规则, "guīzé", "rules"]
+      - [消失, "xiāoshī", "to disappear"]
+      - [招, "zhāo", "to hire"]
+      - [代替, "dàitì", "to replace"]
+      - [暂时, "zànshí", "temporarily"]
+      - [离开, "líkāi", "to leave"]
+      - [却, "què", "but"]
+      - [无法, "wúfǎ", "unable"]
+      - [合理, "hélǐ", "reasonable"]
+      - [代价, "dàijià", "cost, price"]
+      - [技能, "jìnéng", "skill"]
+      - [积累, "jīlěi", "to build up"]
+      - [足够, "zúgòu", "enough"]
+      - [可选择, "kě xuǎnzé", "available to choose"]
+      - [中年, "zhōngnián", "middle age"]
+      - [被动, "bèidòng", "passive, without choices"]
+      - [何况, "hékuàng", "besides"]
+      - [停止, "tíngzhǐ", "to stop"]
+      - [面临, "miànlín", "to face"]
+      - [风险, "fēngxiǎn", "risk"]
+      - [离不开, "lí bu kāi", "cannot do without"]
+      - [创造力, "chuàngzàolì", "creativity"]
+      - [一代又一代, "yí dài yòu yí dài", "generation after generation"]
+      - [普遍, "pǔbiàn", "generally"]
+      - [奋斗, "fèndòu", "to strive"]
+      - [动力, "dònglì", "drive, motivation"]
+      - [一回事, "yì huí shì", "the same thing"]
+      - [同一, "tóngyī", "the same"]
+      - [拼命, "pīnmìng", "to go all out"]
+      - [创造, "chuàngzào", "to create"]
+      - [价值, "jiàzhí", "value"]
+      - [嘴上, "zuǐ shang", "in words"]
+      - [自嘲, "zìcháo", "self-mockery"]
+      - [之下, "zhīxià", "under"]
+      - [放弃, "fàngqì", "to give up"]
+      - [设计, "shèjì", "design"]
+      - [设计师, "shèjìshī", "designer"]
+      - [提出, "tíchū", "to put forward"]
+      - [效率, "xiàolǜ", "efficiency"]
+      - [会议, "huìyì", "meeting"]
+      - [质量, "zhìliàng", "quality"]
+      - [关键, "guānjiàn", "key"]
+      - [退出, "tuìchū", "to quit"]
+      - [根据, "gēnjù", "according to"]
+      - [劳动法, "Láodòng Fǎ", "the Labour Law"]
+      - [劳动者, "láodòngzhě", "worker"]
+      - [超过, "chāoguò", "to exceed"]
+      - [平均, "píngjūn", "on average"]
+      - [遵守, "zūnshǒu", "to observe"]
+      - [当成, "dàngchéng", "to treat as"]
+      - [理所当然, "lǐ suǒ dāng rán", "to be taken for granted"]
+      - [用人单位, "yòngrén dānwèi", "employer"]
+      - [建立, "jiànlì", "to establish"]
+      - [多元, "duōyuán", "diverse"]
+      - [评价, "píngjià", "assessment"]
+      - [类型, "lèixíng", "type"]
+      - [人才, "réncái", "talented people"]
+      - [争取, "zhēngqǔ", "to fight for"]
+      - [苏晴, "Sū Qíng", "Su Qing (the first commentator)"]
+      - [比喻, "bǐyù", "metaphor"]
+      - [镜子, "jìngzi", "mirror"]
+      - [照, "zhào", "to look in (a mirror)"]
+      - [永远, "yǒngyuǎn", "ever"]
+      - [推动, "tuīdòng", "to push for"]
+      - [躺下, "tǎngxià", "to lie down"]
+      - [评论, "pínglùn", "commentary"]
+      - [而, "ér", "and, but"]
+      - [轻松, "qīngsōng", "easy"]
+      - [选择, "xuǎnzé", "to choose; choice"]
+    exercises:
+      - id: e2-q1
+        type: multiple_choice
+        prompt: {en: "What does Gao Yan agree with Su Qing about?"}
+        options: ["Involution is exhausting, pointless competition should be reduced, and people may choose how to live.",
+                  "Lying flat solves involution.", "Young people are lazy."]
+        answer: 0
+      - id: e2-q2
+        type: multiple_choice
+        prompt: {en: "Why, in his first reason, can lying flat not solve involution?"}
+        options: ["It is an individual choice; it does not change the rules of competition.",
+                  "It is too expensive.", "It is against the law."]
+        answer: 0
+      - id: e2-q3
+        type: true_false
+        statement: {en: "Gao Yan says that opposing lying flat means supporting involution."}
+        answer: false
+        explanation: {en: "「反对躺平，并不等于赞成内卷」."}
+      - id: e2-q4
+        type: matching
+        prompt: {en: "Who says what?"}
+        pairs:
+          - ["Society should listen to young people instead of criticising them.", "Su Qing (e1)"]
+          - ["The key is to change the rules, not to leave the race.", "Gao Yan (e2)"]
+          - ["Lying flat is a mirror that shows the problem of involution.", "Su Qing (e1)"]
+          - ["Many people who say 'lying flat' are only joking about themselves.", "Gao Yan (e2)"]
+      - id: e2-q5
+        type: multiple_choice
+        prompt: {en: "On which point do the two writers most clearly disagree?"}
+        options: ["whether lying flat is a useful response to involution", "whether involution exists",
+                  "whether overwork harms health"]
+        answer: 0

@@ -1,0 +1,21 @@
+tasks:
+  - id: w1
+    title: {en: "Reply to Prof. Chen"}
+    situation: {en: "You have just read Prof. Chen's email (Reading 1) telling you the project has been funded."}
+    task:
+      en: >-
+        Reply to Prof. Chen. Thank him for the good news, introduce yourself and your research interests,
+        say what you are looking forward to in the project, and say when you are free for a video call.
+      zh: 给陈教授回复邮件：感谢他的好消息，介绍你自己和你的研究兴趣，说说你对这个项目有什么期待，并告诉他你什么时候方便开视频会议。
+    length: {min: 80, max: 150}
+    rubric: email
+    target_language: [尊敬的……, 作为, 对……感兴趣, 在……方面, 期待, 此致敬礼]
+    model_answer:
+      zh: |-
+        尊敬的陈教授：
+        您好！谢谢您的好消息！我是剑桥大学的博士后Alex Morgan。作为城市规划方面的学者，我一直对老旧小区改造很感兴趣，所以非常期待和您的课题组一起工作。
+        我下周二和周四下午都有时间，您看什么时候方便开视频会议？
+        期待您的回复！
+        此致
+        敬礼
+        Alex Morgan

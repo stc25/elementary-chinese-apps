@@ -1,0 +1,436 @@
+# Unit 4 vocabulary: 67 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 租房子, en: "Renting a flat"}
+    words:
+      - word: 租房
+        pinyin: zūfáng
+        pos: v.
+        en: to rent a flat or house
+        example: {zh: 在杭州租房，最好先在网上看看。, en: "If you're renting in Hangzhou, it's best to look online first."}
+      - word: 中介
+        pinyin: zhōngjiè
+        pos: n.
+        en: agent; agency (e.g. estate agent)
+        example: {zh: 通过中介租房比较方便，不过要交中介费。, en: "Renting through an agent is more convenient, but you pay an agent's fee."}
+      - word: 房东
+        pinyin: fángdōng
+        pos: n.
+        en: landlord; landlady
+        example: {zh: 我的房东是孙先生，人很好。, en: "My landlord's name is Sun; he's very nice."}
+      - word: 房租
+        pinyin: fángzū
+        pos: n.
+        en: rent
+        example: {zh: 这套房子的房租每个月四千二。, en: "The rent for this flat is 4,200 a month."}
+      - word: 合同
+        pinyin: hétong
+        pos: n.
+        en: contract
+        example: {zh: 租房以前，一定要把合同看清楚。, en: "Before renting, be sure to read the contract carefully."}
+      - word: 签
+        pinyin: qiān
+        pos: v.
+        en: to sign
+        example: {zh: 他们签了一年的合同。, en: "They signed a one-year contract."}
+      - word: 涨价
+        pinyin: zhǎngjià
+        pos: v.
+        en: to go up in price
+        example: {zh: 今年杭州的房租又涨价了。, en: "Rents in Hangzhou have gone up again this year."}
+      - word: 实惠
+        pinyin: shíhuì
+        pos: adj.
+        en: good value; economical
+        example: {zh: 这个房子不大，但是价格很实惠。, en: "This flat isn't big, but it's good value."}
+      - word: 面积
+        pinyin: miànjī
+        pos: n.
+        en: area; floor space
+        example: {zh: 这套房子的面积是多少？, en: "What's the floor area of this flat?"}
+      - word: 平方
+        pinyin: píngfāng
+        pos: n.
+        en: square metre (short for 平方米)
+        example: {zh: 房子不大，只有七十平方。, en: "The flat isn't big: only seventy square metres."}
+      - word: 两室一厅
+        pinyin: liǎng shì yì tīng
+        pos: n.
+        en: two bedrooms and a living room
+        example: {zh: 我想租一套两室一厅，一间给客人住。, en: "I'd like to rent a two-bedroom flat with a living room and use one room for guests."}
+      - word: 朝南
+        pinyin: cháo nán
+        pos: v.
+        en: to face south; south-facing
+        example: {zh: 朝南的房间光线好，冬天也比较暖和。, en: "South-facing rooms get good light and are warmer in winter."}
+      - word: 居住
+        pinyin: jūzhù
+        pos: v.
+        en: to live; to reside (formal)
+        example: {zh: 这个小区居住着两千多个家庭。, en: "More than two thousand households live in this compound."}
+      - word: 水电费
+        pinyin: shuǐdiànfèi
+        pos: n.
+        en: water and electricity bills
+        example: {zh: 房租里没有水电费，得自己付。, en: "Water and electricity aren't included in the rent; you pay them yourself."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [房东, "landlord"]
+          - [房租, "rent"]
+          - [合同, "contract"]
+          - [中介, "agent"]
+          - [面积, "floor area"]
+          - [实惠, "good value"]
+      - id: v1-g1
+        type: gap_fill
+        text: "今年房租又{1}了，所以我想找一套小一点、比较{2}的房子。"
+        answers: {1: [涨价], 2: [实惠]}
+        word_bank: [涨价, 实惠, 居住, 朝南]
+
+  - id: v2
+    title: {zh: 房间和家具, en: "Rooms and furniture"}
+    words:
+      - word: 屋
+        pinyin: wū
+        pos: n.
+        en: room; house
+        example: {zh: 外边太冷了，快进屋吧。, en: "It's too cold outside; come inside."}
+      - word: 卧室
+        pinyin: wòshì
+        pos: n.
+        en: bedroom
+        example: {zh: 卧室朝南，早上光线很好。, en: "The bedroom faces south and gets lovely light in the morning."}
+      - word: 客厅
+        pinyin: kètīng
+        pos: n.
+        en: living room
+        example: {zh: 客厅里有一张大桌子和一个沙发。, en: "There's a big table and a sofa in the living room."}
+      - word: 厨房
+        pinyin: chúfáng
+        pos: n.
+        en: kitchen
+        example: {zh: 厨房虽然小，但是很干净。, en: "The kitchen is small but very clean."}
+      - word: 阳台
+        pinyin: yángtái
+        pos: n.
+        en: balcony
+        example: {zh: 天气好的时候，可以在阳台上晒衣服。, en: "When the weather is good, you can dry clothes on the balcony."}
+      - word: 窗户
+        pinyin: chuānghu
+        pos: n.
+        en: window
+        example: {zh: 屋里有点热，把窗户打开吧。, en: "It's a bit hot in here; let's open the window."}
+      - word: 窗帘
+        pinyin: chuānglián
+        pos: n.
+        en: curtain
+        example: {zh: 卧室的窗帘太旧了，我想换一个。, en: "The bedroom curtains are too old; I'd like to change them."}
+      - word: 书桌
+        pinyin: shūzhuō
+        pos: n.
+        en: desk
+        example: {zh: 我在网上买了一张二手书桌。, en: "I bought a second-hand desk online."}
+      - word: 柜子
+        pinyin: guìzi
+        pos: n.
+        en: cupboard; cabinet; wardrobe
+        example: {zh: 卧室里的柜子很大，衣服都放得下。, en: "The wardrobe in the bedroom is big enough for all my clothes."}
+      - word: 镜子
+        pinyin: jìngzi
+        pos: n.
+        en: mirror
+        example: {zh: 门旁边有一个大镜子。, en: "There's a big mirror next to the door."}
+      - word: 家具
+        pinyin: jiājù
+        pos: n.
+        en: furniture
+        example: {zh: 房子里的家具都是新的。, en: "All the furniture in the flat is new."}
+      - word: 冰箱
+        pinyin: bīngxiāng
+        pos: n.
+        en: fridge
+        example: {zh: 冰箱里还有一点牛奶。, en: "There's still a little milk in the fridge."}
+      - word: 电饭锅
+        pinyin: diànfànguō
+        pos: n.
+        en: rice cooker
+        example: {zh: 在中国，很多家里都有电饭锅。, en: "In China lots of homes have a rice cooker."}
+      - word: 布置
+        pinyin: bùzhì
+        pos: v.
+        en: to arrange; to decorate (a room)
+        example: {zh: 她把新家布置得很舒适。, en: "She arranged her new home so that it was very comfortable."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [卧室, "bedroom"]
+          - [客厅, "living room"]
+          - [厨房, "kitchen"]
+          - [阳台, "balcony"]
+          - [窗帘, "curtain"]
+          - [柜子, "cupboard"]
+      - id: v2-g1
+        type: gap_fill
+        text: "我把{1}放在窗户前边，好在光线好的地方看书。厨房里有{2}，做米饭很方便。"
+        answers: {1: [书桌], 2: [电饭锅]}
+        word_bank: [书桌, 电饭锅, 镜子, 窗帘]
+
+  - id: v3
+    title: {zh: 好房子, en: "A good flat"}
+    words:
+      - word: 装修
+        pinyin: zhuāngxiū
+        pos: v./n.
+        en: to renovate; to fit out; decoration
+        example: {zh: 这套房子去年刚装修过。, en: "This flat was renovated just last year."}
+      - word: 设施
+        pinyin: shèshī
+        pos: n.
+        en: facilities
+        example: {zh: 小区里的设施很全，有超市，也有饭馆。, en: "The compound has everything: a supermarket and restaurants."}
+      - word: 暖气
+        pinyin: nuǎnqì
+        pos: n.
+        en: central heating; heating
+        example: {zh: 杭州的房子一般没有暖气，冬天用空调。, en: "Flats in Hangzhou usually have no central heating; in winter people use the air conditioning."}
+      - word: 宽
+        pinyin: kuān
+        pos: adj.
+        en: wide; broad
+        example: {zh: 客厅很宽，可以放一张大桌子。, en: "The living room is wide enough for a big table."}
+      - word: 空间
+        pinyin: kōngjiān
+        pos: n.
+        en: space; room
+        example: {zh: 房间不大，但是空间用得很好。, en: "The room isn't big, but the space is used well."}
+      - word: 光线
+        pinyin: guāngxiàn
+        pos: n.
+        en: light (in a room)
+        example: {zh: 这个房间的光线不太好，白天也得开灯。, en: "This room doesn't get much light; you have to switch the light on even during the day."}
+      - word: 明亮
+        pinyin: míngliàng
+        pos: adj.
+        en: bright; well-lit
+        example: {zh: 客厅有两个大窗户，非常明亮。, en: "The living room has two big windows and is very bright."}
+      - word: 舒适
+        pinyin: shūshì
+        pos: adj.
+        en: comfortable; cosy
+        example: {zh: 房子虽然旧，但是住着很舒适。, en: "The flat is old, but it's very comfortable to live in."}
+      - word: 宁静
+        pinyin: níngjìng
+        pos: adj.
+        en: peaceful; tranquil
+        example: {zh: 小区里有很多树，非常宁静。, en: "There are lots of trees in the compound; it's very peaceful."}
+      - word: 潮湿
+        pinyin: cháoshī
+        pos: adj.
+        en: damp; humid
+        example: {zh: 杭州的春天比较潮湿，衣服不容易晒干。, en: "Spring in Hangzhou is quite damp; clothes don't dry easily."}
+      - word: 格外
+        pinyin: géwài
+        pos: adv.
+        en: especially; exceptionally
+        example: {zh: 下过雨以后，西湖格外漂亮。, en: "After the rain, West Lake is especially beautiful."}
+      - word: 极其
+        pinyin: jíqí
+        pos: adv.
+        en: extremely (formal)
+        example: {zh: 这个小区的交通极其方便。, en: "Transport from this compound is extremely convenient."}
+      - word: 二手
+        pinyin: èrshǒu
+        pos: adj.
+        en: second-hand
+        example: {zh: 刚来的时候，很多人买二手家具。, en: "When they first arrive, many people buy second-hand furniture."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [装修, "to renovate"]
+          - [设施, "facilities"]
+          - [暖气, "central heating"]
+          - [潮湿, "damp"]
+          - [宁静, "peaceful"]
+          - [二手, "second-hand"]
+      - id: v3-g1
+        type: gap_fill
+        text: "这个房间有两个大窗户，非常{1}。客厅也很宽，{2}很大。"
+        answers: {1: [明亮], 2: [空间]}
+        word_bank: [明亮, 空间, 潮湿, 设施]
+
+  - id: v4
+    title: {zh: 搬家, en: "Moving in"}
+    words:
+      - word: 搬家
+        pinyin: bānjiā
+        pos: v.
+        en: to move (house)
+        example: {zh: 我下个星期六搬家，你能来帮忙吗？, en: "I'm moving next Saturday; can you come and help?"}
+      - word: 打扫
+        pinyin: dǎsǎo
+        pos: v.
+        en: to clean; to sweep
+        example: {zh: 搬家以前，我们先把房间打扫干净。, en: "Before moving in, we'll clean the rooms first."}
+      - word: 擦
+        pinyin: cā
+        pos: v.
+        en: to wipe; to clean
+        example: {zh: 她把窗户和镜子都擦得很干净。, en: "She wiped the windows and the mirror until they were spotless."}
+      - word: 晒
+        pinyin: shài
+        pos: v.
+        en: to dry in the sun; to sun
+        example: {zh: 今天天气好，我们把被子拿出去晒晒。, en: "The weather's nice today; let's put the duvets out in the sun."}
+      - word: 垃圾
+        pinyin: lājī
+        pos: n.
+        en: rubbish
+        example: {zh: 小区里每天早上都有人来收垃圾。, en: "Someone comes to collect the rubbish in the compound every morning."}
+      - word: 毛巾
+        pinyin: máojīn
+        pos: n.
+        en: towel
+        example: {zh: 我买了两条新毛巾。, en: "I bought two new towels."}
+      - word: 刷子
+        pinyin: shuāzi
+        pos: n.
+        en: brush
+        example: {zh: 我买了一把刷子，打扫厨房用。, en: "I bought a brush for cleaning the kitchen."}
+      - word: 脸盆
+        pinyin: liǎnpén
+        pos: n.
+        en: washbasin; washing-up bowl
+        example: {zh: 她买了一个脸盆，洗衣服用。, en: "She bought a bowl to wash clothes in."}
+      - word: 塑料袋
+        pinyin: sùliàodài
+        pos: n.
+        en: plastic bag
+        example: {zh: 超市里的塑料袋要花钱买。, en: "You have to pay for plastic bags at the supermarket."}
+      - word: 袋
+        pinyin: dài
+        pos: m./n.
+        en: bag; (measure word for bags of things)
+        example: {zh: 我去超市买了一袋米和两袋牛奶。, en: "I went to the supermarket and bought a bag of rice and two cartons of milk."}
+      - word: 卷
+        pinyin: juǎn
+        pos: m./v.
+        en: roll; (measure word for rolls); to roll up
+        example: {zh: 家里没有纸了，买一卷吧。, en: "We're out of tissue at home; let's buy a roll."}
+      - word: 煤气
+        pinyin: méiqì
+        pos: n.
+        en: gas (for cooking or heating)
+        example: {zh: 做完饭，别忘了关煤气。, en: "When you've finished cooking, don't forget to turn off the gas."}
+      - word: 电源
+        pinyin: diànyuán
+        pos: n.
+        en: power supply; mains; socket
+        example: {zh: 出门以前，请把电源关掉。, en: "Please switch off the power before you go out."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [搬家, "to move house"]
+          - [打扫, "to clean"]
+          - [垃圾, "rubbish"]
+          - [毛巾, "towel"]
+          - [煤气, "gas"]
+          - [电源, "power supply"]
+      - id: v4-g1
+        type: gap_fill
+        text: "今天天气好，我把毛巾拿到阳台上{1}了，又把窗户{2}干净了。"
+        answers: {1: [晒], 2: [擦, 打扫]}
+        word_bank: [晒, 擦, 搬, 卷]
+
+  - id: v5
+    title: {zh: 小区和维修, en: "Neighbours and repairs"}
+    words:
+      - word: 邻居
+        pinyin: línjū
+        pos: n.
+        en: neighbour
+        example: {zh: 我的邻居都很友好。, en: "My neighbours are all very friendly."}
+      - word: 隔壁
+        pinyin: gébì
+        pos: n.
+        en: next door
+        example: {zh: 隔壁住着两个年轻人。, en: "Two young people live next door."}
+      - word: 电梯
+        pinyin: diàntī
+        pos: n.
+        en: lift
+        example: {zh: 这个楼有电梯，搬家很方便。, en: "This building has a lift, so moving in is easy."}
+      - word: 楼梯
+        pinyin: lóutī
+        pos: n.
+        en: stairs
+        example: {zh: 电梯坏了，我们只好走楼梯。, en: "The lift was broken, so we had to take the stairs."}
+      - word: 物业
+        pinyin: wùyè
+        pos: n.
+        en: property management (office)
+        example: {zh: 电梯有问题，可以给物业打电话。, en: "If there's a problem with the lift, you can phone the property management."}
+      - word: 保安
+        pinyin: bǎo'ān
+        pos: n.
+        en: security guard
+        example: {zh: 小区门口有保安，晚上很安全。, en: "There are security guards at the compound gate, so it's safe at night."}
+      - word: 维修
+        pinyin: wéixiū
+        pos: v./n.
+        en: to repair; to maintain; maintenance
+        example: {zh: 电梯正在维修，请走楼梯。, en: "The lift is under maintenance; please use the stairs."}
+      - word: 修理
+        pinyin: xiūlǐ
+        pos: v.
+        en: to repair; to fix
+        example: {zh: 冰箱坏了，得找人来修理。, en: "The fridge is broken; we need to get someone in to fix it."}
+      - word: 漏
+        pinyin: lòu
+        pos: v.
+        en: to leak
+        example: {zh: 厨房的水管漏水了。, en: "The kitchen pipe is leaking."}
+      - word: 堵
+        pinyin: dǔ
+        pos: v.
+        en: to block; blocked
+        example: {zh: 下水道堵了，水下不去。, en: "The drain is blocked; the water won't go down."}
+      - word: 热水器
+        pinyin: rèshuǐqì
+        pos: n.
+        en: water heater
+        example: {zh: 热水器坏了，洗澡没有热水。, en: "The water heater is broken, so there's no hot water for a shower."}
+      - word: 投诉
+        pinyin: tóusù
+        pos: v./n.
+        en: to make a complaint; complaint
+        example: {zh: 楼上太吵了，我想向物业投诉。, en: "The people upstairs are too noisy; I want to complain to the property management."}
+      - word: 抱怨
+        pinyin: bàoyuàn
+        pos: v.
+        en: to complain; to grumble
+        example: {zh: 他总是抱怨房租太贵。, en: "He's always complaining that the rent is too high."}
+    exercises:
+      - id: v5-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [邻居, "neighbour"]
+          - [隔壁, "next door"]
+          - [电梯, "lift"]
+          - [物业, "property management"]
+          - [保安, "security guard"]
+          - [热水器, "water heater"]
+      - id: v5-g1
+        type: gap_fill
+        text: "厨房的水管{1}水了，我给物业打了电话，他们说明天派人来{2}。"
+        answers: {1: [漏], 2: [维修, 修理, 修]}
+        word_bank: [漏, 维修, 堵, 抱怨]

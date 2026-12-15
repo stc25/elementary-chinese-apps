@@ -1,0 +1,38 @@
+unit: 6
+title: {zh: 在城市里, en: "Getting around the city"}
+hero: {image: unit06.jpg, alt: "Alex and Lin Xiao cycle along a tree-lined canal path; Lin Xiao points to a stone arch bridge as a barge passes, with old houses and tower blocks beyond."}
+
+can_do:
+  - {id: cd1, en: "I can ask for and give directions."}
+  - {id: cd2, en: "I can compare different ways of getting around."}
+  - {id: cd3, en: "I can describe a city and how it has changed, using numbers and trends."}
+  - {id: cd4, en: "I can understand announcements on public transport and a short article about a city."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 运河边, en: "Along the canal"}
+  lines:
+    - {speaker: narrator, zh: 国庆节放假，林晓说要带Alex去运河边走走，看看运北小区一带的环境。}
+    - {speaker: narrator, zh: 他们先坐地铁。杭州地铁二〇一二年才开通，如今已经有十几条线了。从学校到运河边，换乘一次，二十来分钟就到了。}
+    - {speaker: narrator, zh: 出了地铁站，林晓用手机扫了两辆共享单车。他们沿着运河骑车，两边是新修建的步行道和公园，河上不时有船经过。}
+    - {speaker: narrator, zh: 林晓告诉她，京杭大运河是世界上最长的运河，北起北京，南到杭州，一千七百多公里。}
+    - {speaker: narrator, zh: 在一座古老的石桥上，林晓停了下来：“这就是拱宸桥，明朝的时候建造的。以前这一带有很多码头，非常繁荣。”}
+    - {speaker: narrator, zh: 随着城市的发展，杭州的面貌发生了很大的变化。林晓说，自两千年以来，杭州的人口增加了将近一倍，城市的规模也扩大了很多。}
+    - {speaker: narrator, zh: 运北小区就在离河边不远的地方。小区里的楼都是二十世纪八十年代修建的，没有电梯，住的大部分是老人。}
+    - {speaker: narrator, zh: Alex看着河边的老房子和后面的高楼，想：怎么样才能既留下这里原来的生活，又让居民住得更方便呢？这正是他们的项目要研究的问题。}
+  glosses:
+    - [国庆节, Guóqìngjié, National Day (1 October)]
+    - [开通, kāitōng, to open (to traffic)]
+    - [线, xiàn, (metro) line]
+    - [扫, sǎo, to scan]
+    - [沿着, yánzhe, along]
+    - [步行道, bùxíngdào, footpath]
+    - [不时, bùshí, from time to time]
+    - [船, chuán, boat]
+    - [石桥, shíqiáo, stone bridge]
+    - [人口, rénkǒu, population]
+    - [将近, jiāngjìn, nearly]
+    - [世纪, shìjì, century]
+    - [年代, niándài, decade]
+  audio: ep.mp3

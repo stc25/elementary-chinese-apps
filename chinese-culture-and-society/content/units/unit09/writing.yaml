@@ -1,0 +1,22 @@
+tasks:
+  - id: w1
+    title: {en: "Retell a poem in modern Chinese", zh: 用现代汉语讲一首古诗}
+    situation:
+      en: >-
+        Your Chinese class is making a small booklet called 「我读古诗」 ("Reading classical poems"), in
+        which each student introduces one poem to the others.
+      zh: 你们的中文班正在做一本小册子，叫“我读古诗”，每个同学向大家介绍一首古诗。
+    task:
+      en: >-
+        Choose one poem from this unit (or another classical poem you know). Retell what it says in modern
+        Chinese, explain one image in it (for example the moon, wine or willows), and say what it makes
+        you think of or feel. Use at least two of 而, 如此, 彼此, 意味着, 想念, 远方.
+      zh: 选一首这个单元学过的诗（或者你知道的别的古诗）。用现代汉语讲讲它的意思，解释诗里的一个意象（比如月亮、酒或者柳树），再说说它让你想到了什么，有什么感受。至少用两个下面的词语：而、如此、彼此、意味着、想念、远方。
+    length: {min: 120, max: 200}
+    rubric: response
+    target_language: [而, 如此, 彼此, 意味着, 想念, 远方, 明亮, 情景, 感想, 抬头, 低头]
+    model_answer:
+      zh: |-
+        我想介绍李白的《静夜思》。夜里，诗人看到床前明亮的月光，还以为是地上的霜。他抬头看着月亮，又低下头来，想念远方的家乡。
+        在中国诗里，月亮常常意味着思念，因为不管在哪里，大家看到的都是同一个月亮。
+        这首诗让我想起了第一次来剑桥的时候。那天晚上我睡不着，看到窗外的月亮，突然很想家。我知道，我的父母在家里也能看到这个月亮。二十个字简单而真切，竟然能把这种心情写得如此清楚，难怪一千多年来大家都喜欢它。

@@ -1,0 +1,32 @@
+unit: 6
+title: {zh: 哲学与宗教, en: Thought and religion}
+hero: {image: unit06.jpg, alt: "A temple courtyard in morning mist: incense smoke rises from a bronze burner under an old cypress, and bamboo slips and an open book lie on a stone table while an elderly woman lights incense."}
+
+can_do:
+  - {id: cd1, en: "I can understand introductory texts about Confucianism, Daoism and Buddhism."}
+  - {id: cd2, en: "I can follow a short lecture on Chinese thought and a temple audio guide."}
+  - {id: cd3, en: "I can define and explain an idea (所谓⋯⋯就是⋯⋯, 即, 就是说)."}
+  - {id: cd4, en: "I can explain a traditional idea in simple terms and say what I think of it."}
+
+intro:
+  id: in
+  overview: |
+    Chinese thought is often described as three teachings (「儒释道」): Confucianism, which is mainly
+    about family, society and government; Daoism, which looks to nature and simplicity; and Buddhism,
+    which came from India about two thousand years ago and became deeply Chinese. Most people did not
+    choose one: a family might honour its ancestors, consult a Daoist priest about a house and ask
+    Buddhist monks to pray for the dead. Alongside them, popular religion fills temples with local
+    gods, from the sea goddess Mazu to the Kitchen God.
+
+    In this unit you read about Confucius and the *Analects*, Laozi and the *Daodejing*, and how
+    Buddhism came to China, including the journey of the monk Xuanzang. You hear Dr Fang on the three
+    teachings and an audio guide to Lingyin Temple in Hangzhou. The extensive reading takes you to
+    temple fairs, the Kitchen God and Mazu.
+
+    From this unit on, texts are longer and some instructions are in Chinese. The grammar helps you
+    define and explain (「所谓⋯⋯，就是⋯⋯」「即」「就是说」) and use written words such as 「所」, 「本」,
+    「此」, 「之」 and 「其」.
+  questions:
+    - {en: "What are the central ideas of Confucianism and Daoism, and how do they differ?"}
+    - {en: "How did a religion from India become part of Chinese culture?"}
+    - {en: "What part do religion and traditional beliefs play in Chinese life today?"}

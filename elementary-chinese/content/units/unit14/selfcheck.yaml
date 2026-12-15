@@ -1,0 +1,44 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "{1}大家都按时完成，{2}四月底交不了。"
+    answers: {1: [除非], 2: [否则, 不然]}
+    word_bank: [除非, 否则, 一旦, 才]
+  - id: s-q2
+    type: gap_fill
+    text: "{1}投稿，{2}不能再改了。"
+    answers: {1: [一旦], 2: [就]}
+    word_bank: [一旦, 就, 以免, 才]
+  - id: s-q3
+    type: gap_fill
+    text: "文件要每天备份，{1}数据丢失。"
+    answers: {1: [以免]}
+    word_bank: [以免, 以便, 从而]
+  - id: s-q4
+    type: word_order
+    tokens: [我们, 明天, 在办公室, 跟陈教授, 详细地, 讨论]
+    translation: {en: "We'll discuss it in detail with Professor Chen in the office tomorrow."}
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "What does 这个机会非抓住不可 mean?"}
+    options: ["We absolutely must seize this chance.", "We can't seize this chance.", "This isn't a real chance."]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [投稿, "to submit a manuscript"]
+      - [审稿人, "reviewer"]
+      - [通讯作者, "corresponding author"]
+      - [分歧, "disagreement"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "A Chinese colleague has missed a deadline. What is usually the best first step?"}
+    options: ["talk to them privately", "email them and copy in their supervisor", "raise it at the next group meeting"]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "Which sentence suits an abstract?"}
+    options: [这篇论文试图回答一个问题：居民为什么不参与？, 我觉得居民不参与很奇怪。, 你们说说居民为什么不参与吧！]
+    answer: 0

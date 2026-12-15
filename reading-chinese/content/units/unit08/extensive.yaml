@@ -1,0 +1,311 @@
+texts:
+  - id: e1
+    kind: article
+    genre: "Taiwan popular-science article"
+    title: {zh: 臺灣為什麼這麼多地震？, en: "Why does Taiwan have so many earthquakes?"}
+    script: trad
+    source: "Written for the course in the style of a Taiwan popular-science magazine; figures from Taiwan's Central Weather Administration and general geological sources."
+    before: |
+      A long text in traditional characters, in the style of a Taiwan science magazine. You met popular
+      science in Unit 4, so the structure will be familiar: a question, an explanation, then advice. Read
+      as written; tap a word if you need to. Notice the Taiwan terms 規模 (magnitude) and 震度
+      (intensity): the mainland says 震級 and 烈度.
+    lines:
+      - {zh: 臺灣為什麼這麼多地震？, heading: true}
+      - zh: 住在臺灣的人，對地震都不陌生。半夜睡得正好，床突然搖了起來；上課上到一半，桌上的筆滾到了地上；手機同時發出刺耳的警報聲……這些經驗，幾乎每個臺灣人都有。根據中央氣象署的統計，臺灣每年記錄到的地震多達上萬次，其中有不少是人能感覺到的。為什麼這座島的地震這麼多呢？
+      - {zh: 一、兩個板塊之間的島, heading: true}
+      - zh: 地球的表面並不是一整塊，而是由許多巨大的岩石板塊組成的。這些板塊漂浮在地球內部比較軟的岩層上，每年移動幾公分。板塊和板塊相遇的地方，常常互相擠壓，累積了巨大的能量；當能量突然釋放出來，就形成了地震。
+      - zh: 臺灣正好位於歐亞板塊和菲律賓海板塊交界的地方。菲律賓海板塊每年向西北方向移動大約七到八公分，不斷擠壓歐亞板塊。科學家認為，臺灣島本身就是兩個板塊擠壓的結果：大約在六百萬年前，海底的岩層被擠壓抬升，慢慢形成了今天的臺灣。直到現在，臺灣的山還在繼續變高，中央山脈的玉山海拔將近四千公尺，是東北亞最高的山。
+      - zh: 換句話說，臺灣的高山和地震，來自同一個原因。沒有板塊的擠壓，就沒有美麗的高山；可是有了板塊的擠壓，地震也就無法避免。
+      - {zh: 二、規模和震度不一樣, heading: true}
+      - zh: 每次地震以後，新聞都會報導兩個數字：「規模」和「震度」。很多人把這兩個數字弄混，其實它們的意思完全不同。
+      - zh: 規模表示的是地震本身釋放了多少能量，一次地震只有一個規模。規模每增加一，釋放的能量大約增加三十二倍。震度表示的則是某一個地方搖晃的程度，同一次地震，離震央越近的地方，震度通常越大。臺灣的震度分為十級，從零級到七級，其中五級和六級又分為「弱」和「強」。所以，新聞上常常可以看到這樣的說法：「這次地震規模六點二，花蓮震度五強，臺北震度三級。」
+      - {zh: 三、九二一的教訓, heading: true}
+      - zh: 1999年9月21日凌晨，臺灣中部發生了規模七點三的大地震，造成兩千四百多人死亡，十萬多棟房屋倒塌或損壞，這就是臺灣人永遠記得的「九二一大地震」。地震以後，很多人開始反省：為什麼有些房子倒了，有些房子卻沒事？調查發現，倒塌的房屋中，不少是因為施工品質不好，或者設計時沒有考慮足夠的耐震能力。
+      - zh: 九二一以後，政府修改了建築的耐震規定，新蓋的大樓必須達到更高的耐震標準，學校和醫院等重要建築也陸續進行補強。許多專家認為，這是後來的幾次大地震中，傷亡比九二一少得多的重要原因之一。2024年4月3日，花蓮附近海域發生規模七點二的強烈地震，雖然也造成了人員傷亡和房屋損壞，但大部分建築都經受住了考驗。
+      - {zh: 四、手機為什麼會先響？, heading: true}
+      - zh: 近年來，很多人有過這樣的經驗：手機的警報先響起來，幾秒鐘以後，房子才開始搖。這是中央氣象署的「地震速報」系統在發揮作用。
+      - zh: 原來，地震發生時會同時產生兩種波：一種傳得比較快，但破壞力比較小；另一種傳得比較慢，破壞力卻比較大。分佈在全臺灣的地震儀測到第一種波以後，電腦會在很短的時間內算出地震的位置和規模，並通過「國家級警報」把訊息送到大家的手機上。如果你離震央有一段距離，就可能在強烈搖晃到來之前，多得到幾秒到十幾秒的時間。
+      - zh: 幾秒鐘看起來很短，卻足夠讓人躲到桌子下面、關掉爐火，或者讓高鐵減速停車。不過，離震央很近的地方，警報往往來不及，所以平常的準備仍然非常重要。
+      - {zh: 五、臺北101的「大球」, heading: true}
+      - zh: 在臺灣，高樓不但要防地震，也要防颱風。臺北101大樓高五百零八公尺，曾經是世界最高的大樓。為了減少強風和地震造成的搖晃，大樓的87樓到92樓之間掛著一顆巨大的金屬球，叫作「調諧質量阻尼器」。這顆球重六百六十公噸，直徑約五點五公尺。當大樓向一邊搖的時候，大球會向相反的方向擺動，把一部分能量吸收掉，讓大樓裡的人感覺比較舒服。
+      - zh: 這顆大球現在也成了觀光景點。遊客可以近距離看到它，遇到颱風的時候，還可以從監視畫面上看到它來回擺動。工程師說，大球並不能讓大樓「不動」，它的作用是讓搖晃變小、停得更快。
+      - {zh: 六、地震可以預測嗎？, heading: true}
+      - zh: 很多人都希望科學家能像預報天氣一樣預報地震：告訴我們明天下午三點，某個地方會發生規模六的地震。可惜，以目前的科學，這還做不到。地震發生在地下十幾公里甚至更深的地方，科學家無法直接觀察岩層裡發生的變化。
+      - zh: 科學家能做的，是根據過去的地震紀錄和斷層的調查，估計某個地區在未來幾十年內發生大地震的機率。所以，網路上如果有人說「下星期某天會有大地震」，不必相信，也不要轉傳，以免造成不必要的恐慌。
+      - {zh: 七、地震來了怎麼辦？, heading: true}
+      - zh: 專家建議，地震發生時最重要的是保護頭部和頸部，記住三個動作：「趴下、掩護、穩住」。在室內的時候，不要急著往外跑，因為很多人是在跑出去的時候，被掉下來的東西砸傷的；如果在戶外，要遠離建築物、招牌和電線杆。
+      - zh: 平時，家裡可以準備一個「緊急避難包」，放水、食物、手電筒、藥品和重要證件，並把櫃子和書架固定在牆上。許多學校每年九月都會舉行地震演練，讓學生熟悉逃生的路線。
+      - zh: 地震無法預測，也無法阻止，但是我們可以了解它、準備好面對它。對住在臺灣的人來說，與地震一起生活，就像晚上去夜市吃小吃一樣，已經是日常生活的一部分。
+    checked: [浮, 年前, 都会, 大地, 机, 放水]
+    glosses:
+      - [陌生, "mòshēng", "unfamiliar"]
+      - [搖, "yáo", "to shake"]
+      - [桌, "zhuō", "table, desk"]
+      - [滾, "gǔn", "to roll"]
+      - [刺耳, "cì'ěr", "ear-piercing"]
+      - [警, "jǐng", "(警報) alarm"]
+      - [聲, "shēng", "sound"]
+      - [幾乎, "jīhū", "almost"]
+      - [根據, "gēnjù", "according to"]
+      - [中央, "zhōngyāng", "central"]
+      - [署, "shǔ", "(氣象署) administration (Taiwan's weather bureau)"]
+      - [板塊, "bǎnkuài", "(tectonic) plate"]
+      - [之間, "zhījiān", "between"]
+      - [而是, "ér shì", "but rather"]
+      - [巨大, "jùdà", "huge"]
+      - [岩石, "yánshí", "rock"]
+      - [漂, "piāo", "(漂浮) to float"]
+      - [內部, "nèibù", "interior"]
+      - [軟, "ruǎn", "soft"]
+      - [岩, "yán", "rock (岩層: layer of rock)"]
+      - [移動, "yídòng", "to move"]
+      - [公, "gōng", "(公分) centimetre; (公尺) metre (Taiwan)"]
+      - [相遇, "xiāngyù", "to meet"]
+      - [擠壓, "jǐyā", "to squeeze, to press together"]
+      - [累積, "lěijī", "to accumulate"]
+      - [釋放, "shìfàng", "to release"]
+      - [歐亞, "Ōu-Yà", "Eurasian"]
+      - [菲律賓, "Fēilǜbīn", "the Philippines"]
+      - [交界, "jiāojiè", "boundary"]
+      - [本身, "běnshēn", "itself"]
+      - [海底, "hǎidǐ", "seabed"]
+      - [抬, "tái", "to lift (抬升: to uplift)"]
+      - [脈, "mài", "(山脈) mountain range"]
+      - [玉, "yù", "(玉山) Yushan, Jade Mountain"]
+      - [尺, "chǐ", "(公尺) metre (Taiwan)"]
+      - [亞, "yà", "(東北亞) Northeast Asia"]
+      - [高山, "gāoshān", "high mountains"]
+      - [同一, "tóngyī", "the same"]
+      - [無法, "wúfǎ", "unable to"]
+      - [避免, "bìmiǎn", "to avoid"]
+      - [震, "zhèn", "quake (震度: intensity; 震央: epicentre)"]
+      - [導, "dǎo", "(報導) to report (Taiwan form of 報道)"]
+      - [混, "hùn", "(弄混) to mix up"]
+      - [則, "zé", "on the other hand"]
+      - [搖晃, "yáohuàng", "to shake, to sway"]
+      - [央, "yāng", "(震央) epicentre (Taiwan)"]
+      - [分為, "fēnwéi", "to be divided into"]
+      - [弱, "ruò", "weak"]
+      - [蓮, "lián", "(花蓮) Hualien"]
+      - [教訓, "jiàoxùn", "lesson"]
+      - [凌晨, "língchén", "before dawn"]
+      - [棟, "dòng", "(measure word for buildings)"]
+      - [倒塌, "dǎotā", "to collapse"]
+      - [反省, "fǎnxǐng", "to reflect on, to look back critically"]
+      - [卻, "què", "but, yet"]
+      - [品質, "pǐnzhì", "quality (Taiwan)"]
+      - [考慮, "kǎolǜ", "to consider"]
+      - [耐, "nài", "(耐震) earthquake-resistant"]
+      - [政府, "zhèngfǔ", "government"]
+      - [蓋, "gài", "to build"]
+      - [大樓, "dàlóu", "tall building"]
+      - [陸續, "lùxù", "one after another"]
+      - [之一, "zhīyī", "one of"]
+      - [附近, "fùjìn", "near"]
+      - [海域, "hǎiyù", "sea area"]
+      - [經受, "jīngshòu", "to withstand"]
+      - [近年來, "jìnnián lái", "in recent years"]
+      - [響起, "xiǎngqǐ", "to go off, to sound"]
+      - [秒, "miǎo", "second"]
+      - [速, "sù", "(速報) rapid report"]
+      - [系統, "xìtǒng", "system"]
+      - [發揮, "fāhuī", "to bring into play (發揮作用: to do its job)"]
+      - [波, "bō", "wave"]
+      - [另, "lìng", "another"]
+      - [儀, "yí", "(地震儀) seismometer"]
+      - [測, "cè", "to detect"]
+      - [位置, "wèizhì", "position"]
+      - [訊息, "xùnxī", "message (Taiwan)"]
+      - [距離, "jùlí", "distance"]
+      - [到來, "dàolái", "to arrive"]
+      - [之前, "zhīqián", "before"]
+      - [躲, "duǒ", "to hide"]
+      - [關掉, "guāndiào", "to turn off"]
+      - [爐, "lú", "(爐火) stove"]
+      - [減速, "jiǎnsù", "to slow down"]
+      - [來不及, "láibují", "too late"]
+      - [減少, "jiǎnshǎo", "to reduce"]
+      - [著, "zhe", "(verb suffix, Taiwan form of 著)"]
+      - [顆, "kē", "(measure word for round things)"]
+      - [金屬, "jīnshǔ", "metal"]
+      - [諧, "xié", "(調諧質量阻尼器) tuned mass damper"]
+      - [質量, "zhìliàng", "mass"]
+      - [阻尼器, "zǔníqì", "damper"]
+      - [噸, "dūn", "(公噸) tonne"]
+      - [直徑, "zhíjìng", "diameter"]
+      - [相反, "xiāngfǎn", "opposite"]
+      - [擺動, "bǎidòng", "to swing"]
+      - [遇到, "yùdào", "to meet with"]
+      - [監視, "jiānshì", "monitoring (監視畫面: camera picture)"]
+      - [畫面, "huàmiàn", "picture"]
+      - [來回, "láihuí", "back and forth"]
+      - [可惜, "kěxī", "unfortunately"]
+      - [以, "yǐ", "with, by"]
+      - [地下, "dìxià", "underground"]
+      - [未來, "wèilái", "future, coming"]
+      - [率, "lǜ", "(機率) probability (Taiwan)"]
+      - [以免, "yǐmiǎn", "so as not to"]
+      - [恐慌, "kǒnghuāng", "panic"]
+      - [頭部, "tóubù", "head"]
+      - [頸部, "jǐngbù", "neck"]
+      - [趴, "pā", "to lie face down (趴下: drop)"]
+      - [掩護, "yǎnhù", "to cover"]
+      - [穩, "wěn", "steady (穩住: hold on)"]
+      - [砸, "zá", "to hit (砸傷: to be injured by something falling)"]
+      - [戶外, "hùwài", "outdoors"]
+      - [遠離, "yuǎnlí", "to keep away from"]
+      - [建築物, "jiànzhùwù", "building"]
+      - [招牌, "zhāopái", "shop sign"]
+      - [電線, "diànxiàn", "power line"]
+      - [杆, "gān", "pole"]
+      - [避難, "bìnàn", "to take refuge (避難包: emergency kit)"]
+      - [筒, "tǒng", "(手電筒) torch"]
+      - [藥品, "yàopǐn", "medicine"]
+      - [櫃子, "guìzi", "cupboard"]
+      - [固定, "gùdìng", "to fix (in place)"]
+      - [演練, "yǎnliàn", "drill, exercise"]
+      - [熟悉, "shúxī", "to get to know"]
+      - [逃生, "táoshēng", "to escape"]
+      - [阻止, "zǔzhǐ", "to stop, to prevent"]
+      - [了解, "liǎojiě", "to understand"]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "Why does Taiwan have so many earthquakes?"}
+        options: ["It lies where the Eurasian and Philippine Sea plates meet and push against each other.",
+                  "It is a volcanic island.", "It is very close to the equator."]
+        answer: 0
+      - id: e1-q2
+        type: true_false
+        statement: {en: "According to the text, Taiwan's mountains and its earthquakes have the same cause."}
+        answer: true
+      - id: e1-q3
+        type: matching
+        prompt: {en: "Match the terms with their meanings."}
+        pairs:
+          - [規模, "how much energy an earthquake releases (magnitude)"]
+          - [震度, "how strongly a particular place shakes (intensity)"]
+          - [震央, "epicentre"]
+        checked: [規模, 震度, 震央]
+      - id: e1-q4
+        type: multiple_choice
+        prompt: {en: "What changed after the 1999 earthquake?"}
+        options: ["Stricter earthquake-resistance rules for buildings, and strengthening of schools and hospitals.",
+                  "Nobody was allowed to build tall buildings.", "The warning system was switched off."]
+        answer: 0
+      - id: e1-q5
+        type: multiple_choice
+        prompt: {en: "How can your phone warn you before the shaking starts?"}
+        options: ["The faster, weaker wave is detected first, and the alert travels faster than the slower, stronger wave.",
+                  "Phones can feel earthquakes coming.", "Earthquakes can be predicted a day in advance."]
+        answer: 0
+      - id: e1-q6
+        type: sentence_order
+        prompt: {en: "Put the three actions to take during an earthquake in order."}
+        sentences: ["趴下 (drop)", "掩護 (cover)", "穩住 (hold on)"]
+        checked: [趴下, 掩護, 穩住]
+
+  - id: e2
+    kind: article
+    genre: "Hong Kong lifestyle feature"
+    title: {zh: 香港茶餐廳：一杯奶茶裏的城市, en: "The Hong Kong cha chaan teng: a city in a cup of milk tea"}
+    script: trad
+    source: "Written for the course in the style of a Hong Kong magazine feature. Hong Kong-style milk tea making was included in Hong Kong's first intangible cultural heritage inventory in 2014."
+    before: |
+      A feature from a Hong Kong magazine about the 茶餐廳, the café-restaurants found on every street.
+      It is written in standard written Chinese with Hong Kong characters (裏, 麵) and words, including
+      English loans written with Chinese characters. Try to work out 多士 and 三文治 by reading them aloud.
+    lines:
+      - {zh: 香港茶餐廳：一杯奶茶裏的城市, heading: true}
+      - zh: 在香港，幾乎每條街都能找到一家茶餐廳。早上七點，上班族在這裏吃一份早餐再去搭港鐵；中午，附近寫字樓的職員擠滿了每一張桌子；晚上，下班的人又來吃一碟飯，順便看看電視上的新聞。對很多香港人來說，茶餐廳就像自己家的廚房一樣。
+      - zh: 茶餐廳的歷史可以追溯到二十世紀五十年代。當時，西餐廳價格很貴，一般人吃不起，於是有人開了一種又便宜、又有西式食品的小餐廳，賣奶茶、咖啡、多士和三文治。後來，菜單越來越長，從雲吞麵、叉燒飯到意大利粉，什麼都有，成了中西合璧的典型。
+      - zh: 茶餐廳最有名的飲品是「港式奶茶」。師傅用好幾種紅茶混合，再用一個長長的布袋反覆沖泡，茶的味道又濃又滑。因為布袋用久了顏色變深，看起來像絲襪，所以也有人叫它「絲襪奶茶」。另一種飲品「鴛鴦」，是把咖啡和奶茶混在一起，有人說，這正好代表了香港東西文化交匯的特點。
+      - zh: 第一次去茶餐廳的遊客，常常會被菜單難倒。菜單用繁體字寫，又有很多只有香港人才懂的寫法：「多士」就是吐司，「三文治」就是三明治，都是從英文音譯過來的。伙計寫單的時候，還會用只有自己人看得懂的簡寫。如果聽不懂伙計說的粵語，用手指一下菜單也沒問題。
+      - zh: 近年來，租金上漲，不少老字號茶餐廳已經關門，有人擔心這種文化會慢慢消失。2014年，「港式奶茶製作技藝」被列入香港第一份非物質文化遺產清單。也有年輕人開了新式茶餐廳，保留傳統的菜式，同時換上更現代的裝修，吸引新一代的客人。無論是老店還是新店，一杯奶茶、一個菠蘿油，依然是很多香港人一天的開始。
+    checked: [文, 烧, 利, 品, 法, 吐, 计]
+    glosses:
+      - [餐廳, "cāntīng", "restaurant"]
+      - [幾乎, "jīhū", "almost"]
+      - [族, "zú", "(上班族) office workers"]
+      - [搭, "dā", "to take (transport)"]
+      - [附近, "fùjìn", "nearby"]
+      - [寫字樓, "xiězìlóu", "office building"]
+      - [職員, "zhíyuán", "staff, employees"]
+      - [擠, "jǐ", "to crowd, to pack"]
+      - [碟, "dié", "plate (measure word)"]
+      - [順便, "shùnbiàn", "while at it"]
+      - [廚房, "chúfáng", "kitchen"]
+      - [歷史, "lìshǐ", "history"]
+      - [追溯, "zhuīsù", "to trace back"]
+      - [廳, "tīng", "hall, room (茶餐廳: Hong Kong café-restaurant)"]
+      - [於是, "yúshì", "so, thereupon"]
+      - [式, "shì", "style (西式: Western-style)"]
+      - [士, "shì", "(多士) toast (Hong Kong, from English)"]
+      - [治, "zhì", "(三文治) sandwich (Hong Kong, from English)"]
+      - [吞, "tūn", "(雲吞) wonton"]
+      - [麵, "miàn", "noodles"]
+      - [叉, "chā", "(叉燒) char siu, barbecued pork"]
+      - [意, "Yì", "(意大利) Italy"]
+      - [粉, "fěn", "(意大利粉) spaghetti (Hong Kong)"]
+      - [璧, "bì", "(中西合璧) a blend of Chinese and Western"]
+      - [典型, "diǎnxíng", "typical example"]
+      - [飲, "yǐn", "(飲品) drink"]
+      - [港, "gǎng", "(港式) Hong Kong-style"]
+      - [師傅, "shīfu", "master, cook"]
+      - [混合, "hùnhé", "to mix"]
+      - [袋, "dài", "bag"]
+      - [沖, "chōng", "(沖泡) to brew"]
+      - [泡, "pào", "to steep, to brew (tea)"]
+      - [濃, "nóng", "strong (of tea)"]
+      - [滑, "huá", "smooth"]
+      - [絲, "sī", "silk"]
+      - [襪, "wà", "stocking, sock"]
+      - [另, "lìng", "another"]
+      - [鴛鴦, "yuānyang", "mandarin ducks; (Hong Kong) coffee mixed with milk tea"]
+      - [混, "hùn", "to mix"]
+      - [匯, "huì", "(交匯) to meet"]
+      - [司, "sī", "(吐司) toast"]
+      - [三明治, "sānmíngzhì", "sandwich"]
+      - [夥, "huǒ", "(夥計) waiter"]
+      - [單, "dān", "(寫單) to write down an order"]
+      - [簡, "jiǎn", "(簡寫) abbreviation"]
+      - [近年來, "jìnnián lái", "in recent years"]
+      - [老字號, "lǎozìhao", "long-established shop"]
+      - [擔心, "dānxīn", "to worry"]
+      - [技藝, "jìyì", "craft, skill"]
+      - [列入, "lièrù", "to include (in a list)"]
+      - [非, "fēi", "(非物質文化遺產) intangible cultural heritage"]
+      - [清單, "qīngdān", "list"]
+      - [新式, "xīnshì", "new-style"]
+      - [裝修, "zhuāngxiū", "decor"]
+      - [吸引, "xīyǐn", "to attract"]
+      - [一代, "yí dài", "generation"]
+      - [無論, "wúlùn", "no matter"]
+      - [菠蘿, "bōluó", "pineapple (菠蘿油: pineapple bun with butter)"]
+      - [依然, "yīrán", "still"]
+    exercises:
+      - id: e2-q1
+        type: multiple_choice
+        prompt: {en: "Why did cha chaan teng appear in the 1950s?"}
+        options: ["Western restaurants were too expensive for most people.", "The government built them.", "Tourists asked for them."]
+        answer: 0
+      - id: e2-q2
+        type: multiple_choice
+        prompt: {en: "Why is Hong Kong milk tea also called 'silk stocking' milk tea?"}
+        options: ["The cloth bag used to brew it looks like a stocking.", "It was first sold in a clothes shop.", "It is very smooth, like silk."]
+        answer: 0
+      - id: e2-q3
+        type: matching
+        prompt: {en: "Match the Hong Kong words with their meanings."}
+        pairs:
+          - [多士, "toast"]
+          - [三文治, "sandwich"]
+          - [鴛鴦, "coffee mixed with milk tea"]
+          - [伙計, "waiter"]
+        checked: [多士, 三文治, 鴛鴦, 伙計]
+      - id: e2-q4
+        type: true_false
+        statement: {en: "According to the text, all the old cha chaan teng are doing well."}
+        answer: false
+        explanation: {en: "「租金上漲，不少老字號茶餐廳已經關門」: rents have risen and many old cha chaan teng have closed."}

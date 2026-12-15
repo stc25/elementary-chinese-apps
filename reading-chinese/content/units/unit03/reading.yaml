@@ -1,0 +1,294 @@
+texts:
+  - id: r1
+    kind: report
+    genre: "Statistical bulletin (统计公报), extracts"
+    title: {zh: 临江市统计公报（节选）, en: "Linjiang statistical bulletin (extracts)"}
+    source: "Written for the course in the style of a city's annual statistical bulletin. Linjiang is fictional; the figures are invented."
+    before: |
+      A statistical bulletin is not read from beginning to end. Each section starts with a heading and
+      each sentence gives one figure, usually followed by its change: 「比上年增长……」. Look at the
+      headings, then scan for the figures you need.
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Look only at the section headings. Which topic is NOT covered in these extracts?"}
+        options: ["transport", "population", "education"]
+        answer: 0
+    lines:
+      - {zh: 临江市2026年国民经济和社会发展统计公报（节选）, heading: true}
+      - {zh: 临江市统计局　2027年3月10日}
+      - {zh: 一、综合, heading: true}
+      - zh: 全年全市地区生产总值15,280亿元，按不变价格计算，比上年增长5.2%。人均地区生产总值14.7万元。
+      - {zh: 二、人口, heading: true}
+      - zh: 年末全市常住人口1036.5万人，比上年末增加4.2万人。其中，城镇人口812.6万人，城镇化率为78.4%，比上年末提高0.6个百分点。年末户籍人口862.0万人。
+      - zh: 全年出生人口6.8万人，出生率为6.57‰；死亡人口7.9万人，死亡率为7.63‰；人口自然增长率为-1.06‰。
+      - zh: 年末60周岁及以上人口270.5万人，占常住人口的26.1%；其中65周岁及以上人口198.3万人，占19.1%。
+      - {zh: 三、居民收入和消费, heading: true}
+      - zh: 全年全市居民人均可支配收入68,520元，比上年增长4.8%。按常住地分，城镇居民人均可支配收入75,960元，增长4.3%；农村居民人均可支配收入41,630元，增长6.2%，增幅高于城镇居民1.9个百分点。城乡居民收入比为1.82，比上年缩小0.04。
+      - zh: 全市居民人均消费支出42,180元，同比增长5.1%。其中，居住支出占比22.4%。
+      - {zh: 四、教育, heading: true}
+      - zh: 全年普通高校在校学生38.6万人，比上年增长2.7%；高等教育毛入学率达68.5%。全年小学招生8.9万人，同比下降7.3%。
+    glosses:
+      - [节选, jiéxuǎn, "extract(s)"]
+      - [国民经济, guómín jīngjì, "national economy"]
+      - [社会发展, shèhuì fāzhǎn, "social development"]
+      - [综合, zōnghé, "general, overall (section heading)"]
+      - [地区生产总值, dìqū shēngchǎn zǒngzhí, "regional GDP (a city's or province's GDP)"]
+      - [按, àn, "according to, by"]
+      - [不变价格, búbiàn jiàgé, "constant prices (adjusted for inflation)"]
+      - [上年, shàngnián, "the previous year"]
+      - [年末, niánmò, "end of the year"]
+      - [上年末, shàngnián mò, "the end of the previous year"]
+      - [城镇化率, chéngzhènhuàlǜ, "urbanisation rate"]
+      - [其中, qízhōng, "of which, among them"]
+      - [提高, tígāo, "to rise, to raise"]
+      - [自然增长率, zìrán zēngzhǎnglǜ, "natural growth rate (births minus deaths)"]
+      - [‰, qiānfēnzhī, "per thousand (千分之)"]
+      - [周岁, zhōusuì, "full years of age"]
+      - [占, zhàn, "to make up, to account for"]
+      - [收入, shōurù, income]
+      - [常住地, chángzhùdì, "place of residence"]
+      - [农村, nóngcūn, "rural, the countryside"]
+      - [收入比, shōurù bǐ, "income ratio"]
+      - [缩小, suōxiǎo, "to narrow, to shrink"]
+      - [居住, jūzhù, "housing, living"]
+      - [普通高校, pǔtōng gāoxiào, "regular institutions of higher education"]
+      - [在校学生, zàixiào xuésheng, "enrolled students"]
+      - [高等教育, gāoděng jiàoyù, "higher education"]
+      - [达, dá, "to reach"]
+      - [招生, zhāoshēng, "to admit (new pupils or students)"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What was the city's resident population at the end of 2026?"}
+        options: ["about 10.4 million", "about 1.04 million", "about 104 million"]
+        answer: 0
+        explanation: {en: "1036.5万 = 1,036.5 × 10,000 = 10,365,000."}
+      - id: r1-q2
+        type: true_false
+        statement: {en: "More people died in the city in 2026 than were born."}
+        answer: true
+        explanation: {en: "Births 6.8万, deaths 7.9万; the natural growth rate is negative (-1.06‰)."}
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "The resident population still grew by 42,000. What is the most likely reason, from what you know about the figures?"}
+        options: ["More people moved into the city than left it.", "More babies were born.", "Fewer people died than in 2025."]
+        answer: 0
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "By how much did the urbanisation rate change?"}
+        options: ["It rose by 0.6 percentage points, to 78.4%.", "It rose by 0.6%, to 78.4%.", "It rose to 0.6%."]
+        answer: 0
+        explanation: {en: "「提高0.6个百分点」: up 0.6 percentage points (from 77.8% to 78.4%)."}
+      - id: r1-q5
+        type: true_false
+        statement: {en: "Rural incomes grew faster than urban incomes."}
+        answer: true
+        explanation: {en: "Rural +6.2%, urban +4.3%: 「增幅高于城镇居民1.9个百分点」."}
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "What share of the population is 65 or older?"}
+        options: ["19.1%", "26.1%", "198.3%"]
+        answer: 0
+      - id: r1-q7
+        type: true_false
+        statement: {en: "Primary schools admitted more children in 2026 than in 2025."}
+        answer: false
+        explanation: {en: "「小学招生……同比下降7.3%」: down 7.3% year on year."}
+
+  - id: r2
+    kind: table
+    genre: "A chart and the text that describes it"
+    title: {zh: 图表和说明, en: "A chart and its description"}
+    checked: [之]            # 减少了三分之一 is split as 了 + 三分 + 之 + 一
+    source: "Course text; the figures are invented."
+    before: |
+      Before you read the description, read the charts: their titles, their units (单位), what the axes
+      show and where the figures come from (资料来源). Then decide what each chart's main message is.
+      Hover over a bar or point to see its figure, or open "Figures as a table".
+    pre_exercises:
+      - id: r2-pre
+        type: multiple_choice
+        prompt: {en: "Read only the title of Figure 1 and its unit. What does the bar chart show?"}
+        options: ["the number of births each year, in units of 10,000", "the city's population", "the number of deaths each year"]
+        answer: 0
+    lines:
+      - figure:
+          type: bar
+          title: 图1　临江市2019—2026年出生人口
+          unit: 万人
+          x: [2019年, 2020年, 2021年, 2022年, 2023年, 2024年, 2025年, 2026年]
+          values: [10.2, 9.0, 8.3, 7.6, 7.1, 7.4, 7.0, 6.8]
+          source: 临江市统计局
+      - figure:
+          type: line
+          title: 图2　临江市2019—2026年出生率
+          unit: ‰
+          x: [2019年, 2020年, 2021年, 2022年, 2023年, 2024年, 2025年, 2026年]
+          values: [10.3, 9.0, 8.2, 7.5, 7.0, 7.2, 6.8, 6.6]
+          source: 临江市统计局
+      - figure:
+          type: parts
+          title: 图3　2026年临江市出生人口按孩次分布
+          parts: [[一孩, 48.5], [二孩, 39.2], [三孩及以上, 12.3]]
+          source: 临江市统计局
+      - {zh: 说明, heading: true}
+      - zh: 图1是柱状图，图2是折线图，两个图的横轴都表示年份，纵轴分别表示出生人口和出生率。图3把全部出生人口看作100%，和饼图一样，表示各部分所占的比重。从图1可以看出，2019年以来，临江市出生人口总体呈下降趋势，从2019年的10.2万人降到2026年的6.8万人，减少了三分之一。其中，2020年降幅最大，比上年减少1.2万人，下降11.8%。2024年出生人口比上年增加0.3万人，出现小幅回升，但2025年又继续下降。2026年的出生人口只有2019年的三分之二左右。
+      - zh: 从图3可以看出，2026年出生的孩子中，一孩接近一半，三孩及以上占一成多。按月统计，2026年12月出生人口环比增长3.1%，但同比下降2.4%。
+    glosses:
+      - [说明, shuōmíng, "explanation, description"]
+      - [二孩, èr hái, "second child"]
+      - [三孩, sān hái, "third child"]
+      - [看出, kànchū, "to see, to tell (from)"]
+      - [减少, jiǎnshǎo, "to fall, to decrease"]
+      - [单位, dānwèi, "unit (of measurement)"]
+      - [资料来源, zīliào láiyuán, "source (of data)"]
+      - [孩次, háicì, "birth order (first, second … child)"]
+      - [一孩, yì hái, "first child"]
+      - [表示, biǎoshì, "to show, to represent"]
+      - [年份, niánfèn, "year"]
+      - [分别, fēnbié, "respectively"]
+      - [看作, kànzuò, "to regard as"]
+      - [全部, quánbù, "all, whole"]
+      - [各部分, gè bùfen, "each part"]
+      - [所占的, suǒ zhàn de, "that (each) makes up"]
+      - [及以上, jí yǐshàng, "and above"]
+      - [以来, yǐlái, "since"]
+      - [呈, chéng, "to show, to take on (a form; written)"]
+      - [三分之一, sān fēn zhī yī, "a third"]
+      - [小幅, xiǎofú, "slight, by a small margin"]
+      - [回升, huíshēng, "to pick up again, to rise again"]
+      - [左右, zuǒyòu, "about, around"]
+      - [接近, jiējìn, "close to, nearly"]
+      - [一成多, yì chéng duō, "a little over 10%"]
+      - [按月, àn yuè, "by month, monthly"]
+      - [继续, jìxù, "to continue"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "In which year did the number of births fall the most?"}
+        options: ["2020", "2022", "2025"]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {en: "Births rose slightly in 2024."}
+        answer: true
+        explanation: {en: "「2024年……增加0.3万人，出现小幅回升」."}
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "What does 「减少了三分之一」 say about 2019–2026?"}
+        options: ["Births fell by a third.", "Births fell to a third.", "Births fell by three per cent."]
+        answer: 0
+        explanation: {en: "From 10.2万 to 6.8万: a fall **by** a third, so 2026 is about **two thirds** of 2019."}
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "Births in December 2026 rose 3.1% 环比 but fell 2.4% 同比. What does this mean?"}
+        options: ["More than in November 2026, fewer than in December 2025.",
+                  "Fewer than in November 2026, more than in December 2025.",
+                  "More than in both November 2026 and December 2025."]
+        answer: 0
+        explanation: {en: "「环比」 compares with the previous period (November); 「同比」 with the same period a year earlier (December 2025)."}
+      - id: r2-q5
+        type: true_false
+        statement: {en: "According to Figure 3, about half of the babies born in 2026 were second children."}
+        answer: false
+        explanation: {en: "First children: 48.5% (接近一半); second children: 39.2%."}
+
+  - id: r3
+    kind: article
+    genre: "A short article"
+    title: {zh: 出生率为什么越来越低？, en: "Why is the birth rate falling?"}
+    before: |
+      An article with figures usually gives the trend first, then the reasons, then the consequences.
+      As you read, mark which paragraph does which.
+    lines:
+      - {zh: 出生率为什么越来越低？, heading: true}
+      - zh: 近年来，中国的出生人口持续下降。2022年，全国人口六十多年来首次出现负增长。根据第七次全国人口普查，2020年中国的总和生育率只有1.3左右，远低于保持人口长期稳定所需要的2.1。
+      - zh: 出生率下降的原因有很多。不少调查显示，房价高、教育费用高、工作压力大，是年轻人不想多生孩子的主要原因。在大城市，抚养一个孩子到大学毕业，花费常常要几十万甚至上百万元。另外，很多女性担心生育会影响自己的工作和收入。也有人认为，生不生孩子是个人的选择，现在的年轻人更重视自己的生活质量。
+      - zh: 为了应对这一趋势，国家在2016年和2021年先后放开了“二孩”和“三孩”政策，很多地方还推出了育儿补贴、延长产假等措施。但专家指出，这些措施的效果目前还不显著。
+      - zh: 出生率下降会带来什么影响？一方面，劳动力会逐渐减少，老龄化程度会进一步提高，养老和医疗的压力会增大；另一方面，也有学者认为，人口减少可以缓解城市拥挤、资源紧张等问题，关键是要提高教育水平和劳动效率。
+    glosses:
+      - [持续, chíxù, "continuously, steadily"]
+      - [近年来, jìnnián lái, "in recent years"]
+      - [多年来, duō nián lái, "for many years"]
+      - [根据, gēnjù, "according to"]
+      - [担心, dānxīn, "to worry"]
+      - [二孩, èr hái, "second child"]
+      - [三孩, sān hái, "third child"]
+      - [减少, jiǎnshǎo, "to decrease"]
+      - [全国, quánguó, "national, the whole country"]
+      - [负增长, fù zēngzhǎng, "negative growth, decline"]
+      - [第七次, dì-qī cì, "the seventh"]
+      - [总和生育率, zǒnghé shēngyùlǜ, "total fertility rate (children per woman)"]
+      - [远低于, yuǎn dīyú, "far below"]
+      - [保持, bǎochí, "to keep, to maintain"]
+      - [长期, chángqī, "long-term"]
+      - [稳定, wěndìng, "stable"]
+      - [所需要的, suǒ xūyào de, "that is needed"]
+      - [调查, diàochá, "survey"]
+      - [显示, xiǎnshì, "to show"]
+      - [教育费用, jiàoyù fèiyong, "cost of education"]
+      - [压力, yālì, pressure]
+      - [主要, zhǔyào, main]
+      - [毕业, bìyè, "to graduate"]
+      - [花费, huāfèi, "cost, expense"]
+      - [甚至, shènzhì, "even"]
+      - [上百万, shàng bǎi wàn, "a million or more"]
+      - [女性, nǚxìng, women]
+      - [影响, yǐngxiǎng, "to affect; effect"]
+      - [收入, shōurù, income]
+      - [选择, xuǎnzé, choice]
+      - [重视, zhòngshì, "to value, to attach importance to"]
+      - [生活质量, shēnghuó zhìliàng, "quality of life"]
+      - [应对, yìngduì, "to respond to, to cope with"]
+      - [先后, xiānhòu, "one after the other"]
+      - [放开, fàngkāi, "to relax, to lift (restrictions)"]
+      - [政策, zhèngcè, policy]
+      - [育儿补贴, yù'ér bǔtiē, "childcare subsidy"]
+      - [延长, yáncháng, "to extend"]
+      - [产假, chǎnjià, "maternity leave"]
+      - [专家, zhuānjiā, expert]
+      - [指出, zhǐchū, "to point out"]
+      - [效果, xiàoguǒ, effect]
+      - [一方面, yì fāngmiàn, "on the one hand"]
+      - [逐渐, zhújiàn, "gradually"]
+      - [程度, chéngdù, "degree, level"]
+      - [进一步, jìnyíbù, "further"]
+      - [学者, xuézhě, scholar]
+      - [缓解, huǎnjiě, "to ease, to relieve"]
+      - [拥挤, yōngjǐ, "crowded; crowding"]
+      - [资源紧张, zīyuán jǐnzhāng, "pressure on resources"]
+      - [关键, guānjiàn, "the key"]
+      - [水平, shuǐpíng, level]
+      - [效率, xiàolǜ, efficiency]
+    exercises:
+      - id: r3-q1
+        type: sentence_order
+        prompt: {en: "Put the topics of the four paragraphs in order."}
+        sentences: ["the trend, with figures", "reasons", "government policies", "consequences, seen in two ways"]
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "What was China's total fertility rate in 2020, according to the census?"}
+        options: ["about 1.3", "about 2.1", "about 13"]
+        answer: 0
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "Which of these is NOT given as a reason why young people don't want more children?"}
+        options: ["They have no time to find a partner.", "Housing is expensive.", "Women worry about their careers and income."]
+        answer: 0
+      - id: r3-q4
+        type: true_false
+        statement: {en: "According to experts, the new policies have already had a marked effect."}
+        answer: false
+        explanation: {en: "「这些措施的效果目前还不显著」: the effect is not yet marked."}
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "What does the last paragraph do?"}
+        options: ["It gives both negative and possibly positive effects of a smaller population.",
+                  "It argues that the birth rate will soon rise.", "It lists the government's new measures."]
+        answer: 0
+      - id: r3-q6
+        type: select_word
+        prompt: {en: "「2020年中国的总和生育率只有1.3左右，远低于保持人口长期稳定所需要的2.1。」 Which word compares the two figures?"}
+        tokens: [2020年, 中国的, 总和生育率, 只有, 1.3左右，, 远低于, 保持人口长期稳定所需要的, 2.1。]
+        answer: 5

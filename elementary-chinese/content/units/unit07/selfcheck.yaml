@@ -1,0 +1,44 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "您说{1}，后来呢？"
+    answers: {1: [下去]}
+    word_bank: [下去, 起来, 下来]
+  - id: s-q2
+    type: gap_fill
+    text: "四十年过去了，周大爷{1}住在这个小区。"
+    answers: {1: [依旧, 仍旧, 还]}
+    word_bank: [依旧, 一向, 不时]
+  - id: s-q3
+    type: word_order
+    tokens: [她, 再三, 说明, 访谈, 是, 匿名的]
+    translation: {en: "She explained repeatedly that the interview was anonymous."}
+  - id: s-q4
+    type: gap_fill
+    text: "{1}访谈的情况{2}，老人最需要的是电梯。"
+    answers: {1: [从], 2: [来看, 看]}
+    word_bank: [从, 来看, 根据, 以来]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Which sentence is correct?"}
+    options: [老人们究竟需要什么？, 老人们究竟需要电梯吗？, 老人们需要什么究竟？]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [居委会, "residents' committee"]
+      - [匿名, "anonymous"]
+      - [当年, "back then"]
+      - [看望, "to visit (an older person)"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "You want to start an interview with an older resident politely. What do you say first?"}
+    options: [周大爷，打扰您了。我们是运河大学的，想跟您谈谈小区的生活。, 你好，你几岁了？, 我们要录音。]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "Old Mr Zhou pauses in the middle of his story. Which reply keeps him talking?"}
+    options: [后来呢？, 好的，谢谢。, 我们走吧。]
+    answer: 0

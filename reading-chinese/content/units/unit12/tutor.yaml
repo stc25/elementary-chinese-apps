@@ -1,0 +1,24 @@
+sessions:
+  - id: tu1
+    title: {en: "The literature review: whose view is it?"}
+    text: r1
+    focus: {en: "Reading a literature review: who holds each view, which reporting verbs and hedges are used, and where the author's own position appears; reading the footnotes."}
+    opening:
+      en: "Let's read the literature review (Section 2) together. Start with the first paragraph: what did Park propose, and what did later scholars question about it?"
+    questions:
+      - "What did Park propose, and what did later scholars question?"
+      - "How did Chinese research on migrants change from the 1990s to the 21st century? What is 'generally held' (一般认为) about household registration?"
+      - "What are Yang Fan's four dimensions, and what do other scholars point out about them?"
+      - "What is social capital, according to Putnam, and what have Chinese studies of it found? What do they leave unexplained?"
+      - "What view does the author call 「不无道理」, and what does she think it overlooks?"
+      - "Where does the author's own position appear, and what question does she say needs further research?"
+      - "Look at notes ① and ②: what do 「转引自」 and 「同上」 tell you about the sources?"
+    goals:
+      - {id: g1, en: "Park (1920s): migrants go through four stages ending in assimilation; later scholars questioned this: migrants do not necessarily give up their culture and identity, and integration is not one-way."}
+      - {id: g2, en: "Chinese research began in the 1990s with migrant workers' jobs and incomes; it is generally held that household registration is the main barrier; since 2000 the focus has moved from the economic to the social and cultural."}
+      - {id: g3, en: "Yang Fan: four dimensions (economic, social, cultural, psychological) in order, with economic integration as the precondition and psychological integration last; others point out that they affect each other rather than following in order."}
+      - {id: g4, en: "Putnam: trust and networks formed in neighbourly contact and associations are social capital; Chinese studies find that more contact with locals goes with stronger identification, but, being questionnaire studies, they show correlation and say little about how and where contact happens."}
+      - {id: g5, en: "The author's position: the view that new residents rely on networks of relatives and people from home is 'not without reason' but overlooks changes in neighbourhoods (canteens, volunteering, neighbourhood festivals); their effect on belonging needs further research, which is the starting point of this article."}
+      - {id: g6, en: "Notes: 转引自 means Park is quoted second-hand from Chen Lixin's textbook; 同上 refers to the same book (pp. 90–92)."}
+    rubric: tutor
+    max_turns: 10

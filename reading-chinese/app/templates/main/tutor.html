@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, text_lines, feedback_panel, privacy_note %}
+{% block title %}Unit {{ n }} text tutor{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/llm.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Text tutor</span> Talk the text through</h1>
+<p class="lead">An optional session with an AI tutor, in English. The tutor asks you questions about one text and
+  gives you hints when you are stuck. Answer in your own words; quote the Chinese when you can.</p>
+
+{% for s in sessions %}
+{% set text = texts.get(s.text) %}
+{% set done = progress.get(s.id) %}
+{% set trad = text and text.script == "trad" %}
+<section class="unit-section" id="{{ s.id }}" aria-labelledby="{{ s.id }}-title"
+         data-chat data-reply-url="{{ url_for('main.tutor_reply', n=n, session_id=s.id) }}"
+         data-feedback-url="{{ url_for('main.tutor_feedback', n=n, session_id=s.id) }}"
+         data-store-key="rc-tutor-{{ n }}-{{ s.id }}" data-render-url="{{ url_for('main.render_messages') }}"
+         data-max-turns="{{ s.max_turns or 12 }}" data-opening="{{ s.opening.en }}">
+  <h2 id="{{ s.id }}-title">{{ s.title.en }}
+    {% if done and done.score is not none %}<span class="tag tag--done">Best: {{ (done.score * 100) | round | int }}%</span>{% endif %}</h2>
+  <div class="tutor-layout">
+    {% if text %}
+    <article class="card text-card tutor-text{% if trad %} as-trad{% endif %}" aria-label="The text">
+      <h3><span lang="zh-Hans">{{ text.title.zh | script(trad) }}</span> · {{ text.title.en }}</h3>
+      {{ text_lines(text, url_for('main.gloss', n=n)) }}
+    </article>
+    {% endif %}
+    <div class="chat">
+      <p class="small">{{ s.focus.en }}</p>
+      <ol class="chat__log" data-log role="log" aria-label="Conversation with the tutor">
+        <li class="msg msg--tutor"><span class="msg__who">Tutor</span>
+          <span class="msg__text">{{ s.opening.en | mixed }}</span></li>
+      </ol>
+      <form class="chat__form" data-chat-form>
+        <label for="{{ s.id }}-input" class="visually-hidden">Your answer</label>
+        <textarea id="{{ s.id }}-input" class="chat__input" lang="en" rows="2" maxlength="{{ max_message }}"
+                  data-input placeholder="Your answer…"></textarea>
+        <button type="submit" class="button" data-send>Send</button>
+      </form>
+      <p class="small chat__turns" data-turns></p>
+      <p class="llm-status" data-status role="status"></p>
+      <div class="exercise__actions">
+        <button type="button" class="button button--secondary" data-finish>Finish and get feedback</button>
+        <button type="button" class="button button--secondary" data-restart>Start again</button>
+      </div>
+      {{ privacy_note() }}
+    </div>
+  </div>
+  {{ feedback_panel(s.id ~ "-feedback", "What you understood") }}
+</section>
+{% endfor %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

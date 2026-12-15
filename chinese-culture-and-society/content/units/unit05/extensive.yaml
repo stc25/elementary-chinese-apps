@@ -1,0 +1,64 @@
+texts:
+  - id: x1
+    kind: article
+    title: {zh: 网络文学：从爱好到大生意, en: "Online literature: from hobby to big business"}
+    lines:
+      - zh: 二十多年前，一些喜欢写故事的年轻人开始把自己的小说发在网上。他们大多不是专业作家，写作只是一种爱好罢了。没有编辑，没有出版社，写完一章就发一章，读者在下面留言，作者第二天接着写。谁也没想到，这种叫作“网络文学”的东西，后来会变成一个几百亿元的大生意。
+      - zh: 改变发生在2003年前后。一家文学网站开始让读者付费阅读：一部小说的前面几十章免费，后面的章节要付钱，每千字只要几分钱。钱虽然不多，但是读者很多，受欢迎的作者一年能挣几百万元。从那以后，越来越多的人开始在网上写小说，网络文学网站也一个一个地出现了。
+      - zh: 网络小说有一个特点：很长。一部小说常常有几百万字，作者每天连载，有的人一天要写一万字。为了吸引读者，故事必须让人想一直读下去，所以每一章的结尾，常常留下一个问题。有的小说阅读量达到了几亿次。
+      - zh: 网络小说的种类很多。玄幻小说里有神仙、魔法和另一个世界；穿越小说的主人公常常一觉醒来，发现自己回到了几百年前的古代；还有爱情小说、历史小说、科幻小说等等。很多读者说，看网络小说可以放松，暂时忘掉生活和工作的压力。
+      - zh: 后来，网络文学走出了网络。很多受欢迎的网络小说被改编成了电视剧、电影和游戏，比如电视剧《琅琊榜》，就是根据一部网络小说改编的。中国的网络小说还被翻译成英语等外语，在国外也有不少读者。
+      - zh: 当然，网络文学也有不少问题。有人批评说，很多网络小说为了速度，写得太粗糙，故事也差不多，“一个套路写到底”。盗版也是一个大问题：一部小说刚发布，盗版网站上就能免费看到，作者的收入受到了很大的影响。另外，有的作者每天写作十几个小时，身体也受不了。
+      - zh: 不管怎么说，网络文学让很多普通人实现了当作家的梦想，也让几亿读者找到了阅读的乐趣。有人说，网络文学是中国流行文化中最有活力的一部分，说不定以后也会出现被写进文学史的作品。
+    glosses:
+      - [专业, zhuānyè, "professional"]
+      - [作家, zuòjiā, "writer"]
+      - [出版社, chūbǎnshè, "publisher"]
+      - [章, zhāng, "chapter"]
+      - [读者, dúzhě, "reader"]
+      - [亿, yì, "a hundred million"]
+      - [免费, miǎnfèi, "free (of charge)"]
+      - [章节, zhāngjié, "chapters"]
+      - [挣, zhèng, "to earn"]
+      - [结尾, jiéwěi, "ending"]
+      - [达到, dádào, "to reach"]
+      - [神仙, shénxiān, "immortal; god"]
+      - [魔法, mófǎ, "magic"]
+      - [主人公, zhǔréngōng, "main character"]
+      - [古代, gǔdài, "ancient times"]
+      - [科幻, kēhuàn, "science fiction"]
+      - [暂时, zànshí, "for the time being"]
+      - [压力, yālì, "pressure"]
+      - [改编, gǎibiān, "to adapt"]
+      - [电视剧, diànshìjù, "TV series"]
+      - [翻译, fānyì, "to translate"]
+      - [粗糙, cūcāo, "rough; crude"]
+      - [套路, tàolù, "formula; routine"]
+      - [收入, shōurù, "income"]
+      - [实现, shíxiàn, "to realise; to achieve"]
+      - [梦想, mèngxiǎng, "dream"]
+      - [乐趣, lèqù, "pleasure; fun"]
+      - [活力, huólì, "vitality"]
+      - [作品, zuòpǐn, "work (of art or literature)"]
+    pinyin_overrides: {实现了当作家: shí xiàn le dāng zuò jiā}
+    checked: [2003年前后, 不管, 历史, 文学史, 受不了, 另一个, 二十多年前, 大多, 几百年前, 当作家, 忘掉, 放松, 普通人, 根据, 没想到, 种类, 网络, 一觉醒来, 阅读]
+    exercises:
+      - id: x1-q1
+        type: multiple_choice
+        prompt: {en: "How did online literature begin?"}
+        options: [年轻人把自己写的小说发在网上，只是一种爱好, 出版社把书放到网上卖, 有名的作家开始在网上写作]
+        answer: 0
+      - id: x1-q2
+        type: multiple_choice
+        prompt: {en: "What changed around 2003?"}
+        options: [读者开始付费阅读后面的章节, 网络小说开始被改编成电影, 网站开始免费让大家看所有小说]
+        answer: 0
+      - id: x1-q3
+        type: true_false
+        statement: {zh: 网络小说一般都很短。}
+        answer: false
+      - id: x1-q4
+        type: multiple_choice
+        prompt: {en: "Which of these is NOT given as a problem of online literature?"}
+        options: [读者太少, 写得太粗糙，故事差不多, 盗版]
+        answer: 0

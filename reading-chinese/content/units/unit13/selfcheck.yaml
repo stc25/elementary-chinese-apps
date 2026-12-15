@@ -1,0 +1,49 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {en: "Match the classical words with their meanings."}
+    pairs:
+      - [亦, "also"]
+      - [则, "then"]
+      - [吾, "I, my"]
+      - [之, "的"]
+  - id: s-q2
+    type: multiple_choice
+    prompt: {en: "「大学者，研究高深学问者也。」 What is the pattern?"}
+    options: ["A者，B也: A is B", "A和B", "if A, then B"]
+    answer: 0
+    checked: [者, 高深, 学问]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "In a text of the 1920s you read 「你到那里去？」 What does it mean?"}
+    options: ["Where are you going? (那 = 哪)", "You are going there.", "Go there!"]
+    answer: 0
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "How do you read a vertically printed page?"}
+    options: ["columns top to bottom, from right to left", "rows left to right, from top to bottom", "columns bottom to top, from left to right"]
+    answer: 0
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "「若徒志在做官，则不必来此大学。」 What does 若 mean?"}
+    options: ["if", "like", "only"]
+    answer: 0
+    checked: [若, 徒, 志, 做官, 则, 此]
+  - id: s-q6
+    type: sentence_order
+    prompt: {en: "Put the events in order."}
+    sentences: [辛亥革命, 新文化运动, 五四运动, 抗日战争]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "What did the vernacular (白话) movement argue?"}
+    options: ["Serious writing should be in the language people speak, not in Classical Chinese.", "Chinese should be written only in the Roman alphabet.", "Old books should be destroyed."]
+    answer: 0
+  - id: s-q8
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [压迫, "to oppress"]
+      - [解放, "to liberate"]
+      - [游行, "demonstration"]
+      - [落后, "backward"]

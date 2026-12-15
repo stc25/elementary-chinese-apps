@@ -1,0 +1,54 @@
+texts:
+  - id: x1
+    kind: narrative
+    title: {zh: 苏东坡和东坡肉, en: "Su Dongpo and Dongpo pork"}
+    lines:
+      - zh: 在杭州，几乎每家饭馆都有一道菜叫“东坡肉”。这道菜的名字来自宋朝的大文人苏东坡。苏东坡本名叫苏轼，是中国历史上最有名的诗人之一，他的很多诗，中国人从小就会背。不过，很多人不知道，他还是一位真正的美食家。
+      - zh: 苏东坡年轻的时候就很有名，后来做了官。可是他说话很直，常常批评国家的政策，所以得罪了不少人。四十多岁的时候，他被贬到了湖北一个叫黄州的小地方。
+      - zh: 在黄州，苏东坡的生活很苦。他没有多少钱，一家人吃饭都成了问题。他就在城东边的一块坡地上自己种粮食和蔬菜，还给自己起了一个名字，叫“东坡居士”。从那以后，人们就叫他苏东坡。
+      - zh: 黄州的猪肉很便宜，可是当地人不太会做：有钱的人不想吃，没钱的人又不知道怎么做。苏东坡就自己研究怎么烧猪肉。他发现，做猪肉最重要的是火候：火要小，水要少，时间要长。他还写了一首小诗，里面说：“慢着火，少着水，火候足时它自美。”意思是：用小火慢慢地烧，少放水，时间到了，肉自然就好吃了。
+      - zh: 几年以后，苏东坡来到杭州做官。那时候，西湖里长满了草，湖水越来越少，老百姓的生活受到了很大的影响。苏东坡组织了很多人，花了几个月的时间，把湖里的草和泥挖出来，又用这些泥在湖上修了一条长长的路。今天，这条路叫“苏堤”，是西湖最美的地方之一。
+      - zh: 传说，杭州的老百姓非常感谢苏东坡，过年的时候，给他送来了很多猪肉。苏东坡让家里的厨师按照他的方法，把肉切成方块，用酱油和黄酒慢慢地烧好，再送给修湖的人吃。大家吃了，都说这肉又香又软，好吃极了，就把它叫做“东坡肉”。
+      - zh: 当然，这只是一个传说，历史书上并没有这样写。可是，不管故事是不是真的，东坡肉到今天还非常受欢迎。杭州人吃东坡肉的时候，常常会想起这位热爱生活的文人：虽然生活不顺利，他也能在一碗肉、一杯茶里找到快乐。
+    glosses:
+      - [本名, běnmíng, "original name"]
+      - [诗人, shīrén, "poet"]
+      - [官, guān, "official"]
+      - [批评, pīpíng, "to criticise"]
+      - [政策, zhèngcè, "policy"]
+      - [得罪, dézuì, "to offend"]
+      - [黄州, Huángzhōu, "Huangzhou (a town in today's Hubei province)"]
+      - [坡地, pōdì, "hillside field"]
+      - [东坡居士, Dōngpō Jūshì, "'the recluse of the eastern slope' (Su Shi's literary name)"]
+      - [首, shǒu, "(measure word for poems)"]
+      - [老百姓, lǎobǎixìng, "ordinary people"]
+      - [泥, ní, "mud"]
+      - [挖, wā, "to dig"]
+      - [修, xiū, "to build; to repair"]
+      - [苏堤, Sū Dī, "the Su Causeway"]
+      - [传说, chuánshuō, "legend; it is said that"]
+      - [切, qiē, "to cut"]
+      - [热爱, rè'ài, "to love deeply"]
+      - [顺利, shùnlì, "smooth; going well"]
+    pinyin_overrides: {还给自己: hái gěi zì jǐ, 种粮食: zhòng liáng shi, 和泥: hé ní, 要长: yào cháng, 慢着火: màn zhe huǒ, 少着水: shǎo zhe shuǐ}
+    checked: [几乎, 一道, 历史, 之一, 诗, 不知道, 一家人, 研究, 着火, 着水, 足, 自, 放水, 组织, 软, 不管]
+    exercises:
+      - id: x1-q1
+        type: multiple_choice
+        prompt: {en: "Where does the name 苏东坡 come from?"}
+        options: [他在黄州城东的坡地上种地，给自己起了这个名字, 他是杭州人, 他做的猪肉叫东坡肉]
+        answer: 0
+      - id: x1-q2
+        type: sentence_order
+        prompt: {en: "Put these events in Su Dongpo's life in order."}
+        sentences: [他被贬到了黄州, 他研究怎么烧猪肉, 他来杭州做官, 他组织人修西湖]
+      - id: x1-q3
+        type: true_false
+        statement: {zh: 历史书上写着东坡肉是怎么来的。}
+        answer: false
+        explanation: {en: "The story of the pork is a legend: 历史书上并没有这样写."}
+      - id: x1-q4
+        type: multiple_choice
+        prompt: {en: "What, according to Su Dongpo's little poem, is the secret of good pork?"}
+        options: [小火、少水、时间长, 大火、多放酱油, 多放糖和醋]
+        answer: 0

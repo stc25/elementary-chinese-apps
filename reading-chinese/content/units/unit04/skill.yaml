@@ -1,0 +1,124 @@
+points:
+  - title: {zh: 从词的组成猜词义, en: "Guessing a word from its parts"}
+    checked: [新陈代谢, 微生物, 二氧化碳, 心脏病, 病, 炎, 剂, 器, 物, 率, 化, 性, 素, 体, 微, 生物, 抗, 消炎药, 胃炎, 吸入, 新陈, 代谢, 氧, 二氧化, 冷却剂, 净化器, 胃, 抗菌, 室内, 净化, 冷却, 器官, 药, 减少]
+    explanation: |
+      Most Chinese science words are compounds of characters you may already know. Before you look a
+      word up, split it and ask what each part means:
+
+      | Word | Parts | Guess | Meaning |
+      |---|---|---|---|
+      | 「微生物」 | 微 tiny + 生物 living thing | tiny living thing | microorganism |
+      | 「二氧化碳」 | 二 two + 氧 oxygen + 化 -ise + 碳 carbon | carbon with two oxygens | carbon dioxide |
+      | 「新陈代谢」 | 新 new + 陈 old + 代 replace + 谢 fade | the new replaces the old | metabolism |
+      | 「胃炎」 | 胃 stomach + 炎 inflammation | stomach inflammation | gastritis |
+      | 「抗菌」 | 抗 resist + 菌 bacteria | against bacteria | antibacterial |
+
+      Some characters work like suffixes in science words:
+
+      | Part | Meaning | Examples |
+      |---|---|---|
+      | 「病」 | disease | 「心脏病」, 「糖尿病」 |
+      | 「炎」 | inflammation, -itis | 「胃炎」, 「发炎」 |
+      | 「剂」 | agent, preparation | 「冷却剂」 (coolant) |
+      | 「器」 | device, organ | 「净化器」 (purifier), 「器官」 |
+      | 「素」 | basic substance | 「维生素」, 「激素」 |
+
+      A guess from the parts is a **hypothesis**: it often gives you the field, not the exact meaning
+      (「新陈代谢」 does not literally say "metabolism"). Check it against the context.
+    examples:
+      - {zh: 空气净化器可以减少室内的PM2.5。, en: "An air purifier can reduce PM2.5 indoors."}
+    exercises:
+      - id: sk-q1
+        type: multiple_choice
+        prompt: {en: "「肺炎」 (肺 = lung). What is it?"}
+        options: ["pneumonia (lung inflammation)", "lung cancer", "a lung doctor"]
+        answer: 0
+        checked: [肺炎, 肺]
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "「抗病毒药」 What does this medicine do?"}
+        options: ["It acts against viruses.", "It causes a virus.", "It tests for viruses."]
+        answer: 0
+        checked: [抗病毒药, 抗]
+      - id: sk-q3
+        type: multiple_choice
+        prompt: {en: "「加湿器」 (湿 = wet, damp). What is it?"}
+        options: ["a humidifier", "a dryer", "a water filter"]
+        answer: 0
+        checked: [加湿器, 湿]
+
+  - title: {zh: 从上下文猜词义, en: "Guessing from the context, and checking the guess"}
+    checked: [是指, 即, 称为, 所谓, 也就是说, 比如, 例如, 如, 等, 叫作, 而, 但]
+    explanation: |
+      Popular-science writers expect readers not to know their terms, so the context often tells you:
+
+      - **A definition:** 「所谓温室气体，是指……」, 「碳中和即……」, 「……叫作PM2.5」.
+      - **A paraphrase:** 「也就是说」 or a bracket: 「游离糖（加进食品的糖）」.
+      - **Examples:** 「比如」, 「例如」, 「如」, or a list ending in 「等」: 「煤、石油和天然气等化石燃料」
+        tells you what 化石燃料 are.
+      - **Contrast:** 「不是……而是……」, 「但」: the unknown word is the opposite of a known one.
+
+      Then **check** the guess:
+
+      1. **Part of speech:** is the word in the place of a noun, a verb, an adjective?
+      2. **Fit:** put your English guess in the sentence. Does the sentence still make sense?
+      3. **Later use:** does the guess still work the next time the word appears?
+
+      Only look the word up if it matters for the main point and the guess does not hold.
+    examples:
+      - {zh: 人类大量使用煤、石油和天然气等化石燃料。, en: "Humans burn large amounts of fossil fuels such as coal, oil and natural gas."}
+    exercises:
+      - id: sk-q4
+        type: multiple_choice
+        prompt: {en: "「人体需要钙、铁、锌等矿物质。」 What are 矿物质, from the context?"}
+        options: ["minerals (a group that includes calcium and iron)", "vitamins", "medicines"]
+        answer: 0
+        checked: [钙, 铁, 锌, 矿物质]
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "「他不是感冒，而是过敏。」 What do you know about 过敏 from the sentence alone?"}
+        options: ["It is something different from a cold, with similar signs.", "It is a kind of cold.", "It is a medicine."]
+        answer: 0
+      - id: sk-q6
+        type: sentence_order
+        prompt: {en: "Put the steps for dealing with a new word in a sensible order."}
+        sentences: ["Look at its parts.", "Look for a definition or examples nearby.", "Make a guess.",
+                    "Check the guess in the sentence.", "Look it up only if it still matters."]
+
+  - title: {zh: 部首和词义, en: "Radicals as meaning clues"}
+    checked: [月, 氵, 疒, 钅, 肌, 肉, 脑, 脏, 胃, 肺, 腿, 胖, 胞, 液, 污, 洗, 湿, 油, 病, 疼, 痛, 症, 疗, 疫, 钢, 铁, 银, 铜, 钟, 针, 部首, 肝, 胸, 肿, 癌, 瘦, 铅, 汗, 泪, 人体]
+    explanation: |
+      The radical, usually on the left or around the character, often shows what a character is about.
+      Four are very common in health and environment texts:
+
+      | Radical | Meaning | Characters |
+      |---|---|---|
+      | 「月」 (from 肉 meat) | body part | 「肌」, 「脑」, 「脏」, 「胃」, 「肺」, 「腿」, 「胞」 |
+      | 「氵」 (water) | water, liquid | 「液」, 「污」, 「油」, 「汗」 (sweat), 「泪」 (tears) |
+      | 「疒」 (sickbed) | illness | 「病」, 「疼」, 「痛」, 「症」, 「疗」, 「疫」, 「癌」 (cancer) |
+      | 「钅」 (metal) | metal | 「铁」 (iron), 「钢」 (steel), 「铜」 (copper), 「铅」 (lead) |
+
+      「月」 on the left of a character is usually "meat"; in 「明」 or 「期」 (on the right) it is the moon.
+      A radical gives you a field, not a meaning: 「胖」 (fat) is about the body, but it is not a body part.
+    examples:
+      - {zh: 「肝」和「肺」都是人体的器官。, en: "The liver and the lungs are both organs of the human body."}
+    exercises:
+      - id: sk-q7
+        type: multiple_choice
+        prompt: {en: "A character you don't know has 疒 around it. What is the text probably about?"}
+        options: ["an illness", "a metal", "a liquid"]
+        answer: 0
+      - id: sk-q8
+        type: multiple_choice
+        prompt: {en: "Which character is probably a part of the body?"}
+        options: [胸, 铅, 汗]
+        answer: 0
+        explanation: {en: "「胸」 (chest) has 月 on the left; 铅 (lead) is a metal, 汗 (sweat) a liquid."}
+      - id: sk-q9
+        type: matching
+        prompt: {en: "Match the radicals with the fields they suggest."}
+        pairs:
+          - [月, "body"]
+          - [氵, "water, liquid"]
+          - [疒, "illness"]
+          - [钅, "metal"]

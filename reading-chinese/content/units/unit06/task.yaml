@@ -1,0 +1,37 @@
+tasks:
+  - id: t1
+    title: {en: "Gist translation: three long sentences"}
+    text: r1
+    task:
+      en: |
+        Your research group is collecting news on China's battery industry, and a colleague who doesn't
+        read Chinese asks what the article in Text 1 says. Translate these three sentences from the article
+        into **clear, natural English**. Give the gist: you don't need every word, but you must get the
+        facts and the logic right, and each English sentence should read well on its own.
+
+        1. The lead: 「记者从临江市经济和信息化局了解到，作为本市新能源汽车产业链的龙头企业，……电池出货量和国内市场份额都创下了历史新高。」
+        2. 「公司总裁王立新在接受记者采访时表示，随着新能源汽车在国内市场的快速普及和海外需求的不断增长，……几乎每天二十四小时运作。」
+        3. 「市经信局有关负责人说，这条产业链不仅为本地创造了一万多个就业岗位，也推动了临江这座传统工业城市的转型升级。」
+
+        Tip: find the core of each sentence first, and put the English head noun before its description.
+    length: {min: 70, max: 170}
+    rubric: summary
+    key_points:
+      - {id: k1, en: "Sentence 1: according to the Linjiang Bureau of Economy and IT, Hengneng Battery, a private company and the leading firm in the city's NEV supply chain, had revenue of 8.65 billion yuan last year (up 32%)."}
+      - {id: k2, en: "Sentence 1 (cont.): net profit of 720 million yuan; record battery shipments and record domestic market share."}
+      - {id: k3, en: "Sentence 2: the chief executive, Wang Lixin, said in an interview that orders rose markedly last year because NEVs are spreading fast in China and demand abroad keeps growing."}
+      - {id: k4, en: "Sentence 2 (cont.): the production lines now run almost 24 hours a day."}
+      - {id: k5, en: "Sentence 3: a city official said the industrial chain has created over 10,000 local jobs and has helped transform Linjiang, a traditional industrial city."}
+    model_answer:
+      en: |
+        1. According to Linjiang's Bureau of Economy and Information Technology, Hengneng Battery, a
+        private company that leads the city's new-energy-vehicle supply chain, earned revenue of
+        8.65 billion yuan last year, up 32% on the year before. Its net profit was 720 million yuan, and
+        both its battery shipments and its share of the domestic market reached record highs.
+
+        2. In an interview, the chief executive, Wang Lixin, said that orders had risen sharply last year
+        as electric vehicles spread rapidly in China and demand abroad kept growing; the factory's
+        production lines are now running almost round the clock.
+
+        3. A city official said the industry had not only created more than 10,000 local jobs but had
+        also helped to transform Linjiang, a traditional manufacturing city.

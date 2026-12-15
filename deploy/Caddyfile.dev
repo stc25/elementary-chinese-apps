@@ -1,0 +1,27 @@
+{
+	auto_https off
+}
+
+:8080 {
+	redir /elementary-chinese /elementary-chinese/
+	handle_path /elementary-chinese/* {
+		reverse_proxy elementary-chinese:8000 {
+			header_up X-Forwarded-Prefix /elementary-chinese
+		}
+	}
+	redir /reading-chinese /reading-chinese/
+	handle_path /reading-chinese/* {
+		reverse_proxy reading-chinese:8000 {
+			header_up X-Forwarded-Prefix /reading-chinese
+		}
+	}
+	redir /chinese-culture-and-society /chinese-culture-and-society/
+	handle_path /chinese-culture-and-society/* {
+		reverse_proxy chinese-culture-and-society:8000 {
+			header_up X-Forwarded-Prefix /chinese-culture-and-society
+		}
+	}
+	handle {
+		respond "Dev: /elementary-chinese/  /reading-chinese/  /chinese-culture-and-society/" 200
+	}
+}

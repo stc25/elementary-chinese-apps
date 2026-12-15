@@ -1,0 +1,314 @@
+texts:
+  - id: e1
+    kind: article
+    genre: "Guide for researchers"
+    title: {zh: 中文学术资源怎么找？——给海外研究者的数据库和期刊指南, en: "How to find Chinese academic sources: a guide to databases and journals for researchers abroad"}
+    source: "Written for the course. The databases, journal lists and search fields described are real; details such as coverage and access change, so check your own library's pages."
+    before: |
+      A guide to the main Chinese academic databases, the "core journal" lists, and how to search.
+      Read it for the main advice in each of its four sections. You will use it again in Units 12 and
+      15.
+    lines:
+      - {zh: 中文学术资源怎么找？——给海外研究者的数据库和期刊指南, heading: true}
+      - {zh: 一、从哪里开始：主要的数据库, heading: true}
+      - zh: 中国知网（CNKI）是规模最大的中文学术数据库，收录了期刊论文、博士和硕士学位论文、会议论文、报纸以及年鉴等多种资料。大部分中文期刊论文都可以在知网上找到。很多海外大学的图书馆也订购了知网，读者通过学校的账号就能下载全文。万方数据和维普资讯是另外两个重要的综合数据库，收录范围和知网有重合，也各有特色，比如万方的学位论文和医学资料比较丰富。如果要找图书，可以使用读秀等图书检索平台，或者直接查国家图书馆和各大学图书馆的目录。
+      - zh: 对于没有订购这些数据库的读者，国家哲学社会科学文献中心提供了一个免费的途径：注册以后，可以免费阅读和下载其收录的人文社会科学期刊论文。此外，越来越多的中文期刊在自己的网站上开放论文全文。有些学者还会把论文放在个人主页或者学术社交网站上，用论文题名在网上搜索一下，有时也能找到全文。不过，这些版本可能和正式发表的版本有所不同，引用时最好以期刊上的版本为准。
+      - zh: 研究台湾的学者，常用的有华艺线上图书馆，它收录台湾以及部分香港和大陆的期刊；台湾的硕士、博士论文则可以在国家图书馆的“台湾博硕士论文知识加值系统”中检索，很多论文可以下载全文。台湾的资料使用繁体字，这一点在检索时要特别注意（见第三部分）。
+      - {zh: 二、什么是“核心期刊”？, heading: true}
+      - zh: 在中文学术界，“核心期刊”是评价期刊和论文的重要标准。常说的核心期刊目录主要有三种：一是北京大学图书馆等单位编辑的《中文核心期刊要目总览》，一般称为“北大核心”，每隔几年更新一次；二是南京大学中国社会科学研究评价中心发布的“中文社会科学引文索引”（CSSCI）来源期刊，主要针对人文社会科学；三是中国科学院的“中国科学引文数据库”（CSCD），主要针对自然科学。台湾也有类似的目录，如社会科学的TSSCI和人文学科的THCI。
+      - zh: 期刊被列入这些目录，一般意味着它在本领域影响较大、被引次数较多。很多大学在评职称、发奖金时，都把在核心期刊上发表论文作为重要条件。不过，学界对“唯核心期刊”的做法也有不少批评：核心期刊上的文章不一定每篇都好，非核心期刊上也有很有价值的研究。对海外研究者来说，核心期刊目录是一个有用的参考，可以帮助判断一本期刊的定位，但不能代替自己的阅读和判断。
+      - zh: 除了看是否列入核心期刊目录，判断一本期刊还可以看几个方面：一是主办单位，比如大学主办的“学报”一般发表多个学科的论文，而专业学会主办的期刊则集中在一个领域；二是栏目设置，看它常发表哪些方向的研究；三是审稿制度，是否实行匿名审稿；四是知网等数据库提供的影响因子和被引次数。把这几个方面结合起来，才能对一本期刊有比较全面的了解。
+      - {zh: 三、怎样检索, heading: true}
+      - zh: 知网等数据库的检索页面一般提供多种检索字段，比如“主题”“篇名”“关键词”“摘要”“全文”“作者”“作者单位”和“文献来源”（即刊名）。不同字段的检索结果差别很大：按“篇名”检索，结果少而准确；按“主题”检索，系统会同时检索篇名、关键词和摘要等，结果比较多；按“全文”检索，结果最多，但其中很多文章只是顺便提到了检索词。一般来说，可以先用“主题”检索了解研究现状，再用“篇名”或“关键词”缩小范围。
+      - zh: 选择检索词时，要注意同一个概念往往有几种说法。比如研究城市更新，除了“城市更新”，还可以检索“旧城改造”“老旧小区改造”和“有机更新”。大陆和台湾的学术用语也有差别：大陆说“变量”“信息”“软件”，台湾常说“变项”“资讯”“软体”。检索台湾资料时，除了换用繁体字，最好也换用台湾的说法。
+      - zh: 高级检索可以把几个条件组合起来，比如“篇名包含‘居民参与’，并且关键词包含‘老旧小区’”，还可以限定发表时间和期刊类型（如只看CSSCI来源期刊）。检索结果可以按发表时间、被引次数或下载次数排序。按被引次数排序，很容易找到一个领域里最有影响的文章；不过新发表的文章被引次数少，按时间排序才不会漏掉最新的研究。
+      - zh: 找到一两篇特别有用的文章以后，还可以“顺藤摸瓜”：看它的参考文献，找到更早的研究；再看哪些文章引用了它，找到后来的研究。
+      - {zh: 四、先读什么？, heading: true}
+      - zh: 面对几十篇甚至几百篇检索结果，不可能每篇都从头读到尾。比较有效的顺序是：先看题名和关键词，判断是否相关；再读摘要，了解研究的问题、方法和主要发现；对相关的文章，再读引言和结论；最后才精读全文。如果要了解一个领域的整体情况，可以先找几篇综述文章，它们一般会概括这个领域的主要观点、方法和争论，还附有很长的参考文献表，是很好的入门材料。期刊论文的引言部分通常也有一段简短的文献回顾，可以帮助我们很快了解前人做过哪些研究。中文摘要一般不长，但信息很集中。熟悉了摘要的结构以后，读一篇摘要只需要一两分钟。
+      - {zh: 五、几个实际问题, heading: true}
+      - zh: 学校没有订购知网怎么办？可以先查国家哲学社会科学文献中心和期刊自己的网站，也可以通过图书馆的馆际互借服务申请文章。很多学者也愿意把自己的论文发给同行，礼貌地写一封邮件，往往就能得到全文。
+      - zh: 学位论文和地方资料去哪里找？知网和万方都收录了大量博士、硕士学位论文。研究地方历史和社会的学者，还会用到地方志、年鉴和统计年鉴。这些资料有的已经数字化，有的只能在当地的图书馆或者档案馆查阅，去中国调研以前最好先了解清楚。
+      - zh: 中文文献怎么引用？中文期刊一般采用国家标准《信息与文献　参考文献著录规则》（GB/T 7714—2015），用［J］表示期刊论文，［M］表示图书，［D］表示学位论文。用英文写作时，则按照所投期刊的要求，一般给出作者姓名的拼音、文章的英文翻译，有时也附上汉字。
+      - zh: 机器翻译能用吗？读摘要时，机器翻译可以帮助我们快速判断一篇文章是否相关，但专业术语常常翻译得不准确，长句的逻辑关系也容易出错。引用以前，一定要对照原文仔细核对。
+    glosses:
+      - [研究, "yánjiū", "research"]
+      - [数据库, "shùjùkù", "database"]
+      - [指南, "zhǐnán", "guide"]
+      - [鉴, "jiàn", "(年鉴) yearbook"]
+      - [多种, "duō zhǒng", "many kinds of"]
+      - [订购, "dìnggòu", "to subscribe to"]
+      - [账号, "zhànghào", "account"]
+      - [下载, "xiàzài", "to download"]
+      - [全文, "quánwén", "full text"]
+      - [方, "fāng", "(万方数据) Wanfang Data"]
+      - [维普, "Wéipǔ", "VIP (a database)"]
+      - [重合, "chónghé", "to overlap"]
+      - [图书, "túshū", "books"]
+      - [秀, "xiù", "(读秀) Duxiu (a book search platform)"]
+      - [对于, "duìyú", "for, as for"]
+      - [哲学, "zhéxué", "philosophy"]
+      - [提供, "tígōng", "to provide"]
+      - [免费, "miǎnfèi", "free of charge"]
+      - [注册, "zhùcè", "to register"]
+      - [阅读, "yuèdú", "to read"]
+      - [其, "qí", "its"]
+      - [人文, "rénwén", "humanities"]
+      - [主页, "zhǔyè", "home page"]
+      - [社交, "shèjiāo", "social (社交网站: social networking site)"]
+      - [搜索, "sōusuǒ", "to search"]
+      - [版, "bǎn", "version"]
+      - [有所不同, "yǒu suǒ bù tóng", "to differ somewhat"]
+      - [引用, "yǐnyòng", "to cite"]
+      - [以, "yǐ", "(以⋯⋯为准) to take … as authoritative"]
+      - [华艺, "Huáyì", "Airiti (a Taiwan database)"]
+      - [则, "zé", "on the other hand"]
+      - [博, "bó", "(博硕士) doctoral and master's"]
+      - [界, "jiè", "(学术界) academia"]
+      - [目, "mù", "(目录) list"]
+      - [览, "lǎn", "(要目总览) guide to the main journals"]
+      - [隔, "gé", "(每隔几年) every few years"]
+      - [更新, "gēngxīn", "to update"]
+      - [引, "yǐn", "(引文) citation"]
+      - [文, "wén", "(引文索引) citation index"]
+      - [索, "suǒ", "(索引) index"]
+      - [如, "rú", "such as"]
+      - [域, "yù", "(领域) field"]
+      - [次数, "cìshù", "number of times"]
+      - [评, "píng", "(评职称) to assess for promotion"]
+      - [职, "zhí", "(职称) academic rank"]
+      - [奖金, "jiǎngjīn", "bonus"]
+      - [作为, "zuòwéi", "as"]
+      - [唯, "wéi", "only (唯核心期刊: core journals only)"]
+      - [非, "fēi", "non- (非核心期刊: non-core journals)"]
+      - [本期, "běn qī", "(一本期刊) a journal"]
+      - [刊, "kān", "journal"]
+      - [代替, "dàitì", "to replace"]
+      - [是否, "shìfǒu", "whether"]
+      - [主办, "zhǔbàn", "to sponsor, to run"]
+      - [而, "ér", "whereas"]
+      - [学会, "xuéhuì", "learned society"]
+      - [栏目, "lánmù", "section, column"]
+      - [设置, "shèzhì", "arrangement"]
+      - [审, "shěn", "(审稿) review"]
+      - [稿, "gǎo", "manuscript"]
+      - [匿名, "nìmíng", "anonymous"]
+      - [因, "yīn", "(影响因子) impact factor"]
+      - [了解, "liǎojiě", "to understand"]
+      - [面, "miàn", "(全面) comprehensive"]
+      - [主题, "zhǔtí", "subject"]
+      - [顺便, "shùnbiàn", "in passing"]
+      - [一般来说, "yìbān láishuō", "generally speaking"]
+      - [缩小, "suōxiǎo", "to narrow"]
+      - [选择, "xuǎnzé", "to choose"]
+      - [同一, "tóngyī", "the same"]
+      - [有机, "yǒujī", "organic (有机更新: organic renewal)"]
+      - [语, "yǔ", "(用语) terms"]
+      - [项, "xiàng", "(变项) variable (Taiwan)"]
+      - [包含, "bāohán", "to contain"]
+      - [参与, "cānyù", "participation"]
+      - [限定, "xiàndìng", "to limit"]
+      - [序, "xù", "(排序) to sort"]
+      - [按时, "àn shí", "(按时间) by date"]
+      - [漏, "lòu", "to miss, to leave out"]
+      - [顺, "shùn", "(顺藤摸瓜) to follow"]
+      - [藤, "téng", "vine (顺藤摸瓜: follow the vine to find the melon)"]
+      - [摸, "mō", "to feel for"]
+      - [瓜, "guā", "melon"]
+      - [从头, "cóngtóu", "from the beginning"]
+      - [尾, "wěi", "end"]
+      - [顺序, "shùnxù", "order"]
+      - [言, "yán", "(引言) introduction"]
+      - [精, "jīng", "(精读) to read closely"]
+      - [附, "fù", "to attach"]
+      - [入门, "rùmén", "introductory"]
+      - [材料, "cáiliào", "material"]
+      - [简短, "jiǎnduǎn", "brief"]
+      - [回顾, "huígù", "review"]
+      - [熟悉, "shúxī", "to be familiar with"]
+      - [馆际互, "guǎnjì hù", "(馆际互借) interlibrary loan"]
+      - [同行, "tóngháng", "colleague in the same field"]
+      - [礼貌, "lǐmào", "polite(ly)"]
+      - [历史, "lìshǐ", "history"]
+      - [志, "zhì", "(地方志) local gazetteer"]
+      - [档案, "dàng'àn", "archives"]
+      - [馆, "guǎn", "(档案馆) archive"]
+      - [阅, "yuè", "(查阅) to consult"]
+      - [著, "zhù", "(著录) to record"]
+      - [规则, "guīzé", "rules"]
+      - [投, "tóu", "(所投期刊) the journal one submits to"]
+      - [拼, "pīn", "(拼音) pinyin"]
+      - [音, "yīn", "sound"]
+      - [翻译, "fānyì", "translation"]
+      - [术语, "shùyǔ", "technical term"]
+      - [不准, "bù zhǔn", "(不准确) inaccurate"]
+      - [确, "què", "(准确) accurate"]
+      - [逻辑, "luójí", "logic"]
+      - [对照, "duìzhào", "to compare with"]
+      - [原, "yuán", "(原文) the original"]
+      - [仔细, "zǐxì", "carefully"]
+      - [核对, "héduì", "to check"]
+    exercises:
+      - id: e1-q1
+        type: matching
+        prompt: {en: "Where would you look for …"}
+        pairs:
+          - ["a Taiwan master's thesis", "the National Central Library's thesis system"]
+          - ["free social-science journal articles", "the National Center for Philosophy and Social Sciences Documentation"]
+          - ["most mainland journal articles", "CNKI"]
+      - id: e1-q2
+        type: matching
+        prompt: {en: "Match the journal lists with what they cover."}
+        pairs:
+          - [CSSCI, "humanities and social sciences"]
+          - [CSCD, "natural sciences"]
+          - [北大核心, "all fields, updated every few years"]
+        checked: [北大核心, 北大, 核心]
+      - id: e1-q3
+        type: true_false
+        statement: {en: "The guide says that every article in a core journal can be trusted."}
+        answer: false
+        explanation: {en: "「核心期刊上的文章不一定每篇都好」."}
+      - id: e1-q4
+        type: multiple_choice
+        prompt: {en: "Which search field gives the fewest but most precise results?"}
+        options: ["篇名 (title)", "主题 (subject)", "全文 (full text)"]
+        answer: 0
+      - id: e1-q5
+        type: multiple_choice
+        prompt: {en: "Why does the guide suggest also sorting by date, not only by citations?"}
+        options: ["New articles have few citations and would be missed.", "Old articles are always out of date.", "Citations are not shown in CNKI."]
+        answer: 0
+      - id: e1-q6
+        type: multiple_choice
+        prompt: {en: "What does 「顺藤摸瓜」 mean here?"}
+        options: ["following references back and citations forward from a useful article", "reading every search result", "searching in traditional characters"]
+        answer: 0
+        checked: [顺藤摸瓜, 藤, 摸, 瓜]
+
+  - id: e2
+    kind: post
+    genre: "A PhD student's blog post"
+    title: {zh: 读摘要的“三看”和“三不信”, en: "Reading abstracts: three things to look for and three things not to believe"}
+    source: "Written for the course in the style of a postgraduate's blog post. The writer is fictional."
+    before: |
+      A PhD student in China writes about how she learnt to read abstracts quickly, and critically.
+      Read for her advice: what are the three things to look at, and the three things not to believe?
+    lines:
+      - {zh: 读摘要的“三看”和“三不信”, heading: true}
+      - zh: 我读博士的第一年，最怕的就是读文献。导师给我列了一份书单，又让我“把知网上相关的论文都看一遍”。我在知网上一搜，“社区治理”有好几万条结果。我从第一篇开始，每篇都从头读到尾，一个月下来只读了二十几篇，笔记写了很多，自己的问题却越来越不清楚。
+      - zh: 后来一位师兄告诉我：大部分文章，读摘要就够了；真正需要精读的，可能只有十分之一。关键是要会读摘要。这几年下来，我总结了读摘要的“三看”和“三不信”，在这里和大家分享。
+      - {zh: 三看, heading: true}
+      - zh: 一看问题。摘要的前一两句话一般会说明研究的背景和问题，常见的说法有“本文旨在⋯⋯”“本文探讨⋯⋯”。我先问自己：这个问题和我的研究有没有关系？如果没有，不管题目多有意思，都先放一放。
+      - zh: 二看方法。“通过⋯⋯”“采用⋯⋯”“基于⋯⋯”后面，一般是研究的方法和资料；“以⋯⋯为例”“以⋯⋯为对象”则说明研究的范围。这一部分决定了结论能用到多大的范围：以一个社区为例的研究，和基于全国调查数据的研究，结论的分量是不一样的。
+      - zh: 三看发现。“研究发现”“研究表明”“结果显示”后面，才是文章真正的贡献。我会把这一两句话抄进我的文献表。文献表是一个电子表格，每篇文章一行，记录作者、年份、题名、期刊、问题、方法、样本、主要发现，最后一栏写我自己的评价。后来我又加了两栏：一栏是“可以引用的句子”，把原文中特别重要的句子连同页码一起抄下来，写论文时就不用再回去翻了；另一栏是“相关文章”，记下这篇文章和表里哪几篇观点相同、哪几篇观点相反。现在我的表里已经有四百多篇文章，写综述的时候非常有用：同一个问题有哪些不同的看法，各自用了什么方法，一眼就能看出来。
+      - {zh: 三不信, heading: true}
+      - zh: 一不全信动词。摘要里很喜欢用“揭示”“证明”“发现”这样的词，但是要看方法能不能支持这些词。比如一项横断面调查，只能说明两个变量之间有关联，不能证明谁影响了谁。如果摘要说“证明了A导致B”，我就会去看正文的研究设计。有一次，我读到一篇摘要，说研究“揭示了社区活动能显著提高居民的幸福感”。我很兴奋，下载全文一看，原来作者只调查了一个社区的六十多位居民，而且没有比较参加活动和不参加活动的居民。这样的研究当然也有价值，可以提出新的问题，但是离“揭示”还很远。
+      - zh: 二不全信“空白”。很多摘要会说“已有研究对⋯⋯关注不足”或者“本文填补了这一领域的空白”。这有时是真的，有时只是作者没有读到相关的研究，特别是其他语言的研究。我的经验是，在知网检索一下关键词，再查一查英文数据库，往往能发现早就有人做过类似的研究。
+      - zh: 三不全信英文摘要。很多中文期刊要求附英文摘要，但英文摘要有时是作者自己翻译的，有时是编辑部请人翻译的，和中文摘要不完全一致，有的还省略了重要的信息。对外国读者来说，读中文摘要可能更费时间，但是更可靠。
+      - zh: 当然，摘要只是开始。决定引用一篇文章以前，我还是会读全文，至少读引言、方法和结论。不过，学会读摘要以后，我每天能看三四十篇，比一年级的时候快了很多，也终于能看清一个领域的大致面貌了。
+      - zh: 读得多了，我还发现不同学科的摘要有不同的习惯。历史学的摘要常常先介绍资料，比如“本文利用地方志和档案”，结论也比较谨慎；社会学和管理学的摘要喜欢先提出理论框架和分析维度，再说明案例；医学和环境科学的期刊则常常要求“结构式摘要”，用“目的、方法、结果、结论”四个小标题分开写，读起来最快。了解了这些习惯，就知道在每一类摘要里该先找什么。
+      - zh: 文献表还有一个意想不到的好处。博士二年级做开题报告的时候，我需要说明自己的研究和已有研究有什么不同。我把表里的文章按方法和地区排了一下序，马上就看出来：研究大城市的多，研究中小城市的少；用问卷的多，长期跟踪一个社区的少。这正好成了我的研究问题。导师看了以后说，这一部分是整个报告里写得最清楚的。
+      - zh: 还有人问我，每天读这么多摘要，会不会读得太浅？我的做法是“先宽后深”：每周拿出两三天快速浏览新文献，每次只读摘要，把有用的记进表里；其余的时间，挑出最重要的几篇认真精读，边读边写笔记。宽的阅读让我知道一个领域在发生什么，深的阅读让我真正学到东西，两者缺一不可。
+      - zh: 如果你也正在为读文献发愁，不妨从明天开始，试着只读摘要，并建一个自己的文献表。
+    glosses:
+      - [导师, "dǎoshī", "supervisor"]
+      - [列, "liè", "to draw up (a list)"]
+      - [单, "dān", "(书单) reading list"]
+      - [搜, "sōu", "to search"]
+      - [从头, "cóngtóu", "from the beginning"]
+      - [尾, "wěi", "end"]
+      - [却, "què", "but, yet"]
+      - [师兄, "shīxiōng", "senior fellow student"]
+      - [精, "jīng", "(精读) to read closely"]
+      - [之一, "zhī yī", "(十分之一) one tenth"]
+      - [分享, "fēnxiǎng", "to share"]
+      - [研究, "yánjiū", "research"]
+      - [背景, "bèijǐng", "background"]
+      - [有没有, "yǒu méiyǒu", "whether there is"]
+      - [不管, "bùguǎn", "no matter"]
+      - [基于, "jīyú", "based on"]
+      - [以, "yǐ", "(以⋯⋯为例) taking … as an example"]
+      - [例, "lì", "example"]
+      - [则, "zé", "on the other hand"]
+      - [了结, "le jié", "(决定了结论) 了 + 结论 (conclusion)"]
+      - [论, "lùn", "(结论) conclusion"]
+      - [分量, "fènliàng", "weight"]
+      - [抄, "chāo", "to copy"]
+      - [一行, "yì háng", "one row"]
+      - [栏, "lán", "column"]
+      - [引用, "yǐnyòng", "to cite"]
+      - [原, "yuán", "(原文) the original"]
+      - [文, "wén", "text"]
+      - [同, "tóng", "same"]
+      - [码, "mǎ", "(页码) page number"]
+      - [另, "lìng", "other"]
+      - [同一, "tóngyī", "the same"]
+      - [一眼, "yì yǎn", "at a glance"]
+      - [看出, "kànchū", "to see, to make out"]
+      - [项, "xiàng", "item"]
+      - [横, "héng", "(横断面) cross-section"]
+      - [面, "miàn", "(横断面调查) cross-sectional survey"]
+      - [之间, "zhījiān", "between"]
+      - [联, "lián", "(关联) association"]
+      - [感, "gǎn", "(幸福感) sense of happiness"]
+      - [兴奋, "xīngfèn", "excited"]
+      - [下载, "xiàzài", "to download"]
+      - [全文, "quánwén", "full text"]
+      - [空白, "kòngbái", "gap"]
+      - [填补, "tiánbǔ", "to fill"]
+      - [数据库, "shùjùkù", "database"]
+      - [附, "fù", "to attach"]
+      - [翻译, "fānyì", "to translate"]
+      - [省略, "shěnglüè", "to leave out"]
+      - [对外, "duìwài", "(对外国读者) for foreign readers"]
+      - [引, "yǐn", "(引言) introduction"]
+      - [言, "yán", "(引言) introduction"]
+      - [学会, "xuéhuì", "to learn to"]
+      - [清, "qīng", "clearly"]
+      - [面貌, "miànmào", "appearance, picture"]
+      - [历史, "lìshǐ", "history"]
+      - [志, "zhì", "(地方志) local gazetteer"]
+      - [档案, "dàng'àn", "archives"]
+      - [谨慎, "jǐnshèn", "cautious"]
+      - [再说, "zài shuō", "(再说明) then explain"]
+      - [明, "míng", "(说明) to explain"]
+      - [式, "shì", "(结构式摘要) structured abstract"]
+      - [了解, "liǎojiě", "to understand"]
+      - [意想不到, "yìxiǎng bú dào", "unexpected"]
+      - [序, "xù", "(排序) to sort"]
+      - [问卷, "wènjuàn", "questionnaire"]
+      - [跟踪, "gēnzōng", "to follow (over time)"]
+      - [浅, "qiǎn", "shallow"]
+      - [宽, "kuān", "broad"]
+      - [浏览, "liúlǎn", "to browse"]
+      - [其余, "qíyú", "the rest"]
+      - [挑, "tiāo", "to pick"]
+      - [阅读, "yuèdú", "reading"]
+      - [可, "kě", "(可以) can"]
+      - [发愁, "fāchóu", "to worry"]
+      - [不妨, "bùfáng", "might as well"]
+    exercises:
+      - id: e2-q1
+        type: sentence_order
+        prompt: {en: "Put the writer's 'three things to look at' in order."}
+        sentences: ["the research question", "the method and its scope", "the findings"]
+      - id: e2-q2
+        type: multiple_choice
+        prompt: {en: "Why does the method matter, according to the writer?"}
+        options: ["It decides how widely the conclusions apply.", "It shows how long the article is.", "It tells you who funded the study."]
+        answer: 0
+      - id: e2-q3
+        type: multiple_choice
+        prompt: {en: "What does the writer do when an abstract claims that A causes B?"}
+        options: ["She checks the research design in the full text.", "She copies it into her table.", "She ignores the article."]
+        answer: 0
+      - id: e2-q4
+        type: true_false
+        statement: {en: "The writer trusts English abstracts more than Chinese ones."}
+        answer: false
+        explanation: {en: "English abstracts are sometimes translated by others and leave things out; the Chinese one is more reliable."}
+      - id: e2-q5
+        type: multiple_choice
+        prompt: {en: "What is the writer's 「文献表」?"}
+        options: ["a spreadsheet with one row per article", "a list of books from her supervisor", "a table in an article"]
+        answer: 0

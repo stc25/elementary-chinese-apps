@@ -1,0 +1,41 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[镜头, shot], [歌词, lyrics], [专辑, album], [嘉宾, guest]]
+  - id: s-q2
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[影迷, "film fan"], [相声, crosstalk], [时装, fashion], [冠军, champion]]
+  - id: s-q3
+    type: gap_fill
+    prompt: {zh: 用下面的词完成句子。}
+    text: "{1}在家看手机，{2}去电影院看一场电影。"
+    answers: {1: [与其], 2: [不如]}
+    word_bank: [与其, 不如, 反而]
+  - id: s-q4
+    type: gap_fill
+    prompt: {zh: 用下面的词完成句子。}
+    text: "观众{1}没有少，{2}越来越多了。"
+    answers: {1: [不但], 2: [反而]}
+    word_bank: [不但, 反而, 究竟]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {zh: 哪个句子是对的？}
+    options: [在我看来，这部电影值得一看。, 在我看，这部电影值得一看。, 我在看来，这部电影值得一看。]
+    answer: 0
+  - id: s-q6
+    type: true_false
+    statement: {zh: 《流浪地球》里，人类都坐飞机离开了地球。}
+    answer: false
+  - id: s-q7
+    type: multiple_choice
+    prompt: {zh: “国潮”指的是什么？}
+    options: [有中国文化特点的中国品牌变得流行, 外国品牌越来越受欢迎, 在海边看大海]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {zh: 邓丽君是哪里的歌手？}
+    options: [台湾, 香港, 北京]
+    answer: 0

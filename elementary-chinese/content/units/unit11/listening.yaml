@@ -1,0 +1,145 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 导游的讲解, en: "The guide's commentary"}
+    lines:
+      - {speaker: guide, zh: 各位朋友，大家好！欢迎来到乌镇！乌镇是江南有名的水乡古镇，从唐朝的时候就有记载，已经有一千多年的历史了。大家看，这里的人家，房子一半在岸上，一半在水上，我们叫“枕水人家”，意思是睡觉的时候，都枕着河水。}
+      - {speaker: lena, zh: 那住在这里不会很潮湿吗？}
+      - {speaker: guide, zh: 问得好！江南的冬天确实又湿又冷，不过老百姓住惯了。夏天倒是很凉快。}
+      - {speaker: guide, zh: 好，大家跟我往前走。左边这个院子，就是作家茅盾的故居。茅盾一八九六年出生在乌镇，在这儿一直住到十几岁。他写的小说很多都跟江南的生活有关系。现在中国最重要的文学奖之一，就是用他的名字命名的。}
+      - {speaker: alex, zh: 请问，故居里的东西都是原来的吗？}
+      - {speaker: guide, zh: 有一部分是原来的，有一部分是后来按照原来的样子做的。}
+      - {speaker: guide, zh: 前面就是染坊了。大家看，院子里挂着的这些蓝花布，是用植物的颜色染的，一千多年前就有了。蓝花布上的花、鸟都有意思，比如这个鱼，象征“年年有余”。以前江南的姑娘出嫁，都要带几块蓝花布。}
+      - {speaker: lena, zh: 这么长的布挂在那儿，跟瀑布似的，真好看！可以拍照吗？}
+      - {speaker: guide, zh: 当然可以！不过别站在染缸旁边，小心衣服变蓝了，洗都洗不掉！}
+      - {speaker: guide, zh: 最后再给大家介绍一下。乌镇不光有老房子，也很现代。从二〇一四年开始，世界互联网大会每年都在这里举行。古老和现代在这里都有，这就是乌镇独特的地方。好，下面是自由活动时间，一个小时以后，我们在桥头见！}
+    glosses:
+      - [各位, gèwèi, everyone (polite)]
+      - [记载, jìzǎi, record]
+      - [一千多年, yìqiān duō nián, over a thousand years]
+      - [历史, lìshǐ, history]
+      - [岸上, àn shang, on the bank]
+      - [又湿又冷, yòu shī yòu lěng, damp and cold]
+      - [枕水人家, zhěn shuǐ rénjiā, homes "pillowed" on the water]
+      - [枕, zhěn, to rest one's head on]
+      - [潮湿, cháoshī, damp]
+      - [老百姓, lǎobǎixìng, ordinary people]
+      - [惯, guàn, used to]
+      - [倒是, dàoshì, on the other hand]
+      - [院子, yuànzi, courtyard]
+      - [作家, zuòjiā, writer]
+      - [故居, gùjū, former home]
+      - [出生, chūshēng, to be born]
+      - [小说, xiǎoshuō, novel]
+      - [文学奖, wénxuéjiǎng, literary prize]
+      - [之一, zhīyī, one of]
+      - [命名, mìngmíng, to name]
+      - [按照, ànzhào, according to]
+      - [染坊, rǎnfáng, dye workshop]
+      - [蓝花布, lánhuābù, blue-and-white printed cloth]
+      - [植物, zhíwù, plant]
+      - [染, rǎn, to dye]
+      - [年年有余, nián nián yǒu yú, may you have a surplus every year]
+      - [姑娘, gūniang, girl; young woman]
+      - [出嫁, chūjià, to get married (of a woman)]
+      - [瀑布, pùbù, waterfall]
+      - [染缸, rǎngāng, dye vat]
+      - [变, biàn, to become]
+      - [世界互联网大会, Shìjiè Hùliánwǎng Dàhuì, World Internet Conference]
+      - [举行, jǔxíng, to be held]
+      - [古老, gǔlǎo, ancient]
+      - [自由活动, zìyóu huódòng, free time]
+      - [桥头, qiáotóu, end of the bridge]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "What does 枕水人家 describe?"}
+        options: [房子一半在河边，一半在水上, 人们喜欢在河边睡觉, 房子都在山上]
+        answer: 0
+      - id: l1-q2
+        type: true_false
+        statement: {zh: 导游说，江南的冬天很冷。}
+        answer: true
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "What does the guide say about the objects in Mao Dun's former home?"}
+        options: [有的是原来的，有的是后来做的, 全部都是原来的, 全部都是新的]
+        answer: 0
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "What does the fish on the blue cloth symbolise?"}
+        options: [年年有余, 身体健康, 学习进步]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "Why should visitors not stand next to the dye vats?"}
+        options: [衣服会变蓝, 要排队, 不让拍照]
+        answer: 0
+      - id: l1-q6
+        type: true_false
+        statement: {zh: 世界互联网大会每年都在乌镇举行。}
+        answer: true
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 商业化好不好？, en: "Is commercialisation a bad thing?"}
+    lines:
+      - {speaker: lena, zh: 说实话，今天我有点失望。这还古镇呢？老街上一半都是卖纪念品的，卖的东西跟苏州、上海差不多。}
+      - {speaker: alex, zh: 是有点商业化。可是你想想，这么多老房子，修一次要多少钱？要是没有游客买票、买东西，谁来出这个钱？}
+      - {speaker: lena, zh: 政府啊。文物是大家的遗产，应该由政府保护。}
+      - {speaker: alex, zh: 政府的钱也有限。再说，游客来了，当地人才有工作。今天那个做竹子的老人说，以前年轻人都去大城市打工了，现在他的孙子回来跟他学手艺了。}
+      - {speaker: lena, zh: 这一点我同意。可是游客太多，也会破坏古镇。你看今天东栅挤得要命，有的游客甚至在墙上写字。}
+      - {speaker: alex, zh: 那是管理的问题，不是旅游的问题。西栅就安静多了，晚上人也不多。}
+      - {speaker: lena, zh: 西栅是安静，可是物价那么高，一杯咖啡五十块！一般的老百姓谁住得起？古镇变成了有钱人的公园。}
+      - {speaker: alex, zh: 你说的也有道理。看来，保护和开发很难找到平衡。}
+      - {speaker: lena, zh: 是啊，说来说去，还是那个老问题。好了，不说了，我饿死了，我们去吃点东西吧。}
+      - {speaker: alex, zh: 好！今天我请客，就当是给古镇“做贡献”了。}
+    glosses:
+      - [说实话, shuō shíhuà, to be honest]
+      - [政府, zhèngfǔ, government]
+      - [有限, yǒuxiàn, limited]
+      - [再说, zàishuō, besides]
+      - [当地人, dāngdìrén, local people]
+      - [打工, dǎgōng, to work (as a migrant worker)]
+      - [孙子, sūnzi, grandson]
+      - [手艺, shǒuyì, craft]
+      - [破坏, pòhuài, to damage]
+      - [管理, guǎnlǐ, management]
+      - [老百姓, lǎobǎixìng, ordinary people]
+      - [住得起, zhù de qǐ, can afford to stay]
+      - [道理, dàolǐ, sense; reason]
+      - [开发, kāifā, development]
+      - [平衡, pínghéng, balance]
+      - [当, dàng, to treat as]
+      - [做贡献, zuò gòngxiàn, to make a contribution]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "Why is Lena disappointed?"}
+        options: [纪念品太多，跟别的地方差不多, 天气太冷, 导游讲得不好]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "According to Lena, who should pay to protect heritage?"}
+        options: [政府, 游客, 当地人]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 做竹子的老人的孙子回来学手艺了。}
+        answer: true
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "What does Alex say the problem with the crowds is?"}
+        options: [管理的问题, 旅游的问题, 政府的问题]
+        answer: 0
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {en: "What is Lena's criticism of Xizha?"}
+        options: [物价太高，一般人住不起, 人太多, 晚上太黑]
+        answer: 0
+      - id: l2-q6
+        type: true_false
+        statement: {zh: 最后两个人达成了一致。}
+        answer: false

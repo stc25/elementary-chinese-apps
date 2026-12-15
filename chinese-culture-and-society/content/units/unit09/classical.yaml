@@ -1,0 +1,73 @@
+items:
+  - id: cl1
+    zh: 白日依山尽，黄河入海流。欲穷千里目，更上一层楼。
+    source: {zh: 王之涣《登鹳雀楼》, en: "Wang Zhihuan, 'Climbing Stork Tower'"}
+    modern: {zh: 太阳在西边的山后面慢慢下去，黄河往大海流去。要想看到千里以外的景色，就要再上一层楼。, en: "The white sun sinks behind the hills; the Yellow River flows into the sea. To see a thousand li further, climb one more storey."}
+    note: |
+      A five-character quatrain by the Tang poet Wang Zhihuan (688–742), written at a tower overlooking the
+      Yellow River in today's Shanxi. The first two lines are a landscape of enormous size; the last two turn
+      it into a lesson that every Chinese child knows: to see further, you have to climb higher. The last line
+      is quoted to encourage people to keep improving.
+
+      Notice the single-character words: 「依」 "to lean on", 「尽」 "to come to an end", 「入」 "to enter",
+      「欲」 "to want", 「穷」 "to exhaust, to reach the end of", 「目」 "sight". The two couplets are also in
+      parallel: 「白日」 matches 「黄河」, 「依山」 matches 「入海」.
+    words:
+      - [白日, bái rì, "the sun"]
+      - [依, yī, "to lean on"]
+      - [尽, jìn, "to end"]
+      - [入, rù, "to enter"]
+      - [欲, yù, "to want"]
+      - [穷, qióng, "to reach the end of"]
+      - [目, mù, "eye; sight"]
+      - [更, gèng, "further; more"]
+  - id: cl2
+    zh: 朝闻道，夕死可矣。
+    source: {zh: 《论语·里仁》, en: "Analects, 'Living among the Virtuous'"}
+    modern: {zh: 早上明白了真理，就是晚上死去也可以了。, en: "If I hear the Way in the morning, I can die content in the evening."}
+    note: |
+      One of Confucius's most famous sayings, about how much understanding matters. 「朝」 (zhāo) is
+      "morning" and 「夕」 is "evening"; 「闻」 is "to hear", here "to learn, to understand"; 「道」 is the
+      Way, the truth about how to live. 「矣」 at the end marks a new situation, like modern 「了」: once the
+      Way is understood, death no longer matters.
+    words:
+      - [朝, zhāo, "morning"]
+      - [闻, wén, "to hear; to learn"]
+      - [道, dào, "the Way; truth"]
+      - [夕, xī, "evening"]
+      - [可, kě, "all right; acceptable"]
+      - [矣, yǐ, "(final particle, like 了)"]
+  - id: cl3
+    zh: 海内存知己，天涯若比邻。
+    source: {zh: 王勃《送杜少府之任蜀州》, en: "Wang Bo, 'Seeing off Prefect Du on his Way to Shuzhou'"}
+    modern: {zh: 只要在这个世界上有懂你的朋友，他在天边，也像住在旁边一样。, en: "As long as you have a true friend somewhere in the world, the ends of the earth are like next door."}
+    note: |
+      Most parting poems are sad; this one by the young Tang poet Wang Bo (c. 650–676) tells his friend not
+      to weep, because true friendship does not depend on distance. The couplet is quoted at farewells and
+      in speeches about international friendship.
+
+      「海内」 "within the seas" means the whole world as the Chinese knew it; 「知己」 is a friend who truly
+      understands you; 「天涯」 is "the edge of the sky", the ends of the earth; 「若」 is "like"; 「比邻」 is
+      "neighbour".
+    words:
+      - [海内, hǎi nèi, "within the seas; the whole world"]
+      - [存, cún, "to exist; to have"]
+      - [知己, zhījǐ, "close friend who understands you"]
+      - [天涯, tiānyá, "the ends of the earth"]
+      - [若, ruò, "like"]
+      - [比邻, bǐlín, "neighbour"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "What does 欲穷千里目，更上一层楼 encourage?"}
+    options: [要看得更远，就要站得更高, 不要爬太高的楼, 千里以外没有景色]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {en: "In 朝闻道，夕死可矣, what does 矣 do?"}
+    options: [表示新的情况，像现代汉语的“了”, 表示问题，像“吗”, 表示“和”]
+    answer: 0
+  - id: cl-q3
+    type: true_false
+    statement: {zh: “海内存知己，天涯若比邻”的意思是：真正的朋友离得再远，也像住在旁边一样。}
+    answer: true

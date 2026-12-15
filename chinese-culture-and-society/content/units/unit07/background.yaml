@@ -1,0 +1,56 @@
+id: bg
+title: {zh: 朝代和历史的书写, en: "The dynasties and the writing of history"}
+body: |
+  **A timeline.** Chinese schoolchildren learn the dynasties with a rhyme. The main periods are:
+
+  - Xia (夏, traditional dates c. 2070–1600 BC; its existence is debated) and Shang (商, c. 1600–1046 BC,
+    with the earliest Chinese writing on oracle bones)
+  - Zhou (周, 1046–256 BC), including the Spring and Autumn and Warring States periods, the age of
+    Confucius and Laozi
+  - Qin (秦, 221–206 BC), the first unified empire
+  - Han (汉, 206 BC–AD 220)
+  - a period of division: Three Kingdoms, Jin, Northern and Southern Dynasties (220–589)
+  - Sui (隋, 581–618) and Tang (唐, 618–907)
+  - Five Dynasties and Ten Kingdoms (907–979)
+  - Song (宋, 960–1279), alongside the Liao, Western Xia and Jin states in the north
+  - Yuan (元, 1271–1368), founded by the Mongols
+  - Ming (明, 1368–1644)
+  - Qing (清, 1644–1912), founded by the Manchus
+
+  The empire ended with the 1911 Revolution and the founding of the Republic of China in 1912.
+
+  **How history was written.** Since Sima Qian's *Records of the Grand Historian* (史记, c. 90 BC),
+  Chinese historians have kept remarkably continuous records. By tradition each dynasty wrote the official
+  history of the one before it; the 24 (or 25) official histories (正史) cover more than two thousand years.
+  These works are rich sources but have a point of view: they were written by officials, mostly from a
+  Confucian standpoint, and often judged rulers morally. Fallen dynasties were usually said to have lost
+  the "Mandate of Heaven" (天命) through bad government, and the new dynasty's victory was presented as
+  proof that it deserved to rule. Archaeology, such as the discovery of the Terracotta Army or of bamboo
+  manuscripts in tombs, has confirmed some parts of these accounts and challenged others.
+
+  **Contested questions about the borders.** The borders of "China" changed greatly over time. The Tang
+  reached deep into Central Asia; the Song controlled much less territory; the Mongol Yuan and the Manchu
+  Qing built empires that included Tibet, Xinjiang and Mongolia. The modern People's Republic largely
+  inherited the borders of the late Qing. The Chinese government's official position is that Tibet and
+  Xinjiang have been part of China since ancient times, pointing to centuries of political ties: Tang
+  marriage alliances with the Tibetan empire, Yuan and Qing administration of Tibet, and Han and Tang
+  protectorates in the Western Regions. Many historians outside China, as well as Tibetan and Uyghur
+  exile groups, argue that these relationships varied greatly between periods, that Tibet ran its own
+  affairs for long stretches (including 1912–1950), and that Qing rule over these regions should be
+  understood as part of a multi-ethnic empire rather than of a Chinese nation-state. These are not only
+  academic debates: they are tied to present-day politics, and sources on all sides should be read with
+  their purposes in mind.
+key_terms:
+  - [朝代, cháodài, "dynasty"]
+  - [正史, zhèngshǐ, "official dynastic history"]
+  - [天命, tiānmìng, "Mandate of Heaven"]
+  - [史记, Shǐjì, "Records of the Grand Historian"]
+  - [统一, tǒngyī, "to unify"]
+  - [分裂, fēnliè, "to split; division"]
+further_reading:
+  - "Sima Qian, *Records of the Grand Historian: Qin Dynasty*, translated by Burton Watson (Columbia University Press, 1993)."
+  - "Valerie Hansen, *The Open Empire: A History of China to 1800* (2nd edn, W. W. Norton, 2015)."
+  - "Timothy Brook (ed.), *History of Imperial China*, 6 vols (Harvard University Press, 2008–2010)."
+  - "Edward L. Dreyer, *Zheng He: China and the Oceans in the Early Ming Dynasty, 1405–1433* (Pearson Longman, 2007)."
+  - "Joseph Needham, *Science and Civilisation in China* (Cambridge University Press, 1954–): the Needham Research Institute in Cambridge continues the project."
+reflection: {en: "Choose one object or event from this unit. Who wrote the history you know about it, and what might they have left out?"}

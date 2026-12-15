@@ -1,0 +1,33 @@
+tasks:
+  - id: t1
+    title: {en: "An English entry on Shen Kuo"}
+    text: r2
+    task:
+      en: |
+        A colleague is putting together an English guide to scientists from Zhejiang for visitors to the
+        partner university, and asks you for a short entry on Shen Kuo. Using Text 2, write an entry of
+        **about 100 words** for an English reader who knows nothing about Chinese history.
+
+        Keep what the reader needs: who he was and when he lived, his main book and why it matters, and
+        two or three of his discoveries. Leave out what would mean nothing to them (his courtesy name,
+        the name of the battle), and explain anything Chinese that you keep ("the Song dynasty, 960–1279").
+    length: {min: 70, max: 150}
+    rubric: extract
+    key_points:
+      - {id: k1, en: "Shen Kuo (1031–1095) was a scientist and statesman of the (Northern) Song dynasty, from Qiantang, present-day Hangzhou."}
+      - {id: k2, en: "He worked in many fields: astronomy, mathematics, geography, medicine; he held official posts, including in charge of astronomy and the calendar, an embassy to the Liao, and a military command."}
+      - {id: k3, en: "His book, Dream Pool Essays (Mengxi Bitan, 26 chapters), covers many fields and is often called encyclopedic; he wrote it late in life in Zhenjiang."}
+      - {id: k4, en: "It is the earliest record of Bi Sheng's movable-type printing; he noted that the compass needle points slightly east of due south; he was the first to use the word for petroleum (石油)."}
+      - {id: k5, en: "Joseph Needham called the book a milestone in the history of Chinese science."}
+    model_answer:
+      en: |
+        **Shen Kuo (1031–1095)** was a scientist and government official of the Song dynasty (960–1279),
+        from present-day Hangzhou. He held many posts: he ran the imperial astronomy office and drew up a
+        new calendar, served as an envoy to the neighbouring Liao state, and commanded troops on the
+        north-western border.
+
+        In his last years he wrote *Dream Pool Essays*, a wide-ranging book on astronomy, mathematics,
+        geography, medicine and more. It contains the earliest description of printing with movable type,
+        invented by Bi Sheng, and notes that a compass needle points slightly east of true south. Shen
+        also coined the Chinese word for petroleum. The Cambridge historian Joseph Needham called the book
+        a milestone in the history of Chinese science.

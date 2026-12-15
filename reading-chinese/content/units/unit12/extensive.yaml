@@ -1,0 +1,335 @@
+texts:
+  - id: e1
+    kind: review
+    genre: "A book review (书评) from an academic journal"
+    title: {zh: 在城市里“安家”, en: "Making a home in the city: a book review"}
+    source: "Written for the course in the style of a book review in a Chinese journal. The book, its author, the reviewer and the publisher are fictional."
+    before: |
+      A review of a (fictional) book on new urban residents' housing and identification with the city.
+      Chinese book reviews usually move from a summary of the book to its strengths (「本书的特点」,
+      「贡献」) and then to its problems (「不过」, 「值得讨论的问题」), and end with an overall judgement
+      (「当然⋯⋯并不影响本书的价值」). Read for the reviewer's overall verdict and the three criticisms.
+    lines:
+      - {zh: 在城市里“安家”——评吴海燕《城中之客：新市民的居住与认同》, heading: true}
+      - zh: 郑华（临江师范学院　社会学系）
+      - zh: 《城中之客：新市民的居住与认同》，吴海燕著，临江大学出版社2025年版，312页。
+      - zh: 改革开放四十多年来，中国城市的人口结构发生了深刻的变迁。从20世纪80年代的“打工潮”到今天的“新市民”，外来人口的身份和地位一直在演变：他们不再只是城市的“过客”，而越来越多地成为城市的长期居民。如何理解这一变化？吴海燕的新著《城中之客：新市民的居住与认同》试图从“居住”这一角度给出回答。
+      - zh: 全书共七章。第一章回顾了国内外关于移民与城市的研究，提出“居住是认同的基础”这一基本设想。第二章利用统计资料，描述了2000年以来临江市外来人口的规模、来源和居住分布的变化。第三章至第六章是全书的主体，作者分别考察了四种居住类型：工厂宿舍、城中村的出租房、老旧小区的出租房和商品房。作者用“从住下到安家”来概括新市民居住的四个阶段，认为随着居住条件的改善，新市民与外界的交往逐渐增加，对城市的认同也逐步加深。第七章总结全书，并对住房政策提出了建议。
+      - zh: 第四章关于城中村的讨论尤其值得一读。城中村往往被看作城市中“又乱又差”的地方，但作者发现，城中村房租低、离工作地点近，小店、菜市场和老乡网络为刚到城市的人提供了很多便利，是他们在城市中的第一个“落脚点”。在这里，新市民的居住条件虽然较差，却并不孤立：同乡、同事和房东构成了一个相互帮助的小社会。第五章则描写了老旧小区里的租房者：他们与本地老人比邻而居，有人帮老人买菜、修东西，也有人因为生活习惯不同而与邻居发生矛盾。作者认为，这两类居住点在新市民的城市生活中起着“过渡”的作用，城市在规划住房时应当考虑这一群体的需要，例如增加租金合理的租赁住房。
+      - zh: 本书最大的特点是资料丰富。作者在近十年中先后在临江市的十几个居住点开展田野调查，访谈了一百多位新市民。书中大量引用了受访者的原话，生动地呈现了他们的日常生活。例如，第三章描写了工厂宿舍里八个人住一间的生活，一位受访者说：“下了班就是睡觉，城市跟我没有关系。”而第六章里一位买了房的受访者则说：“孩子在这里出生，这里就是我们的家。”读者从这些话中能够清楚地看到，居住条件的变化如何影响人们对城市的感受。
+      - zh: 其次，本书在理论上也有一定的贡献。以往的研究一般认为，户籍是新市民认同城市的主要障碍。作者并不否认户籍的作用，但她指出，在户籍制度逐步放宽以后，许多新市民仍旧不愿意把户口迁到城市，他们的认同更多来自“有没有一个自己的家”。这一观点对理解近年来新市民的落户意愿有一定的启发。
+      - zh: 不过，本书也存在一些值得讨论的问题。
+      - zh: 第一，“从住下到安家”的四阶段模式似乎过于整齐。作者把四种居住类型排成一条从低到高的发展路线，但书中的一些案例显示，并不是所有人都会经历这四个阶段：有人从工厂宿舍直接买了房，也有人在老旧小区租房十几年，却早已把那里当作自己的家。把居住类型和认同程度直接联系起来，在一定程度上忽视了居住以外的因素，如工作、子女教育和邻里交往。
+      - zh: 第二，书中的商品房一章主要讨论了拥有住房的新市民，而对于那些买不起房、可能长期租房的群体，作者的讨论相对较少。如果认同主要来自“有没有自己的家”，那么对于多数买不起房的新市民来说，他们是否就无法认同城市？作者对这一问题没有作出充分的回应。此外，书中的访谈对象都来自临江一个城市，其结论在多大程度上适用于其他城市，也有待进一步研究。
+      - zh: 第三，从方法上看，本书主要依靠访谈资料，定量资料只在第二章中用于描述背景。作者在书中多次使用“大多数”“普遍”等词，但这些判断主要基于访谈，缺少问卷数据的支持。如果能把定性和定量资料更好地结合起来，本书的结论会更有说服力。
+      - zh: 当然，以上问题并不影响本书的价值。在关于新市民的研究中，像本书这样长期跟踪、细致描写日常生活的著作并不多见。本书既适合城市社会学和人口学的研究者阅读，也可供从事住房和社区工作的人士参考。对于想了解当代中国城市变迁的读者来说，这也是一本值得一读的书。
+    glosses:
+      - [研究, "yánjiū", "research; to study"]
+      - [关于, "guānyú", "about, on"]
+      - [提供, "tígōng", "to provide"]
+      - [近年来, "jìnnián lái", "in recent years"]
+      - [房, "fáng", "(商品房) commercial housing; (租房) to rent a flat"]
+      - [安, "ān", "(安家) to settle, to make a home"]
+      - [评, "píng", "to review"]
+      - [吴, "Wú", "(吴海燕) Wu Haiyan, a name"]
+      - [燕, "yàn", "(吴海燕) Wu Haiyan, a name"]
+      - [燕著, "yàn zhù", "(吴海燕著) written by Wu Haiyan"]
+      - [之, "zhī", "(城中之客) 的"]
+      - [客, "kè", "guest"]
+      - [郑华, "Zhèng Huá", "Zheng Hua, a name"]
+      - [师范, "shīfàn", "(师范学院) teachers' college"]
+      - [出版社, "chūbǎnshè", "publisher"]
+      - [版, "bǎn", "edition"]
+      - [改革开放, "gǎigé kāifàng", "reform and opening up (from 1978)"]
+      - [多年来, "duō nián lái", "for many years"]
+      - [潮, "cháo", "tide, wave (打工潮: the wave of migrant labour)"]
+      - [不再, "búzài", "no longer"]
+      - [著, "zhù", "work, book (新著: new book)"]
+      - [试图, "shìtú", "to try to"]
+      - [共, "gòng", "in all"]
+      - [章, "zhāng", "chapter"]
+      - [回顾, "huígù", "to review"]
+      - [至, "zhì", "to (第三章至第六章: chapters 3 to 6)"]
+      - [随着, "suízhe", "along with, as"]
+      - [加深, "jiāshēn", "to deepen"]
+      - [尤其, "yóuqí", "especially"]
+      - [看作, "kànzuò", "to regard as"]
+      - [菜市场, "càishìchǎng", "food market"]
+      - [老乡, "lǎoxiāng", "person from one's home town"]
+      - [落, "luò", "(落脚点) a place to stay (for a while)"]
+      - [却, "què", "but, yet"]
+      - [孤立, "gūlì", "isolated"]
+      - [同, "tóng", "(同乡) person from the same home town"]
+      - [描写, "miáoxiě", "to describe"]
+      - [邻, "lín", "(比邻而居) to live next door"]
+      - [居, "jū", "(比邻而居) to live next door"]
+      - [邻居, "línjū", "neighbour"]
+      - [矛盾, "máodùn", "conflict"]
+      - [考虑, "kǎolǜ", "to consider"]
+      - [租赁, "zūlìn", "rental"]
+      - [引用, "yǐnyòng", "to quote"]
+      - [原, "yuán", "(原话) a person's own words"]
+      - [以往, "yǐwǎng", "previous"]
+      - [障碍, "zhàng'ài", "obstacle"]
+      - [宽, "kuān", "(放宽) to relax (rules)"]
+      - [户, "hù", "(户口) household registration"]
+      - [迁, "qiān", "to move (户口迁到城市: to transfer one's registration to the city)"]
+      - [有没有, "yǒu méiyǒu", "whether there is"]
+      - [落户, "luòhù", "to register as a resident"]
+      - [启发, "qǐfā", "inspiration, insight"]
+      - [似乎, "sìhū", "seemingly"]
+      - [过于, "guòyú", "too"]
+      - [都会, "dōu huì", "(都会经历) 都 + 会 (will all go through)"]
+      - [当作, "dàngzuò", "to treat as"]
+      - [忽视, "hūshì", "to overlook"]
+      - [如, "rú", "such as"]
+      - [对于, "duìyú", "for, as for"]
+      - [买不起, "mǎi bu qǐ", "cannot afford to buy"]
+      - [是否, "shìfǒu", "whether"]
+      - [无法, "wúfǎ", "cannot"]
+      - [作出, "zuòchū", "to make"]
+      - [充分, "chōngfèn", "full, adequate"]
+      - [其, "qí", "its"]
+      - [于, "yú", "to (适用于: to apply to)"]
+      - [依靠, "yīkào", "to rely on"]
+      - [用于, "yòngyú", "to be used for"]
+      - [多次, "duō cì", "many times"]
+      - [基于, "jīyú", "based on"]
+      - [说服, "shuōfú", "to convince (说服力: persuasiveness)"]
+      - [跟踪, "gēnzōng", "to follow (over time)"]
+      - [细致, "xìzhì", "detailed"]
+      - [既, "jì", "(既⋯⋯也⋯⋯) both … and …"]
+      - [阅读, "yuèdú", "to read"]
+      - [可, "kě", "can"]
+      - [供, "gōng", "for (可供⋯⋯参考: can serve as a reference for)"]
+      - [了解, "liǎojiě", "to understand"]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "What is the reviewer's overall judgement of the book?"}
+        options: ["a valuable, richly documented book with some weaknesses in its model and method", "a weak book that should not have been published", "a perfect book with no problems"]
+        answer: 0
+      - id: e1-q2
+        type: multiple_choice
+        prompt: {en: "What is the book's main argument?"}
+        options: ["Housing is the basis of new residents' identification with the city.", "Household registration is the only barrier to integration.", "New residents do not want to stay in cities."]
+        answer: 0
+      - id: e1-q3
+        type: matching
+        prompt: {en: "Match the reviewer's three criticisms with their content."}
+        pairs:
+          - ["the four-stage model", "too neat: not everyone goes through the stages"]
+          - ["people who cannot buy a home", "hardly discussed"]
+          - ["method", "claims like 「普遍」 rest on interviews, not survey data"]
+        checked: [普遍]
+      - id: e1-q4
+        type: true_false
+        statement: {en: "The reviewer thinks the book is useful for people who work in housing and neighbourhoods, as well as for researchers."}
+        answer: true
+
+  - id: e2
+    kind: essay
+    script: trad
+    genre: "A scholarly response (商榷) from a Taiwan journal"
+    title: {zh: 新市民、新住民與社區, en: "New urban residents, new immigrants and the neighbourhood: a response"}
+    source: "Written for the course in the style of a response article in a Taiwan university journal. The author, 南溪大學 and the article it responds to are fictional. 社區總體營造 (community building), begun in Taiwan in 1994, is real."
+    before: |
+      A Taiwan sociologist responds to the article you read in Texts 1–3, in traditional characters
+      and with Taiwan quotation marks 「」. A response (商榷, "discussion, a different view") first says
+      what is good in the article and then raises questions. Read for the three questions (疑問) and
+      decide whether the article had already answered any of them.
+    lines:
+      - {zh: 新市民、新住民與社區——讀〈新市民的社區融入與歸屬感〉, heading: true}
+      - zh: 林佳慧（南溪大學　社會學系）
+      - zh: 劉靜〈新市民的社區融入與歸屬感〉一文（以下簡稱「劉文」）以臨江市兩個社區為例，討論新市民如何在社區中形成歸屬感。筆者多年研究臺灣的「新住民」與社區營造，讀後頗有同感，也有一些疑問，願意提出來與作者商榷。
+      - zh: 首先，劉文的問題意識值得肯定。以往關於人口流動的研究多從就業、收入和戶籍制度出發，劉文則把目光放在社區的日常生活上，指出融入不是新來者單方面的適應，而是新老居民之間的互動。這一點與臺灣的經驗相當接近。臺灣所說的「新住民」，主要是指透過婚姻從中國大陸和東南亞移入臺灣的人。他們同樣面臨語言、身分和社會接納的問題。自1990年代以來，臺灣推動「社區總體營造」，鼓勵居民參與社區事務；近二十年來，各地也設立了為新住民提供學習和交流機會的服務據點。從臺灣的經驗來看，社區確實是新住民與本地居民互動的重要場景，這在一定程度上支持了劉文的論點。
+      - zh: 臺灣的經驗也提醒我們，社區活動並不會自動帶來融合。早期一些社區活動雖然歡迎新住民參加，卻常常只是請她們表演家鄉的歌舞、做家鄉菜，新住民被看作「客人」，而不是社區的一員。後來，一些社區開始請新住民擔任志工、參與社區事務的討論，甚至成為社區組織的幹部，情形才逐漸改變。從這個角度來看，劉文所說的「場景和組織」固然重要，但更重要的可能是新來者在其中處於什麼地位：是被服務的對象，還是平等的參與者。
+      - zh: 不過，筆者對劉文有三點疑問。
+      - zh: 第一，關於參與和歸屬感的因果關係。劉文已經承認，問卷只能說明相關關係，並在局限中指出，訪談資料可能高估了社區活動的作用。但這個問題可能比作者估計的更為嚴重。願意參加社區活動的人，可能原本就性格外向、工作時間比較自由，或者本來就打算長期居住；「經常參加」與「從不參加」兩組之間的差距，有多少來自活動本身，目前很難判斷。作者用訪談資料支持「參加活動提高了歸屬感」的解釋，但受訪者在回憶時，往往會把自己的變化歸於某一件具體的事情，這種說法本身也需要謹慎對待。如果能對同一批新市民做長期追蹤，或者比較新的社區活動開辦前後的變化，結論會更有說服力。
+      - zh: 第二，關於歸屬感的測量。劉文用五個問題測量歸屬感，問的都是對「這個社區」的感受。然而，新市民對社區的歸屬感與對城市的歸屬感未必一致：一個人可能很喜歡自己的社區，卻仍然覺得自己「不是臨江人」。筆者在臺灣訪談新住民時也常聽到類似的說法：「我很喜歡我們社區，可是別人還是覺得我是外面來的。」劉文的研究對象是社區，結語部分卻討論城市化和城市融入，二者之間的推論需要更多的說明。
+      - zh: 第三，關於本地居民。劉文在局限中提到，對本地居民的看法關注不夠，筆者完全同意，並認為這一點並不只是一個「局限」，而可能影響對全文結論的判斷。既然作者認為融入是雙向的過程，那麼只聽一方的聲音，就很難說明這個過程是如何發生的。臺灣的研究發現，本地居民的態度往往決定新住民能否真正被接納：在一些社區，新住民積極參加活動，卻仍然被看作「外人」。劉文中橋西社區那位老人「天天見面，就熟了」的說法很有意思，但這只是一個人的看法。建議後續研究同時調查本地居民，比較兩個群體對彼此的看法。
+      - zh: 當然，以上意見並不否認劉文的價值。劉文資料紮實，寫作清楚，對自身研究的局限也有較為坦率的說明，這在同類研究中並不多見。海峽兩岸的城市都在面對「新來的人如何成為鄰居」的問題，雖然背景不同，但彼此的經驗值得相互借鑑。筆者期待看到更多這方面的比較研究。
+    glosses:
+      - [研究, "yánjiū", "research; to study"]
+      - [關於, "guānyú", "about, on"]
+      - [提供, "tígōng", "to provide"]
+      - [而是, "ér shì", "(不是⋯⋯而是⋯⋯) not … but …"]
+      - [以, "yǐ", "(以⋯⋯為例 / 為主) taking … as (an example / the main part)"]
+      - [劉, "Liú", "(劉靜) Liu Jing, a name"]
+      - [民, "mín", "(新住民) new immigrants (in Taiwan)"]
+      - [林佳慧, "Lín Jiāhuì", "Lin Jiahui, a name"]
+      - [溪, "xī", "(南溪大學) Nanxi University (fictional)"]
+      - [文, "wén", "(劉文) Liu's article"]
+      - [例, "lì", "example"]
+      - [多年, "duō nián", "many years"]
+      - [營造, "yíngzào", "to build (社區營造: community building)"]
+      - [頗, "pō", "quite"]
+      - [同感, "tónggǎn", "the same feeling"]
+      - [疑問, "yíwèn", "question, doubt"]
+      - [商榷, "shāngquè", "to discuss (a different view)"]
+      - [肯定, "kěndìng", "to affirm, to praise"]
+      - [以往, "yǐwǎng", "previous"]
+      - [目光, "mùguāng", "gaze, attention"]
+      - [單方面, "dānfāngmiàn", "one-sided"]
+      - [之間, "zhījiān", "between"]
+      - [透過, "tòuguò", "through (Taiwan usage for 通過)"]
+      - [婚姻, "hūnyīn", "marriage"]
+      - [從中, "cóng zhōng", "(從中國大陸) 從 + 中國大陸 (from mainland China)"]
+      - [亞, "yà", "(東南亞) Southeast Asia"]
+      - [移, "yí", "(移入) to move into"]
+      - [入, "rù", "(移入) to move into"]
+      - [身, "shēn", "(身分) identity (Taiwan form of 身分)"]
+      - [接納, "jiēnà", "acceptance"]
+      - [自, "zì", "since"]
+      - [鼓勵, "gǔlì", "to encourage"]
+      - [事務, "shìwù", "affairs"]
+      - [提醒, "tíxǐng", "to remind"]
+      - [卻, "què", "but, yet"]
+      - [歌舞, "gēwǔ", "songs and dances"]
+      - [看作, "kànzuò", "to regard as"]
+      - [志工, "zhìgōng", "volunteer (Taiwan usage for 志願者)"]
+      - [組織, "zǔzhī", "organisation"]
+      - [幹部, "gànbù", "officer, cadre"]
+      - [因, "yīn", "(因果關係) cause and effect"]
+      - [果, "guǒ", "(因果關係) cause and effect"]
+      - [估, "gū", "(高估) to overestimate"]
+      - [嚴重, "yánzhòng", "serious"]
+      - [原本, "yuánběn", "originally"]
+      - [從不, "cóngbù", "never"]
+      - [解釋, "jiěshì", "explanation"]
+      - [回憶, "huíyì", "to recall"]
+      - [歸, "guī", "to attribute (歸於: to put down to)"]
+      - [於, "yú", "to"]
+      - [謹慎, "jǐnshèn", "cautious(ly)"]
+      - [同一, "tóngyī", "the same"]
+      - [批, "pī", "batch, group"]
+      - [追蹤, "zhuīzōng", "to follow (over time)"]
+      - [開辦, "kāibàn", "to set up"]
+      - [說服, "shuōfú", "to convince (說服力: persuasiveness)"]
+      - [論, "lùn", "(推論) inference"]
+      - [全文, "quánwén", "the whole article"]
+      - [既然, "jìrán", "since, given that"]
+      - [雙向, "shuāngxiàng", "two-way"]
+      - [方, "fāng", "side"]
+      - [很難說, "hěn nán shuō", "(很難說明) 很難 + 說明 (hard to explain)"]
+      - [明, "míng", "(說明) to explain"]
+      - [能否, "néngfǒu", "whether … can"]
+      - [後續, "hòuxù", "follow-up"]
+      - [彼此, "bǐcǐ", "each other"]
+      - [紮實, "zhāshi", "solid"]
+      - [坦率, "tǎnshuài", "frank"]
+      - [同類, "tónglèi", "of the same kind"]
+      - [海峽, "hǎixiá", "strait (海峽兩岸: both sides of the Taiwan Strait)"]
+      - [鄰居, "línjū", "neighbour"]
+      - [期待, "qīdài", "to look forward to"]
+    exercises:
+      - id: e2-q1
+        type: multiple_choice
+        prompt: {en: "Who are 「新住民」 in Taiwan, according to the response?"}
+        options: ["people who moved to Taiwan through marriage, mainly from mainland China and Southeast Asia", "people from Taiwan's countryside who move to cities", "foreign students"]
+        answer: 0
+        checked: [新住民]
+      - id: e2-q2
+        type: matching
+        prompt: {en: "Match the response's three questions with their point."}
+        pairs:
+          - ["participation and belonging", "people who take part may already be more outgoing or plan to stay"]
+          - ["measuring belonging", "belonging to a neighbourhood is not the same as belonging to a city"]
+          - ["local residents", "only one side of a two-way process was heard"]
+      - id: e2-q3
+        type: true_false
+        statement: {en: "The article you read had already mentioned all three of these problems."}
+        answer: false
+        explanation: {en: "It mentioned the first (correlation, overestimating activities) and the third (local residents) as limitations, but not the difference between belonging to a neighbourhood and to a city."}
+      - id: e2-q4
+        type: multiple_choice
+        prompt: {en: "How does the response end?"}
+        options: ["It praises the article and calls for comparative research on both sides of the Strait.", "It rejects the article's conclusions.", "It asks the journal to withdraw the article."]
+        answer: 0
+
+  - id: e3
+    kind: essay
+    genre: "The author's reply (回应)"
+    title: {zh: 关于社区融入研究的几点回应, en: "Some replies on the study of neighbourhood integration"}
+    source: "Written for the course. The author and the debate are fictional."
+    before: |
+      The author of the article replies to the Taiwan response. In a reply, an author accepts some
+      criticisms (「完全承认」, 「很有道理」) and rebuts others (「并不认为」). For each of the three questions,
+      decide whether 刘静 **accepts** it, **partly accepts** it or **rejects** it, and what new evidence or
+      plans she offers.
+    lines:
+      - {zh: 关于社区融入研究的几点回应——答林佳慧教授, heading: true}
+      - zh: 刘静（临江大学　社会学系）
+      - zh: 感谢林佳慧教授对拙文的认真阅读和批评。林教授结合台湾新住民研究的经验，提出了三点疑问，对笔者很有启发。这样认真的学术讨论，正是推动研究不断向前发展的重要动力。下面简要作出回应。
+      - zh: 关于第一点，笔者完全承认，参与和归属感之间的因果方向，仅凭一次问卷调查是无法确定的，这也是拙文在讨论部分使用“在一定程度上”“还需要更多数据的检验”等说法的原因。不过，林教授认为两组之间的差距可能主要来自性格等个人因素，这一猜测同样需要数据的支持。在访谈中，有几位受访者是在社区工作人员主动邀请以后才开始参加活动的，参加之前，他们对社区并没有特别的感情。这至少说明，活动的作用不能完全用个人性格来解释。目前，笔者已开始对桥西社区的60位新市民进行为期三年的跟踪调查，希望能对这一问题作出更好的回答。
+      - zh: 关于第二点，林教授的意见很有道理。社区归属感和城市归属感确实是两个不同的概念，拙文在结语中从社区谈到城市，推论过快。不过，笔者并不认为二者之间没有关联：对多数新市民来说，社区是他们接触城市的主要场景，城市对他们而言，首先就是自己居住的那个社区。二者的关系如何，值得专门研究。
+      - zh: 关于第三点，笔者同意本地居民的看法十分重要，但并不认为这一局限会改变拙文的基本结论。拙文的问卷包括171位本地居民，他们的归属感数据在文中已有报告，只是访谈中本地居民较少。在后续研究中，笔者将增加对本地居民的访谈，并在桥西社区组织新老居民的小组讨论。
+      - zh: 此外，林教授提到台湾社区营造中新住民从“客人”到“参与者”的变化，对笔者很有启发。在景苑社区，小李组织的修理队之所以受到欢迎，正是因为他不是被服务的对象，而是为邻居提供服务的人。拙文在讨论部分已经谈到这一点，但分析还不够深入。今后的研究将更加关注新市民在社区组织中处于什么地位、发挥什么作用。
+      - zh: 最后，林教授提到海峡两岸的经验可以相互借鉴，笔者深表赞同。新住民与新市民虽然背景不同，但都涉及“新来的人如何成为邻居”这一共同的问题。期待今后有机会开展合作研究。
+    glosses:
+      - [研究, "yánjiū", "research; to study"]
+      - [关于, "guānyú", "about, on"]
+      - [提供, "tígōng", "to provide"]
+      - [包括, "bāokuò", "to include"]
+      - [而是, "ér shì", "(不是⋯⋯而是⋯⋯) not … but …"]
+      - [刘, "Liú", "(刘静) Liu Jing, a name"]
+      - [答, "dá", "to answer, to reply to"]
+      - [林佳慧, "Lín Jiāhuì", "Lin Jiahui, a name"]
+      - [林, "Lín", "Lin, a surname"]
+      - [拙, "zhuō", "(拙文) my (humble) article"]
+      - [文, "wén", "article"]
+      - [阅读, "yuèdú", "reading"]
+      - [民, "mín", "(新住民) new immigrants (in Taiwan)"]
+      - [疑问, "yíwèn", "question, doubt"]
+      - [启发, "qǐfā", "inspiration"]
+      - [向前, "xiàng qián", "forward"]
+      - [简要, "jiǎnyào", "brief(ly)"]
+      - [作出, "zuòchū", "to make"]
+      - [之间, "zhījiān", "between"]
+      - [因, "yīn", "(因果) cause and effect"]
+      - [果, "guǒ", "(因果) cause and effect"]
+      - [凭, "píng", "to rely on (仅凭: only on the basis of)"]
+      - [无法, "wúfǎ", "cannot"]
+      - [邀请, "yāoqǐng", "to invite"]
+      - [之前, "zhīqián", "before"]
+      - [解释, "jiěshì", "to explain"]
+      - [为期, "wéiqī", "lasting (为期三年: for three years)"]
+      - [跟踪, "gēnzōng", "to follow (over time)"]
+      - [谈到, "tándào", "to talk about"]
+      - [论, "lùn", "(推论) inference"]
+      - [接触, "jiēchù", "to come into contact with"]
+      - [言, "yán", "(而言) as far as … is concerned"]
+      - [后续, "hòuxù", "follow-up"]
+      - [组织, "zǔzhī", "organisation; to organise"]
+      - [营造, "yíngzào", "(社区营造) community building"]
+      - [景, "jǐng", "(景苑社区) Jingyuan, a neighbourhood"]
+      - [苑, "yuàn", "(景苑社区) Jingyuan, a neighbourhood"]
+      - [李, "Lǐ", "(小李) Xiao Li, a name"]
+      - [修理, "xiūlǐ", "to repair"]
+      - [之所以, "zhī suǒyǐ", "the reason why"]
+      - [邻居, "línjū", "neighbour"]
+      - [发挥, "fāhuī", "to play (a role)"]
+      - [海峡, "hǎixiá", "strait (海峡两岸: both sides of the Taiwan Strait)"]
+      - [赞同, "zàntóng", "to agree"]
+      - [同, "tóng", "(同意) to agree"]
+      - [期待, "qīdài", "to look forward to"]
+      - [有机, "yǒu jī", "(有机会) 有 + 机会 (to have the chance)"]
+    exercises:
+      - id: e3-q1
+        type: matching
+        prompt: {en: "How does 刘静 respond to each of the three questions?"}
+        pairs:
+          - ["cause and effect", "accepts the limit, but says the alternative is also speculation; starts a three-year follow-up"]
+          - ["neighbourhood vs city", "accepts that she moved too quickly from one to the other"]
+          - ["local residents", "rejects that it changes her conclusion; will add interviews"]
+      - id: e3-q2
+        type: multiple_choice
+        prompt: {en: "What new evidence does she give that activities themselves matter?"}
+        options: ["Some interviewees began to take part only after being invited, and had no special feeling for the neighbourhood before.", "A new national survey.", "The results of her three-year study."]
+        answer: 0
+      - id: e3-q3
+        type: multiple_choice
+        prompt: {en: "「拙文」 is how the author refers to …"}
+        options: ["her own article (modestly: 'my humble article')", "the Taiwan response", "a bad article by someone else"]
+        answer: 0
+        checked: [拙文]

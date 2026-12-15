@@ -1,0 +1,228 @@
+points:
+  - code: 四37
+    title: {zh: 趋向补语（3）, en: "Direction complements (3): extended meanings of 上, 出, 起, 下"}
+    structure: verb + 上 / 出 / 起 / 下 (+ object)
+    explanation: |
+      You know 「上、下、出、起」 after a verb for real movement: 「走上楼」, 「拿出来」. They also have
+      **extended meanings**, where nothing actually moves up or out:
+
+      - 「上」 *closing, reaching, attaching*: 「关上门」, 「爱上了杭州」 (fell in love with Hangzhou),
+        「考上大学」.
+      - 「出」 *coming out, becoming known*: 「说出自己的想法」, 「认出了他」 (recognised him), 「看出问题」.
+      - 「起」 *starting, recalling, building up*: 「想起来了」 (now I remember), 「运河边建起了新公园」.
+      - 「下」 *leaving something behind, fitting in, stopping*: 「留下」 (to leave behind, to keep),
+        「停下来」 (to stop), 「坐得下」.
+
+      Learn these as fixed combinations: 「想起」, 「留下」, 「认出」 and 「爱上」 are the most useful.
+    examples:
+      - {zh: 在桥上，林晓停了下来。, en: "On the bridge, Lin Xiao stopped."}
+      - {zh: 这一带留下了很多明朝的老房子。, en: "Many old houses from the Ming dynasty have survived in this area."}
+      - {zh: 看到运河，我想起了剑桥的河。, en: "Seeing the canal reminded me of the river in Cambridge."}
+      - {zh: 只住了一个月，她就爱上了杭州。, en: "After only a month there, she had fallen in love with Hangzhou."}
+    exercises:
+      - id: g-四37-p1
+        type: gap_fill
+        text: "看到这座桥，我想{1}了剑桥。"
+        answers: {1: [起]}
+        word_bank: [起, 出, 上, 下]
+      - id: g-四37-p2
+        type: gap_fill
+        text: "这一带留{1}了很多老房子。"
+        answers: {1: [下]}
+        word_bank: [下, 起, 出, 上]
+      - id: g-四37-p3
+        type: multiple_choice
+        prompt: {en: "What does 我一下子就认出了他 mean?"}
+        options: ["I recognised him straight away.", "I got to know him straight away.", "I went out with him straight away."]
+        answer: 0
+      - id: g-四37-p4
+        type: word_order
+        tokens: [运河边, 建起了, 一个, 新, 公园]
+        translation: {en: "A new park has gone up beside the canal."}
+
+  - code: 五09
+    title: {zh: 随着, en: "随着: along with, as (something changes)"}
+    structure: 随着 + noun phrase (a change)，main clause (the result)
+    explanation: |
+      「随着」 introduces a change that brings another change with it, like *with* or *as*:
+
+      - 「随着城市的发展，杭州的面貌发生了很大的变化。」 (As the city developed, Hangzhou changed
+        enormously.)
+      - 「随着地铁的开通，这一带越来越方便。」
+
+      The 「随着」 phrase usually comes first and is a noun phrase, often 「……的发展」, 「……的变化」,
+      「……的增加」 or 「……的到来」. The main clause often contains 「越来越」, 「逐渐」 or 「也」, which show
+      the result developing.
+    examples:
+      - {zh: 随着城市的发展，杭州的面貌发生了很大的变化。, en: "As the city developed, Hangzhou changed enormously."}
+      - {zh: 随着地铁的开通，坐公交车的人逐渐减少了。, en: "With the opening of the metro, fewer and fewer people took the bus."}
+      - {zh: 随着电梯的修建，老人出门越来越方便了。, en: "As lifts are put in, it's getting easier and easier for older people to go out."}
+    exercises:
+      - id: g-五09-p1
+        type: gap_fill
+        text: "{1}地铁的开通，这一带越来越方便了。"
+        answers: {1: [随着]}
+        word_bank: [随着, 根据, 由]
+      - id: g-五09-p2
+        type: word_order
+        tokens: [随着, 城市的, 发展, 汽车, 越来越, 多]
+        translation: {en: "As the city develops, there are more and more cars."}
+      - id: g-五09-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [随着城市化的发展，城市逐渐扩大了。, 城市逐渐扩大了随着城市化。, 随着城市化，发展城市逐渐扩大。]
+        answer: 0
+
+  - code: 四30
+    title: {zh: （自）……以来, en: "（自）……以来: since"}
+    structure: (自) + time point / event + 以来，… ｜ 自……以来 = since …, up to now
+    explanation: |
+      「……以来」 marks a period from a point in the past **up to now**: *since …*. The starting point can
+      be a time or an event. 「自」 at the beginning makes it more formal:
+
+      - 「自两千年以来，杭州的人口增加了将近一倍。」 (Since 2000, Hangzhou's population has nearly
+        doubled.)
+      - 「来杭州以来，她每天都骑共享单车。」 (Since coming to Hangzhou, she has ridden a shared bike every
+        day.)
+
+      Because the period lasts up to the present, the main clause often has 「一直」, 「已经」 or a
+      result with 「了」. Compare 「以后」 (*after*), which doesn't stretch to now.
+    examples:
+      - {zh: 自两千年以来，杭州的人口增加了将近一倍。, en: "Since 2000, Hangzhou's population has nearly doubled."}
+      - {zh: 来杭州以来，她每天都骑共享单车上班。, en: "Since coming to Hangzhou, she has cycled to work on a shared bike every day."}
+      - {zh: 地铁开通以来，这一带的面貌发生了很大的变化。, en: "Since the metro opened, this area has changed a great deal."}
+    exercises:
+      - id: g-四30-p1
+        type: gap_fill
+        text: "{1}地铁开通{2}，这一带越来越方便了。"
+        answers: {1: [自], 2: [以来]}
+        word_bank: [自, 以来, 随着, 以前]
+      - id: g-四30-p2
+        type: word_order
+        tokens: [来杭州, 以来, 她, 一直, 骑, 共享单车]
+        translation: {en: "Since coming to Hangzhou, she has always ridden a shared bike."}
+      - id: g-四30-p3
+        type: multiple_choice
+        prompt: {en: "What does 自去年以来 mean?"}
+        options: ["since last year (up to now)", "after last year (at some point)", "before last year"]
+        answer: 0
+
+  - code: 四13
+    title: {zh: 自, en: "自: from (formal)"}
+    structure: 自 + place / time ｜ verb + 自 + place (来自, 选自)
+    explanation: |
+      「自」 means *from* in formal language: announcements, signs, timetables and writing. It is used for
+      places and times, like 「从」 in everyday speech:
+
+      - 「本次列车自北京开往杭州。」 (This train runs from Beijing to Hangzhou.)
+      - 「自下周起，组会改为每周二。」 (From next week, the group meeting moves to Tuesdays.)
+
+      After some verbs it means *from* as an origin: 「来自」 (to come from): 「她来自英国。」
+    examples:
+      - {zh: 本次列车自上海开往杭州。, en: "This train runs from Shanghai to Hangzhou."}
+      - {zh: 这些游客来自世界各地。, en: "These tourists come from all over the world."}
+      - {zh: 自十月一号起，地铁晚上开到十二点。, en: "From 1 October, the metro runs until midnight."}
+    exercises:
+      - id: g-四13-p1
+        type: gap_fill
+        text: "莫安博士来{1}英国剑桥大学。"
+        answers: {1: [自]}
+        word_bank: [自, 从, 由]
+      - id: g-四13-p2
+        type: multiple_choice
+        prompt: {en: "Where are you most likely to hear 本次列车自北京开往杭州？"}
+        options: [在火车上, 在朋友家, 在饭馆里]
+        answer: 0
+
+  - code: 四62
+    title: {zh: 小数、分数、百分数、倍数, en: "Decimals, fractions, percentages and multiples"}
+    structure: 零点三 ｜ 三分之二 ｜ 百分之五十 ｜ 是……的两倍 ｜ 增加了一倍
+    explanation: |
+      Numbers for describing a city and its changes:
+
+      - Decimals use 「点」: 0.3 「零点三」, 1.5 「一点五」, 12.5 「十二点五」.
+      - Fractions say the whole first: 「三分之二」 (two thirds: "of three parts, two"), 「四分之一」.
+      - Percentages work the same way: 「百分之五十」 (50%), 「百分之二十五」.
+      - Multiples use 「倍」: 「A是B的三倍」 (A is three times B).
+
+      Be careful with increases: 「增加了一倍」 means *increased by 100%* (doubled), and 「增加到三倍」
+      means *rose to three times as much*. 「降低」 / 「减少」 use percentages or fractions, never 「倍」:
+      「减少了百分之二十」.
+    examples:
+      - {zh: 杭州的人口是一千二百多万，比两千年增加了将近一倍。, en: "Hangzhou has a population of over 12 million, nearly double that in 2000."}
+      - {zh: 运北小区的居民，三分之二是老人。, en: "Two thirds of the residents of the Yunbei estate are older people."}
+      - {zh: 现在坐地铁上班的人，比五年以前增加了百分之三十。, en: "Thirty per cent more people commute by metro than five years ago."}
+    exercises:
+      - id: g-四62-p1
+        type: multiple_choice
+        prompt: {en: "How do you say 'two thirds'?"}
+        options: [三分之二, 二分之三, 两三分]
+        answer: 0
+      - id: g-四62-p2
+        type: multiple_choice
+        prompt: {en: "The number of passengers went from 100 to 200. Which sentence is correct?"}
+        options: [乘客增加了一倍。, 乘客增加了两倍。, 乘客增加了百分之二百。]
+        answer: 0
+        explanation: {en: "增加了一倍 means 'increased by 100%', i.e. doubled."}
+      - id: g-四62-p3
+        type: gap_fill
+        text: "这条路上的车是以前的三{1}。"
+        answers: {1: [倍]}
+        word_bank: [倍, 分, 点]
+      - id: g-四62-p4
+        type: multiple_choice
+        prompt: {en: "How do you say 25%?"}
+        options: [百分之二十五, 二十五百分, 二十五分之百]
+        answer: 0
+
+  - code: 四61
+    title: {zh: 数词+来+量词, en: "Number + 来 + measure word: about, a little over"}
+    structure: round number (10, 20, 100 …) + 来 + measure word (+ noun)
+    explanation: |
+      「来」 after a round number means *about* or *a bit more than*: 「十来分钟」 (ten minutes or so),
+      「二十来岁」 (twenty-something), 「一百来米」 (about a hundred metres).
+
+      It only follows round numbers ending in zero (10, 20, 50, 100 …), not 「三来个」. Compare
+      「左右」, which goes after the whole phrase and can follow any number: 「二十分钟左右」.
+    examples:
+      - {zh: 从学校到运河边，坐地铁二十来分钟。, en: "From the university to the canal is twenty-odd minutes by metro."}
+      - {zh: 小区离地铁站只有一百来米。, en: "The estate is only about a hundred metres from the metro station."}
+      - {zh: 开网约车的司机四十来岁，是杭州人。, en: "The ride-hailing driver is in his forties and from Hangzhou."}
+    exercises:
+      - id: g-四61-p1
+        type: multiple_choice
+        prompt: {en: "Which phrase is correct?"}
+        options: [十来分钟, 三来分钟, 十分钟来]
+        answer: 0
+      - id: g-四61-p2
+        type: gap_fill
+        text: "小区离地铁站只有一百{1}米。"
+        answers: {1: [来, 多]}
+        word_bank: [来, 左右, 倍]
+
+reviews:
+  - code: 三48
+    note: |
+      Potential complements: 「看得懂」 / 「看不懂」 (can / can't understand by reading), 「坐得下」, 「去不了」
+      (can't go). They say whether something is *possible*.
+    examples:
+      - {zh: 地铁里的广播我听得懂。, en: "I can understand the announcements on the metro."}
+      - {zh: 早上太堵车了，八点前到不了。, en: "The traffic is too bad in the morning; we can't get there before eight."}
+  - code: 三42
+    note: |
+      「越……越……」: *the more …, the more …*: 「城市越大，交通越复杂。」
+    examples:
+      - {zh: 杭州我越看越喜欢。, en: "The more I see of Hangzhou, the more I like it."}
+      - {zh: 离市中心越远，房租越便宜。, en: "The further from the city centre, the cheaper the rent."}
+  - code: 二44
+    note: |
+      「越来越……」: *more and more*, for a change over time. It goes well with 「随着」.
+    examples:
+      - {zh: 骑共享单车的人越来越多。, en: "More and more people ride shared bikes."}
+      - {zh: 运河的水越来越干净了。, en: "The canal water is getting cleaner and cleaner."}
+  - code: 三70
+    note: |
+      「只有……，才……」: *only if …, (only then) …*. The condition is necessary.
+    examples:
+      - {zh: 只有坐地铁，才能八点以前到学校。, en: "Only by metro can you get to the university before eight."}
+      - {zh: 只有亲自去走走，才能真正认识一个城市。, en: "You can only really get to know a city by walking around it yourself."}

@@ -1,0 +1,110 @@
+points:
+  - title: {zh: 认出引文, en: "Spotting a classical quotation in a modern text"}
+    checked: [引文, 子曰, 古人云, 云, 所谓, 正如, 出自, 语出, 论语, 子路, 孟子, 和而不同, 君子, 小人, 曰, 之, 也, 矣, 乎, 孔]
+    explanation: |
+      Modern writers quote the classics constantly, and do not always say so. Learn to notice the signals:
+
+      | Signal | Example |
+      |---|---|
+      | A name and a verb of saying | 孔子说, 孟子曰, 古人云, 司马迁写道 |
+      | A source in 《》, often with a chapter after a dot | 《论语·子路》, 《史记·项羽本纪》 |
+      | Set phrases that introduce a quotation | 正如⋯⋯所说, 所谓, 语出⋯⋯, 出自⋯⋯ |
+      | A sudden change of style inside quotation marks | short clauses, 之, 其, 也, 矣, 乎, 者 |
+      | A familiar line with no source at all | 和而不同, 温故而知新, 己所不欲，勿施于人 |
+
+      The last kind is the hardest. Lines such as 「己所不欲，勿施于人」 or 「三人行，必有我师」 are so well
+      known that a writer can use them without quotation marks, like a chengyu. If a four-to-eight-character
+      phrase looks classical and you cannot parse it, search for it: it is very probably a quotation.
+
+      When you find one, ask three questions: **Where is it from? What did it mean there? What is the writer
+      using it for here?** A quotation may explain an idea, give an argument authority, or be given a new
+      modern meaning.
+    examples:
+      - {zh: 正如孔子所说：“君子和而不同。”, en: "As Confucius said: 'The gentleman seeks harmony, not uniformity.'"}
+      - {zh: 这句话出自《论语·子路》。, en: "This sentence comes from the Analects, chapter Zilu."}
+    exercises:
+      - id: sk-q1
+        type: multiple_choice
+        prompt: {en: "「这种做法，用古人的话来说，就是‘己所不欲，勿施于人’。」 What does 用古人的话来说 tell you?"}
+        options: ["A classical quotation follows.", "The writer is giving their own opinion in modern words.", "The writer disagrees with the ancients."]
+        answer: 0
+        checked: [做法, 己所不欲, 勿施于人]
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "「《论语·为政》」 What does the part after the dot name?"}
+        options: ["the chapter (篇) of the book", "the author", "the date"]
+        answer: 0
+        checked: [为政]
+
+  - title: {zh: 读原文和译文, en: "Reading a classical passage with its translation"}
+    checked: [原文, 译文, 注释, 学而不思则罔, 罔, 殆, 则, 学, 思, 而, 迷惑, 危险, 温故而知新, 温, 故, 知, 新, 师, 矣]
+    explanation: |
+      Chinese readers seldom read the classics unaided. Modern editions print the original (原文) with notes
+      (注释) and a modern translation (译文). The skill is to **use the translation to unlock the original**,
+      not just to read the translation:
+
+      1. Read the 译文 first, for the meaning.
+      2. Go back to the 原文 and match it phrase by phrase. Classical Chinese is shorter: one character often
+         corresponds to a two-character modern word.
+      3. Note what the translation **adds**: subjects, connecting words (如果, 就, 所以) and verbs that the
+         original leaves out.
+
+      | 原文 | 译文 |
+      |---|---|
+      | 学 | 学习 |
+      | 而 | 而 / 却 |
+      | 不思 | 不思考 |
+      | 则 | 就 |
+      | 罔 | 迷惑，没有收获 |
+
+      Translations differ. The same line can be put several ways, and translators sometimes disagree about
+      the meaning. When a modern writer's use of a quotation surprises you, compare two translations.
+    examples:
+      - {zh: 学而不思则罔。——只学习而不思考，就会迷惑。, en: "Learning without thinking leads to confusion."}
+    exercises:
+      - id: sk-q3
+        type: matching
+        prompt: {en: "温故而知新，可以为师矣: match each part of the original with the translation."}
+        pairs:
+          - [温故, 温习学过的知识]
+          - [知新, 得到新的理解]
+          - [可以为师, 可以当老师]
+          - [矣, 了]
+        checked: [温故, 温习, 知新, 可以为师]
+      - id: sk-q4
+        type: multiple_choice
+        prompt: {en: "What does a modern translation usually add that the classical original leaves out?"}
+        options: ["subjects and connecting words such as 就 and 所以", "extra examples", "the date of the text"]
+        answer: 0
+
+  - title: {zh: 成语的意思和用法, en: "Chengyu: working out the meaning and the use"}
+    checked: [成语, 字面, 比喻, 守株待兔, 守, 株, 待, 兔, 亡羊补牢, 亡, 羊, 补, 牢, 画蛇添足, 事半功倍, 源远流长, 典故, 无, 异]
+    explanation: |
+      A chengyu has a **literal meaning** (字面意思) and a **figurative meaning** (比喻义). Sometimes the
+      literal meaning is enough (「事半功倍」: half the effort, double the result). Often you need the story
+      behind it (典故): 「守株待兔」 literally "guard the stump and wait for a hare" means relying on luck
+      instead of effort, because of a story in 《韩非子》.
+
+      To read a chengyu you do not know:
+
+      1. Split it in two halves of two characters: they are often parallel (「源远 / 流长」) or verb and object.
+      2. Guess the literal meaning from the characters, using classical meanings (亡 = to lose, 走 = to run).
+      3. Use the context: is it praise or criticism? Does it describe a person, an action or a situation?
+      4. Check a chengyu dictionary (成语词典) or an online dictionary for the source and the modern use.
+
+      Watch the **tone**. 「亡羊补牢」 is positive in the original (it is not too late), but in a modern text
+      it can also be a reproach (they acted only after the damage). The surrounding sentence decides.
+    examples:
+      - {zh: 有的地方只是年年等着问题自己消失，无异于守株待兔。, en: "Some places just wait each year for problems to vanish: that is no different from waiting by the stump for a hare."}
+    exercises:
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "「画蛇添足」 literally 'draw a snake and add feet'. In a report, what does it criticise?"}
+        options: ["doing something unnecessary that spoils the result", "working too slowly", "copying others"]
+        answer: 0
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "「这次改革可谓亡羊补牢，但为时不晚。」 Is the chengyu used as praise or criticism here?"}
+        options: ["mainly praise: it was late, but not too late", "strong criticism", "neither: it describes sheep farming"]
+        answer: 0
+        checked: [改革, 可谓, 为时不晚]

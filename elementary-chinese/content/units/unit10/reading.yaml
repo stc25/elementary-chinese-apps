@@ -1,0 +1,123 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 议事会通知和倡议书, en: "Meeting notice and a residents' letter"}
+    lines:
+      - zh: 【通知】关于3号楼加装电梯的居民议事会
+      - zh: 3号楼各位业主：为了解决老人上下楼难的问题，社区准备在3号楼加装电梯。现在请大家来议事会，共同协商。
+      - zh: 时间：12月5日（星期六）下午2点　地点：社区活动室
+      - zh: 内容：一、介绍加装电梯的方案和费用；二、听取各楼层业主的意见；三、讨论费用分摊的办法。
+      - zh: 每户请至少来一位业主。不能参加的业主，可以把意见写下来交给居委会。　运北社区居委会　11月28日
+      - zh: 【倡议书】
+      - zh: 亲爱的邻居们：我们在3号楼住了快四十年，楼老了，人也老了。现在楼里一半以上是六十岁以上的老人，有的老人因为上楼太累，一个月甚至都不出一次门。
+      - zh: 加装电梯不是为了某一家，而是为了整个楼的明天。我们知道，一楼、二楼的邻居会有顾虑，我们愿意多出一些钱，也愿意一起想办法，让电梯对大家的影响少一点。
+      - zh: 邻居是邻居，意见是意见。希望大家都来议事会，有话好好说，有事好商量！　3号楼四、五、六楼部分业主
+    glosses:
+      - [倡议书, chàngyìshū, open letter; proposal]
+      - [各位, gèwèi, everyone (polite)]
+      - [上下楼, shàngxià lóu, to go up and down stairs]
+      - [共同, gòngtóng, together]
+      - [地点, dìdiǎn, place]
+      - [活动室, huódòngshì, activity room]
+      - [内容, nèiróng, content; agenda]
+      - [方案, fāng'àn, plan]
+      - [听取, tīngqǔ, to listen to]
+      - [户, hù, household]
+      - [至少, zhìshǎo, at least]
+      - [亲爱的, qīn'ài de, dear]
+      - [上楼, shàng lóu, to go upstairs]
+      - [某, mǒu, a certain]
+      - [而是, ér shì, but rather]
+      - [整个, zhěnggè, whole]
+      - [影响, yǐngxiǎng, effect; impact]
+      - [部分, bùfen, some (of)]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "When is the meeting?"}
+        options: [12月5日下午2点, 11月28日下午2点, 12月5日上午10点]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 不能参加议事会的业主，可以把意见写下来交给居委会。}
+        answer: true
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "Which item is NOT on the agenda?"}
+        options: [投票决定装不装电梯, 介绍方案和费用, 讨论费用怎么分摊]
+        answer: 0
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "Who wrote the open letter?"}
+        options: [四、五、六楼的部分业主, 居委会, 一楼和二楼的业主]
+        answer: 0
+      - id: r1-q5
+        type: true_false
+        statement: {zh: 写倡议书的业主愿意多出一些钱。}
+        answer: true
+
+  - id: r2
+    kind: article
+    title: {zh: 老楼装上了新电梯, en: "A new lift for an old building"}
+    lines:
+      - zh: 本报讯　十一月，拱墅区一个老小区的8号楼装上了电梯。住在六楼的八十二岁的王奶奶说：“十年没下过楼了，没想到还能自己下楼去公园！”
+      - zh: 这部电梯从提出到装好，用了一年半的时间。8号楼一共十八户，一开始，有五户业主反对，其中三户住在一楼。他们的顾虑主要有三个：电梯会挡住阳光，会有噪音，以后的维修费用谁来出。
+      - zh: 社区没有简单地投票，而是请大家坐下来协商，前前后后开了七次议事会。设计师把电梯的位置改了两次，尽量少挡阳光；楼上的业主多分摊一些费用，作为对一楼的补偿；维修费用由用电梯的业主按楼层分摊。
+      - zh: 一楼的刘先生说：“开始我是反对的，可是看到楼上的老人那么不容易，我也很同情。大家都让了一步，问题就解决了。”
+      - zh: 据了解，杭州已经有几千个老楼加装了电梯。社区工作人员认为，加装电梯难免有争议，关键是要让每一位业主都有说话的机会，彼此理解，才能达成一致。
+    glosses:
+      - [本报讯, běnbào xùn, (from) our correspondent]
+      - [奶奶, nǎinai, granny; grandmother]
+      - [没想到, méi xiǎngdào, never expected]
+      - [户, hù, household]
+      - [下楼, xià lóu, to go downstairs]
+      - [提出, tíchū, to propose]
+      - [反对, fǎnduì, to oppose]
+      - [其中, qízhōng, among them]
+      - [主要, zhǔyào, main]
+      - [挡住, dǎngzhù, to block]
+      - [挡, dǎng, to block]
+      - [阳光, yángguāng, sunlight]
+      - [噪音, zàoyīn, noise]
+      - [维修, wéixiū, maintenance]
+      - [简单, jiǎndān, simply]
+      - [而是, ér shì, but rather]
+      - [设计师, shèjìshī, designer]
+      - [位置, wèizhi, position]
+      - [尽量, jǐnliàng, as far as possible]
+      - [作为, zuòwéi, as]
+      - [补偿, bǔcháng, compensation]
+      - [按, àn, according to]
+      - [让了一步, ràng le yí bù, made a concession]
+      - [据了解, jù liǎojiě, it is understood that]
+      - [关键, guānjiàn, the key]
+      - [达成一致, dáchéng yízhì, to reach agreement]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "How long did it take from proposing the lift to installing it?"}
+        options: [一年半, 七个月, 十年]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 一开始，反对装电梯的五家业主都住在一楼。}
+        answer: false
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "How did the community make the decision?"}
+        options: [请大家坐下来协商，开了七次议事会, 让大家投票, 由社区直接决定]
+        answer: 0
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "What did the upper-floor owners do for the ground floor?"}
+        options: [多分摊一些费用作为补偿, 帮他们搬家, 给他们装空调]
+        answer: 0
+      - id: r2-q5
+        type: true_false
+        statement: {zh: 刘先生一开始就同意装电梯。}
+        answer: false
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {en: "According to the community worker, what is the key?"}
+        options: [让每一位业主都有说话的机会, 让一楼多出钱, 尽快投票]
+        answer: 0

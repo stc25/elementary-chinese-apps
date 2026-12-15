@@ -1,0 +1,48 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: multiple_choice
+    prompt: {en: "「关于加强校园安全管理的通知」 What kind of document is this?"}
+    options: ["a notice", "a law", "a news report"]
+    answer: 0
+    checked: [校园]
+  - id: s-q2
+    type: sentence_order
+    prompt: {en: "Put the numbering levels in order."}
+    sentences: ["二、", "（一）", "1."]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「本规定所称的学生，不得在宿舍内使用电炉。」 What does it say about students?"}
+    options: ["They may not use electric stoves in halls.", "They must use electric stoves.", "They may use electric stoves."]
+    answer: 0
+    checked: [规定, 所称, 电炉, 本]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "「对存在的问题要及时加以解决。」 What must be done?"}
+    options: ["solve the problems promptly", "report the problems", "ignore the problems"]
+    answer: 0
+    checked: [存在, 及时]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "What is 「十五五」?"}
+    options: ["the Five-Year Plan for 2026–30", "fifteen policies", "the year 2015"]
+    answer: 0
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "「我们着力做好以下工作：一是⋯⋯；二是⋯⋯；三是⋯⋯。」 How many areas of work are listed?"}
+    options: ["three", "one", "it is impossible to say"]
+    answer: 0
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "「为了改善居住条件而改造老旧小区。」 Why are the compounds being renovated?"}
+    options: ["to improve living conditions", "to build new compounds", "to move residents"]
+    answer: 0
+    checked: [居住, 改造]
+  - id: s-q8
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [落实, "to implement"]
+      - [试点, "pilot scheme"]
+      - [经费, "funds"]
+      - [群众, "ordinary people"]

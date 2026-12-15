@@ -1,0 +1,47 @@
+id: bg
+title: {zh: 汉字和文人艺术, en: "Characters and the literati arts"}
+body: |
+  **How characters are built.** Traditional Chinese scholarship described six ways of forming characters
+  (六书). A small number are pictures (象形: 日, 山, 木) or simple signs (指事: 上, 下, 本). Some combine
+  meanings (会意: 休 "rest", a person by a tree). The vast majority, more than 80% of characters in use,
+  are phonetic-semantic compounds (形声字): one component suggests the meaning, another the sound, as in
+  河, 湖, 妈, 码. The sound clue is often only approximate, because pronunciation has changed over the
+  centuries. Dictionaries arrange characters by radicals (部首), usually the meaning component. Learning
+  the common components is the most efficient way to remember new characters.
+
+  **Simplified and traditional characters.** Simplified forms existed for centuries in handwriting and
+  in popular printing. Reformers in the early 20th century argued that the script held back literacy;
+  the Republic of China issued a short list of simplified forms in 1935 but withdrew it. The People's
+  Republic issued its scheme in 1956 and the definitive list in 1964 (revised 1986), simplifying just
+  over 2,000 characters; a second, more radical scheme (1977) was withdrawn. Mainland China and Singapore
+  use simplified characters; Taiwan, Hong Kong and Macau use traditional. Most of the 3,500 common
+  characters are in fact identical in both systems. Simplification removed strokes and sometimes merged
+  several characters into one (发 for both 發 "send" and 髮 "hair"), which can cause confusion when
+  converting texts. Literacy in mainland China rose dramatically after 1949; how much of this was due to
+  simplification and how much to mass education is debated. Some in Taiwan and Hong Kong see traditional
+  characters as part of their identity. In this course you can switch to traditional characters at any
+  time with the button in the header.
+
+  **The literati arts.** Calligraphy, painting, poetry and seal carving were the arts of the educated
+  elite (文人), who were usually also officials. They valued self-expression and cultivation over
+  technical skill; professional painters who worked for money were ranked lower. A literati work often
+  combines poem, calligraphy, painting and seals (诗书画印) on one surface, and collectors added their own
+  inscriptions and seals over the centuries, so a famous scroll records its own history. Calligraphy was
+  considered the highest of these arts, because it was thought to reveal the writer's character directly.
+  Today calligraphy is taught in schools, practised as a hobby by millions, and sold at record prices at
+  auction; contemporary artists such as Xu Bing (徐冰) have explored and questioned the authority of the
+  written character.
+key_terms:
+  - [形声字, xíngshēngzì, "phonetic-semantic character"]
+  - [部首, bùshǒu, "radical"]
+  - [简化字, jiǎnhuàzì, "simplified character"]
+  - [繁体字, fántǐzì, "traditional character"]
+  - [文人画, wénrénhuà, "literati painting"]
+  - [诗书画印, shī shū huà yìn, "poetry, calligraphy, painting and seal"]
+further_reading:
+  - "John DeFrancis, *The Chinese Language: Fact and Fantasy* (University of Hawai'i Press, 1984): what the writing system really is."
+  - "Chiang Yee, *Chinese Calligraphy* (3rd edn, Harvard University Press, 1973): a classic introduction."
+  - "Michael Sullivan, *The Arts of China* (6th edn, University of California Press, 2018)."
+  - "James Cahill, *Chinese Painting* (Skira/Rizzoli, 1977, reissued 1985)."
+  - "The Fitzwilliam Museum in Cambridge has a collection of Chinese ceramics, jades and paintings."
+reflection: {en: "Does the way you write by hand say anything about you? Which would you rather learn first, simplified or traditional characters, and why?"}

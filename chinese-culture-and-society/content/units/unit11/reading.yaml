@@ -1,0 +1,347 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 辛亥革命：最后一个皇帝的离开, en: "The 1911 Revolution: the last emperor leaves"}
+    lines:
+      - zh: 1912年2月12日，北京的紫禁城里，一个六岁的孩子“同意”离开皇位。他就是清朝最后一个皇帝溥仪。这一天，在中国延续了两千多年的帝制结束了。推翻清朝的这场革命，因为开始于1911年，也就是农历的辛亥年，所以叫“辛亥革命”。
+      - zh: 十九世纪中期以来，清朝一直陷入危机之中。1840年鸦片战争以后，西方国家和日本多次打败清朝，逼它签订了很多不平等条约：割让土地，赔偿大量白银，开放通商口岸。在上海、天津等城市，还出现了外国人管理的租界。很多中国人担心，中国会像印度一样，变成别人的殖民地。在国内，农民生活贫困，各地不断发生反抗。清政府也推行过一些改革，比如1905年废除了实行了一千三百年的科举考试，可是很多人认为，改革来得太晚了。
+      - zh: 在这样的情况下，一些年轻的知识分子开始号召用革命的方法推翻清朝，建立一个民主的共和国。他们的领袖是孙中山（1866—1925）。孙中山出生在广东的一个农民家庭，年轻时在夏威夷和香港读书，学过医。1905年，他在日本东京成立了同盟会，提出了“三民主义”，也就是民族、民权、民生。此后几年，革命党人多次发动起义，都失败了，很多人在起义中牺牲了。
+      - zh: 在这些革命党人中，有一位女性特别有名，她就是浙江绍兴人秋瑾。她留学日本，主张男女平等，反对缠足，还常常穿着男装、骑马、练剑。1907年，她在绍兴准备起义，事情被发现以后，被清政府杀害了，年仅三十一岁。今天，在杭州西湖边上，还有她的墓和雕像。
+      - zh: 1911年10月10日晚上，湖北武昌的新军突然发动起义，第二天就占领了武昌城。这次起义成功以后，一两个月里，全国十几个省先后宣布脱离清政府。1912年1月1日，中华民国在南京成立，孙中山当了临时大总统。不久，国民党等很多政党也成立了。可是，革命党的力量不够强大。北方的军队控制在袁世凯手里。经过谈判，孙中山同意：只要袁世凯让皇帝退位，就把大总统的位子让给他。于是，就有了文章开头的那一幕。
+      - zh: 为什么起义在武昌成功了呢？这跟四川有关。1911年春天，清政府宣布把各省老百姓出钱修的铁路收归国有，又向外国银行借钱修路。四川的群众非常愤怒，认为政府把铁路卖给了外国人，于是罢课、罢市，组织“保路运动”，后来发展成了武装反抗。清政府只好从湖北调军队去四川，武昌的力量一下子变弱了，革命党人就抓住了这个机会。
+      - zh: 辛亥革命以后，中国的社会生活也发生了很大的变化。男人们剪掉了留了两百多年的辫子，政府也号召女人不再缠足。人们见面不再下跪，而改成鞠躬、握手。公历也开始在官方使用。
+      - zh: 但是，革命并没有给中国带来和平与民主。袁世凯当上大总统以后，越来越独裁，1915年竟然宣布自己当皇帝，在全国的反对声中，只当了八十多天就失败了，不久去世。此后十几年，中国陷入了军阀混战的时期，各地的军阀互相打仗，老百姓遭受了很大的灾难。孙中山晚年说：“革命尚未成功，同志仍须努力。”
+      - zh: 回顾这段历史，人们的评价并不完全一样。很多人认为，辛亥革命结束了封建帝制，让“共和”的思想深入人心，是中国走向现代国家的重要一步。也有一些历史学家认为，这场革命只换了政权的名字，没有真正改变社会，所以只能算是“没有完成的革命”。不过，有一点大家的看法是一致的：孙中山是一个重要的历史人物。在中国大陆，他被称为“革命先行者”；在台湾，他被称为“国父”。每年的10月10日，在台湾是“双十节”。
+    pinyin_overrides: {溥仪: Pǔ yí, 辛亥年: Xīn hài nián, 鸦片战争: Yā piàn Zhàn zhēng, 割让: gē ràng, 通商口岸: tōng shāng kǒu àn, 夏威夷: Xià wēi yí, 同盟会: Tóng méng huì, 武昌: Wǔ chāng, 袁世凯: Yuán Shì kǎi, 缠足: chán zú, 尚未: shàng wèi, 仍须: réng xū, 一幕: yí mù, 先行者: xiān xíng zhě, 双十节: Shuāng Shí Jié, 大总统: dà zǒng tǒng, 留了: liú le}
+    glosses:
+      - [秋瑾, Qiū Jǐn, "Qiu Jin (1875–1907)"]
+      - [男女平等, nánnǚ píngděng, "equality of men and women"]
+      - [男装, nánzhuāng, "men's clothing"]
+      - [练剑, liàn jiàn, "to practise swordsmanship"]
+      - [年仅, nián jǐn, "aged only"]
+      - [墓, mù, "tomb"]
+      - [雕像, diāoxiàng, "statue"]
+      - [收归国有, shōu guī guóyǒu, "to nationalise"]
+      - [罢课, bàkè, "to boycott classes"]
+      - [保路运动, Bǎo Lù Yùndòng, "the Railway Protection Movement"]
+      - [武装, wǔzhuāng, "armed"]
+      - [调, diào, "to transfer (troops)"]
+      - [抓住, zhuāzhù, "to seize"]
+      - [紫禁城, Zǐjìnchéng, "the Forbidden City"]
+      - [皇位, huángwèi, "the throne"]
+      - [溥仪, Pǔyí, "Puyi (1906–1967), the last emperor"]
+      - [延续, yánxù, "to continue; to last"]
+      - [农历, nónglì, "the lunar calendar"]
+      - [中期, zhōngqī, "middle period"]
+      - [鸦片战争, Yāpiàn Zhànzhēng, "the Opium War (1839–42)"]
+      - [签订, qiāndìng, "to sign (a treaty)"]
+      - [不平等条约, bù píngděng tiáoyuē, "unequal treaties"]
+      - [割让, gēràng, "to cede (territory)"]
+      - [赔偿, péicháng, "to pay compensation"]
+      - [白银, báiyín, silver]
+      - [通商口岸, tōngshāng kǒu'àn, "treaty port"]
+      - [殖民地, zhímíndì, colony]
+      - [废除, fèichú, "to abolish"]
+      - [知识分子, zhīshi fènzǐ, "intellectuals"]
+      - [共和国, gònghéguó, republic]
+      - [夏威夷, Xiàwēiyí, Hawaii]
+      - [学医, xué yī, "to study medicine"]
+      - [东京, Dōngjīng, Tokyo]
+      - [同盟会, Tóngménghuì, "the Revolutionary Alliance"]
+      - [三民主义, Sān Mín Zhǔyì, "the Three Principles of the People"]
+      - [民族, mínzú, "nationalism; nation"]
+      - [民权, mínquán, "people's rights; democracy"]
+      - [民生, mínshēng, "people's livelihood"]
+      - [革命党人, gémìngdǎngrén, "revolutionaries"]
+      - [发动, fādòng, "to launch"]
+      - [武昌, Wǔchāng, "Wuchang (now part of Wuhan)"]
+      - [新军, xīnjūn, "the New Army"]
+      - [占领, zhànlǐng, "to occupy"]
+      - [先后, xiānhòu, "one after another"]
+      - [脱离, tuōlí, "to break away from"]
+      - [临时大总统, línshí dà zǒngtǒng, "provisional president"]
+      - [袁世凯, Yuán Shìkǎi, "Yuan Shikai (1859–1916)"]
+      - [谈判, tánpàn, "to negotiate"]
+      - [退位, tuìwèi, "to abdicate"]
+      - [一幕, yí mù, "a scene"]
+      - [剪, jiǎn, "to cut"]
+      - [辫子, biànzi, "queue; plait"]
+      - [缠足, chánzú, "foot-binding"]
+      - [下跪, xiàguì, "to kneel"]
+      - [鞠躬, jūgōng, "to bow"]
+      - [握手, wòshǒu, "to shake hands"]
+      - [公历, gōnglì, "the Gregorian calendar"]
+      - [官方, guānfāng, "official"]
+      - [独裁, dúcái, "dictatorial"]
+      - [混战, hùnzhàn, "fighting among many sides"]
+      - [晚年, wǎnnián, "old age; later years"]
+      - [革命尚未成功，同志仍须努力, "gémìng shàng wèi chénggōng, tóngzhì réng xū nǔlì", "the revolution is not yet complete; comrades must keep striving"]
+      - [深入人心, shēnrù rénxīn, "to take root in people's minds"]
+      - [一致, yízhì, "in agreement"]
+      - [大陆, dàlù, "the mainland"]
+      - [先行者, xiānxíngzhě, forerunner]
+      - [国父, guófù, "father of the nation"]
+      - [双十节, Shuāng Shí Jié, "Double Tenth Day (10 October)"]
+    checked: [女性, 浙江绍兴, 穿着, 在绍兴, 杀害, 有关, 修路, 罢市, 组织, 一下子, 变弱, 多年, 的辛亥, 之中, 多次, 打败, 逼它, 担心, 清政府, 政府, 过医, 失败, 脱离清, 南京, 革命党, 控制, 手里, 总统, 位子, 开头, 不再, 反对声, 打仗, 尚未, 同志, 仍须, 历史, 算是, 农历辛亥, 在辛亥, 叫辛亥, 根据]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {zh: 为什么这场革命叫“辛亥革命”？}
+        options: [因为它开始于农历辛亥年（1911年）, 因为它发生在辛亥城, 因为领袖的名字叫辛亥]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {zh: 根据文章，十九世纪中期以后，很多中国人担心什么？}
+        options: [中国会变成别的国家的殖民地, 皇帝的年纪太小, 科举考试太难]
+        answer: 0
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 武昌起义成功以后，孙中山马上成了中华民国的正式大总统，一直当到1925年。}
+        answer: false
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {zh: 孙中山为什么把大总统的位子让给袁世凯？}
+        options: [袁世凯答应让皇帝退位，而且北方的军队在他手里, 孙中山生病了, 孙中山想回广东学医]
+        answer: 0
+      - id: r1-q5
+        type: matching
+        prompt: {zh: 把变化和意思连起来。}
+        pairs: [[剪辫子, "men cut off their queues"], [不再缠足, "women no longer bound their feet"], [鞠躬、握手, "new forms of greeting"]]
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {zh: 文章最后一段说，大家对辛亥革命的看法怎么样？}
+        options: [评价不完全一样，但都认为孙中山是重要的历史人物, 大家都认为它完全失败了, 只有台湾的人认为它重要]
+        answer: 0
+
+  - id: r2
+    kind: article
+    title: {zh: 五四运动与白话文, en: "The May Fourth Movement and the vernacular"}
+    lines:
+      - zh: 1919年5月4日下午，北京十几所学校的三千多名学生来到天安门前，举行了游行。他们手里拿着写着“还我青岛”“外争主权，内除国贼”的旗子，抗议巴黎和会的决定。
+      - zh: 原来，第一次世界大战期间，中国也加入了英国、法国等协约国一方。战争结束后，中国作为战胜国参加了巴黎和会，希望收回德国在山东的权益。可是，和会却决定把这些权益交给日本。消息传到国内，大家非常愤怒，认为中国的主权受到了侵犯。学生们游行以后，还烧了一位亲日官员的房子，很多学生被捕。此后，运动从北京发展到了全国，上海等城市的工人罢工、商人罢市，支持学生。在全国群众的压力下，政府释放了被捕的学生，中国代表团最后也没有在和约上签字。
+      - zh: 五四运动不只是一次爱国运动。它的背后，是从1915年就开始了的“新文化运动”。这一年，陈独秀在上海创办了一本杂志，第二年改名为《新青年》。他和胡适、鲁迅、李大钊等知识分子认为，中国落后的根本原因在于旧的思想和文化。他们号召年轻人学习“德先生”和“赛先生”，也就是民主（democracy）和科学（science），反对旧的道德，主张个人的自由和妇女的解放。
+      - zh: 新文化运动最重要的成果之一，就是用白话代替文言。两千多年来，中国的书面语一直是文言。文言跟人们说的话差别很大，要学好文言，得花十几年时间读古书，所以能读书写字的人很少，大部分老百姓都是文盲。1917年，在美国留学的胡适发表了《文学改良刍议》，提出写文章要“言之有物”，不要模仿古人，要用白话写。他认为，“死文字”不能产生“活文学”。第二年，鲁迅用白话写的小说《狂人日记》发表在《新青年》上。
+      - zh: 当然，用白话代替文言，也遭到了很多人的反对。有名的翻译家林纾一辈子用文言翻译了一百多部外国小说，他写信批评新文化运动，说如果不用文言，中国几千年的文化就会断了。还有一些学者认为，文言简洁、优美，白话太俗，写不出好文章。双方在报纸和杂志上争论了好几年。最后，白话还是取得了胜利，可是这场争论也让人们思考：怎样在改革的同时保护传统。
+      - zh: 白话文很快流行起来。1920年，政府规定小学一、二年级的国文课改用白话。到了二十年代末，报纸、杂志和书大多已经改用白话。今天我们读的现代汉语书面语，就是在那个时候确立的。
+      - zh: 据说有一次，胡适在北京大学上课，讲白话文的好处。一个学生不同意，说文言简单，白话啰嗦。胡适就举了一个例子：有个朋友请他去做官，他用白话回电报拒绝，只要五个字：“干不了，谢谢！”学生们用文言写，最短的也要十几个字：“才学疏浅，恐难胜任，恕不从命。”这个故事不一定是真的，但是流传很广。
+      - zh: 对五四运动，后来的人有不同的评价。在中国大陆，五四运动被看作中国新民主主义革命的开始，5月4日今天是“青年节”。很多人称赞五四的一代是思想解放的先锋。也有一些学者认为，新文化运动对传统文化的批评太激烈了，比如有人提出“打倒孔家店”，把传统里好的东西也一起否定了。不管怎么看，五四运动以来，中国人读书、写字、思考的方式都发生了深刻的变化。
+    pinyin_overrides: {还我青岛: huán wǒ Qīng dǎo, 外争主权: wài zhēng zhǔ quán, 内除国贼: nèi chú guó zéi, 巴黎和会: Bā lí Hé Huì, 和会: hé huì, 协约国: Xié yuē guó, 被捕: bèi bǔ, 罢市: bà shì, 和约: hé yuē, 陈独秀: Chén Dú xiù, 胡适: Hú Shì, 李大钊: Lǐ Dà zhāo, 得花: děi huā, 刍议: chú yì, 言之有物: yán zhī yǒu wù, 啰嗦: luō suo, 干不了: gàn bu liǎo, 才学疏浅: cái xué shū qiǎn, 恐难胜任: kǒng nán shèng rèn, 恕不从命: shù bù cóng mìng, 打倒孔家店: dǎ dǎo Kǒng jiā diàn, 国文: guó wén, 德先生: Dé xiān sheng, 赛先生: Sài xiān sheng}
+    glosses:
+      - [林纾, Lín Shū, "Lin Shu (1852–1924)"]
+      - [一辈子, yíbèizi, "all one's life"]
+      - [断, duàn, "to be cut off"]
+      - [简洁, jiǎnjié, "concise"]
+      - [优美, yōuměi, "graceful"]
+      - [俗, sú, "vulgar; common"]
+      - [胜利, shènglì, "victory"]
+      - [思考, sīkǎo, "to think about"]
+      - [所, suǒ, "(measure word for schools)"]
+      - [举行, jǔxíng, "to hold (an event)"]
+      - [还我青岛, huán wǒ Qīngdǎo, "Give us back Qingdao"]
+      - [外争主权，内除国贼, "wài zhēng zhǔquán, nèi chú guózéi", "fight for sovereignty abroad, get rid of traitors at home"]
+      - [旗子, qízi, "flag; banner"]
+      - [巴黎和会, Bālí Héhuì, "the Paris Peace Conference (1919)"]
+      - [协约国, Xiéyuēguó, "the Allied Powers (First World War)"]
+      - [一方, yì fāng, "one side"]
+      - [战胜国, zhànshèngguó, "victorious nation"]
+      - [收回, shōuhuí, "to take back"]
+      - [德国, Déguó, Germany]
+      - [权益, quányì, "rights and interests"]
+      - [主权, zhǔquán, sovereignty]
+      - [亲日, qīn Rì, "pro-Japanese"]
+      - [被捕, bèi bǔ, "to be arrested"]
+      - [罢市, bàshì, "to close shops in protest"]
+      - [压力, yālì, pressure]
+      - [释放, shìfàng, "to release"]
+      - [代表团, dàibiǎotuán, delegation]
+      - [和约, héyuē, "peace treaty"]
+      - [签字, qiānzì, "to sign"]
+      - [爱国, àiguó, "patriotic"]
+      - [陈独秀, Chén Dúxiù, "Chen Duxiu (1879–1942)"]
+      - [创办, chuàngbàn, "to found"]
+      - [杂志, zázhì, magazine]
+      - [新青年, Xīn Qīngnián, "New Youth (magazine)"]
+      - [胡适, Hú Shì, "Hu Shi (1891–1962)"]
+      - [李大钊, Lǐ Dàzhāo, "Li Dazhao (1889–1927)"]
+      - [知识分子, zhīshi fènzǐ, intellectuals]
+      - [落后, luòhòu, "backward"]
+      - [根本, gēnběn, "fundamental"]
+      - [德先生, Dé xiānsheng, "'Mr De' (democracy)"]
+      - [赛先生, Sài xiānsheng, "'Mr Sai' (science)"]
+      - [道德, dàodé, morality]
+      - [主张, zhǔzhāng, "to advocate"]
+      - [妇女, fùnǚ, women]
+      - [成果, chéngguǒ, "result; achievement"]
+      - [代替, dàitì, "to replace"]
+      - [书面语, shūmiànyǔ, "written language"]
+      - [留学, liúxué, "to study abroad"]
+      - [文学改良刍议, Wénxué Gǎiliáng Chúyì, "'Some Modest Proposals for the Reform of Literature'"]
+      - [言之有物, yán zhī yǒu wù, "to have something to say"]
+      - [产生, chǎnshēng, "to produce"]
+      - [狂人日记, Kuángrén Rìjì, "A Madman's Diary"]
+      - [国文, guówén, "Chinese (school subject, old term)"]
+      - [啰嗦, luōsuo, "long-winded"]
+      - [做官, zuò guān, "to take an official post"]
+      - [电报, diànbào, telegram]
+      - [拒绝, jùjué, "to refuse"]
+      - [干不了, gàn bu liǎo, "can't do it"]
+      - [才学疏浅，恐难胜任，恕不从命, "cái xué shū qiǎn, kǒng nán shèngrèn, shù bù cóngmìng", "my learning is shallow; I fear I am unequal to the task; forgive me for declining"]
+      - [流传, liúchuán, "to spread; to circulate"]
+      - [新民主主义革命, xīn mínzhǔ zhǔyì gémìng, "the New Democratic Revolution"]
+      - [青年节, Qīngnián Jié, "Youth Day"]
+      - [称赞, chēngzàn, "to praise"]
+      - [激烈, jīliè, "fierce; radical"]
+      - [打倒孔家店, dǎdǎo Kǒng jiā diàn, "Down with the Confucian shop!"]
+      - [否定, fǒudìng, "to reject; to negate"]
+      - [深刻, shēnkè, "profound"]
+    checked: [遭到, 翻译, 争论, 学疏浅, 手里, 内除, 国贼, 大战, 期间, 加入, 法国, 官员, 政府, 改名, 在于, 多年来, 差别, 年代末, 大多, 不同意, 学疏, 疏浅, 恐难, 胜任, 恕不, 从命, 很广, 大陆, 看作, 传统, 不管, 上签, 和法, 根据, 口语, 多年]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {zh: 1919年5月4日，学生们为什么游行？}
+        options: [抗议巴黎和会把德国在山东的权益交给日本, 要求恢复科举考试, 庆祝第一次世界大战结束]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 最后，中国代表团在巴黎和会的和约上签了字。}
+        answer: false
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {zh: “德先生”和“赛先生”指的是什么？}
+        options: [民主和科学, 两位外国老师, 德国和法国]
+        answer: 0
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {zh: 根据文章，用文言写作为什么让很多人成了文盲？}
+        options: [文言跟口语差别很大，要花很多年才能学好, 文言的字太少, 政府不让老百姓读书]
+        answer: 0
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {zh: 胡适的电报故事想说明什么？}
+        options: [白话不一定比文言长，也可以很简单, 文言比白话清楚, 做官比教书好]
+        answer: 0
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {zh: 有的学者批评新文化运动什么？}
+        options: [对传统文化的批评太激烈，把好的东西也否定了, 太重视传统文化, 用白话太晚了]
+        answer: 0
+
+  - id: r3
+    kind: article
+    title: {zh: 1978年：改革开放的开始, en: "1978: the start of reform and opening"}
+    lines:
+      - zh: 1978年冬天，安徽凤阳县小岗村的十八户农民，偷偷地在一张纸上按下了自己的手印。他们约定：把生产队的土地分到每一家，各家自己种，交够国家的、留够集体的，剩下的都是自己的。如果有人因此坐牢，其他人就帮他把孩子养到十八岁。在当时，这样做是很危险的。
+      - zh: 要明白他们为什么冒这么大的危险，得先回顾一下此前的历史。1949年中华人民共和国成立以后，中国逐渐建立了计划经济：生产什么、生产多少、卖多少钱，都由国家决定。在农村，土地属于集体，1958年以后农民被组织进了人民公社，一起劳动，按“工分”分配粮食。同一年开始的“大跃进”运动，提出要在很短的时间里赶上英国和美国，结果造成了严重的经济困难。接下来的几年，很多地方发生了饥荒。1966年到1976年的“文化大革命”（简称“文革”）期间，政治斗争不断，学校停课，社会陷入混乱，很多人受到迫害，经济也受到了很大的影响。1981年，中共的一个决议认为，“文化大革命”使党、国家和人民遭到了“建国以来最严重的挫折和损失”。到七十年代末，很多农民仍旧吃不饱饭，小岗村就是全县有名的贫困村，很多人每年都要外出要饭。
+      - zh: 1978年12月，中共十一届三中全会在北京召开。这次会议决定，把全党的工作重点转向经济建设，实行“改革开放”的政策。邓小平成为这一时期最重要的领导人。他有一句有名的话：“不管黑猫白猫，抓到老鼠就是好猫。”意思是，不管用什么办法，只要能让经济发展，就可以试。
+      - zh: 小岗村的做法第一年就取得了成功：粮食产量比上一年增加了好几倍。这种“包产到户”的办法后来得到了国家的支持，在全国推行，人民公社也在八十年代初结束了。在城市，国家也开始允许个人做小生意，开小饭馆、小商店的“个体户”越来越多。
+      - zh: “开放”指的是对外开放。1980年，国家在广东的深圳、珠海、汕头和福建的厦门建立了四个“经济特区”，用更灵活的政策吸引外国的投资和技术。深圳原来只是一个小县城，四十多年以后，已经成了一个有一千七百多万人口的大城市。
+      - zh: 改革开放的路也不是一直很顺利。八十年代后期，物价上涨很快，社会上出现了很多不满。1989年以后，关于改革要不要继续，党内外有过不同的意见。1992年春天，八十七岁的邓小平到深圳、珠海、上海等地视察，发表了一系列讲话，坚持要继续改革开放，此后改革的速度又加快了。2001年，中国加入了世界贸易组织，跟世界经济的联系越来越紧密。
+      - zh: 改革开放以来，中国的经济发展速度非常快，从1978年到2010年代，平均每年增长百分之九左右。按照世界银行的统计，八亿左右的中国人走出了极端贫困。很多家庭有了电视机、冰箱、汽车，年轻人有了更多上大学、出国和选择工作的机会。
+      - zh: 当然，快速的发展也带来了新的问题：城市和农村之间、富人和穷人之间的差距越来越大，环境污染严重，一些官员腐败。对改革开放，有人认为它是二十世纪最成功的经济改革之一；也有人认为，在追求经济增长的同时，社会公平和环境保护做得还不够。今天，小岗村已经成了一个旅游景点，那张按着十八个手印的纸，保存在中国国家博物馆里。
+    pinyin_overrides: {凤阳县: Fèng yáng xiàn, 小岗村: Xiǎo gǎng cūn, 按下: àn xià, 生产队: shēng chǎn duì, 交够: jiāo gòu, 留够: liú gòu, 坐牢: zuò láo, 冒这么大: mào zhè me dà, 得先: děi xiān, 工分: gōng fēn, 大跃进: Dà Yuè jìn, 要饭: yào fàn, 十一届三中全会: Shí yī Jiè Sān Zhōng Quán huì, 召开: zhào kāi, 不管黑猫白猫: bù guǎn hēi māo bái māo, 抓到老鼠: zhuā dào lǎo shǔ, 包产到户: bāo chǎn dào hù, 个体户: gè tǐ hù, 汕头: Shàn tóu, 厦门: Xià mén, 珠海: Zhū hǎi, 吃不饱饭: chī bu bǎo fàn}
+    glosses:
+      - [顺利, shùnlì, "smooth"]
+      - [上涨, shàngzhǎng, "to rise (prices)"]
+      - [不满, bùmǎn, "discontent"]
+      - [视察, shìchá, "to inspect; to tour"]
+      - [一系列, yíxìliè, "a series of"]
+      - [坚持, jiānchí, "to insist; to persist"]
+      - [加快, jiākuài, "to speed up"]
+      - [加入, jiārù, "to join"]
+      - [世界贸易组织, Shìjiè Màoyì Zǔzhī, "the World Trade Organization"]
+      - [紧密, jǐnmì, "close"]
+      - [安徽, Ānhuī, Anhui]
+      - [凤阳县, Fèngyáng xiàn, "Fengyang County"]
+      - [小岗村, Xiǎogǎng cūn, "Xiaogang village"]
+      - [户, hù, "(measure word for households)"]
+      - [按手印, àn shǒuyìn, "to put one's fingerprint (as a signature)"]
+      - [手印, shǒuyìn, fingerprint]
+      - [约定, yuēdìng, "to agree"]
+      - [生产队, shēngchǎnduì, "production team"]
+      - [集体, jítǐ, "the collective"]
+      - [坐牢, zuòláo, "to go to prison"]
+      - [冒, mào, "to risk"]
+      - [此前, cǐqián, "before this"]
+      - [中华人民共和国, Zhōnghuá Rénmín Gònghéguó, "the People's Republic of China"]
+      - [逐渐, zhújiàn, gradually]
+      - [属于, shǔyú, "to belong to"]
+      - [组织, zǔzhī, "to organise"]
+      - [工分, gōngfēn, "work points"]
+      - [分配, fēnpèi, "to distribute"]
+      - [赶上, gǎnshàng, "to catch up with"]
+      - [造成, zàochéng, "to cause"]
+      - [简称, jiǎnchēng, "short form"]
+      - [停课, tíngkè, "to suspend classes"]
+      - [迫害, pòhài, "to persecute"]
+      - [决议, juéyì, resolution]
+      - [建国, jiànguó, "the founding of the state (1949)"]
+      - [挫折, cuòzhé, setback]
+      - [损失, sǔnshī, loss]
+      - [要饭, yàofàn, "to beg"]
+      - [中共, Zhōng Gòng, "the Chinese Communist Party (short form)"]
+      - [十一届三中全会, Shíyī Jiè Sān Zhōng Quánhuì, "the Third Plenum of the 11th Central Committee"]
+      - [召开, zhàokāi, "to convene"]
+      - [重点, zhòngdiǎn, "focus; key point"]
+      - [经济建设, jīngjì jiànshè, "economic development"]
+      - [领导人, lǐngdǎorén, leader]
+      - [猫, māo, cat]
+      - [抓, zhuā, "to catch"]
+      - [老鼠, lǎoshǔ, "mouse; rat"]
+      - [取得, qǔdé, "to achieve"]
+      - [产量, chǎnliàng, "output; yield"]
+      - [倍, bèi, "times (multiplied)"]
+      - [包产到户, bāo chǎn dào hù, "contracting output to households"]
+      - [允许, yǔnxǔ, "to allow"]
+      - [个体户, gètǐhù, "self-employed small business"]
+      - [珠海, Zhūhǎi, Zhuhai]
+      - [汕头, Shàntóu, Shantou]
+      - [福建, Fújiàn, Fujian]
+      - [厦门, Xiàmén, Xiamen]
+      - [经济特区, jīngjì tèqū, "special economic zone"]
+      - [灵活, línghuó, flexible]
+      - [吸引, xīyǐn, "to attract"]
+      - [投资, tóuzī, investment]
+      - [县城, xiànchéng, "county town"]
+      - [人口, rénkǒu, population]
+      - [速度, sùdù, speed]
+      - [增长, zēngzhǎng, "to grow"]
+      - [世界银行, Shìjiè Yínháng, "the World Bank"]
+      - [统计, tǒngjì, statistics]
+      - [极端, jíduān, extreme]
+      - [差距, chājù, gap]
+      - [污染, wūrǎn, pollution]
+      - [腐败, fǔbài, "corrupt; corruption"]
+      - [追求, zhuīqiú, "to pursue"]
+      - [公平, gōngpíng, fairness]
+      - [景点, jǐngdiǎn, "tourist sight"]
+    checked: [后期, 关于, 要不, 党内外, 内外, 剩下, 历史, 同一, 严重, 期间, 政治, 使党, 遭到, 年代末, 全县, 外出, 全党, 政策, 一时, 不管, 对外, 多年, 冰箱, 选择, 之间, 官员, 上访, 国防, 根据, 贫富]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {zh: 小岗村的十八户农民在纸上约定了什么？}
+        options: [把土地分到每一家自己种, 一起去城市打工, 一起去北京上访]
+        answer: 0
+      - id: r3-q2
+        type: true_false
+        statement: {zh: 在计划经济时期，生产什么、卖多少钱，主要由国家决定。}
+        answer: true
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {zh: 十一届三中全会决定把全党的工作重点转向哪里？}
+        options: [经济建设, 政治斗争, 国防]
+        answer: 0
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {zh: “不管黑猫白猫，抓到老鼠就是好猫”是什么意思？}
+        options: [只要能让经济发展，用什么办法都可以, 黑猫比白猫好, 应该多养猫]
+        answer: 0
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {zh: 1980年建立的四个经济特区，哪个不在广东？}
+        options: [厦门, 深圳, 汕头]
+        answer: 0
+      - id: r3-q6
+        type: multiple_choice
+        prompt: {zh: 根据文章，快速的发展带来了哪些问题？}
+        options: [贫富差距、环境污染和官员腐败, 人口越来越少, 外国投资太少]
+        answer: 0

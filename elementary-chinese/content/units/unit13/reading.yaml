@@ -1,0 +1,130 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 区里的改造政策（简写版）, en: "District renovation policy (simplified)"}
+    lines:
+      - zh: 运河区2027年老旧小区改造工作要点（简写版）
+      - zh: 一、目标：2027年，全区计划改造老旧小区十五个，涉及居民约一万户。改造的重点是：加装电梯、修理房屋漏水、增加停车位和公共空间。
+      - zh: 二、方针：坚持“居民参与、共同治理”。改造方案实施以前，要充分听取居民的意见；方案要依据居民的需求来制定。
+      - zh: 三、资金：改造资金由区政府、居民和社会共同投入。加装电梯，区政府每台补贴二十万元，其余费用由业主依据楼层分摊。区里提倡企业赞助社区公共设施。
+      - zh: 四、试点：选两到三个小区开展“居民协商”试点，探索晚上和周末开议事会、微信群公开信息等新的方式。试点成功的经验，将在全区推广。
+      - zh: 五、评估和考核：每个改造项目完成以后，都要进行居民满意度调查。调查结果将列入街道和社区的年度考核。
+      - zh: 运河区住建局　2027年1月
+    glosses:
+      - [简写版, jiǎnxiě bǎn, simplified version]
+      - [工作要点, gōngzuò yàodiǎn, main work points]
+      - [目标, mùbiāo, target]
+      - [涉及, shèjí, to involve]
+      - [约, yuē, about]
+      - [户, hù, household]
+      - [重点, zhòngdiǎn, focus]
+      - [修理, xiūlǐ, to repair]
+      - [房屋, fángwū, building]
+      - [漏水, lòushuǐ, leaking]
+      - [停车位, tíngchēwèi, parking space]
+      - [公共空间, gōnggòng kōngjiān, public space]
+      - [坚持, jiānchí, to uphold]
+      - [共同, gòngtóng, joint; together]
+      - [方案, fāng'àn, plan]
+      - [充分, chōngfèn, fully]
+      - [听取, tīngqǔ, to listen to]
+      - [需求, xūqiú, needs]
+      - [制定, zhìdìng, to draw up]
+      - [资金, zījīn, funds]
+      - [社会, shèhuì, society]
+      - [台, tái, (measure word for machines)]
+      - [补贴, bǔtiē, to subsidise]
+      - [其余, qíyú, the rest]
+      - [企业, qǐyè, companies]
+      - [设施, shèshī, facilities]
+      - [开展, kāizhǎn, to carry out]
+      - [探索, tànsuǒ, to explore]
+      - [方式, fāngshì, ways]
+      - [经验, jīngyàn, experience]
+      - [将, jiāng, will]
+      - [满意度, mǎnyìdù, satisfaction]
+      - [年度, niándù, annual]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "How many old estates does the district plan to renovate in 2027?"}
+        options: [十五个, 两到三个, 一万个]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 改造方案要依据居民的需求来制定。}
+        answer: true
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "How is the rest of the cost of a lift shared after the subsidy?"}
+        options: [由业主依据楼层分摊, 由企业出, 由区政府全部出]
+        answer: 0
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "What will the pilot schemes explore?"}
+        options: [晚上和周末开议事会、微信群公开信息, 提高房租, 加快投票]
+        answer: 0
+      - id: r1-q5
+        type: true_false
+        statement: {zh: 居民满意度调查的结果会列入街道和社区的考核。}
+        answer: true
+
+  - id: r2
+    kind: notice
+    title: {zh: 邀请函, en: "Letter of invitation"}
+    lines:
+      - zh: 邀请函
+      - zh: 运河大学“老旧小区改造中的居民参与”课题组：
+      - zh: 为了更好地推进我区老旧小区改造工作，听取专家的意见，我局定于2027年1月8日（星期五）上午9:00—11:00，在区住建局三楼会议室召开“老旧小区改造居民参与”专题会议。
+      - zh: 会议由运河区住建局主办，运北社区居委会协办。会议内容：一、课题组汇报运北小区中期调研结果（二十分钟）；二、讨论和提问（三十分钟）；三、研究2027年试点工作。
+      - zh: 敬请陈立华教授及课题组成员出席。汇报材料请于1月6日以前发送至联系人邮箱，以便与会人员提前阅读。
+      - zh: 联系人：刘科长　电话：0571-XXXXXXXX
+      - zh: 运河区住建局　2026年12月28日
+    glosses:
+      - [邀请函, yāoqǐnghán, letter of invitation]
+      - [推进, tuījìn, to advance]
+      - [我区, wǒ qū, our district]
+      - [专家, zhuānjiā, expert]
+      - [我局, wǒ jú, our bureau]
+      - [定于, dìng yú, scheduled for]
+      - [会议室, huìyìshì, meeting room]
+      - [召开, zhàokāi, to convene]
+      - [专题会议, zhuāntí huìyì, special meeting]
+      - [协办, xiébàn, to co-organise]
+      - [内容, nèiróng, agenda]
+      - [中期, zhōngqī, interim]
+      - [汇报, huìbào, to report]
+      - [提问, tíwèn, questions]
+      - [敬请, jìngqǐng, we respectfully request]
+      - [及, jí, and]
+      - [成员, chéngyuán, member]
+      - [出席, chūxí, to attend]
+      - [于, yú, by (a date)]
+      - [发送至, fāsòng zhì, to send to]
+      - [联系人, liánxìrén, contact person]
+      - [邮箱, yóuxiāng, email address]
+      - [以便, yǐbiàn, so that]
+      - [与会人员, yùhuì rényuán, participants]
+      - [提前, tíqián, in advance]
+      - [阅读, yuèdú, to read]
+    checked: [XXXXXXXX]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "Who is hosting the meeting?"}
+        options: [运河区住建局, 运河大学, 运北社区居委会]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "How long is the presentation slot?"}
+        options: [二十分钟, 三十分钟, 两个小时]
+        answer: 0
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 汇报材料要在会议那天带来。}
+        answer: false
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "Why must the materials be sent in advance?"}
+        options: [让参加会议的人提前阅读, 让刘科长修改, 为了打印]
+        answer: 0

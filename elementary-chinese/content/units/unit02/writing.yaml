@@ -1,0 +1,23 @@
+tasks:
+  - id: w1
+    title: {en: "Email to Ms Zhao"}
+    situation: {en: "Ms Zhao from the international office has left you a voice message (Listening 2). Your letter of invitation has arrived and you have booked your flight."}
+    task:
+      en: >-
+        Write an email to Ms Zhao. Confirm that you have received and signed the letter of invitation, give
+        your arrival details (date, flight, where you change planes, arrival time) and ask her two questions
+        about your accommodation or the first week.
+      zh: 给国际处的赵老师写一封邮件：告诉她你已经收到邀请函并签了字，说明你的航班信息（日期、航班号、在哪儿转机、几点降落），再问她两个关于住宿或者第一个星期的问题。
+    length: {min: 80, max: 150}
+    rubric: email
+    target_language: [即将, 将, 尽快, 假如……就……, ……，好……, 来得及]
+    model_answer:
+      zh: |-
+        赵老师：
+        您好！我是剑桥大学的莫安。邀请函已经收到了，谢谢您！我已经在最后一页签了字，照片在附件里。
+        我的航班是八月二十八号的CA938，在北京转机，晚上九点降落在杭州。林晓将去机场接我。
+        我想问您两个问题：第一，临时宿舍里可以上网吗？第二，假如我想住两个月，需要多付钱吗？
+        期待您的回复！
+        此致
+        敬礼
+        莫安

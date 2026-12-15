@@ -1,0 +1,32 @@
+items:
+  - id: cl1
+    zh: 话说天下大势，分久必合，合久必分。
+    source: {zh: 罗贯中《三国演义》第一回, en: "Luo Guanzhong, Romance of the Three Kingdoms, chapter 1"}
+    modern: {zh: 天下就是这样：分开久了，一定会统一；统一久了，又一定会分开。, en: "That is how the world is: what is long divided must unite, and what is long united must divide."}
+    note: |
+      The famous opening line of the fourteenth-century novel *Romance of the Three Kingdoms*, which tells the
+      story of the wars that followed the fall of the Han dynasty (AD 220). The novel goes on to give
+      examples: the Zhou split into the Warring States, which Qin united; Qin fell, and Han united the
+      country again; Han in turn split into three kingdoms.
+
+      「话说」 ("the story goes") is how traditional storytellers began. 「势」 is "trend, force"; 「久」
+      is "for a long time"; 「必」 is the classical 「一定」. The line is often quoted to describe the rise
+      and fall of dynasties, and sometimes of companies or alliances. Some historians point out that it
+      describes a pattern people saw in the past rather than a law of history.
+    words:
+      - [话说, huàshuō, "the story goes"]
+      - [大势, dàshì, "general trend"]
+      - [分, fēn, "to divide; to split"]
+      - [久, jiǔ, "for a long time"]
+      - [必, bì, "must; certainly"]
+      - [合, hé, "to unite"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "What does 分久必合，合久必分 describe?"}
+    options: [国家分开以后统一，统一以后又分开, 两个人吵架以后和好, 一个家庭分家]
+    answer: 0
+  - id: cl-q2
+    type: true_false
+    statement: {zh: 《三国演义》是从这句话开始的。}
+    answer: true

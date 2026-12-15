@@ -1,0 +1,137 @@
+points:
+  - code: 四36
+    title: {zh: 多项定语, en: "Several descriptions before a noun"}
+    structure: whose / which + number + measure word + (description 的) + colour / material / kind + noun
+    explanation: |
+      When you describe a work of art you often put several descriptions in front of one noun. Chinese
+      has a usual order, from the most "outside" to the most "inside":
+
+      1. whose / which: 「王羲之的」, 「这」
+      2. number + measure word: 「一幅」, 「两本」
+      3. descriptions with 「的」 (clauses, longer adjectives): 「很有名的」, 「黄公望画的」
+      4. short adjectives without 「的」: 「大」, 「老」, 「新」
+      5. colour, material or kind, closest to the noun: 「黑」, 「木」, 「山水」
+
+      「这 / 一幅 / 很有名的 / 古代 / 山水 / 画」 → 「这一幅很有名的古代山水画」
+
+      Short words that describe what something *is* (material, kind) stay next to the noun and take no
+      「的」: 「一张宣纸」, 「一块石头砚台」. Too many 「的」 in a row sounds clumsy, so keep only the
+      ones you need.
+    examples:
+      - {zh: 这是一幅很有名的元代山水画。, en: "This is a very famous Yuan-dynasty landscape painting."}
+      - {zh: 他送给我一支湖州的小毛笔。, en: "He gave me a small brush made in Huzhou."}
+      - {zh: 博物馆里有一块一千年以前的黑色砚台。, en: "The museum has a black inkstone a thousand years old."}
+    exercises:
+      - id: g-四36-p1
+        type: word_order
+        tokens: [墙上, 挂着, 一幅, 黄公望画的, 山水画]
+        translation: {en: "On the wall hangs a landscape painting by Huang Gongwang."}
+      - id: g-四36-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence has the right word order?"}
+        options: [我买了一支很贵的新毛笔。, 我买了很贵的一支新毛笔。, 我买了一支新很贵的毛笔。]
+        answer: 0
+      - id: g-四36-p3
+        type: word_order
+        tokens: [这是, 我爷爷的, 两本, 很旧的, 书法, 书]
+        translation: {en: "These are my grandfather's two very old calligraphy books."}
+
+  - code: 五02
+    title: {zh: 名量词：幅、册等, en: "Measure words: 幅, 册 and others"}
+    structure: number + 幅 / 册 / 张 / 支 / 块 / 卷 + noun
+    explanation: |
+      Works of art and the tools that make them have their own measure words:
+
+      - **幅** (fú) for paintings and pieces of calligraphy: 「一幅画」, 「一幅字」
+      - **册** (cè) for volumes of a set, and albums: 「这套书有十册」, 「一册画」 (an album of paintings)
+      - **张** for flat things such as paper: 「一张宣纸」
+      - **支** for brushes and pens: 「一支毛笔」
+      - **块** for pieces of ink and stone: 「一块墨」, 「一块砚台」
+      - **卷** (juàn) for scrolls and rolls: 「一卷画」
+
+      Other measure words in this group of the HSK list: 「朵」 (flowers), 「颗」 (small round things),
+      「扇」 (doors, windows), 「届」 (sessions, graduating years), 「匹」 (horses; bolts of cloth).
+    examples:
+      - {zh: 展览一共展示了八十幅书画。, en: "The exhibition shows eighty paintings and works of calligraphy in all."}
+      - {zh: 这套书一共有十二册，我已经看了三册。, en: "This set has twelve volumes; I've read three."}
+      - {zh: 他每天要用掉好几张宣纸。, en: "He gets through several sheets of Xuan paper every day."}
+    exercises:
+      - id: g-五02-p1
+        type: gap_fill
+        text: "桌子上放着一{1}毛笔、一{2}墨和几{3}宣纸，墙上挂着一{4}山水画。"
+        answers: {1: [支], 2: [块], 3: [张], 4: [幅]}
+        word_bank: [支, 块, 张, 幅]
+      - id: g-五02-p2
+        type: multiple_choice
+        prompt: {en: "Which measure word is used for one volume of a set of books?"}
+        options: [册, 幅, 支]
+        answer: 0
+
+  - beyond: 以⋯⋯为⋯⋯
+    id: g-ywy
+    title: {zh: 以⋯⋯为⋯⋯, en: "以 A 为 B: to take A as B"}
+    structure: 以 + A + 为 + B ｜ 以⋯⋯为主 ｜ 以⋯⋯为中心 ｜ 以⋯⋯为题材
+    explanation: |
+      「以 A 为 B」 is a written pattern meaning "to take A as B, to regard A as B, to use A as B". 「以」 is
+      "to take, to use" and 「为」 (wéi) is "to be, to act as". It is common in descriptions of art, history
+      and organisations:
+
+      - 「以⋯⋯为题材」 to take … as the subject: 「这幅画以西湖为题材。」
+      - 「以⋯⋯为主」 to be mainly …: 「中国山水画以水墨为主。」
+      - 「以⋯⋯为中心」 to have … at the centre: 「隋朝的运河以洛阳为中心。」
+      - 「以⋯⋯为荣」 to be proud of …
+
+      You met 「以⋯⋯为生」 (to make a living by) in Unit 6.
+    examples:
+      - {zh: 中国山水画以水墨为主，色彩很少。, en: "Chinese landscape painting is mainly ink wash, with little colour."}
+      - {zh: 这次展览以宋代书法为主题。, en: "This exhibition takes Song calligraphy as its theme."}
+      - {zh: 学书法一般以楷书为基础。, en: "Calligraphy is generally learnt on a foundation of standard script."}
+    exercises:
+      - id: g-ywy-p1
+        type: gap_fill
+        text: "这次展览{1}宋代的画{2}。"
+        answers: {1: [以], 2: [为主]}
+        word_bank: [以, 为主, 被, 把]
+      - id: g-ywy-p2
+        type: word_order
+        tokens: [文人画, 以, 表达画家的感情, 为主]
+        translation: {en: "Literati painting is mainly about expressing the painter's feelings."}
+
+  - code: 四56
+    title: {zh: ⋯⋯，可见⋯⋯；由此可见, en: "可见 and 由此可见: so it can be seen that"}
+    structure: fact / example，可见 + conclusion ｜ ⋯⋯。由此可见，⋯⋯
+    explanation: |
+      「可见」 introduces a conclusion drawn from what has just been said: "this shows that", "so you can
+      see that". 「由此可见」 ("from this it can be seen") is more formal and usually begins a new sentence
+      after a longer argument or several examples, often near the end of a paragraph.
+
+      「他六十多岁了，还每天临摹古人的字帖，可见学书法是一辈子的事。」
+
+      Use them for conclusions that really follow from the evidence; for your own opinion, use 「我认为」.
+    examples:
+      - {zh: 很多一千年以前的书画今天还保存得很好，可见宣纸非常好。, en: "Many works a thousand years old are still well preserved today, which shows how good Xuan paper is."}
+      - {zh: 就连乾隆皇帝也以为假画是真的。由此可见，判断古画是真的还是假的，非常难。, en: "Even the Qianlong Emperor took a fake for the original. This shows how hard it is to tell real old paintings from fakes."}
+      - {zh: 公园里每天早上都有人写地书，可见书法并没有消失。, en: "People write water calligraphy in the park every morning, so calligraphy clearly hasn't disappeared."}
+    exercises:
+      - id: g-四56-p1
+        type: multiple_choice
+        prompt: {en: "Which sentence uses 可见 correctly?"}
+        options: [他每天练三个小时字，可见他非常喜欢书法。, 可见我明天去博物馆。, 他喜欢书法，可见每天练字吗？]
+        answer: 0
+      - id: g-四56-p2
+        type: sentence_order
+        prompt: {zh: 把句子排成一段话。}
+        sentences: [《兰亭集序》里有二十个“之”字，, 每一个都写得不一样。, 由此可见，王羲之的书法变化很多。]
+
+reviews:
+  - code: 三35
+    note: |
+      「看起来」 and 「看上去」 (next point) describe how something looks, which is useful for art:
+      「这幅画看起来很简单，其实很难画。」
+    examples:
+      - {zh: 这幅画看起来很简单，其实很难画。, en: "This painting looks simple, but it is actually hard to paint."}
+  - code: 三36
+    note: |
+      「看上去」 is close to 「看起来」 but is used only for what you see: 「这个字看上去不太平衡。」
+    examples:
+      - {zh: 这个字看上去不太平衡。, en: "This character looks a bit unbalanced."}

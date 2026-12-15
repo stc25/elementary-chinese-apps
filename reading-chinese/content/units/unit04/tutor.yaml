@@ -1,0 +1,22 @@
+sessions:
+  - id: tu1
+    title: {en: "The climate panels: terms, causes and effects"}
+    text: r3
+    focus: {en: "How the panels define terms and link causes to effects."}
+    opening:
+      en: "Let's look at the museum panels in Text 3. First, read the four headings. What question does each panel answer?"
+    questions:
+      - "What question does each of the four panels answer?"
+      - "How does panel 2 define 温室气体? Which words introduce the definition? (所谓……是指……)"
+      - "What links the burning of fossil fuels to the warming? (从而)"
+      - "Panel 3 gives a chain of causes for rising sea levels. What is it, and which word marks the result? (因此)"
+      - "What does 「因生活环境改变而面临危险」 say, and how do 因 and 而 work together?"
+      - "What does 碳中和 mean, according to panel 4? (即……相等)"
+    goals:
+      - {id: g1, en: "The panels answer: how much warmer, why, what effects, what can be done."}
+      - {id: g2, en: "温室气体 are defined with 所谓……是指……: gases such as CO₂ that keep heat in the atmosphere; burning fossil fuels emits them, 从而 the Earth warms."}
+      - {id: g3, en: "Warming makes glaciers shrink and sea water expand, 因此 sea levels rise (about 20 cm since the early 20th century)."}
+      - {id: g4, en: "因A而B: species face danger because their environment is changing."}
+      - {id: g5, en: "碳中和 即: CO₂ emitted equals CO₂ absorbed (e.g. by trees); China aims for it before 2060."}
+    rubric: tutor
+    max_turns: 10

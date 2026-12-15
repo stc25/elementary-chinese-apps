@@ -1,0 +1,36 @@
+# Test fixture rubrics. Scores run from 1 to 4; 3 means "at the expected level".
+rubrics:
+  summary:
+    title: Summaries and explanations in English
+    criteria:
+      - id: understanding
+        name: Understanding of the text
+        levels:
+          1: The main point is missed or misread.
+          2: The main point is partly understood; several misreadings.
+          3: The main point and most key details are understood.
+          4: The main point and all key details are understood accurately.
+      - id: selection
+        name: Selection of information
+        levels:
+          1: Little of what matters is included.
+          2: Some key points are missing, or minor details crowd them out.
+          3: The key points are included.
+          4: The key points are included and well chosen for the reader.
+  tutor:
+    title: Discussing a text with a tutor
+    criteria:
+      - id: understanding
+        name: Understanding of the text
+        levels:
+          1: Most answers miss the meaning, even with hints.
+          2: Some answers are right, mostly after hints.
+          3: Most answers are right, some after hints.
+          4: Answers are right and precise, with little help.
+      - id: evidence
+        name: Use of the text
+        levels:
+          1: Answers are not linked to the text.
+          2: Answers are sometimes linked to the text.
+          3: Answers point to the relevant words or sentences.
+          4: Answers quote and explain the relevant Chinese.

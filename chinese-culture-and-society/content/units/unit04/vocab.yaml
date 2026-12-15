@@ -1,0 +1,278 @@
+sets:
+  - id: v1
+    title: {zh: 城市和乡村, en: "Town and country"}
+    words:
+      - word: 居民
+        pinyin: jūmín
+        pos: n.
+        en: "resident; inhabitant"
+        example: {zh: 这个社区有两千多位居民。, en: "This neighbourhood has over two thousand residents."}
+      - word: 居住
+        pinyin: jūzhù
+        pos: v.
+        en: "to live; to reside (formal)"
+        example: {zh: 现在，大多数中国人居住在城市里。, en: "Most Chinese people now live in cities."}
+      - word: 市区
+        pinyin: shìqū
+        pos: n.
+        en: "city centre; urban area"
+        example: {zh: 市区的房子太贵了，我们住在郊区。, en: "Flats in the city are too expensive, so we live in the suburbs."}
+      - word: 郊区
+        pinyin: jiāoqū
+        pos: n.
+        en: "suburbs; outskirts"
+        example: {zh: 周末，很多人开车去郊区。, en: "At weekends many people drive out to the suburbs."}
+      - word: 乡村
+        pinyin: xiāngcūn
+        pos: n.
+        en: "countryside; village"
+        example: {zh: 这几年，乡村的路修得越来越好。, en: "In recent years the roads in the countryside have got better and better."}
+      - word: 城乡
+        pinyin: chéngxiāng
+        pos: n.
+        en: "town and country; urban and rural"
+        example: {zh: 城乡的不同正在逐渐变小。, en: "The gap between town and country is gradually narrowing."}
+      - word: 城镇
+        pinyin: chéngzhèn
+        pos: n.
+        en: "cities and towns; town"
+        example: {zh: 越来越多的农民搬到了城镇居住。, en: "More and more farmers have moved to live in towns."}
+      - word: 社区
+        pinyin: shèqū
+        pos: n.
+        en: "community; neighbourhood"
+        example: {zh: 社区里新开了一家老年活动中心。, en: "A new centre for older people has opened in the neighbourhood."}
+      - word: 住宅
+        pinyin: zhùzhái
+        pos: n.
+        en: "residence; housing"
+        example: {zh: 河边新建了很多住宅。, en: "Lots of new housing has been built by the river."}
+      - word: 房价
+        pinyin: fángjià
+        pos: n.
+        en: "housing prices"
+        example: {zh: 大城市的房价太高，年轻人很难买得起。, en: "House prices in big cities are so high that young people can hardly afford them."}
+      - word: 土地
+        pinyin: tǔdì
+        pos: n.
+        en: "land; soil"
+        example: {zh: 城市扩大以后，很多土地不能再种粮食了。, en: "As the city grew, much of the land could no longer be farmed."}
+      - word: 移民
+        pinyin: yímín
+        pos: n./v.
+        en: "migrant; immigrant; to migrate"
+        example: {zh: 深圳是一座移民城市，大多数人来自外地。, en: "Shenzhen is a city of migrants: most people come from elsewhere."}
+      - word: 民工
+        pinyin: míngōng
+        pos: n.
+        en: "migrant worker (from the countryside)"
+        example: {zh: 春节前，民工们都急着回家过年。, en: "Before the Spring Festival, migrant workers are all eager to go home."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[郊区, suburbs], [居民, resident], [房价, "housing prices"], [乡村, countryside], [住宅, housing]]
+
+  - id: v2
+    title: {zh: 交通和城市建设, en: "Transport and city building"}
+    words:
+      - word: 高铁
+        pinyin: gāotiě
+        pos: n.
+        en: "high-speed rail"
+        example: {zh: 坐高铁从上海到杭州只要一个小时。, en: "By high-speed train it takes only an hour from Shanghai to Hangzhou."}
+      - word: 堵车
+        pinyin: dǔchē
+        pos: v.
+        en: "to be in a traffic jam; traffic jam"
+        example: {zh: 早上八点，这条路常常堵车。, en: "At eight in the morning this road is often jammed."}
+      - word: 设施
+        pinyin: shèshī
+        pos: n.
+        en: "facilities; installations"
+        example: {zh: 新区的公共设施很多，有学校、医院和公园。, en: "The new district has plenty of public facilities: schools, hospitals and parks."}
+      - word: 规模
+        pinyin: guīmó
+        pos: n.
+        en: "scale; size"
+        example: {zh: 这个城市的规模比以前大了好几倍。, en: "The city is several times larger than it used to be."}
+      - word: 扩大
+        pinyin: kuòdà
+        pos: v.
+        en: "to expand; to enlarge"
+        example: {zh: 学校打算扩大招生规模。, en: "The school plans to take in more students."}
+      - word: 规划
+        pinyin: guīhuà
+        pos: n./v.
+        en: "plan; planning; to plan"
+        example: {zh: 好的城市规划要关心居民的需要。, en: "Good urban planning has to consider what residents need."}
+      - word: 限制
+        pinyin: xiànzhì
+        pos: v./n.
+        en: "to limit; to restrict; limit"
+        example: {zh: 北京限制每天开车的数量，以便让堵车少一些。, en: "Beijing limits the number of cars on the road each day to reduce traffic jams."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[设施, facilities], [规模, scale], [扩大, "to expand"], [规划, planning], [限制, "to limit"]]
+
+  - id: v3
+    title: {zh: 数字和变化, en: "Figures and change"}
+    words:
+      - word: 统计
+        pinyin: tǒngjì
+        pos: n./v.
+        en: "statistics; to count"
+        example: {zh: 统计数据说明，这个城市每年增加二十来万人。, en: "Statistics show that the city grows by about two hundred thousand people a year."}
+      - word: 数据
+        pinyin: shùjù
+        pos: n.
+        en: "data; figures"
+        example: {zh: 这些数据说明，空气正在改善。, en: "These figures show that the air is improving."}
+      - word: 平均
+        pinyin: píngjūn
+        pos: adj./v.
+        en: "average; on average"
+        example: {zh: 这里的居民平均年龄只有三十二岁。, en: "The average age of residents here is only thirty-two."}
+      - word: 倍
+        pinyin: bèi
+        pos: m.
+        en: "times; -fold"
+        example: {zh: 现在的人口是1980年的五十倍。, en: "The population now is fifty times what it was in 1980."}
+      - word: 百分点
+        pinyin: bǎifēndiǎn
+        pos: n.
+        en: "percentage point"
+        example: {zh: 这个城市的人口增长了两个百分点。, en: "The city's population grew by two percentage points."}
+      - word: 幅度
+        pinyin: fúdù
+        pos: n.
+        en: "range; extent (of a change)"
+        example: {zh: 今年房价下降的幅度不大。, en: "House prices have not fallen much this year."}
+      - word: 下降
+        pinyin: xiàjiàng
+        pos: v.
+        en: "to fall; to drop"
+        example: {zh: 空气污染下降了一半。, en: "Air pollution has fallen by half."}
+      - word: 显著
+        pinyin: xiǎnzhù
+        pos: adj.
+        en: "marked; notable; significant"
+        example: {zh: 垃圾分类以后，效果很显著。, en: "Since rubbish has been sorted, the results have been striking."}
+      - word: 趋势
+        pinyin: qūshì
+        pos: n.
+        en: "trend; tendency"
+        example: {zh: 城市人口增长的趋势还会持续。, en: "The trend of urban population growth will continue."}
+      - word: 改善
+        pinyin: gǎishàn
+        pos: v.
+        en: "to improve"
+        example: {zh: 这几年，老城区的居住条件改善了很多。, en: "Living conditions in the old town have improved a lot in recent years."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[趋势, trend], [平均, average], [数据, "data; figures"], [下降, "to fall"], [显著, "marked; notable"]]
+
+  - id: v4
+    title: {zh: 环境保护, en: "Protecting the environment"}
+    words:
+      - word: 污染
+        pinyin: wūrǎn
+        pos: n./v.
+        en: "pollution; to pollute"
+        example: {zh: 工厂的污水污染了这条河。, en: "Waste water from the factory polluted this river."}
+      - word: 污水
+        pinyin: wūshuǐ
+        pos: n.
+        en: "waste water; sewage"
+        example: {zh: 城市的污水要先处理，才能流进河里。, en: "A city's sewage must be treated before it flows into the river."}
+      - word: 治理
+        pinyin: zhìlǐ
+        pos: v.
+        en: "to tackle; to bring under control; to govern"
+        example: {zh: 治理空气污染需要很长时间。, en: "Tackling air pollution takes a long time."}
+      - word: 垃圾
+        pinyin: lājī
+        pos: n.
+        en: "rubbish; garbage"
+        example: {zh: 请不要把垃圾放在门口。, en: "Please don't leave rubbish by the door."}
+      - word: 分类
+        pinyin: fēnlèi
+        pos: v./n.
+        en: "to sort; to classify; classification"
+        example: {zh: 这些书已经按年代分类了。, en: "These books have been sorted by period."}
+      - word: 回收
+        pinyin: huíshōu
+        pos: v.
+        en: "to recycle; to collect for reuse"
+        example: {zh: 旧报纸和旧衣服都可以回收。, en: "Old newspapers and old clothes can be recycled."}
+      - word: 资源
+        pinyin: zīyuán
+        pos: n.
+        en: resources
+        example: {zh: 水是很重要的资源。, en: "Water is an important resource."}
+      - word: 能源
+        pinyin: néngyuán
+        pos: n.
+        en: "energy (source)"
+        example: {zh: 风是一种干净的能源。, en: "Wind is a clean source of energy."}
+      - word: 节能
+        pinyin: jiénéng
+        pos: v.
+        en: "to save energy"
+        example: {zh: 这种灯很节能，用电比普通的灯少得多。, en: "These lamps save energy: they use much less electricity than ordinary ones."}
+      - word: 绿化
+        pinyin: lǜhuà
+        pos: v./n.
+        en: "to make green (by planting trees); greening"
+        example: {zh: 河边的绿化做得很好，种满了树。, en: "Both banks of the river have been well planted with trees."}
+      - word: 措施
+        pinyin: cuòshī
+        pos: n.
+        en: "measure; step"
+        example: {zh: 城市采取了很多措施，让污染越来越少。, en: "The city has taken many measures to reduce pollution."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[回收, "to recycle"], [污染, pollution], [能源, energy], [措施, measure], [治理, "to tackle; to bring under control"]]
+
+recognition:
+  - {word: 渔村, pinyin: yúcūn, en: "fishing village", text: r1}
+  - {word: 经济特区, pinyin: jīngjì tèqū, en: "special economic zone", text: r1}
+  - {word: 翻番, pinyin: fānfān, en: "to double", text: r1}
+  - {word: 高楼大厦, pinyin: gāolóu dàshà, en: "high-rise buildings", text: r1}
+  - {word: 摩天大楼, pinyin: mótiān dàlóu, en: "skyscraper", text: r1}
+  - {word: 地标, pinyin: dìbiāo, en: "landmark", text: r1}
+  - {word: 一线城市, pinyin: yīxiàn chéngshì, en: "first-tier city", text: r1}
+  - {word: 外来人口, pinyin: wàilái rénkǒu, en: "people from elsewhere; migrant population", text: r1}
+  - {word: 城中村, pinyin: chéngzhōngcūn, en: "urban village", text: r1}
+  - {word: 人口密度, pinyin: rénkǒu mìdù, en: "population density", text: r1}
+  - {word: 城市化, pinyin: chéngshìhuà, en: "urbanisation", text: r1}
+  - {word: 农民工, pinyin: nóngmíngōng, en: "migrant worker (from the countryside)", text: r2}
+  - {word: 返乡, pinyin: fǎnxiāng, en: "to return to one's home town", text: r2}
+  - {word: 春运, pinyin: chūnyùn, en: "Spring Festival travel rush", text: r2}
+  - {word: 户籍制度, pinyin: hùjí zhìdù, en: "household registration system", text: r2}
+  - {word: 户口, pinyin: hùkǒu, en: "household registration", text: r2}
+  - {word: 留守儿童, pinyin: liúshǒu értóng, en: "'left-behind' children (of migrant workers)", text: r2}
+  - {word: 城镇化, pinyin: chéngzhènhuà, en: "urbanisation (official term)", text: r2}
+  - {word: 垃圾分类, pinyin: lājī fēnlèi, en: "waste sorting", text: r3}
+  - {word: 厨余垃圾, pinyin: chúyú lājī, en: "food waste", text: r3}
+  - {word: 乡愁, pinyin: xiāngchóu, en: "homesickness; nostalgia", text: x1}
+  - {word: 生态, pinyin: shēngtài, en: "ecology; ecological", text: x1}
+  - {word: 绿水青山, pinyin: lǜshuǐ qīngshān, en: "clear water and green mountains; unspoilt nature", text: x1}
+  - {word: 金山银山, pinyin: jīnshān yínshān, en: "mountains of gold and silver; great wealth", text: x1}
+  - {word: 胡同, pinyin: hútòng, en: "hutong; alley", text: l1}
+  - {word: 四合院, pinyin: sìhéyuàn, en: "courtyard house", text: l1}
+  - {word: 老城区, pinyin: lǎo chéngqū, en: "old town; old city district", text: l1}
+  - {word: 拥堵, pinyin: yōngdǔ, en: "congested; congestion", text: l1}
+  - {word: 雾霾, pinyin: wùmái, en: "smog", text: l1}
+  - {word: 新能源汽车, pinyin: xīn néngyuán qìchē, en: "new-energy (electric) vehicle", text: l1}
+  - {word: 共享单车, pinyin: gòngxiǎng dānchē, en: "shared bicycle", text: l1}
+  - {word: 天堂, pinyin: tiāntáng, en: "paradise; heaven", text: l2}
+  - {word: 排放, pinyin: páifàng, en: "to emit; emissions", text: l2}
+  - {word: 碳排放, pinyin: tàn páifàng, en: "carbon emissions", text: l2}
+  - {word: 碳中和, pinyin: tàn zhōnghé, en: "carbon neutrality", text: l2}

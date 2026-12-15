@@ -1,0 +1,311 @@
+# Unit 14 vocabulary: 58 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 发表论文, en: "Publishing a paper"}
+    words:
+      - word: 期刊
+        pinyin: qīkān
+        pos: n.
+        en: (academic) journal
+        example: {zh: 这本期刊在城市研究方面很有名。, en: "This journal is well known in urban studies."}
+      - word: 投稿
+        pinyin: tóugǎo
+        pos: v.
+        en: to submit (a manuscript)
+        example: {zh: 我们打算四月底向这本期刊投稿。, en: "We plan to submit to this journal at the end of April."}
+      - word: 审稿
+        pinyin: shěngǎo
+        pos: v./n.
+        en: to review (a manuscript); peer review
+        example: {zh: 审稿一般要两三个月。, en: "Peer review usually takes two or three months."}
+      - word: 审稿人
+        pinyin: shěngǎorén
+        pos: n.
+        en: reviewer
+        example: {zh: 两位审稿人都提了很多有用的意见。, en: "Both reviewers made a lot of useful comments."}
+      - word: 摘要
+        pinyin: zhāiyào
+        pos: n.
+        en: abstract, summary
+        example: {zh: 摘要一般在三百字左右。, en: "An abstract is usually about 300 characters."}
+      - word: 出版
+        pinyin: chūbǎn
+        pos: v.
+        en: to publish (books, journals)
+        example: {zh: 这本书是去年出版的。, en: "This book was published last year."}
+      - word: 发布
+        pinyin: fābù
+        pos: v.
+        en: to issue, to release, to announce
+        example: {zh: 期刊在网上发布了一个新的通知。, en: "The journal posted a new notice online."}
+      - word: 编辑
+        pinyin: biānjí
+        pos: n./v.
+        en: editor; to edit
+        example: {zh: 编辑给我们回了邮件，说已经收到论文了。, en: "The editor replied that they had received the paper."}
+      - word: 编
+        pinyin: biān
+        pos: v.
+        en: to compile, to edit; to make up
+        example: {zh: 这本书是陈教授编的。, en: "This book was edited by Professor Chen."}
+      - word: 版
+        pinyin: bǎn
+        pos: n./m.
+        en: edition, version
+        example: {zh: 这是论文的第二版，改了很多地方。, en: "This is the second version of the paper, with many changes."}
+      - word: 引用
+        pinyin: yǐnyòng
+        pos: v.
+        en: to cite, to quote
+        example: {zh: 引用别人的观点，一定要写清楚来源。, en: "When you cite someone else's ideas, always give the source clearly."}
+      - word: 参考文献
+        pinyin: cānkǎo wénxiàn
+        pos: n.
+        en: references, bibliography
+        example: {zh: 小张负责整理参考文献。, en: "Xiao Zhang is in charge of putting the references together."}
+
+  - id: v2
+    title: {zh: 署名和贡献, en: "Authorship and credit"}
+    words:
+      - word: 署名
+        pinyin: shǔmíng
+        pos: v./n.
+        en: to sign (one's name); authorship
+        example: {zh: 谁是第一作者，署名的时候要大家商量好。, en: "Who goes first in the list of authors needs to be agreed by everyone."}
+      - word: 第一作者
+        pinyin: dì-yī zuòzhě
+        pos: n.
+        en: first author
+        example: {zh: 中文论文由林晓当第一作者。, en: "Lin Xiao will be first author on the Chinese paper."}
+      - word: 通讯作者
+        pinyin: tōngxùn zuòzhě
+        pos: n.
+        en: corresponding author
+        example: {zh: 通讯作者一般是课题的负责人。, en: "The corresponding author is usually the project leader."}
+      - word: 贡献
+        pinyin: gòngxiàn
+        pos: n./v.
+        en: contribution; to contribute
+        example: {zh: 每个人对这篇论文都有贡献。, en: "Everyone has contributed to this paper."}
+      - word: 付出
+        pinyin: fùchū
+        pos: v.
+        en: to put in, to give (effort, time)
+        example: {zh: 为了这个调查，大家付出了很多时间。, en: "Everyone put a lot of time into this survey."}
+      - word: 回报
+        pinyin: huíbào
+        pos: n./v.
+        en: reward, return; to repay
+        example: {zh: 努力总会有回报的。, en: "Hard work always pays off."}
+      - word: 报答
+        pinyin: bàodá
+        pos: v.
+        en: to repay (a kindness)
+        example: {zh: 周大爷帮了我们那么多，我们怎么报答他呢？, en: "Old Mr Zhou has helped us so much; how can we repay him?"}
+      - word: 承认
+        pinyin: chéngrèn
+        pos: v.
+        en: to admit, to acknowledge
+        example: {zh: 林晓承认自己没有早点说。, en: "Lin Xiao admitted he hadn't said anything sooner."}
+      - word: 专利
+        pinyin: zhuānlì
+        pos: n.
+        en: patent
+        example: {zh: 这种新电梯的设计已经有了专利。, en: "This new lift design has already been patented."}
+      - word: 资本
+        pinyin: zīběn
+        pos: n.
+        en: capital; asset
+        example: {zh: 对年轻学者来说，论文就是最重要的资本。, en: "For young academics, publications are the most important asset."}
+      - word: 主导
+        pinyin: zhǔdǎo
+        pos: v./adj.
+        en: to lead, to dominate; leading
+        example: {zh: 这个项目由陈教授主导。, en: "This project is led by Professor Chen."}
+      - word: 对应
+        pinyin: duìyìng
+        pos: v.
+        en: to correspond (to)
+        example: {zh: 每个图表都要跟文章里的数据对应。, en: "Every chart must correspond to the figures in the text."}
+
+  - id: v3
+    title: {zh: 学术规范, en: "Research integrity and procedure"}
+    words:
+      - word: 抄
+        pinyin: chāo
+        pos: v.
+        en: to copy; to plagiarise; to cc
+        example: {zh: 写论文不能抄别人的句子。, en: "When writing a paper you mustn't copy other people's sentences."}
+      - word: 违规
+        pinyin: wéiguī
+        pos: v.
+        en: to break the rules
+        example: {zh: 不写引用的来源，就是违规。, en: "Not giving the source of a citation is against the rules."}
+      - word: 道德
+        pinyin: dàodé
+        pos: n.
+        en: morals, ethics
+        example: {zh: 做研究要遵守学术道德。, en: "Research must follow academic ethics."}
+      - word: 诚信
+        pinyin: chéngxìn
+        pos: n.
+        en: integrity, honesty
+        example: {zh: 学术诚信是做研究最基本的要求。, en: "Academic integrity is the most basic requirement of research."}
+      - word: 诚实
+        pinyin: chéngshí
+        pos: adj.
+        en: honest
+        example: {zh: 数据有问题，要诚实地说出来。, en: "If there's a problem with the data, say so honestly."}
+      - word: 公认
+        pinyin: gōngrèn
+        pos: v.
+        en: to be generally recognised
+        example: {zh: 这是大家公认的好方法。, en: "This is a generally recognised good method."}
+      - word: 签订
+        pinyin: qiāndìng
+        pos: v.
+        en: to sign (an agreement)
+        example: {zh: 两所大学签订了合作协议。, en: "The two universities signed a cooperation agreement."}
+      - word: 更新
+        pinyin: gēngxīn
+        pos: v.
+        en: to update, to renew
+        example: {zh: 文献部分需要更新一下，加几篇新的论文。, en: "The literature section needs updating with a few recent papers."}
+      - word: 更换
+        pinyin: gēnghuàn
+        pos: v.
+        en: to replace, to change
+        example: {zh: 第三个图表最好更换一下。, en: "It would be best to replace the third chart."}
+      - word: 列
+        pinyin: liè
+        pos: v.
+        en: to list, to arrange in order
+        example: {zh: 请把要修改的地方一条一条列出来。, en: "Please list the points to revise one by one."}
+      - word: 分离
+        pinyin: fēnlí
+        pos: v.
+        en: to separate
+        example: {zh: 事实和看法要分离开来。, en: "Facts and opinions should be kept separate."}
+
+  - id: v4
+    title: {zh: 分歧和态度, en: "Disagreement and attitudes"}
+    words:
+      - word: 分歧
+        pinyin: fēnqí
+        pos: n.
+        en: disagreement, difference (of opinion)
+        example: {zh: 他们在时间安排上有一些分歧。, en: "They disagreed somewhat about the schedule."}
+      - word: 冲动
+        pinyin: chōngdòng
+        pos: adj./n.
+        en: impulsive; impulse
+        example: {zh: 生气的时候别冲动，先冷静一下。, en: "Don't act on impulse when you're angry; calm down first."}
+      - word: 冷静
+        pinyin: lěngjìng
+        pos: adj.
+        en: calm, level-headed
+        example: {zh: 冷静下来以后，她决定找林晓好好谈谈。, en: "Once she'd calmed down, she decided to have a proper talk with Lin Xiao."}
+      - word: 真诚
+        pinyin: zhēnchéng
+        pos: adj.
+        en: sincere
+        example: {zh: 她真诚地对林晓说：“对不起。”, en: "She said \"sorry\" to Lin Xiao sincerely."}
+      - word: 虚心
+        pinyin: xūxīn
+        pos: adj.
+        en: open-minded, modest
+        example: {zh: 对审稿人的意见，我们要虚心接受。, en: "We should take the reviewers' comments on board with an open mind."}
+      - word: 间接
+        pinyin: jiànjiē
+        pos: adj.
+        en: indirect
+        example: {zh: 有时候，间接地说比直接说效果更好。, en: "Sometimes saying something indirectly works better than saying it directly."}
+      - word: 坚定
+        pinyin: jiāndìng
+        pos: adj.
+        en: firm, resolute
+        example: {zh: 陈教授坚定地支持这个项目。, en: "Professor Chen firmly supports this project."}
+      - word: 意志
+        pinyin: yìzhì
+        pos: n.
+        en: will, willpower
+        example: {zh: 读博士需要很强的意志。, en: "Doing a PhD takes strong willpower."}
+      - word: 奋斗
+        pinyin: fèndòu
+        pos: v.
+        en: to strive, to work hard (towards a goal)
+        example: {zh: 林晓为了拿到博士学位，每天都在奋斗。, en: "Lin Xiao is working hard every day to get his doctorate."}
+      - word: 勤奋
+        pinyin: qínfèn
+        pos: adj.
+        en: diligent, hard-working
+        example: {zh: 小张是一个非常勤奋的学生。, en: "Xiao Zhang is a very diligent student."}
+      - word: 修养
+        pinyin: xiūyǎng
+        pos: n.
+        en: self-cultivation, good manners
+        example: {zh: 陈教授很有修养，从来不发脾气。, en: "Professor Chen is very cultivated and never loses his temper."}
+      - word: 收获
+        pinyin: shōuhuò
+        pos: n./v.
+        en: gain, what one gets out of something; to harvest
+        example: {zh: 这次合作，我的收获很大。, en: "I got a lot out of this collaboration."}
+
+  - id: v5
+    title: {zh: 尝试和连接, en: "Trying, and linking ideas"}
+    words:
+      - word: 尝试
+        pinyin: chángshì
+        pos: v./n.
+        en: to try, to attempt; attempt
+        example: {zh: 我们尝试用一种新的方法分析数据。, en: "We tried a new method of analysing the data."}
+      - word: 试图
+        pinyin: shìtú
+        pos: v.
+        en: to try to, to attempt to (formal)
+        example: {zh: 我们的论文试图回答一个问题：居民为什么不参与？, en: "Our paper attempts to answer one question: why don't residents take part?"}
+      - word: 掌握
+        pinyin: zhǎngwò
+        pos: v.
+        en: to master, to have a grasp of
+        example: {zh: 一年以后，Alex已经掌握了很多学术汉语。, en: "After a year, Alex has mastered a lot of academic Chinese."}
+      - word: 获取
+        pinyin: huòqǔ
+        pos: v.
+        en: to obtain, to acquire
+        example: {zh: 居民主要通过微信群获取信息。, en: "Residents mainly get their information through WeChat groups."}
+      - word: 一旦
+        pinyin: yídàn
+        pos: conj.
+        en: once, if ever
+        example: {zh: 一旦投稿，就不能再改了。, en: "Once it's submitted, you can't change it any more."}
+      - word: 除非
+        pinyin: chúfēi
+        pos: conj.
+        en: unless, only if
+        example: {zh: 除非大家都按时完成，否则四月底交不了。, en: "Unless everyone finishes on time, we won't make the end of April."}
+      - word: 以便
+        pinyin: yǐbiàn
+        pos: conj.
+        en: so that, in order to
+        example: {zh: 请先把大纲发给大家，以便提前准备。, en: "Please send everyone the outline first so they can prepare."}
+      - word: 因而
+        pinyin: yīn'ér
+        pos: conj.
+        en: thus, as a result
+        example: {zh: 数据只来自一个小区，因而结论未必能代表全区。, en: "The data comes from only one estate, so the conclusions may not represent the whole district."}
+      - word: 从而
+        pinyin: cóng'ér
+        pos: conj.
+        en: thereby, thus
+        example: {zh: 用微信群公开信息，从而让更多的居民参与。, en: "Share information in WeChat groups, thereby getting more residents to take part."}
+      - word: 加上
+        pinyin: jiāshang
+        pos: conj.
+        en: on top of that, plus
+        example: {zh: 林晓很忙，加上试点刚开始，所以没写完。, en: "Lin Xiao was very busy, and on top of that the pilot had just started, so he didn't finish."}
+      - word: 否则
+        pinyin: fǒuzé
+        pos: conj.
+        en: otherwise
+        example: {zh: 今天一定要把数据检查完，否则明天不能投稿。, en: "We must finish checking the data today; otherwise we can't submit tomorrow."}

@@ -1,0 +1,23 @@
+sessions:
+  - id: tu1
+    title: {en: "A Taiwan thesis abstract: what was studied, how, and what was found?"}
+    text: r2
+    focus: {en: "Reading a thesis abstract by its parts: background and gap, purpose, method and measures, results, recommendations and limitations; Taiwan research terms."}
+    opening:
+      en: "Let's read the Taiwan thesis abstract. Start with the first paragraph: why does the author think this topic matters, and what gap in earlier research does she point to?"
+    questions:
+      - "What is the background, and what gap does the author find in earlier research?"
+      - "What is the purpose of the study (本研究旨在⋯⋯)?"
+      - "What was the design, who was in the sample, and how were the data collected?"
+      - "How were green-space access, physical activity and depressive symptoms measured? Which variables were controlled for?"
+      - "What were the four results? Which were statistically significant, and which were not?"
+      - "What does the author recommend, and what limitation does she name?"
+      - "Which Taiwan terms differ from mainland usage (變項, 公尺, 學年度)?"
+    goals:
+      - {id: g1, en: "Background and gap: Taiwan became an aged society in 2018 (民國107年) and expects to become super-aged; green space is known to benefit health, but studies of older people are few and mostly about big cities, with little on urban–rural differences."}
+      - {id: g2, en: "Purpose and method: to examine the link between access to community green space and older people's physical activity and depressive symptoms, comparing urban and rural areas; cross-sectional design; face-to-face questionnaires in 12 communities in Nanxi County, Sept–Dec 2023 (民國112年); 612 valid responses aged 65–89."}
+      - {id: g3, en: "Measures: access = walking distance to the nearest park and green area within 500 m of home; physical activity = IPAQ; depressive symptoms = Geriatric Depression Scale; multiple regression controlling for age, sex, education and chronic illness."}
+      - {id: g4, en: "Results: more green area → more weekly activity (p<0.01); park within 500 m → fewer depressive symptoms (p<0.05); the green space–activity link was clear in urban but not significant in rural areas; more frequent use → fewer symptoms, especially among those living alone; safety worries and lack of shade and seating keep people away."}
+      - {id: g5, en: "Recommendations and limitation: improve small green spaces within walking distance and the walking routes to them, combine them with community activities; study rural areas further; a cross-sectional design cannot show cause and effect, so a longitudinal design is suggested."}
+    rubric: tutor
+    max_turns: 10

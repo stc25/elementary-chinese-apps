@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, glossary %}
+{% block title %}Unit {{ n }} background{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Background</span>
+  <span lang="zh-Hans">{{ note.title.zh | script }}</span> · {{ note.title.en }}</h1>
+
+<article class="card prose prose--headings">{{ note.body | rich }}</article>
+
+{% if note.key_terms %}<section class="card">{{ glossary(note.key_terms, "Key terms") }}</section>{% endif %}
+
+{% if note.further_reading %}
+<section class="card prose">
+  <h2>Further reading</h2>
+  <ul>{% for item in note.further_reading %}<li>{{ item | rich }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+{% if note.reflection %}
+<section class="card reflection">
+  <h2>Think about it</h2>
+  {{ note.reflection | bilingual }}
+</section>
+{% endif %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

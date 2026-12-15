@@ -1,0 +1,44 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "看到这座桥，我想{1}了剑桥的河。"
+    answers: {1: [起]}
+    word_bank: [起, 出, 上, 下]
+  - id: s-q2
+    type: gap_fill
+    text: "{1}地铁的开通，这一带越来越方便了。"
+    answers: {1: [随着]}
+    word_bank: [随着, 根据, 由]
+  - id: s-q3
+    type: word_order
+    tokens: [来杭州, 以来, 她, 一直, 骑, 共享单车]
+    translation: {en: "Since coming to Hangzhou, she has always ridden a shared bike."}
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "The population grew from 6 million to 12 million. Which sentence is correct?"}
+    options: [人口增加了一倍。, 人口增加了两倍。, 人口增加到一倍。]
+    answer: 0
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "How do you say 'two thirds'?"}
+    options: [三分之二, 二分之三, 三点二]
+    answer: 0
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "Which phrase means 'twenty-odd minutes'?"}
+    options: [二十来分钟, 来二十分钟, 二十分钟来]
+    answer: 0
+  - id: s-q7
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [换乘, "to change lines"]
+      - [堵车, "traffic jam"]
+      - [码头, "wharf"]
+      - [趋势, "trend"]
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "On the metro you hear 下一站，武林广场。可以换乘一号线和三号线。 What does it tell you?"}
+    options: ["The next stop is Wulin Square, where you can change to Lines 1 and 3.", "This train is Line 1 and Line 3.", "The train will stop at Wulin Square for three minutes."]
+    answer: 0

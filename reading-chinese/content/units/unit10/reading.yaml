@@ -1,0 +1,391 @@
+texts:
+  - id: r1
+    kind: policy
+    genre: "National law (法律), extracts"
+    title: {zh: 中华人民共和国个人信息保护法（节选）, en: "Personal Information Protection Law of the People's Republic of China (extracts)"}
+    source: "Extracts from the Personal Information Protection Law of the PRC, adopted on 20 August 2021 and in force since 1 November 2021. Laws are not protected by copyright in the PRC. Articles not used here are left out without a mark."
+    before: |
+      This is a real law, in force since November 2021. It applies to anyone who collects or uses
+      personal information in China, including researchers who run surveys and interviews. Laws are
+      divided into chapters (章) and articles (条); an article can have several paragraphs (款) and
+      numbered items (项). Before you read in detail, look at the chapter headings: which chapter tells
+      you what happens to people who break the law?
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Look at the chapter headings only. Which chapter is about penalties?"}
+        options: ["第七章　法律责任", "第一章　总则", "第二章　个人信息处理规则"]
+        answer: 0
+        checked: [总则, 章, 处理, 规则]
+    lines:
+      - {zh: 中华人民共和国个人信息保护法（节选）, heading: true}
+      - zh: （2021年8月20日第十三届全国人民代表大会常务委员会第三十次会议通过）
+      - {zh: 第一章　总则, heading: true}
+      - zh: 第一条　为了保护个人信息权益，规范个人信息处理活动，促进个人信息合理利用，根据宪法，制定本法。
+      - zh: 第四条　个人信息是以电子或者其他方式记录的与已识别或者可识别的自然人有关的各种信息，不包括匿名化处理后的信息。
+      - zh: 个人信息的处理包括个人信息的收集、存储、使用、加工、传输、提供、公开、删除等。
+      - zh: 第六条　处理个人信息应当具有明确、合理的目的，并应当与处理目的直接相关，采取对个人权益影响最小的方式。
+      - zh: 收集个人信息，应当限于实现处理目的的最小范围，不得过度收集个人信息。
+      - {zh: 第二章　个人信息处理规则, heading: true}
+      - zh: 第十三条　符合下列情形之一的，个人信息处理者方可处理个人信息：
+      - zh: （一）取得个人的同意；
+      - zh: （二）为订立、履行个人作为一方当事人的合同所必需，或者按照依法制定的劳动规章制度和依法签订的集体合同实施人力资源管理所必需；
+      - zh: （三）为履行法定职责或者法定义务所必需；
+      - zh: （四）为应对突发公共卫生事件，或者紧急情况下为保护自然人的生命健康和财产安全所必需；
+      - zh: （五）为公共利益实施新闻报道、舆论监督等行为，在合理的范围内处理个人信息；
+      - zh: （六）依照本法规定在合理的范围内处理个人自行公开或者其他已经合法公开的个人信息；
+      - zh: （七）法律、行政法规规定的其他情形。
+      - zh: 依照本法其他有关规定，处理个人信息应当取得个人同意，但是有前款第二项至第七项规定情形的，不需取得个人同意。
+      - zh: 第十五条　基于个人同意处理个人信息的，个人有权撤回其同意。个人信息处理者应当提供便捷的撤回同意的方式。
+      - zh: 个人撤回同意，不影响撤回前基于个人同意已进行的个人信息处理活动的效力。
+      - zh: 第二十八条　敏感个人信息是一旦泄露或者非法使用，容易导致自然人的人格尊严受到侵害或者人身、财产安全受到危害的个人信息，包括生物识别、宗教信仰、特定身份、医疗健康、金融账户、行踪轨迹等信息，以及不满十四周岁未成年人的个人信息。
+      - zh: 只有在具有特定的目的和充分的必要性，并采取严格保护措施的情形下，个人信息处理者方可处理敏感个人信息。
+      - {zh: 第四章　个人在个人信息处理活动中的权利, heading: true}
+      - zh: 第四十四条　个人对其个人信息的处理享有知情权、决定权，有权限制或者拒绝他人对其个人信息进行处理；法律、行政法规另有规定的除外。
+      - {zh: 第七章　法律责任, heading: true}
+      - zh: 第六十六条　违反本法规定处理个人信息，或者处理个人信息未履行本法规定的个人信息保护义务的，由履行个人信息保护职责的部门责令改正，给予警告，没收违法所得，对违法处理个人信息的应用程序，责令暂停或者终止提供服务；拒不改正的，并处一百万元以下罚款；对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。
+    glosses:
+      - [共, "gòng", "(共和国) republic"]
+      - [法, "fǎ", "law (本法: this law)"]
+      - [务, "wù", "(常务委员会) standing committee"]
+      - [委员会, "wěiyuánhuì", "committee"]
+      - [章, "zhāng", "chapter"]
+      - [则, "zé", "(总则) general provisions; (规则) rules"]
+      - [权益, "quányì", "rights and interests"]
+      - [根据, "gēnjù", "on the basis of"]
+      - [宪法, "xiànfǎ", "constitution"]
+      - [以, "yǐ", "by means of (以电子或者其他方式: electronically or by other means)"]
+      - [识别, "shíbié", "to identify (可识别的: identifiable)"]
+      - [可, "kě", "can, may (方可: only then may)"]
+      - [包括, "bāokuò", "to include"]
+      - [匿名, "nìmíng", "anonymous (匿名化: anonymisation)"]
+      - [储, "chǔ", "(存储) to store"]
+      - [传输, "chuánshū", "to transmit"]
+      - [提供, "tígōng", "to provide"]
+      - [删除, "shānchú", "to delete"]
+      - [限于, "xiànyú", "to be limited to"]
+      - [过度, "guòdù", "excessive(ly)"]
+      - [规则, "guīzé", "rules"]
+      - [符合, "fúhé", "to meet, to fit (符合下列情形之一的: in any of the following cases)"]
+      - [列, "liè", "to list (下列: the following)"]
+      - [情形, "qíngxíng", "circumstance, case"]
+      - [之一, "zhī yī", "one of"]
+      - [方, "fāng", "party (一方: one party); (方可) only then"]
+      - [订立, "dìnglì", "to conclude (a contract)"]
+      - [履行, "lǚxíng", "to perform, to fulfil"]
+      - [作为, "zuòwéi", "as"]
+      - [必需, "bìxū", "necessary (所必需: necessary for)"]
+      - [规, "guī", "(规章制度) rules and regulations"]
+      - [定义, "dìngyì", "(法定义务) statutory obligation"]
+      - [人力, "rénlì", "(人力资源) human resources"]
+      - [定, "dìng", "(法定) statutory, laid down by law"]
+      - [应对, "yìngduì", "to respond to"]
+      - [突发, "tūfā", "sudden (突发公共卫生事件: public-health emergency)"]
+      - [财产, "cáichǎn", "property"]
+      - [利益, "lìyì", "interest (公共利益: public interest)"]
+      - [自行, "zìxíng", "by oneself"]
+      - [项, "xiàng", "item (第二项: item 2)"]
+      - [至, "zhì", "to (第二项至第七项: items 2 to 7)"]
+      - [需, "xū", "to need"]
+      - [基于, "jīyú", "based on"]
+      - [权, "quán", "right (有权: to have the right to)"]
+      - [撤, "chè", "(撤回) to withdraw"]
+      - [其, "qí", "his, her, its, their"]
+      - [便捷, "biànjié", "convenient"]
+      - [效力, "xiàolì", "(legal) validity, effect"]
+      - [非法, "fēifǎ", "illegal"]
+      - [人格, "réngé", "(人格尊严) personal dignity"]
+      - [尊严, "zūnyán", "dignity"]
+      - [侵害, "qīnhài", "to harm, to infringe"]
+      - [人身, "rénshēn", "personal (safety)"]
+      - [生物, "shēngwù", "biological (生物识别: biometrics)"]
+      - [宗教, "zōngjiào", "religion"]
+      - [信仰, "xìnyǎng", "belief"]
+      - [特定, "tèdìng", "specific, particular"]
+      - [身份, "shēnfèn", "identity"]
+      - [账户, "zhànghù", "account"]
+      - [踪, "zōng", "(行踪) whereabouts"]
+      - [轨迹, "guǐjì", "track, trace (行踪轨迹: movements)"]
+      - [四周, "sì zhōu", "(十四周岁) 14 years of age"]
+      - [未成年人, "wèichéngniánrén", "minor"]
+      - [充分, "chōngfèn", "full, sufficient"]
+      - [享有, "xiǎngyǒu", "to enjoy (a right)"]
+      - [知, "zhī", "(知情权) the right to know"]
+      - [情, "qíng", "(知情权) the right to know"]
+      - [限制, "xiànzhì", "to restrict"]
+      - [拒绝, "jùjué", "to refuse"]
+      - [他人, "tārén", "other people"]
+      - [另, "lìng", "other(wise) (另有规定: provide otherwise)"]
+      - [除外, "chúwài", "except"]
+      - [未, "wèi", "not (yet)"]
+      - [责, "zé", "(责令) to order"]
+      - [令, "lìng", "(责令) to order"]
+      - [改正, "gǎizhèng", "to correct"]
+      - [警告, "jǐnggào", "warning"]
+      - [程序, "chéngxù", "(应用程序) app"]
+      - [拒, "jù", "to refuse (拒不改正: to refuse to correct)"]
+      - [处, "chǔ", "to impose (a penalty) (处⋯⋯罚款: to fine)"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "According to Article 4, which information is NOT personal information?"}
+        options: ["information that has been anonymised", "information stored on paper", "information about a person's health"]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {en: "Article 6 allows a handler to collect more information than it needs, as long as the purpose is clear."}
+        answer: false
+        explanation: {en: "「应当限于实现处理目的的最小范围，不得过度收集个人信息」: collection must be limited to the minimum needed."}
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "Under Article 13, in which case is consent NOT needed?"}
+        options: ["when it is necessary to respond to a sudden public-health emergency", "when the handler wants to do research", "when the information is useful to the handler"]
+        answer: 0
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "A person who agreed to take part in a survey withdraws their consent. What does Article 15 say?"}
+        options: ["They may do so; processing done before the withdrawal remains valid.", "They may not withdraw once they have agreed.", "All processing done before the withdrawal becomes invalid."]
+        answer: 0
+      - id: r1-q5
+        type: select_word
+        prompt: {en: "Which of these is NOT listed as sensitive personal information in Article 28?"}
+        tokens: [宗教信仰, 医疗健康, 金融账户, 电子邮箱]
+        answer: 3
+        checked: [宗教信仰, 宗教, 信仰, 医疗健康, 医疗, 金融账户, 金融, 账户, 电子邮箱, 邮箱]
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "Under Article 66, when can a fine of up to one million yuan be imposed?"}
+        options: ["when the handler refuses to correct the breach", "for every breach", "only when sensitive information is leaked"]
+        answer: 0
+        checked: [拒, 改正, 罚款]
+
+  - id: r2
+    kind: policy
+    genre: "University regulation (管理办法), extracts"
+    title: {zh: 临江大学访问学者管理办法（节选）, en: "Linjiang University Measures for the Management of Visiting Scholars (extracts)"}
+    source: "Written for the course in the style of a Chinese university regulation. 临江大学 and its offices are fictional; the Personal Information Protection Law it refers to is real."
+    before: |
+      Before a visiting scholar arrives, the host university will usually send its rules. Like a law, a
+      university 办法 is divided into articles. As you read, sort each article into one of four kinds:
+      a **definition** (所称⋯⋯是指), a **duty** (应当), a **right or permission** (可以, 享有, 有权) or a
+      **prohibition** (不得).
+    lines:
+      - {zh: 临江大学访问学者管理办法（节选）, heading: true}
+      - zh: （2025年9月1日校长办公会议通过）
+      - zh: 第一条　为了规范访问学者的管理，促进学校与国内外高校和研究机构的学术交流，依据国家有关规定，结合学校实际，制定本办法。
+      - zh: 第二条　本办法所称访问学者，是指经学校批准，来校从事合作研究、学术交流等活动，期限在一个月以上、两年以下的国内外学者。
+      - zh: 第三条　国际合作与交流处是访问学者管理的主管部门，负责境外访问学者的申请审查、证件办理和日常管理；各学院负责本单位访问学者的学术安排。接待访问学者的教师（以下简称“合作导师”）是访问期间的第一负责人。
+      - zh: 第四条　申请来校访问的学者，应当具有博士学位或者副教授以上职称，并由合作导师所在学院提出申请。申请材料包括：（一）申请表；（二）个人简历；（三）研究计划；（四）学位证书或者职称证书复印件；（五）所在单位的推荐信。
+      - zh: 第五条　学院应当在收到申请材料之日起十五个工作日内完成审查，报国际合作与交流处批准。材料不全的，应当一次性告知申请人需要补充的内容。
+      - zh: 第六条　访问学者在校期间享有以下权利：（一）使用图书馆、实验室等学校资源；（二）参加学校的学术活动；（三）依照学校规定申请办公场所。
+      - zh: 第七条　访问学者应当遵守中国法律法规和学校的规章制度，履行合作协议约定的义务。未经学校书面授权，访问学者不得以学校名义对外签订合同、发表声明或者接受媒体采访。
+      - zh: 第八条　访问学者在校期间取得的研究成果，其归属依照双方签订的合作协议确定；协议没有约定的，由双方协商解决。使用学校的数据、设备完成的成果，应当注明学校名称。
+      - zh: 第九条　访问学者在研究中收集、使用个人信息的，应当依照《中华人民共和国个人信息保护法》的规定，取得被调查者的同意，并对所收集的信息严格保密。
+      - zh: 第十条　访问期限届满前需要延长的，访问学者应当提前三十日提出申请；未按时申请的，视为放弃延期。
+      - zh: 第十一条　访问学者违反本办法第七条、第九条规定的，学校可以视情节予以警告或者终止访问；造成损失的，依法承担赔偿责任；涉嫌违法犯罪的，移交有关部门处理。
+      - zh: 第十二条　本办法由国际合作与交流处负责解释，自发布之日起施行。
+    glosses:
+      - [办公, "bàngōng", "(校长办公会议) president's executive meeting; (办公场所) office space"]
+      - [校, "xiào", "university (来校: to come to the university)"]
+      - [研究, "yánjiū", "research"]
+      - [学术, "xuéshù", "academic"]
+      - [经, "jīng", "after, having been (经学校批准: approved by the university)"]
+      - [处, "chù", "office (国际合作与交流处: international office)"]
+      - [境外, "jìngwài", "outside China"]
+      - [导师, "dǎoshī", "supervisor (合作导师: host academic)"]
+      - [副, "fù", "deputy, associate (副教授: associate professor)"]
+      - [职, "zhí", "(职称) professional title"]
+      - [所在, "suǒzài", "where (someone) is (所在学院: the school they belong to)"]
+      - [材料, "cáiliào", "materials, documents"]
+      - [包括, "bāokuò", "to include"]
+      - [简历, "jiǎnlì", "CV"]
+      - [推荐, "tuījiàn", "to recommend (推荐信: reference letter)"]
+      - [之, "zhī", "(之日起) from the day of"]
+      - [工作日, "gōngzuòrì", "working day"]
+      - [一次性, "yícìxìng", "all at once"]
+      - [告知, "gàozhī", "to inform"]
+      - [享有, "xiǎngyǒu", "to enjoy (a right)"]
+      - [规, "guī", "(法规) regulations"]
+      - [章, "zhāng", "(规章制度) rules and regulations"]
+      - [履行, "lǚxíng", "to fulfil"]
+      - [未经, "wèijīng", "without (authorisation)"]
+      - [书面, "shūmiàn", "written, in writing"]
+      - [以, "yǐ", "in (以学校名义: in the university's name)"]
+      - [名义, "míngyì", "name (以⋯⋯名义: in the name of)"]
+      - [对外, "duìwài", "externally, to outside parties"]
+      - [其, "qí", "its, their"]
+      - [注, "zhù", "(注明) to state clearly"]
+      - [明, "míng", "(注明) to state clearly"]
+      - [共, "gòng", "(共和国) republic"]
+      - [法, "fǎ", "law"]
+      - [延长, "yáncháng", "to extend"]
+      - [未, "wèi", "not"]
+      - [按时, "ànshí", "on time"]
+      - [放弃, "fàngqì", "to give up"]
+      - [延期, "yánqī", "extension"]
+      - [视, "shì", "(视为) to be deemed; (视情节) depending on the circumstances"]
+      - [情节, "qíngjié", "circumstances (of a case)"]
+      - [警告, "jǐnggào", "warning"]
+      - [涉嫌, "shèxián", "to be suspected of"]
+      - [移交, "yíjiāo", "to hand over"]
+      - [解释, "jiěshì", "to interpret"]
+      - [自发, "zì fā", "(自发布之日起) from the day of publication"]
+      - [施行, "shīxíng", "to come into force"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "According to Article 2, who counts as a visiting scholar?"}
+        options: ["a scholar approved by the university to do research or academic exchange there for one month to two years",
+                  "any foreign scholar who gives a talk at the university", "a doctoral student from another university"]
+        answer: 0
+      - id: r2-q2
+        type: matching
+        prompt: {en: "Who is responsible for what?"}
+        pairs:
+          - ["the international office", "reviewing applications from abroad and day-to-day management"]
+          - ["the schools (学院)", "academic arrangements, and checking applications within 15 working days"]
+          - ["the host academic (合作导师)", "first-line responsibility during the visit"]
+      - id: r2-q3
+        type: sentence_order
+        prompt: {en: "Put the steps of an application in order."}
+        sentences: ["The host academic's school submits the application.", "The school reviews it within 15 working days.", "The international office approves it."]
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "Which of these may a visiting scholar NOT do without the university's written authorisation?"}
+        options: ["give a media interview in the university's name", "use the library", "take part in academic events"]
+        answer: 0
+      - id: r2-q5
+        type: true_false
+        statement: {en: "A visiting scholar who forgets to apply for an extension in time is treated as having given up the extension."}
+        answer: true
+        explanation: {en: "「未按时申请的，视为放弃延期」: 视为 = is deemed to."}
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {en: "Who owns the results of research done during the visit?"}
+        options: ["as set out in the collaboration agreement; if it says nothing, the two sides decide by consultation",
+                  "always the university", "always the visiting scholar"]
+        answer: 0
+
+  - id: r3
+    kind: policy
+    genre: "Research collaboration agreement (合作研究协议), extracts"
+    title: {zh: 合作研究协议（节选）, en: "Research collaboration agreement (extracts)"}
+    source: "Written for the course in the form of a Chinese research collaboration agreement. 临江大学 is fictional, and the British partner is left unnamed (××大学), as in a template."
+    before: |
+      Agreements name the parties once (甲方, 乙方, and 以下简称 "hereinafter") and then refer to them only
+      as 甲方 and 乙方. As you read, make a two-column list: what does 甲方 do, and what does 乙方 do? Then
+      look for what both must do (双方, 一方, 另一方).
+    lines:
+      - {zh: 合作研究协议（节选）, heading: true}
+      - zh: 项目名称：城市老旧社区的居民参与与社区更新
+      - zh: 甲方：临江大学建筑与城市规划学院（以下简称“甲方”）
+      - zh: 乙方：英国××大学地理系（以下简称“乙方”）
+      - zh: 甲、乙双方本着平等互利的原则，经友好协商，就共同开展上述研究项目达成如下协议：
+      - zh: 第一条　合作内容。双方共同开展“城市老旧社区的居民参与与社区更新”研究，在临江市三个社区进行问卷调查和访谈。甲方负责联系社区、组织调查；乙方负责研究设计和数据分析。
+      - zh: 第二条　合作期限。本协议的期限为三年，自2027年1月1日起至2029年12月31日止。期满前三个月，经双方协商一致，可以续签。
+      - zh: 第三条　经费。项目经费由双方各自承担。甲方在临江的调查费用由甲方支付；乙方人员来华的交通费、住宿费由乙方支付。
+      - zh: 第四条　数据和个人信息。（一）调查数据由双方共同所有，储存在甲方的服务器上。（二）收集受访者的个人信息，应当事先告知受访者并取得其书面同意；受访者可以随时撤回同意。（三）原始数据须经匿名化处理后方可用于分析和发表，不得向第三方提供。（四）向境外传输数据的，应当依照中国有关法律、行政法规的规定办理。
+      - zh: 第五条　知识产权。（一）合作期间双方共同完成的研究成果，其知识产权归双方共同所有。（二）一方发表与本项目有关的论文，应当注明另一方的贡献；一方单独申请专利的，须事先取得另一方的书面同意。（三）双方在本协议签订之前各自已有的成果，仍归各自所有。
+      - zh: 第六条　保密。双方对在合作中知悉的对方未公开的信息负有保密义务，未经对方同意，不得向第三方泄露。本条规定在协议终止后五年内继续有效。
+      - zh: 第七条　变更和解除。本协议的变更须经双方书面同意。一方收到对方的书面变更建议后三十日内未提出异议的，视为同意。一方严重违反本协议，经另一方书面通知后三十日内仍未改正的，另一方可以解除本协议。
+      - zh: 第八条　争议解决。因本协议发生的纠纷，双方应当首先友好协商解决；协商不成的，任何一方均可向甲方所在地有管辖权的人民法院起诉。
+      - zh: 第九条　其他。本协议一式四份，双方各执两份，具有同等法律效力。本协议自双方代表签字之日起生效。
+      - zh: 甲方代表（签字）：　　　　乙方代表（签字）：
+    glosses:
+      - [研究, "yánjiū", "research"]
+      - [项目, "xiàngmù", "project"]
+      - [参与, "cānyù", "to take part"]
+      - [更新, "gēngxīn", "renewal"]
+      - [地理, "dìlǐ", "geography"]
+      - [本着, "běnzhe", "in line with"]
+      - [互, "hù", "mutual (互利: mutual benefit)"]
+      - [利, "lì", "benefit"]
+      - [经, "jīng", "after, through"]
+      - [上述, "shàngshù", "above-mentioned"]
+      - [达成, "dáchéng", "to reach (an agreement)"]
+      - [如下, "rúxià", "as follows"]
+      - [问卷, "wènjuàn", "questionnaire"]
+      - [访谈, "fǎngtán", "interview"]
+      - [组织, "zǔzhī", "to organise"]
+      - [分析, "fēnxī", "analysis"]
+      - [自, "zì", "from"]
+      - [至, "zhì", "to, until"]
+      - [止, "zhǐ", "to end (至⋯⋯止: until)"]
+      - [续, "xù", "(续签) to renew"]
+      - [签, "qiān", "to sign"]
+      - [华, "Huá", "China (来华: to come to China)"]
+      - [住宿, "zhùsù", "accommodation"]
+      - [服务器, "fúwùqì", "server"]
+      - [访, "fǎng", "(受访者) interviewee"]
+      - [事先, "shìxiān", "in advance"]
+      - [告知, "gàozhī", "to inform"]
+      - [其, "qí", "his, her, their"]
+      - [书面, "shūmiàn", "written"]
+      - [撤, "chè", "(撤回) to withdraw"]
+      - [原始, "yuánshǐ", "raw, original"]
+      - [匿名, "nìmíng", "anonymous (匿名化处理: anonymisation)"]
+      - [方, "fāng", "party (一方, 另一方: one party, the other party); (方可) only then"]
+      - [可, "kě", "may (方可: only then may; 均可: either may)"]
+      - [用于, "yòngyú", "to be used for"]
+      - [提供, "tígōng", "to provide"]
+      - [境外, "jìngwài", "outside China"]
+      - [传输, "chuánshū", "to transfer"]
+      - [归, "guī", "to belong to"]
+      - [论文, "lùnwén", "paper, article"]
+      - [注, "zhù", "(注明) to state clearly"]
+      - [明, "míng", "(注明) to state clearly"]
+      - [另, "lìng", "other (另一方: the other party)"]
+      - [单独, "dāndú", "alone, on its own"]
+      - [之前, "zhīqián", "before"]
+      - [知悉, "zhīxī", "to learn, to know"]
+      - [未, "wèi", "not"]
+      - [负有, "fùyǒu", "to bear (a duty)"]
+      - [未经, "wèijīng", "without"]
+      - [和解, "héjiě", "(变更和解除) alteration and termination"]
+      - [除, "chú", "(解除) to terminate"]
+      - [异议, "yìyì", "objection"]
+      - [严重, "yánzhòng", "serious(ly)"]
+      - [改正, "gǎizhèng", "to put right"]
+      - [因, "yīn", "because of, arising from"]
+      - [不成, "bù chéng", "to fail"]
+      - [所在, "suǒzài", "(所在地) location"]
+      - [管辖, "guǎnxiá", "jurisdiction"]
+      - [权, "quán", "(管辖权) jurisdiction"]
+      - [式, "shì", "(一式四份) in four copies"]
+      - [执, "zhí", "to hold (各执两份: each keeps two)"]
+      - [同等, "tóngděng", "equal"]
+      - [效力, "xiàolì", "legal effect"]
+      - [之, "zhī", "(之日起) from the day of"]
+    exercises:
+      - id: r3-q1
+        type: matching
+        prompt: {en: "Who does what?"}
+        pairs:
+          - ["Linjiang University (甲方)", "contacting the communities and organising the survey"]
+          - ["the British department (乙方)", "research design and data analysis"]
+          - ["each side", "paying its own costs"]
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "When may raw data be used for analysis and publication?"}
+        options: ["only after it has been anonymised", "as soon as it is collected", "only after it has been sent abroad"]
+        answer: 0
+      - id: r3-q3
+        type: true_false
+        statement: {en: "Either side may apply for a patent on its own, as long as it tells the other side afterwards."}
+        answer: false
+        explanation: {en: "「一方单独申请专利的，须事先取得另一方的书面同意」: written agreement is needed in advance."}
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "Party A proposes a change in writing. Party B does not reply for 30 days. What follows?"}
+        options: ["Party B is deemed to have agreed.", "The change is rejected.", "The agreement ends."]
+        answer: 0
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "How long does the duty of confidentiality last?"}
+        options: ["until five years after the agreement ends", "only while the agreement runs", "for ever"]
+        answer: 0
+      - id: r3-q6
+        type: multiple_choice
+        prompt: {en: "If negotiation fails, where can a dispute be taken?"}
+        options: ["to a competent people's court where Party A is located", "to a court in Britain", "to the Ministry of Education"]
+        answer: 0

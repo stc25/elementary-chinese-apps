@@ -1,0 +1,32 @@
+unit: 8
+title: {zh: 汉字与书画, en: "Characters, calligraphy and painting"}
+hero: {image: unit08.jpg, alt: "A woman in a pale robe writes with a brush on rice paper, with an inkstone, brushes and red seals on the desk and a hanging scroll of an ink landscape behind."}
+
+can_do:
+  - {id: cd1, en: "I can understand texts about the history of Chinese characters, calligraphy and painting."}
+  - {id: cd2, en: "I can follow an interview with an artist and a gallery talk."}
+  - {id: cd3, en: "I can describe appearance and style with stacked descriptions, measure words such as 幅 and 册, and 以⋯⋯为⋯⋯."}
+  - {id: cd4, en: "I can describe a painting or a piece of calligraphy and say what I think of it."}
+
+intro:
+  id: in
+  overview: |
+    Chinese characters have been written for more than three thousand years, from inscriptions on
+    oracle bones to the simplified characters of today. Writing them beautifully became an art of its
+    own: calligraphy was long seen as the highest of the arts, a mirror of the writer's character. Painting
+    grew out of the same brush and ink, and the scholar-artist who combined poetry, calligraphy and
+    painting became an ideal.
+
+    In this unit you read about the development of the script, including the 1950s simplification;
+    Wang Xizhi, the "sage of calligraphy", and his *Orchid Pavilion Preface*; and landscape painting. The
+    extensive reading introduces the "four treasures of the study": brush, ink, paper and inkstone. You
+    hear a calligrapher in Hangzhou and a curator talking about one of the most famous scrolls in Chinese
+    art, which has a Hangzhou story of its own.
+
+    The grammar helps you describe: several descriptions before a noun, measure words for works of art,
+    「以⋯⋯为⋯⋯」 and drawing conclusions with 「可见」 and 「由此可见」. If you have the traditional
+    characters switched on, this unit explains where the two forms come from.
+  questions:
+    - {en: "How did Chinese characters develop, and why were they simplified?"}
+    - {en: "Why is calligraphy so highly valued in Chinese culture?"}
+    - {en: "What makes a Chinese landscape painting different from a European landscape?"}

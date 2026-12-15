@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, feedback_panel, privacy_note %}
+{% block title %}Unit {{ n }} English task{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/llm.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">English task</span> Show what you understood</h1>
+<p class="lead">Write your answer in English. Quote the Chinese where it helps (copy it from the text). The
+  feedback checks how well you understood the text, not your English.</p>
+
+{% for t in tasks %}
+{% set done = progress.get(t.id) %}
+{% set text = texts.get(t.text) %}
+<section class="unit-section" id="{{ t.id }}" aria-labelledby="{{ t.id }}-title">
+  <h2 id="{{ t.id }}-title">{{ t.title.en }}
+    {% if done and done.score is not none %}<span class="tag tag--done">Best: {{ (done.score * 100) | round | int }}%</span>{% endif %}</h2>
+  <div class="card task">
+    {% if text %}<p><strong>Text.</strong> <a href="{{ url_for(text_parts[text.id], n=n) }}#{{ text.id }}"><span lang="zh-Hans">{{ text.title.zh | script(text.script == "trad") }}</span> · {{ text.title.en }}</a>
+      (opens the text: keep it open in another tab while you write)</p>{% endif %}
+    <div class="prose">{{ t.task.en | rich }}</div>
+    {% if t.length %}<p class="small">Length: about {{ t.length.min }}–{{ t.length.max }} words.</p>{% endif %}
+  </div>
+
+  <form class="writing" data-writing data-feedback-url="{{ url_for('main.task_feedback', n=n, task_id=t.id) }}"
+        data-store-key="rc-task-{{ n }}-{{ t.id }}" data-min="{{ t.length.min if t.length else 0 }}"
+        data-max="{{ t.length.max if t.length else 0 }}">
+    <label for="{{ t.id }}-text" class="writing__label">Your answer</label>
+    <textarea id="{{ t.id }}-text" class="writing__text" lang="en" rows="10" maxlength="{{ max_answer }}"
+              aria-describedby="{{ t.id }}-count {{ t.id }}-privacy"></textarea>
+    <p class="writing__count small" id="{{ t.id }}-count" data-count aria-live="polite"></p>
+    <div id="{{ t.id }}-privacy">{{ privacy_note() }}</div>
+    <div class="exercise__actions">
+      <button type="submit" class="button" data-submit>Get feedback</button>
+    </div>
+    <p class="llm-status" data-status role="status"></p>
+  </form>
+
+  {{ feedback_panel(t.id ~ "-feedback") }}
+
+  {% if t.model_answer %}
+  <section class="card model-answer" data-model-answer hidden aria-labelledby="{{ t.id }}-model-title">
+    <h3 id="{{ t.id }}-model-title">A model answer</h3>
+    <div class="prose" data-model-lines></div>
+  </section>
+  {% endif %}
+</section>
+{% endfor %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

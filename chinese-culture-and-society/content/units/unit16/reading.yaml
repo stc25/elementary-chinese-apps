@@ -1,0 +1,394 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 从老茶馆到新茶饮, en: "From old teahouses to new tea drinks"}
+    lines:
+      - zh: 在杭州，喝茶不只是一种习惯，也是一种生活方式。早在南宋，杭州就已经是一座茶馆很多的城市。南宋的杭州叫临安，是当时的首都。宋代的书里记载，临安的大街小巷都有茶馆，有的茶馆还请人来说书、唱曲，客人一边喝茶，一边听故事。可以说，茶馆是古代城市里最热闹的公共空间之一。
+      - zh: 到了近代，茶馆依旧是普通人见面、谈生意、听新闻的地方。老舍的话剧《茶馆》，就通过北京一家茶馆里五十年的变化，写出了一个时代的变化。在成都，人们至今还喜欢在公园的竹林里摆一张竹椅，泡一杯花茶，掏耳朵、打麻将，一坐就是半天。不同的城市，有不同的茶馆文化。
+      - zh: 一千年以后，杭州人依旧爱喝茶。在西湖边的老茶馆里，常常可以看到退休的老人，一壶龙井，一碟瓜子，一坐就是一个上午。他们在这里下棋、聊天、看报纸，有的人几十年来天天都来。一位在茶馆工作了二十多年的服务员说：“这里的很多客人，我都知道他们喜欢喝什么茶、坐哪张桌子。对他们来说，茶馆就像自己家的客厅。”
+      - zh: 不过，跟老人们相比，城里的年轻人更常去的，是另一种“茶馆”：新式茶饮店。这些店一般开在商场和写字楼附近，卖的是加了牛奶、水果或者奶油的茶，样子漂亮，口味也很多。年轻人在手机上点单，十几分钟以后就能取到，很多人还会先拍照发到社交媒体上，然后再喝。据行业报告，近十年来，全国的新式茶饮店已经发展到了几十万家，成了一个很大的产业。
+      - zh: 新茶饮为什么这么受欢迎？一位二十多岁的公司职员说：“一杯奶茶十几块钱，不算太贵，却能让我在忙碌的一天里开心一下。”还有人说，跟朋友一起去排队买一家网红店的新品，本身就是一种社交活动。
+      - zh: 新茶饮的流行，让一些人担心传统的喝茶文化会慢慢消失。一位茶文化研究者认为，传统的喝茶讲究“慢”：泡茶、闻香、品味，都需要时间；而新茶饮讲究的是“快”和“方便”，跟喝咖啡差不多。在她看来，年轻人喝的其实已经不是“茶”，而是一种饮料了。
+      - zh: 但也有人持不同的看法。一位新茶饮品牌的负责人说，很多年轻人正是从奶茶开始，慢慢对茶本身产生了兴趣。现在，不少新茶饮店专门介绍茶叶的产地，用的也是龙井、乌龙、普洱这样的好茶。此外，一些老茶馆也开始改变：有的推出了适合年轻人的新茶点，有的在网上开设了泡茶课，周末的茶艺体验常常很快就约满了。
+      - zh: 由此可见，老茶馆和新茶饮未必是对立的。一个代表着慢生活和老朋友，一个代表着快节奏和新潮流；一个在西湖边，一个在写字楼下。也许，正是因为有了这两种“茶馆”，杭州人的茶文化才既有历史，又有活力。
+    pinyin_overrides: {说书: shuō shū, 唱曲: chàng qǔ, 一碟: yì dié, 一坐就是: yí zuò jiù shì, 下棋: xià qí, 点单: diǎn dān, 奶油: nǎi yóu, 闻香: wén xiāng, 品味: pǐn wèi, 普洱: pǔ ěr, 约满了: yuē mǎn le, 快节奏: kuài jié zòu, 正是: zhèng shì}
+    glosses:
+      - [南宋, Nán Sòng, "the Southern Song (1127–1279)"]
+      - [临安, Lín'ān, "Lin'an (old name of Hangzhou)"]
+      - [记载, jìzǎi, "to record"]
+      - [大街小巷, dà jiē xiǎo xiàng, "streets and alleys"]
+      - [说书, shuōshū, storytelling]
+      - [唱曲, chàng qǔ, "to sing songs"]
+      - [公共空间, gōnggòng kōngjiān, "public space"]
+      - [壶, hú, "pot (measure word)"]
+      - [碟, dié, "small plate"]
+      - [瓜子, guāzǐ, "melon seeds"]
+      - [下棋, xià qí, "to play chess"]
+      - [客厅, kètīng, "living room"]
+      - [茶饮, chá yǐn, "tea drinks"]
+      - [商场, shāngchǎng, "shopping centre"]
+      - [写字楼, xiězìlóu, "office building"]
+      - [奶油, nǎiyóu, cream]
+      - [口味, kǒuwèi, flavour]
+      - [点单, diǎn dān, "to order"]
+      - [社交媒体, shèjiāo méitǐ, "social media"]
+      - [行业, hángyè, industry]
+      - [产业, chǎnyè, industry]
+      - [消失, xiāoshī, "to disappear"]
+      - [闻香, wén xiāng, "to smell the aroma"]
+      - [品味, pǐnwèi, "to savour"]
+      - [饮料, yǐnliào, "(soft) drink"]
+      - [持, chí, "to hold (a view)"]
+      - [品牌, pǐnpái, brand]
+      - [产地, chǎndì, "place of origin"]
+      - [普洱, pǔ'ěr, "Pu'er tea"]
+      - [茶点, chádiǎn, "snacks served with tea"]
+      - [茶艺, cháyì, "tea ceremony; tea art"]
+      - [约满, yuē mǎn, "fully booked"]
+      - [对立, duìlì, "opposed"]
+      - [节奏, jiézòu, rhythm]
+      - [潮流, cháoliú, trend]
+      - [活力, huólì, vitality]
+    checked: [普通人, 的竹林, 里摆, 张竹椅, 泡一, 掏耳朵, 耳朵, 麻将, 职员, 不算, 忙碌, 新品, 社交, 热闹, 聊天, 多年, 城里, 是另, 新式, 附近, 拍照, 担心, 传统, 研究, 泡茶, 负责人, 本身, 兴趣, 乌龙, 推出, 开设, 了泡, 未必, 新潮, 才既, 历史, 怎样泡, 根据, 自在, 熟悉, 说法]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {zh: 这篇文章主要讲的是什么？}
+        options: [杭州的老茶馆和新式茶饮店, 怎样泡一壶好的龙井茶, 南宋的首都临安]
+        answer: 0
+        units: [1, 4]
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {zh: 根据第一段，南宋临安的茶馆有什么特点？}
+        options: [很多，客人可以一边喝茶一边听故事, 很少，只有当官的人才能去, 只卖龙井茶]
+        answer: 0
+        units: [1, 7]
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {zh: 茶馆服务员说“茶馆就像自己家的客厅”，意思是什么？}
+        options: [老客人在茶馆里觉得很自在、很熟悉, 茶馆的桌子和客厅的一样, 客人可以在茶馆里住]
+        answer: 0
+        units: [1]
+      - id: r1-q4
+        type: true_false
+        statement: {zh: 那位茶文化研究者认为，年轻人喝的新茶饮跟传统的茶是一样的。}
+        answer: false
+        units: [1, 12]
+        grammar: [五31, 四43]
+      - id: r1-q5
+        type: matching
+        prompt: {zh: 根据文章，把说法和人连起来。}
+        pairs: [[茶文化研究者, "traditional tea is about slowness"], [新茶饮品牌的负责人, "milk tea can lead young people to tea itself"], [茶馆服务员, "knows what the regulars like to drink"]]
+        units: [1, 13]
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {zh: 作者最后的看法是什么？}
+        options: [老茶馆和新茶饮可以同时存在，让茶文化更有活力, 新茶饮会让老茶馆完全消失, 年轻人应该少喝奶茶]
+        answer: 0
+        units: [1, 13]
+        grammar: [四56]
+
+  - id: r2
+    kind: narrative
+    title: {zh: 朱自清《匆匆》（改写）, en: "Zhu Ziqing, 'Rushing' (adapted)"}
+    lines:
+      - zh: 朱自清（1898—1948）是现代著名的散文家，他的《背影》《荷塘月色》都被收进了中学语文课本。1922年3月，二十四岁的朱自清写了一篇很短的散文，叫《匆匆》。那时，五四运动刚过去不久，很多年轻人对未来又充满希望，又感到迷茫。下面是这篇散文的改写本，保留了原文的大部分句子。
+      - zh: 燕子去了，有再来的时候；杨柳枯了，有再青的时候；桃花谢了，有再开的时候。但是，聪明的，你告诉我，我们的日子为什么一去不复返呢？——是有人偷了他们吧：那是谁？又藏在什么地方呢？是他们自己逃走了吧：现在又到了哪里呢？
+      - zh: 我不知道他们给了我多少日子；但我的手确实是渐渐空了。在心里默默地算着，八千多日子已经从我手中溜走；像针尖上的一滴水滴在大海里，我的日子滴在时间的河流里，没有声音，也没有影子。我不禁流下了眼泪。
+      - zh: 去的尽管去了，来的尽管来着；去来的中间，又怎样地匆匆呢？早上我起来的时候，小屋里照进两三方斜斜的太阳。太阳他有脚啊，轻轻悄悄地移动了；我也茫茫然跟着旋转。于是——洗手的时候，日子从水盆里过去；吃饭的时候，日子从饭碗里过去；不说话时，便从发呆的双眼前过去。我觉察他去得匆匆了，伸出手去拦他时，他又从我拦着的手边过去。天黑时，我躺在床上，他便轻轻巧巧地从我身上跨过，从我脚边飞去了。等我睁开眼和太阳再见，这又溜走了一日。我捂着脸叹气。但是新来的日子的影子又开始在叹气里闪过了。
+      - zh: 在逃去如飞的日子里，在千门万户的世界里的我能做些什么呢？只有徘徊罢了，只有匆匆罢了。过去的日子像轻烟，被微风吹散了；像薄雾，被早上的太阳蒸发了。我留下了些什么痕迹呢？我光着身子来到这个世界，转眼间也将光着身子回去吧？但我不甘心，为什么偏要白白走这一趟啊？
+      - zh: 你聪明的，告诉我，我们的日子为什么一去不复返呢？
+    pinyin_overrides: {朱自清: Zhū Zì qīng, 荷塘月色: Hé táng yuè sè, 匆匆: cōng cōng, 迷茫: mí máng, 杨柳: yáng liǔ, 枯了: kū le, 再青: zài qīng, 谢了: xiè le, 一去不复返: yí qù bú fù fǎn, 藏在: cáng zài, 渐渐: jiàn jiàn, 默默地: mò mò de, 溜走: liū zǒu, 针尖: zhēn jiān, 一滴水: yì dī shuǐ, 两三方: liǎng sān fāng, 斜斜的: xié xié de, 轻轻悄悄地: qīng qīng qiāo qiāo de, 茫茫然: máng máng rán, 旋转: xuán zhuǎn, 发呆: fā dāi, 觉察: jué chá, 去得: qù de, 拦: lán, 轻轻巧巧地: qīng qīng qiǎo qiǎo de, 跨过: kuà guò, 捂着: wǔ zhe, 叹气: tàn qì, 千门万户: qiān mén wàn hù, 徘徊: pái huái, 薄雾: bó wù, 蒸发: zhēng fā, 痕迹: hén jì, 光着: guāng zhe, 不甘心: bù gān xīn, 一趟: yí tàng}
+    glosses:
+      - [朱自清, Zhū Zìqīng, "Zhu Ziqing (1898–1948)"]
+      - [散文家, sǎnwénjiā, essayist]
+      - [背影, bèiyǐng, "'My Father's Back'"]
+      - [荷塘月色, Hétáng Yuèsè, "'Moonlight over the Lotus Pond'"]
+      - [匆匆, cōngcōng, "hurried; rushing"]
+      - [迷茫, mímáng, "lost; confused"]
+      - [改写本, gǎixiěběn, "adapted version"]
+      - [保留, bǎoliú, "to keep"]
+      - [原文, yuánwén, "the original text"]
+      - [燕子, yànzi, swallow]
+      - [杨柳, yángliǔ, willows]
+      - [枯, kū, "to wither"]
+      - [青, qīng, green]
+      - [桃花, táohuā, "peach blossom"]
+      - [谢, xiè, "(of flowers) to fade"]
+      - [一去不复返, yí qù bú fù fǎn, "gone, never to return"]
+      - [偷, tōu, "to steal"]
+      - [藏, cáng, "to hide"]
+      - [逃走, táozǒu, "to run away"]
+      - [确实, quèshí, indeed]
+      - [渐渐, jiànjiàn, gradually]
+      - [默默, mòmò, silently]
+      - [溜走, liūzǒu, "to slip away"]
+      - [针尖, zhēnjiān, "tip of a needle"]
+      - [滴, dī, "a drop; to drip"]
+      - [河流, héliú, river]
+      - [影子, yǐngzi, shadow]
+      - [眼泪, yǎnlèi, tears]
+      - [方, fāng, "(measure word for squares of light)"]
+      - [斜, xié, slanting]
+      - [悄悄, qiāoqiāo, quietly]
+      - [移动, yídòng, "to move"]
+      - [茫茫然, mángmángrán, "at a loss"]
+      - [旋转, xuánzhuǎn, "to turn round"]
+      - [水盆, shuǐpén, "washbasin"]
+      - [发呆, fādāi, "to stare blankly"]
+      - [觉察, juéchá, "to notice"]
+      - [伸, shēn, "to stretch out"]
+      - [拦, lán, "to stop; to hold back"]
+      - [躺, tǎng, "to lie down"]
+      - [轻巧, qīngqiǎo, light]
+      - [跨, kuà, "to step over"]
+      - [睁, zhēng, "to open (eyes)"]
+      - [捂, wǔ, "to cover"]
+      - [叹气, tànqì, "to sigh"]
+      - [闪, shǎn, "to flash"]
+      - [千门万户, qiān mén wàn hù, "countless households"]
+      - [徘徊, páihuái, "to wander; to hesitate"]
+      - [轻烟, qīngyān, "wisp of smoke"]
+      - [微风, wēifēng, breeze]
+      - [吹散, chuīsàn, "to blow away"]
+      - [薄雾, bówù, "thin mist"]
+      - [蒸发, zhēngfā, "to evaporate"]
+      - [痕迹, hénjì, trace]
+      - [转眼间, zhuǎnyǎn jiān, "in the blink of an eye"]
+      - [甘心, gānxīn, "to be reconciled to"]
+      - [偏, piān, "of all things; insistently"]
+      - [白白, báibái, "in vain"]
+      - [趟, tàng, "(measure word for trips)"]
+    checked: [中学语文, 著名, 中学语, 语文, 多年, 未来, 聪明, 不知, 小屋, 饭碗, 出手, 在逃, 去如, 做些, 了些, 身子, 也将, 风景, 根据, 担心]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {zh: 《匆匆》主要写的是什么？}
+        options: [时间过得很快，一去不复返, 作者和父亲的故事, 春天的风景]
+        answer: 0
+        units: [10]
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {zh: 第一段里，燕子、杨柳和桃花跟“我们的日子”有什么不同？}
+        options: [它们走了还会再来，日子却不会回来, 它们都在春天出现, 它们都被人偷走了]
+        answer: 0
+        units: [9, 10]
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {zh: “八千多日子”大概是多少年？}
+        options: [二十多年, 八年, 八十多年]
+        answer: 0
+        units: [4, 10]
+        grammar: [四61]
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {zh: 作者用“针尖上的一滴水滴在大海里”说明什么？}
+        options: [他的日子很少，消失得没有声音、没有影子, 大海里的水越来越多, 他不喜欢下雨]
+        answer: 0
+        units: [10]
+        grammar: [四21]
+      - id: r2-q5
+        type: true_false
+        statement: {zh: 在第四段里，作者想用手拦住时间，可是没有成功。}
+        answer: true
+        units: [10]
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {zh: 根据第一段的介绍，作者写这篇散文的时候，很多年轻人的心情是怎样的？}
+        options: [又充满希望，又感到迷茫, 非常高兴，没有担心, 很生气]
+        answer: 0
+        units: [11]
+
+  - id: r3
+    kind: notice
+    title: {zh: 街道通知：“我们的节日·春节”系列活动, en: "Sub-district notice: Spring Festival events"}
+    lines:
+      - zh: 关于举办2027年“我们的节日·春节”系列活动的通知
+      - zh: 各社区居委会、辖区各单位及广大居民：
+      - zh: 为进一步弘扬中华优秀传统文化，丰富居民的精神文化生活，营造欢乐、祥和、文明的节日氛围，依照区里的统一安排，桂花街道将于2027年1月30日至2月20日举办“我们的节日·春节”系列活动。现将有关事项通知如下：
+      - zh: 一、写春联、送福字。1月30日（星期六）上午9点到12点，在街道文化中心一楼大厅举办。邀请区书法协会的书法家现场为居民写春联、写“福”字，免费赠送。欢迎小朋友在书法家的指导下，自己动手写一个“福”字。
+      - zh: 二、“邻里年夜饭”。2月3日（星期三）下午，各社区组织志愿者和居民一起包饺子，并为辖区内的独居老人和困难家庭送上饺子和年货。凡是愿意参加的居民，都可以向所在社区的居委会报名。
+      - zh: 三、非遗展示。2月7日至2月9日（正月初二至初四），每天上午10点到下午4点，在桂花公园举办剪纸、糖画、捏面人等非物质文化遗产项目的展示和体验活动。
+      - zh: 四、元宵猜灯谜。2月20日（正月十五）晚上6点半到8点半，在桂花公园举办元宵灯会，设置灯谜一百余条，猜中者可领取小礼品。
+      - zh: 五、报名方式：第一项和第三项无需报名；第二项请向所在社区报名；第四项请通过“桂花街道”微信小程序提前预约，每场限三百人，约满为止。
+      - zh: 六、注意事项：本街道全部位于烟花爆竹禁放区内，请广大居民自觉遵守有关规定，不燃放烟花爆竹。参加活动时请注意安全，老人和儿童请由家人陪同。活动如因天气等原因调整，将另行通知。
+      - zh: 联系人：街道文化中心　李老师
+      - zh: 桂花街道办事处　2027年1月18日
+    pinyin_overrides: {辖区: xiá qū, 弘扬: hóng yáng, 营造: yíng zào, 祥和: xiáng hé, 氛围: fēn wéi, 将于: jiāng yú, 春联: chūn lián, 赠送: zèng sòng, 邻里: lín lǐ, 年夜饭: nián yè fàn, 独居: dú jū, 年货: nián huò, 正月: zhēng yuè, 剪纸: jiǎn zhǐ, 糖画: táng huà, 捏面人: niē miàn rén, 元宵: yuán xiāo, 灯谜: dēng mí, 灯会: dēng huì, 一百余条: yì bǎi yú tiáo, 猜中者: cāi zhòng zhě, 无需: wú xū, 约满为止: yuē mǎn wéi zhǐ, 烟花爆竹: yān huā bào zhú, 禁放区: jìn fàng qū, 燃放: rán fàng, 另行: lìng xíng}
+    glosses:
+      - [举办, jǔbàn, "to hold (an event)"]
+      - [系列, xìliè, series]
+      - [辖区, xiáqū, "area under the sub-district's administration"]
+      - [单位, dānwèi, "work unit; organisation"]
+      - [弘扬, hóngyáng, "to promote"]
+      - [优秀, yōuxiù, excellent]
+      - [精神文化生活, jīngshén wénhuà shēnghuó, "cultural life"]
+      - [营造, yíngzào, "to create (an atmosphere)"]
+      - [祥和, xiánghé, "peaceful and happy"]
+      - [文明, wénmíng, civilised]
+      - [氛围, fēnwéi, atmosphere]
+      - [街道, jiēdào, "sub-district"]
+      - [将, jiāng, "will"]
+      - [现将有关事项通知如下, xiàn jiāng yǒuguān shìxiàng tōngzhī rúxià, "the details are as follows"]
+      - [春联, chūnlián, "Spring Festival couplets"]
+      - [大厅, dàtīng, hall]
+      - [协会, xiéhuì, association]
+      - [现场, xiànchǎng, "on the spot"]
+      - [赠送, zèngsòng, "to give as a present"]
+      - [指导, zhǐdǎo, guidance]
+      - [动手, dòngshǒu, "to do it yourself"]
+      - [邻里, línlǐ, neighbours]
+      - [年夜饭, niányèfàn, "New Year's Eve dinner"]
+      - [志愿者, zhìyuànzhě, volunteer]
+      - [独居, dújū, "living alone"]
+      - [困难家庭, kùnnan jiātíng, "families in difficulty"]
+      - [年货, niánhuò, "New Year goods"]
+      - [正月, zhēngyuè, "first month of the lunar year"]
+      - [初二, chū'èr, "second day (of a lunar month)"]
+      - [非物质文化遗产, fēi wùzhì wénhuà yíchǎn, "intangible cultural heritage"]
+      - [剪纸, jiǎnzhǐ, "paper cutting"]
+      - [糖画, tánghuà, "sugar painting"]
+      - [捏面人, niē miànrén, "dough figurine making"]
+      - [体验, tǐyàn, "hands-on experience"]
+      - [元宵, Yuánxiāo, "the Lantern Festival"]
+      - [灯谜, dēngmí, "lantern riddles"]
+      - [灯会, dēnghuì, "lantern fair"]
+      - [设置, shèzhì, "to set up"]
+      - [余, yú, "more than"]
+      - [猜中者, cāizhòngzhě, "those who guess correctly"]
+      - [领取, lǐngqǔ, "to collect"]
+      - [无需, wúxū, "no need"]
+      - [小程序, xiǎochéngxù, "mini-program (in WeChat)"]
+      - [限, xiàn, "to be limited to"]
+      - [约满为止, yuē mǎn wéi zhǐ, "until fully booked"]
+      - [注意事项, zhùyì shìxiàng, "points to note"]
+      - [位于, wèiyú, "to be located in"]
+      - [烟花爆竹, yānhuā bàozhú, "fireworks and firecrackers"]
+      - [禁放区, jìnfàngqū, "area where fireworks are banned"]
+      - [自觉, zìjué, "of one's own accord"]
+      - [遵守, zūnshǒu, "to observe (rules)"]
+      - [燃放, ránfàng, "to set off"]
+      - [陪同, péitóng, "to accompany"]
+      - [另行通知, lìngxíng tōngzhī, "further notice will be given"]
+      - [办事处, bànshìchù, office]
+    checked: [活动如因, 关于, 单位及, 传统, 桂花, 日至, 邀请, 免费, 所在, 非遗, 初二至, 天上午, 项目, 元宵猜, 礼品, 一项, 三项, 二项, 四项, 预约, 有关, 儿童, 活动如, 如因, 学会]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {zh: 这份通知是谁发的？}
+        options: [桂花街道办事处, 区书法协会, 桂花公园]
+        answer: 0
+        units: [14]
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {zh: 举办这些活动的主要目的是什么？}
+        options: [弘扬传统文化，让居民过一个快乐的节日, 让居民学会书法, 卖年货]
+        answer: 0
+        units: [14, 2]
+        grammar: [五14]
+      - id: r3-q3
+        type: matching
+        prompt: {zh: 把活动和地点或时间连起来。}
+        pairs: [[写春联、送福字, "Saturday morning, culture centre"], [非遗展示, "2nd to 4th day of the first lunar month, in the park"], [元宵猜灯谜, "15th day of the first lunar month, in the evening"]]
+        units: [2, 8]
+      - id: r3-q4
+        type: true_false
+        statement: {zh: 想参加“邻里年夜饭”的居民，要通过微信小程序报名。}
+        answer: false
+        units: [14, 5]
+        grammar: [六51]
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {zh: 关于元宵灯会，下面哪一项是对的？}
+        options: [最多三百人，要提前预约, 不用报名，人数不限, 只有小朋友可以参加]
+        answer: 0
+        units: [14]
+      - id: r3-q6
+        type: multiple_choice
+        prompt: {zh: 通知对居民有什么要求？}
+        options: [不放烟花爆竹，老人和儿童要有家人陪同, 每家都要包饺子, 每个人都要写一个“福”字]
+        answer: 0
+        units: [14, 4]
+
+  - id: r4
+    kind: message
+    title: {zh: 论坛：为什么年轻人这么爱逛博物馆？, en: "Forum: Why do young people love museums so much?"}
+    lines:
+      - zh: 【小鹿（楼主）】上周末想带朋友去省博物馆，结果提前三天就约不到票了！进去以后发现，排队的几乎都是二三十岁的年轻人，很多人穿着汉服拍照，文创商店里的“文物雪糕”也卖光了。我记得小时候，博物馆是学校组织才会去的地方，又安静又无聊。到底是什么时候开始，博物馆变成了年轻人的“网红打卡地”？大家怎么看？
+      - zh: 【历史迷】我觉得跟电视和网络有很大的关系。2017年有一个电视节目叫《国家宝藏》，每一件文物都有一个故事，讲得特别好看。从那以后，我身边很多朋友开始对文物感兴趣。再加上这几年“国潮”流行，年轻人对传统文化越来越有认同感，觉得古代的东西不但不老土，反而很酷。
+      - zh: 【博物馆讲解员】我在一家市博物馆做讲解员。这几年，来听讲解的年轻人确实越来越多了。为了吸引他们，博物馆也想了很多办法：晚上开放的“博物馆奇妙夜”、用手机扫一扫就能听的语音导览，还有根据文物设计的文创产品。说实话，有的年轻人一开始只是为了文创雪糕来的，可是吃完雪糕，也会进去看一看。
+      - zh: 【打工人阿杰】说个实际的原因：便宜！从2008年开始，全国大部分的博物馆都免费开放了。周末想出去玩儿，看电影要几十块，吃顿饭要一两百，去博物馆一分钱都不用花，还有空调。对我们这些刚工作的人来说，这是最划算的约会地点了。
+      - zh: 【一只猫】我泼点冷水。很多人去博物馆，其实只是为了拍照发朋友圈。我上次在一件青铜器前面等了十分钟，前面的人一直在自拍，根本没看展品。这样的“博物馆热”，到底有多少是对文化的热爱，有多少只是跟风？
+      - zh: 【退休的王老师】我是一名退休的历史老师，看了大家的讨论很高兴。拿拍照来说，我觉得也不一定是坏事。有的年轻人一开始只是来拍照，后来慢慢开始看说明、听讲解，甚至去读历史书。兴趣总是一步一步培养起来的。当然，博物馆也应该多想想，怎样让大家不只是“打卡”，而是真正看懂文物。
+      - zh: 【在伦敦读书的小林】说说英国的情况。英国的国家博物馆大部分也是免费的，周末同样有很多年轻人。不过，跟国内相比，这里的人好像拍照少一些，更多的人是坐在展品前面画画、看说明。也许这跟习惯有关，也可能只是因为这里人没有那么多，不用排队。
+      - zh: 【小鹿（楼主）】谢谢大家！总的来说，原因好像有好几个：电视节目和“国潮”让文物变“酷”了，免费开放让大家去得起，社交媒体也让博物馆变成了一种时尚。至于是热爱还是跟风，可能每个人都不一样吧。下次我要早一点儿预约，好好看看展品，不只是拍照了！
+    pinyin_overrides: {还有空调: hái yǒu kōng tiáo, 楼主: lóu zhǔ, 省博物馆: shěng bó wù guǎn, 约不到: yuē bú dào, 汉服: hàn fú, 文创: wén chuàng, 雪糕: xuě gāo, 网红: wǎng hóng, 打卡地: dǎ kǎ dì, 历史迷: lì shǐ mí, 国家宝藏: Guó jiā Bǎo zàng, 老土: lǎo tǔ, 阿杰: Ā jié, 一两百: yì liǎng bǎi, 划算: huá suàn, 泼点冷水: pō diǎn lěng shuǐ, 青铜器: qīng tóng qì, 自拍: zì pāi, 跟风: gēn fēng, 讲解: jiǎng jiě, 培养: péi yǎng, 去得起: qù de qǐ}
+    glosses:
+      - [楼主, lóuzhǔ, "the person who started the thread"]
+      - [省博物馆, shěng bówùguǎn, "provincial museum"]
+      - [约, yuē, "to book"]
+      - [汉服, Hànfú, "Han-style clothing"]
+      - [文创, wénchuàng, "cultural and creative (products)"]
+      - [文物, wénwù, "cultural relic"]
+      - [雪糕, xuěgāo, "ice cream bar"]
+      - [网红打卡地, wǎnghóng dǎkǎdì, "trendy place to take photos"]
+      - [历史迷, lìshǐmí, "history fan"]
+      - [国家宝藏, Guójiā Bǎozàng, "National Treasure (TV programme)"]
+      - [国潮, guócháo, "'China chic'"]
+      - [认同感, rèntónggǎn, "sense of identity"]
+      - [老土, lǎotǔ, "old-fashioned; uncool"]
+      - [酷, kù, cool]
+      - [实际, shíjì, practical]
+      - [免费开放, miǎnfèi kāifàng, "free admission"]
+      - [划算, huásuàn, "good value"]
+      - [约会, yuēhuì, date]
+      - [泼冷水, pō lěngshuǐ, "to pour cold water on"]
+      - [朋友圈, péngyouquān, "WeChat Moments"]
+      - [青铜器, qīngtóngqì, "bronze vessel"]
+      - [自拍, zìpāi, "to take selfies"]
+      - [展品, zhǎnpǐn, exhibit]
+      - [热爱, rè'ài, "deep love"]
+      - [跟风, gēnfēng, "to follow the crowd"]
+      - [讲解, jiǎngjiě, "guided explanation"]
+      - [培养, péiyǎng, "to cultivate"]
+      - [去得起, qù de qǐ, "can afford to go"]
+      - [时尚, shíshàng, fashion]
+      - [至于, zhìyú, "as for"]
+    checked: [奇妙, 手机扫, 一扫, 语音, 语音导览, 根据, 产品, 说实话, 小林, 免费, 有关, 小鹿, 上周末, 穿着, 拍照, 无聊, 网络, 感兴趣, 传统, 打工人阿杰, 我泼, 冷水, 历史, 坏事, 听讲解, 甚至, 兴趣, 总的来说, 社交, 预约, 帖子, 多年]
+    exercises:
+      - id: r4-q1
+        type: multiple_choice
+        prompt: {zh: 楼主为什么发这个帖子？}
+        options: [她发现去博物馆的年轻人很多，想知道原因, 她想卖博物馆的门票, 她觉得博物馆太无聊了]
+        answer: 0
+        units: [5, 12]
+      - id: r4-q2
+        type: matching
+        prompt: {zh: 把人和他们的看法连起来。}
+        pairs: [[历史迷, "TV programmes and 'China chic' made relics cool"], [打工人阿杰, "museums are free, so they are good value"], [一只猫, "many visitors only come for photos"], [退休的王老师, "interest can start with photos and grow"]]
+        units: [5, 12]
+      - id: r4-q3
+        type: true_false
+        statement: {zh: “历史迷”认为，很多年轻人觉得古代的东西很老土。}
+        answer: false
+        units: [12]
+        grammar: [六45]
+      - id: r4-q4
+        type: multiple_choice
+        prompt: {zh: 下面哪一句说的是事实，不是看法？}
+        options: [从2008年开始，大部分博物馆免费开放了, 古代的东西很酷, 很多人去博物馆只是跟风]
+        answer: 0
+        units: [3, 12]
+      - id: r4-q5
+        type: multiple_choice
+        prompt: {zh: 王老师说“兴趣总是一步一步培养起来的”，他的意思是什么？}
+        options: [开始只是拍照的人，以后也可能对文物真正感兴趣, 年轻人不应该拍照, 博物馆应该收门票]
+        answer: 0
+        units: [3, 15]
+        grammar: [五29]
+      - id: r4-q6
+        type: multiple_choice
+        prompt: {zh: 楼主最后的总结是什么？}
+        options: [原因有好几个，至于是热爱还是跟风，每个人不一样, 年轻人去博物馆都是为了拍照, 博物馆应该不让人拍照]
+        answer: 0
+        units: [5, 12]

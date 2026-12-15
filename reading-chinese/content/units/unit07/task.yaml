@@ -1,0 +1,44 @@
+tasks:
+  - id: t1
+    title: {en: "Reading notes on an opinion piece"}
+    text: r1
+    task:
+      en: |
+        You are preparing for a seminar on graduate employment in China and keep reading notes in English.
+        Write notes on Lin Yuan's opinion piece (Text 1):
+
+        - **the writer's thesis**, in one sentence;
+        - **two reasons** the writer gives, with the evidence for each, if there is any;
+        - **the counter-argument** the writer admits, and how it is answered;
+        - **your view**: how well is the case argued? Is the evidence enough for the conclusion? What is
+          missing?
+
+        Notes may be in short sentences or bullet points.
+    length: {min: 90, max: 220}
+    rubric: analysis
+    key_points:
+      - {id: k1, en: "Thesis: fewer postgraduate applicants and more civil-service applicants show young people making more rational choices, not losing the will to work; society should offer jobs that are both promising and secure."}
+      - {id: k2, en: "Reason 1: a master's no longer gives a clear job-market advantage, so working first is sensible; giving up the exam is not giving up learning (evidence: applicant figures, 4.74m in 2023 down to 3.88m in 2025; the rest is assertion)."}
+      - {id: k3, en: "Reason 2: wanting a secure job is normal when growth is slowing and firms are cutting jobs; civil service is public service, not a lack of ambition."}
+      - {id: k4, en: "Concession: millions competing for tens of thousands of posts wastes talent, and some apply without knowing the job; answer: the cause lies in other jobs not being attractive enough."}
+      - {id: k5, en: "Evaluation: e.g. the figures show the trend but not the reasons; no survey of why people choose; 'more rational' is an interpretation; the conclusion is a reasonable proposal but vague."}
+    model_answer:
+      en: |
+        **Thesis:** The fall in postgraduate applicants and the rise in civil-service applicants show that
+        young graduates are choosing more rationally, not that they have stopped trying; instead of
+        blaming them, society should create more jobs that offer both prospects and security.
+
+        **Reason 1:** A master's no longer gives a clear advantage in the job market, so working first and
+        deciding later is sensible. Evidence: applications fell from 4.74 million (2023) to 3.88 million
+        (2025). The claim about the job market itself is not supported with data.
+
+        **Reason 2:** Valuing job security is normal when growth is slowing and some industries are
+        cutting jobs; civil service is also a form of public service.
+
+        **Counter-argument:** Millions competing for under 40,000 posts wastes talent, and some apply
+        without knowing what the job involves. Answer: the real cause is that other jobs are not
+        attractive enough.
+
+        **My view:** Clear and balanced, but thin on evidence. The figures show what is happening, not why;
+        a survey of graduates' reasons would help. "More rational" is the writer's interpretation, and the
+        conclusion is sensible but does not say how such jobs could be created.

@@ -1,0 +1,50 @@
+items:
+  - id: cl1
+    zh: 多乎哉？不多也。
+    source: {zh: 《论语·子罕》；鲁迅《孔乙己》, en: "Analects, 'Zihan'; Lu Xun, 'Kong Yiji'"}
+    modern: {zh: 多吗？不多啊。, en: "Many? Not many at all."}
+    note: |
+      In the *Analects*, Confucius uses these words about a gentleman's skills: does a gentleman need many
+      skills? No, not many. Lu Xun puts them into the mouth of Kong Yiji, who says them about his last few
+      beans while the children wait for more. The joke is bitter: the poor scholar can only answer a child
+      in the language of the classics, which nobody around him needs any more.
+
+      「乎」 marks a question, like 「吗」; 「哉」 is an exclamation, adding emphasis; 「也」 marks a
+      statement. So 「多乎哉？」 is a questioning "Many?!" and 「不多也」 a firm "not many".
+    words:
+      - [乎, hū, "(question particle, like 吗)"]
+      - [哉, zāi, "(exclamation particle)"]
+      - [也, yě, "(final particle of statement)"]
+  - id: cl2
+    zh: 书中自有黄金屋，书中自有颜如玉。
+    source: {zh: 传为宋真宗《劝学诗》, en: "Attributed to Emperor Zhenzong of Song, 'Exhortation to Study'"}
+    modern: {zh: 书里自然有黄金做的房子，书里自然有美丽的女子。, en: "In books there are houses of gold; in books there are faces like jade."}
+    note: |
+      For a thousand years, passing the imperial examinations was the way to wealth and an official post,
+      and this couplet promised young men that study would bring them money and a beautiful wife. Today it
+      is quoted half-jokingly to encourage reading. Kong Yiji is the other side of the story: he studied all
+      his life and got nothing.
+
+      「自」 is "naturally, of itself"; 「黄金」 is gold; 「颜」 is "face"; 「如」 is "like"; 「玉」 is jade,
+      a common image for beauty.
+    words:
+      - [自, zì, "naturally; of itself"]
+      - [黄金, huángjīn, gold]
+      - [颜, yán, face]
+      - [如, rú, like]
+      - [玉, yù, jade]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "In 多乎哉？不多也, which word works like modern 吗?"}
+    options: [乎, 也, 多]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {en: "Why is it funny, and sad, that Kong Yiji says 多乎哉？不多也 to the children?"}
+    options: [他只会用古书里的话说话，可是孩子们听不懂, 他想要孩子们的钱, 他不喜欢孩子]
+    answer: 0
+  - id: cl-q3
+    type: true_false
+    statement: {zh: “书中自有黄金”的意思是：读书可以让人有钱。}
+    answer: true

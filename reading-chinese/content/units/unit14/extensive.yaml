@@ -1,0 +1,565 @@
+texts:
+  - id: e1
+    kind: article
+    genre: "An introduction to a historian and his book (course-written)"
+    title: {zh: 司马迁和《史记》, en: "Sima Qian and the Records of the Grand Historian"}
+    source: "Written for the course. The quotations are from 司马迁《报任安书》 and 《太史公自序》 (public domain)."
+    before: |
+      An introduction of the kind found at the front of a modern selection from the 《史记》. Read it for
+      gist: who was Sima Qian, why did he write the book, and how is it organised? Two famous lines from
+      his letter to Ren An are quoted; notice how the writer explains them.
+    lines:
+      - {zh: 司马迁和《史记》, heading: true}
+      - zh: 在中国，几乎每个读过中学的人都知道司马迁。他写的《史记》是中国第一部纪传体通史，记录了从传说中的黄帝到汉武帝时期大约三千年的历史。两千多年来，《史记》不仅是历史学家必读的经典，也是文学家学习的榜样。今天汉语里的许多成语，如“完璧归赵”“负荆请罪”“破釜沉舟”“四面楚歌”，都出自这部书。
+      - zh: 司马迁大约生于公元前145年，父亲司马谈是汉朝的太史令，负责管理国家的图书和记录天文历法。司马迁从小读书，十岁就能读古文。二十岁那年，他离开长安，到全国各地旅行，访问古代人物生活过的地方，收集民间流传的故事。这次旅行对他后来写《史记》有很大的帮助：书中很多生动的细节，就来自他在各地的所见所闻。
+      - zh: 司马谈去世前，拉着儿子的手说，自己一直想写一部完整的历史，可惜没有完成，希望儿子能继承他的事业。几年以后，司马迁也当上了太史令，开始阅读朝廷收藏的大量文献，为写书做准备。
+      - zh: 然而，就在写书的过程中，司马迁遇到了一生中最大的不幸。公元前99年，将军李陵带兵与匈奴作战，兵败投降。汉武帝非常愤怒，朝中大臣也纷纷批评李陵。只有司马迁认为李陵平时为人很好，这次是因为兵力太少才失败的，也许将来还会找机会报答国家。汉武帝认为他在为李陵说话，把他关进监狱，判了宫刑。
+      - zh: 对一个读书人来说，这是极大的耻辱。司马迁曾经想过自杀，但他想到书还没有写完，便决定忍受下来。后来他在给朋友任安的信中解释了自己的选择：“人固有一死，或重于泰山，或轻于鸿毛，用之所趋异也。”意思是说，人总有一死，有的人死得比泰山还重，有的人死得比鸿毛还轻，这是因为他们追求的东西不同。在他看来，如果就这样死了，就像“九牛亡一毛”，对世界没有任何意义；只有完成《史记》，他的生命才有价值。这句话后来成了中国人最常引用的名言之一。
+      - zh: 经过十几年的努力，司马迁终于完成了这部五十多万字的巨著。全书共一百三十篇，分为五个部分：“本纪”记帝王，“世家”记诸侯，“列传”记各种人物，“表”是大事年表，“书”记录制度、经济和天文等。其中最有名的是列传：书中不仅有帝王将相，也有商人、医生、刺客、游侠等普通人。这种以人物为中心写历史的方法，叫作“纪传体”，后来成了中国历代正史的标准体例。
+      - zh: 司马迁写《史记》的目的，用他自己的话来说，是“究天人之际，通古今之变，成一家之言”：研究天和人的关系，弄清从古到今的变化，形成自己独立的看法。他在每篇的最后常常加上一段“太史公曰”，直接发表自己的评论。他敢于写出帝王的缺点，也对失败的英雄表示同情。项羽最后失败了，但司马迁把他写进了专门记录帝王的“本纪”；孔子不是诸侯，却被写进了“世家”。
+      - zh: 当然，《史记》也不是没有问题。书中有些对话和细节，司马迁不可能亲眼看到或亲耳听到，很可能是根据传说写成的，甚至带有文学想象。因此，现代历史学家在使用《史记》时，常常会把它与考古发现和其他文献对比，判断哪些内容可信，哪些需要怀疑。但这并没有降低《史记》的价值：鲁迅称它为“史家之绝唱，无韵之离骚”，意思是说，它既是最好的历史著作，又是一部没有韵律的伟大诗篇。
+      - zh: 本单元接下来的两篇文章，用现代汉语重新讲述了《史记》中的两个故事。读的时候，你可以注意故事中出现的成语，想一想它们原来的意思和今天的用法有什么不同。
+    pinyin_overrides: {称它为: chēng tā wéi}
+    glosses:
+      - [司, "Sī", "(司马迁) Sima Qian (c. 145–86 BC)"]
+      - [迁, "qiān", "(司马迁) Sima Qian"]
+      - [几乎, "jīhū", "almost"]
+      - [纪, "jì", "(纪传体) annals-biography form"]
+      - [体, "tǐ", "form, style"]
+      - [史, "shǐ", "history (通史: general history)"]
+      - [帝, "dì", "emperor (黄帝: the Yellow Emperor)"]
+      - [汉武帝, "Hàn Wǔdì", "Emperor Wu of Han (r. 141–87 BC)"]
+      - [多年来, "duō nián lái", "for many years"]
+      - [必, "bì", "must (必读: required reading)"]
+      - [榜样, "bǎngyàng", "model, example"]
+      - [如, "rú", "such as"]
+      - [璧, "bì", "jade disc"]
+      - [归, "guī", "to return"]
+      - [赵, "Zhào", "the state of Zhao"]
+      - [负, "fù", "to carry on the back"]
+      - [荆, "jīng", "thorny stick"]
+      - [釜, "fǔ", "cooking pot"]
+      - [沉, "chén", "to sink"]
+      - [舟, "zhōu", "boat"]
+      - [面楚, "miàn Chǔ", "(四面楚歌) songs of Chu on all sides"]
+      - [出自, "chūzì", "to come from"]
+      - [令, "lìng", "(太史令) Grand Historian (title)"]
+      - [图书, "túshū", "books"]
+      - [天文, "tiānwén", "astronomy"]
+      - [历, "lì", "calendar"]
+      - [法, "fǎ", "method (历法: calendar system)"]
+      - [文, "wén", "(古文) ancient texts"]
+      - [安, "ān", "(长安) Chang'an, the capital"]
+      - [人物, "rénwù", "figure, person"]
+      - [流传, "liúchuán", "to be handed down"]
+      - [细节, "xìjié", "detail"]
+      - [可惜, "kěxī", "unfortunately"]
+      - [阅读, "yuèdú", "to read"]
+      - [廷, "tíng", "(朝廷) the imperial court"]
+      - [遇到, "yùdào", "to meet with"]
+      - [不幸, "búxìng", "misfortune"]
+      - [李陵, "Lǐ Líng", "Li Ling, a general"]
+      - [兵, "bīng", "troops"]
+      - [匈奴, "Xiōngnú", "the Xiongnu, a northern people"]
+      - [作战, "zuòzhàn", "to fight"]
+      - [败, "bài", "to be defeated"]
+      - [投降, "tóuxiáng", "to surrender"]
+      - [大臣, "dàchén", "minister"]
+      - [纷纷, "fēnfēn", "one after another"]
+      - [为人, "wéirén", "character, conduct"]
+      - [失败, "shībài", "to fail"]
+      - [报答, "bàodá", "to repay"]
+      - [监狱, "jiānyù", "prison"]
+      - [判, "pàn", "to sentence"]
+      - [刑, "xíng", "punishment (宫刑: castration)"]
+      - [极, "jí", "extreme"]
+      - [耻辱, "chǐrǔ", "humiliation"]
+      - [自杀, "zìshā", "suicide"]
+      - [便, "biàn", "then"]
+      - [解释, "jiěshì", "to explain"]
+      - [选择, "xuǎnzé", "choice"]
+      - [固, "gù", "certainly"]
+      - [泰, "Tài", "(泰山) Mount Tai"]
+      - [鸿, "hóng", "(鸿毛) a goose feather"]
+      - [趋异, "qū yì", "what one strives for (趋) differs (异)"]
+      - [追求, "zhuīqiú", "to pursue"]
+      - [看来, "kànlái", "(在他看来) in his view"]
+      - [亡, "wáng", "to lose"]
+      - [名言, "míngyán", "famous saying"]
+      - [之一, "zhī yī", "one of"]
+      - [巨著, "jùzhù", "great work"]
+      - [共, "gòng", "in all"]
+      - [王, "wáng", "king (帝王: emperors and kings)"]
+      - [世, "shì", "(世家) noble houses"]
+      - [诸侯, "zhūhóu", "feudal lords"]
+      - [列, "liè", "(列传) biographies"]
+      - [大事, "dàshì", "major events"]
+      - [相, "xiàng", "minister (将相: generals and ministers)"]
+      - [刺, "cì", "(刺客) assassin"]
+      - [客, "kè", "person"]
+      - [侠, "xiá", "(游侠) knight-errant"]
+      - [普通人, "pǔtōng rén", "ordinary people"]
+      - [体例, "tǐlì", "format"]
+      - [究, "jiū", "to investigate"]
+      - [际, "jì", "relation, boundary"]
+      - [今, "jīn", "now"]
+      - [言, "yán", "words (一家之言: a school of one's own)"]
+      - [研究, "yánjiū", "to study"]
+      - [清, "qīng", "(弄清) to make clear"]
+      - [独立, "dúlì", "independent"]
+      - [加上, "jiāshàng", "to add"]
+      - [公, "gōng", "(太史公) the Grand Historian"]
+      - [评论, "pínglùn", "comment"]
+      - [敢于, "gǎnyú", "to dare to"]
+      - [同情, "tóngqíng", "sympathy"]
+      - [项, "Xiàng", "(项羽) Xiang Yu"]
+      - [羽, "Yǔ", "(项羽) Xiang Yu"]
+      - [孔, "Kǒng", "(孔子) Confucius"]
+      - [却, "què", "but"]
+      - [亲眼, "qīnyǎn", "with one's own eyes"]
+      - [耳, "ěr", "ear (亲耳: with one's own ears)"]
+      - [根据, "gēnjù", "according to"]
+      - [带有, "dàiyǒu", "to have, carry"]
+      - [想象, "xiǎngxiàng", "imagination"]
+      - [可信, "kěxìn", "credible"]
+      - [鲁迅, "Lǔ Xùn", "Lu Xun"]
+      - [绝, "jué", "(绝唱) the finest song"]
+      - [无, "wú", "without"]
+      - [韵, "yùn", "rhyme"]
+      - [骚, "sāo", "(离骚) the Li Sao, a long ancient poem"]
+      - [既, "jì", "both … (and)"]
+      - [韵律, "yùnlǜ", "metre, rhyme"]
+      - [诗, "shī", "poem"]
+      - [讲述, "jiǎngshù", "to tell"]
+    exercises:
+      - id: e1-q1
+        type: sentence_order
+        prompt: {en: "Put the events of Sima Qian's life in order."}
+        sentences: [到全国各地旅行, 父亲去世前要他继承事业, 当上了太史令, 为李陵说话而受到宫刑, 完成了《史记》]
+        checked: [旅行, 父亲, 去世, 继承, 事业, 太史令, 李陵, 宫刑, 完成, 史记]
+      - id: e1-q2
+        type: multiple_choice
+        prompt: {en: "Why did Sima Qian choose to live after his punishment?"}
+        options: ["to finish his history, which would give his life meaning", "because the emperor forgave him", "to take revenge on Li Ling"]
+        answer: 0
+      - id: e1-q3
+        type: multiple_choice
+        prompt: {en: "「人固有一死，或重于泰山，或轻于鸿毛」 What does it mean?"}
+        options: ["Everyone dies, but some deaths weigh more than Mount Tai and some less than a feather.", "Everyone should climb Mount Tai before they die.", "Death is lighter than a feather."]
+        answer: 0
+        checked: [固, 或, 重于, 泰山, 轻于, 鸿毛]
+      - id: e1-q4
+        type: matching
+        prompt: {en: "Match the parts of the Records with their content."}
+        pairs:
+          - [本纪, "emperors and rulers"]
+          - [世家, "noble houses"]
+          - [列传, "biographies of all kinds of people"]
+          - [表, "chronological tables"]
+        checked: [本纪, 世家, 列传, 表]
+      - id: e1-q5
+        type: true_false
+        statement: {en: "The writer says modern historians accept everything in the Records as fact."}
+        answer: false
+        explanation: {en: "Some dialogue and details were probably based on legend; historians compare the book with archaeology and other sources."}
+
+  - id: e2
+    kind: story
+    genre: "A story from the Records retold in modern Chinese"
+    title: {zh: 将相和, en: "The general and the minister (from 《史记·廉颇蔺相如列传》)"}
+    source: "Retold for the course from 《史记·廉颇蔺相如列传》. The classical lines quoted are from the original (public domain)."
+    before: |
+      One of the best-known stories from the Records, retold in modern Chinese as in a Chinese school
+      reader. It gave the language three chengyu: 「完璧归赵」, 「价值连城」 and 「负荆请罪」. Read for the
+      story; at the end, compare the quoted classical lines with the retelling.
+    lines:
+      - {zh: 将相和, heading: true}
+      - zh: 两千多年前的战国时期，中国分为七个国家，其中秦国最强大，常常想办法占领别的国家的土地。赵国是秦国东边的一个国家，国王赵惠文王得到了一块非常珍贵的玉，叫“和氏璧”。
+      - zh: 秦王听说了这件事，就派人给赵王送了一封信，说愿意用十五座城换这块璧。赵王和大臣们商量了很久：如果把璧送去，秦国很可能只拿璧，不给城；如果不送，又怕秦国以此为借口出兵进攻。大家想不出好办法，也找不到一个可以派到秦国去的人。这时，有人推荐了一个叫蔺相如的人，说他既有勇气，又有智慧。
+      - zh: 赵王问蔺相如应该怎么办。蔺相如说：“秦国强，赵国弱，不能不答应。如果秦王得到璧以后不给城，那就是秦国理亏。我愿意带着璧去秦国。如果秦国把城给了赵国，我就把璧留在秦国；如果不给，我一定把璧完整地带回赵国。”
+      - zh: 蔺相如到了秦国，把璧献给秦王。秦王非常高兴，把璧拿给身边的妃子和大臣们看，大家都向他祝贺，却没有人提起十五座城的事。蔺相如看出秦王根本不想给城，就走上前说：“这块璧上有一点小毛病，请让我指给大王看。”秦王把璧交给了他。蔺相如拿着璧，退到一根柱子旁边，生气地说：“赵国诚心诚意地把璧送来，大王却不提给城的事。如果大王一定要逼我，我的头就和这块璧一起撞碎在柱子上！”
+      - zh: 秦王怕他真的把璧撞碎，连忙道歉，并叫人拿来地图，指出要给赵国的十五座城。蔺相如知道这只是做做样子，就说：“和氏璧是天下的宝物，赵王送璧以前，斋戒了五天。大王也应该斋戒五天，举行隆重的仪式，我才能把璧献上。”秦王只好答应了。当天晚上，蔺相如就让随从穿上普通百姓的衣服，带着璧从小路偷偷回到了赵国。
+      - zh: 五天以后，秦王举行了隆重的仪式，请蔺相如献璧。蔺相如说：“秦国从来没有遵守过约定。我怕被大王骗了，对不起赵国，已经派人把璧送回去了。秦国强，赵国弱，如果大王先把十五座城给赵国，赵国怎么敢留着璧不给呢？我知道欺骗大王是死罪，请大王处置吧。”秦王和大臣们你看我，我看你，又生气又无可奈何。秦王想，就算杀了蔺相如，也得不到璧，反而破坏了两国的关系，最后只好按照礼节送他回国。蔺相如回到赵国以后，赵王认为他很能干，让他做了大夫。这就是“完璧归赵”的故事。
+      - zh: 几年以后，秦王又请赵王到渑池相会。在宴会上，秦王请赵王弹瑟，然后让史官记下：“某年某月某日，秦王与赵王会饮，令赵王鼓瑟。”这是在侮辱赵王。蔺相如马上走上前，请秦王为赵王击缶。秦王不肯，蔺相如说：“我离大王只有五步远，如果大王不答应，我就和大王拼命！”秦王只好敲了一下缶。蔺相如也叫赵国的史官记下：“某年某月某日，秦王为赵王击缶。”一直到宴会结束，秦国也没能占到便宜。
+      - zh: 回国以后，赵王认为蔺相如功劳很大，让他做了上卿，地位比大将军廉颇还高。廉颇很不服气，对别人说：“我是赵国的大将，在战场上立了很多大功；蔺相如只不过靠一张嘴，地位却比我高，而且他本来出身低贱。我见到他，一定要当面侮辱他。”
+      - zh: 蔺相如听说以后，就尽量避免和廉颇见面。上朝的时候，他常常说自己病了；有一次在路上远远看见廉颇的车子，他就让自己的车子躲到小巷子里。他手下的人觉得很没面子，纷纷要离开他。蔺相如问他们：“你们看廉将军和秦王比，谁更厉害？”他们说：“当然是秦王。”蔺相如说：“秦王那么厉害，我都敢在朝廷上当面批评他，难道会怕廉将军吗？我想的是：强大的秦国之所以不敢进攻赵国，就是因为有我们两个人在。如果我们两个人斗起来，就像两只老虎打架，总有一只会受伤。我这样做，是把国家的危难放在前面，把个人的恩怨放在后面啊！”
+      - zh: 这些话传到了廉颇耳朵里。廉颇非常惭愧，就脱掉上衣，背上荆条，到蔺相如家去请罪。他说：“我是个粗人，没想到您这么宽宏大量！”蔺相如连忙把他扶起来。从此以后，两人成了生死与共的朋友，一文一武，同心协力地保卫赵国。这就是“负荆请罪”的故事。
+      - zh: 《史记》原文这样写廉颇请罪的一幕：“廉颇闻之，肉袒负荆，因宾客至蔺相如门谢罪。曰：‘鄙贱之人，不知将军宽之至此也。’卒相与欢，为刎颈之交。”短短几句话，写出了一个勇敢、直率、知错就改的将军。蔺相如的那段话，原文是：“吾所以为此者，以先国家之急而后私仇也。”今天人们说“以国家利益为重”，用的正是同一个道理。
+    pinyin_overrides: {蔺相如: lìn xiàng rú, 上当面: shàng dāng miàn, 为刎颈: wéi wěn jǐng, 为重: wéi zhòng, 得不到: dé bu dào}
+    glosses:
+      - [相, "xiàng", "minister"]
+      - [多年, "duō nián", "many years"]
+      - [战, "zhàn", "(战国) the Warring States"]
+      - [秦, "Qín", "the state of Qin"]
+      - [赵, "Zhào", "the state of Zhao"]
+      - [赵惠, "Zhào Huì", "(赵惠文王) King Huiwen of Zhao"]
+      - [文, "wén", "(惠文王) King Huiwen"]
+      - [王, "wáng", "king"]
+      - [珍贵, "zhēnguì", "precious"]
+      - [玉, "yù", "jade"]
+      - [氏璧, "shì bì", "(和氏璧) the jade disc of Mr He"]
+      - [璧, "bì", "jade disc"]
+      - [大臣, "dàchén", "minister"]
+      - [此, "cǐ", "this"]
+      - [借口, "jièkǒu", "excuse"]
+      - [兵, "bīng", "troops"]
+      - [推荐, "tuījiàn", "to recommend"]
+      - [蔺相, "Lìn Xiàng", "(蔺相如) Lin Xiangru"]
+      - [如, "rú", "(蔺相如) Lin Xiangru"]
+      - [既, "jì", "both … (and)"]
+      - [弱, "ruò", "weak"]
+      - [不能不, "bù néng bù", "have to"]
+      - [亏, "kuī", "(理亏) to be in the wrong"]
+      - [地带, "de dài", "(完整地带回) to bring back intact"]
+      - [献, "xiàn", "to present"]
+      - [妃, "fēi", "imperial concubine"]
+      - [祝贺, "zhùhè", "to congratulate"]
+      - [却, "què", "but"]
+      - [提起, "tíqǐ", "to mention"]
+      - [看出, "kànchū", "to see"]
+      - [根, "gēn", "(measure word for long things)"]
+      - [柱子, "zhùzi", "pillar"]
+      - [诚心诚意, "chéngxīn chéngyì", "sincerely"]
+      - [逼, "bī", "to force"]
+      - [撞, "zhuàng", "to smash"]
+      - [碎, "suì", "to pieces"]
+      - [道歉, "dàoqiàn", "to apologise"]
+      - [宝, "bǎo", "treasure"]
+      - [物, "wù", "thing"]
+      - [斋, "zhāi", "to fast"]
+      - [戒, "jiè", "(斋戒) to fast and abstain"]
+      - [隆重, "lóngzhòng", "solemn, grand"]
+      - [当天, "dàngtiān", "that very day"]
+      - [穿上, "chuānshang", "to put on"]
+      - [偷偷, "tōutōu", "secretly"]
+      - [骗, "piàn", "to deceive"]
+      - [欺骗, "qīpiàn", "to deceive"]
+      - [处置, "chǔzhì", "to deal with, punish"]
+      - [无可奈何, "wú kě nài hé", "having no way out"]
+      - [就算, "jiùsuàn", "even if"]
+      - [杀, "shā", "to kill"]
+      - [能干, "nénggàn", "capable"]
+      - [归, "guī", "to return"]
+      - [渑池相, "Miǎnchí xiāng", "(在渑池相会) to meet at Mianchi"]
+      - [宴会, "yànhuì", "banquet"]
+      - [弹, "tán", "to play (an instrument)"]
+      - [瑟, "sè", "se, a zither"]
+      - [史, "shǐ", "(史官) court historian"]
+      - [官, "guān", "official"]
+      - [饮, "yǐn", "to drink"]
+      - [令, "lìng", "to order"]
+      - [鼓, "gǔ", "to play"]
+      - [侮辱, "wǔrǔ", "to insult"]
+      - [击缶, "jī fǒu", "to strike the fou (a clay pot)"]
+      - [不肯, "bù kěn", "unwilling"]
+      - [拼命, "pīnmìng", "to risk one's life"]
+      - [敲, "qiāo", "to strike"]
+      - [缶, "fǒu", "fou, a clay pot"]
+      - [功劳, "gōngláo", "merit"]
+      - [卿, "qīng", "(上卿) high minister"]
+      - [廉, "Lián", "(廉颇) Lian Po, a general"]
+      - [颇, "Pō", "(廉颇) Lian Po"]
+      - [不服气, "bù fúqì", "resentful"]
+      - [立, "lì", "to achieve"]
+      - [功, "gōng", "merit"]
+      - [只不过, "zhǐ búguò", "merely"]
+      - [出身, "chūshēn", "birth, origin"]
+      - [贱, "jiàn", "lowly"]
+      - [当面, "dāngmiàn", "to one's face"]
+      - [避免, "bìmiǎn", "to avoid"]
+      - [远远, "yuǎnyuǎn", "from a distance"]
+      - [躲, "duǒ", "to hide"]
+      - [巷, "xiàng", "lane"]
+      - [面子, "miànzi", "face"]
+      - [纷纷, "fēnfēn", "one after another"]
+      - [厉害, "lìhai", "formidable"]
+      - [廷, "tíng", "(朝廷) the court"]
+      - [上当, "shàng dàng", "(在朝廷上当面) at court, face to face"]
+      - [面, "miàn", "face"]
+      - [之所以, "zhī suǒ yǐ", "the reason why"]
+      - [斗, "dòu", "to fight"]
+      - [虎, "hǔ", "tiger"]
+      - [打架, "dǎjià", "to fight"]
+      - [危, "wēi", "danger (危难: danger)"]
+      - [恩怨, "ēnyuàn", "grievances"]
+      - [耳朵, "ěrduo", "ear"]
+      - [惭愧, "cánkuì", "ashamed"]
+      - [脱, "tuō", "to take off"]
+      - [荆, "jīng", "thorny stick"]
+      - [粗, "cū", "rough (粗人: a rough man)"]
+      - [没想到, "méi xiǎngdào", "did not expect"]
+      - [宽, "kuān", "generous"]
+      - [宏大, "hóngdà", "great"]
+      - [量, "liàng", "capacity (宽宏大量: magnanimous)"]
+      - [扶, "fú", "to help up"]
+      - [从此, "cóngcǐ", "from then on"]
+      - [生死, "shēngsǐ", "life and death"]
+      - [共, "gòng", "together"]
+      - [武, "wǔ", "military"]
+      - [同, "tóng", "together (同心协力: with one heart)"]
+      - [协, "xié", "to cooperate"]
+      - [保卫, "bǎowèi", "to defend"]
+      - [负, "fù", "to carry on the back"]
+      - [幕, "mù", "scene"]
+      - [袒, "tǎn", "to bare (肉袒: bare-backed)"]
+      - [因, "yīn", "through"]
+      - [宾客, "bīnkè", "guests, retainers"]
+      - [至, "zhì", "to arrive"]
+      - [谢, "xiè", "to apologise (谢罪)"]
+      - [鄙, "bǐ", "lowly, mean"]
+      - [不知, "bù zhī", "did not know"]
+      - [至此, "zhì cǐ", "to this extent"]
+      - [卒相, "zú xiāng", "finally (卒) each other (相)"]
+      - [欢, "huān", "happy (相与欢: reconciled)"]
+      - [刎颈, "wěn jǐng", "to cut one's throat (刎颈之交: friends to the death)"]
+      - [勇敢, "yǒnggǎn", "brave"]
+      - [率, "shuài", "(直率) frank"]
+      - [知, "zhī", "to know"]
+      - [为此, "wéi cǐ", "to do this"]
+      - [私, "sī", "private"]
+      - [仇, "chóu", "enmity"]
+      - [利益, "lìyì", "interest"]
+      - [同一, "tóngyī", "the same"]
+    exercises:
+      - id: e2-q1
+        type: multiple_choice
+        prompt: {en: "Why did the King of Zhao find it hard to decide whether to send the jade to Qin?"}
+        options: ["If he sent it, Qin might keep it and give no cities; if not, Qin might attack.", "He did not want to lose the jade under any circumstances.", "He did not trust Lin Xiangru."]
+        answer: 0
+      - id: e2-q2
+        type: sentence_order
+        prompt: {en: "Put the events of 完璧归赵 in order."}
+        sentences: [秦王说愿意用十五座城换璧, 蔺相如带着璧去秦国, 他拿着璧退到柱子旁边, 他让随从带着璧偷偷回赵国, 秦王只好送他回国]
+        checked: [秦王, 座, 换, 璧, 蔺相如, 秦国, 拿着, 退, 柱子, 随从, 偷偷, 赵国]
+      - id: e2-q3
+        type: multiple_choice
+        prompt: {en: "Why did Lin Xiangru avoid Lian Po?"}
+        options: ["He put the danger to the state before personal quarrels.", "He was afraid of Lian Po.", "He was ill."]
+        answer: 0
+      - id: e2-q4
+        type: matching
+        prompt: {en: "Match the chengyu with their meanings."}
+        pairs:
+          - [完璧归赵, "to return something intact to its owner"]
+          - [负荆请罪, "to offer a sincere apology"]
+          - [刎颈之交, "friends who would die for each other"]
+          - [同心协力, "to work together with one heart"]
+        checked: [完璧归赵, 负荆请罪, 刎颈之交, 同心协力]
+      - id: e2-q5
+        type: multiple_choice
+        prompt: {en: "「以先国家之急而后私仇也」 Which part of the retelling says the same?"}
+        options: ["把国家的危难放在前面，把个人的恩怨放在后面", "两只老虎打架，总有一只会受伤", "我是个粗人"]
+        answer: 0
+        checked: [以先国家之急而后私仇也, 危难, 恩怨, 老虎, 粗人]
+
+  - id: e3
+    kind: story
+    genre: "A story from the Records retold in modern Chinese"
+    title: {zh: 项羽的故事, en: "The story of Xiang Yu (from 《史记·项羽本纪》)"}
+    source: "Retold for the course from 《史记·项羽本纪》. The classical lines quoted are from the original (public domain)."
+    before: |
+      The rise and fall of Xiang Yu, the general who fought Liu Bang for the empire after the fall of the
+      Qin dynasty. Four chengyu come from his story: 「破釜沉舟」, 「鸿门宴」, 「四面楚歌」 and 「无颜见江东父老」.
+      Read for the story and for Sima Qian's view of his hero.
+    lines:
+      - {zh: 项羽的故事, heading: true}
+      - zh: 公元前221年，秦始皇统一了中国。但秦朝的法律非常严酷，百姓负担很重，秦始皇死后不久，各地就纷纷起兵反抗。项羽就是在这时出现的一位英雄。他出身于楚国的贵族家庭，从小跟着叔叔项梁学习。据说他小时候学写字，没学多久就不学了；学剑，又没学多久。叔叔很生气，项羽却说：“写字只能记住名字，学剑只能打败一个人，我要学的是能打败一万人的本领。”
+      - zh: 公元前207年，秦军包围了赵国的巨鹿，项羽带兵去救。渡过河以后，他命令士兵把船都沉到河里，把做饭的锅都打破，把营房也烧掉，每人只带三天的粮食，表示不打败秦军就决不回来。士兵们知道已经没有退路，个个以一当十，拼命作战，终于打败了强大的秦军。这就是成语“破釜沉舟”的来历，今天用来比喻下定决心，不顾一切地把事情做到底。
+      - zh: 不久，另一位起义领袖刘邦先进入了秦朝的首都咸阳。项羽非常生气，准备进攻刘邦。当时项羽有四十万大军，刘邦只有十万，力量相差很大。刘邦知道打不过，就亲自到项羽的军营鸿门来道歉。项羽的谋士范增多次暗示项羽在宴会上杀掉刘邦，又让项庄在席上舞剑，想找机会刺杀刘邦。但项羽犹豫不决，没有下手，刘邦借口上厕所，偷偷逃走了。范增气得说：“将来夺取天下的，一定是刘邦！”这次宴会就是有名的“鸿门宴”。今天，人们用“鸿门宴”比喻表面上客气、实际上暗藏危险的宴会或场合。
+      - zh: 后来，项羽自称“西楚霸王”，和刘邦争夺天下，前后打了四五年。项羽在战场上几乎每战必胜，但他不善于用人，对有功的人舍不得给奖赏，许多有才能的人都离开他投奔了刘邦。刘邦虽然打仗不如项羽，却能听取别人的意见，团结了一批像韩信、张良、萧何这样的人才，力量越来越强。
+      - zh: 公元前202年，项羽的军队被刘邦的大军包围在垓下，士兵越来越少，粮食也吃完了。一天夜里，项羽听到四面的汉军都在唱楚国的歌，大吃一惊，说：“难道汉军已经占领了楚国吗？为什么有这么多楚国人？”这就是“四面楚歌”，今天用来比喻处境十分困难，到处都是敌人，没有人帮助。
+      - zh: 项羽睡不着，起来在帐中喝酒。他身边有一位美人叫虞姬，还有一匹心爱的马叫骓。项羽唱起了一首悲壮的歌：“力拔山兮气盖世，时不利兮骓不逝。骓不逝兮可奈何，虞兮虞兮奈若何！”意思是说：我的力气能拔起大山，我的气概无人能比；可是时运不好，连我的马也跑不动了。马跑不动，我又能怎么样呢？虞姬啊虞姬，我该把你怎么办呢？唱了好几遍，项羽流下了眼泪，身边的人也都哭了。
+      - zh: 当天夜里，项羽带着八百多名骑兵突围，逃到乌江边。乌江的亭长准备好了一条船，劝他过江回到江东，说江东虽然小，也足够让他重新称王。项羽却笑着说：“当初我带着江东八千子弟渡江西进，如今没有一个人活着回来。即使江东的父老同情我，让我做王，我又有什么脸面去见他们呢？”最后，他把心爱的马送给亭长，下马和汉军作战，最后在乌江边自杀，年仅三十一岁。“无颜见江东父老”这句话，今天还常被用来形容失败后感到羞愧，不好意思回家乡面对亲人。
+      - zh: 在《项羽本纪》最后的“太史公曰”中，司马迁一方面称赞项羽从普通人起兵，只用了三年就灭掉了秦朝，是“近古以来未尝有也”；另一方面也批评他只相信武力，到死都不承认自己的错误，还说“天亡我，非用兵之罪也”，这实在是太糊涂了。两千年来，人们对项羽的评价一直不同：有人看到的是一个失败的英雄，有人看到的是一个不懂得反省的教训。宋代女诗人李清照写道：“生当作人杰，死亦为鬼雄。至今思项羽，不肯过江东。”她称赞的是项羽宁死也不愿受辱的气节。你对项羽有什么看法呢？
+    pinyin_overrides: {亦为: yì wéi, 生当作: shēng dāng zuò}
+    glosses:
+      - [项, "Xiàng", "(项羽) Xiang Yu (232–202 BC)"]
+      - [羽, "Yǔ", "(项羽) Xiang Yu"]
+      - [秦始皇, "Qín Shǐhuáng", "the First Emperor of Qin"]
+      - [严, "yán", "harsh"]
+      - [酷, "kù", "cruel"]
+      - [负担, "fùdān", "burden"]
+      - [纷纷, "fēnfēn", "one after another"]
+      - [兵, "bīng", "(起兵) to raise troops"]
+      - [出身, "chūshēn", "to come from (a family)"]
+      - [楚, "Chǔ", "the state of Chu"]
+      - [贵族, "guìzú", "noble"]
+      - [叔叔, "shūshu", "uncle"]
+      - [梁, "Liáng", "(项梁) Xiang Liang"]
+      - [剑, "jiàn", "sword"]
+      - [却, "què", "but"]
+      - [打败, "dǎbài", "to defeat"]
+      - [秦军, "Qín jūn", "the Qin army"]
+      - [包围, "bāowéi", "to surround"]
+      - [赵, "Zhào", "the state of Zhao"]
+      - [巨, "Jù", "(巨鹿) Julu, a place"]
+      - [鹿, "lù", "(巨鹿) Julu"]
+      - [渡过, "dùguò", "to cross"]
+      - [命令, "mìnglìng", "to order"]
+      - [沉, "chén", "to sink"]
+      - [锅, "guō", "pot"]
+      - [营房, "yíngfáng", "barracks"]
+      - [烧, "shāo", "to burn"]
+      - [决不, "juébù", "never"]
+      - [拼命, "pīnmìng", "with all one's might"]
+      - [作战, "zuòzhàn", "to fight"]
+      - [釜, "fǔ", "pot"]
+      - [舟, "zhōu", "boat"]
+      - [来历, "láilì", "origin"]
+      - [用来, "yònglái", "to be used to"]
+      - [定, "dìng", "(下定决心) to make up one's mind"]
+      - [不顾, "búgù", "regardless of"]
+      - [底, "dǐ", "end (做到底: to see through)"]
+      - [另, "lìng", "another"]
+      - [刘邦, "Liú Bāng", "Liu Bang, founder of the Han dynasty"]
+      - [入, "rù", "to enter"]
+      - [咸, "Xián", "(咸阳) Xianyang, the Qin capital"]
+      - [阳, "yáng", "(咸阳) Xianyang"]
+      - [军, "jūn", "army"]
+      - [相差, "xiāngchà", "to differ"]
+      - [军营鸿, "jūnyíng Hóng", "camp at (鸿门) Hongmen"]
+      - [谋士范, "móushì Fàn", "adviser (范增) Fan Zeng"]
+      - [暗示, "ànshì", "to hint"]
+      - [宴会, "yànhuì", "banquet"]
+      - [杀, "shā", "to kill"]
+      - [庄, "Zhuāng", "(项庄) Xiang Zhuang"]
+      - [席, "xí", "seat, feast"]
+      - [舞, "wǔ", "to dance (with)"]
+      - [刺, "cì", "(刺杀) to assassinate"]
+      - [犹豫不决, "yóuyù bù jué", "to hesitate"]
+      - [下手, "xiàshǒu", "to act"]
+      - [道歉, "dàoqiàn", "to apologise"]
+      - [借口, "jièkǒu", "on the pretext of"]
+      - [偷偷, "tōutōu", "secretly"]
+      - [逃走, "táozǒu", "to escape"]
+      - [范, "Fàn", "(范增) Fan Zeng"]
+      - [增, "Zēng", "(范增) Fan Zeng"]
+      - [鸿, "Hóng", "(鸿门) Hongmen"]
+      - [宴, "yàn", "banquet"]
+      - [表面上, "biǎomiàn shang", "on the surface"]
+      - [客气, "kèqi", "polite"]
+      - [暗, "àn", "hidden"]
+      - [藏, "cáng", "to hide"]
+      - [自称, "zìchēng", "to call oneself"]
+      - [楚霸, "Chǔ bà", "(西楚霸王) Hegemon-King of Western Chu"]
+      - [王, "wáng", "king"]
+      - [争夺, "zhēngduó", "to fight for"]
+      - [几乎, "jīhū", "almost"]
+      - [战, "zhàn", "battle"]
+      - [必, "bì", "certainly"]
+      - [善于, "shànyú", "good at"]
+      - [用人, "yòng rén", "to use people"]
+      - [功, "gōng", "merit"]
+      - [舍不得, "shěbude", "to be unwilling to give"]
+      - [奖, "jiǎng", "reward"]
+      - [赏, "shǎng", "reward"]
+      - [投奔, "tóubèn", "to go over to"]
+      - [打仗, "dǎzhàng", "to fight"]
+      - [听取, "tīngqǔ", "to listen to"]
+      - [批, "pī", "group"]
+      - [韩, "Hán", "(韩信) Han Xin, a general"]
+      - [良, "Liáng", "(张良) Zhang Liang, a strategist"]
+      - [萧, "Xiāo", "(萧何) Xiao He, a minister"]
+      - [垓, "Gāi", "(垓下) Gaixia, a place"]
+      - [完了, "wán le", "used up"]
+      - [面, "miàn", "side"]
+      - [汉军, "Hàn jūn", "the Han army"]
+      - [大吃一惊, "dà chī yì jīng", "greatly startled"]
+      - [面楚, "miàn Chǔ", "(四面楚歌) songs of Chu on all sides"]
+      - [处境, "chǔjìng", "situation"]
+      - [帐, "zhàng", "tent"]
+      - [美人, "měirén", "beauty"]
+      - [虞姬, "Yú Jī", "Lady Yu"]
+      - [匹, "pǐ", "(measure word for horses)"]
+      - [心爱, "xīn'ài", "beloved"]
+      - [骓, "Zhuī", "Zhui, Xiang Yu's horse"]
+      - [首, "shǒu", "(measure word for songs)"]
+      - [悲, "bēi", "sad"]
+      - [壮, "zhuàng", "heroic"]
+      - [拔, "bá", "to pull up"]
+      - [兮, "xī", "(poetic particle, like 'ah')"]
+      - [世, "shì", "the world"]
+      - [不利, "búlì", "unfavourable"]
+      - [兮骓, "xī Zhuī", "ah, Zhui"]
+      - [逝, "shì", "to run on"]
+      - [逝兮, "shì xī", "run on, ah"]
+      - [可, "kě", "can"]
+      - [奈, "nài", "(奈何) what can be done"]
+      - [虞兮虞兮奈, "Yú xī Yú xī nài", "Yu, ah, Yu, what (shall I do)"]
+      - [力气, "lìqi", "strength"]
+      - [概, "gài", "(气概) spirit"]
+      - [无, "wú", "no one"]
+      - [运, "yùn", "(时运) fortune"]
+      - [眼泪, "yǎnlèi", "tears"]
+      - [当天, "dàngtiān", "that very"]
+      - [突, "tū", "(突围) to break out"]
+      - [逃, "táo", "to flee"]
+      - [乌, "Wū", "(乌江) the Wu River"]
+      - [亭, "tíng", "(亭长) village head"]
+      - [劝, "quàn", "to urge"]
+      - [子弟, "zǐdì", "young men"]
+      - [渡, "dù", "to cross"]
+      - [如今, "rújīn", "now"]
+      - [父, "fù", "(父老) elders"]
+      - [同情, "tóngqíng", "to sympathise with"]
+      - [自杀, "zìshā", "suicide"]
+      - [颜, "yán", "face (无颜: too ashamed)"]
+      - [形容, "xíngróng", "to describe"]
+      - [失败, "shībài", "defeat"]
+      - [羞愧, "xiūkuì", "ashamed"]
+      - [纪, "jì", "(本纪) annals"]
+      - [史, "shǐ", "(太史公) the Grand Historian"]
+      - [公, "gōng", "(太史公) the Grand Historian"]
+      - [司, "Sī", "(司马迁) Sima Qian"]
+      - [迁, "qiān", "(司马迁) Sima Qian"]
+      - [称赞, "chēngzàn", "to praise"]
+      - [普通人, "pǔtōng rén", "ordinary person"]
+      - [未, "wèi", "not (未尝: never)"]
+      - [尝, "cháng", "ever"]
+      - [武力, "wǔlì", "force"]
+      - [亡, "wáng", "to destroy"]
+      - [非, "fēi", "not"]
+      - [糊涂, "hútu", "muddled"]
+      - [反省, "fǎnxǐng", "to reflect on oneself"]
+      - [宋, "Sòng", "the Song dynasty"]
+      - [诗人, "shīrén", "poet"]
+      - [李, "Lǐ", "(李清照) Li Qingzhao (1084–c. 1155)"]
+      - [清, "Qīng", "(李清照) Li Qingzhao"]
+      - [当作, "dāng zuò", "should be"]
+      - [杰, "jié", "hero (人杰: outstanding person)"]
+      - [鬼, "guǐ", "ghost"]
+      - [雄, "xióng", "hero"]
+      - [思, "sī", "to think of"]
+      - [不肯, "bù kěn", "unwilling"]
+      - [羽宁, "Yǔ nìng", "Xiang Yu would rather"]
+      - [愿, "yuàn", "willing"]
+      - [辱, "rǔ", "to be humiliated"]
+    exercises:
+      - id: e3-q1
+        type: matching
+        prompt: {en: "Match the chengyu with their modern meanings."}
+        pairs:
+          - [破釜沉舟, "to burn one's bridges, commit totally"]
+          - [鸿门宴, "a banquet or meeting with a hidden trap"]
+          - [四面楚歌, "surrounded by enemies on all sides"]
+          - [无颜见江东父老, "too ashamed to face the people at home"]
+        checked: [破釜沉舟, 鸿门宴, 四面楚歌, 无颜见江东父老]
+      - id: e3-q2
+        type: multiple_choice
+        prompt: {en: "Why did Xiang Yu's soldiers sink their boats and break their pots?"}
+        options: ["to show there was no way back, so they had to win", "because the boats were damaged", "to stop the enemy using them"]
+        answer: 0
+      - id: e3-q3
+        type: multiple_choice
+        prompt: {en: "According to the text, why did Liu Bang win in the end?"}
+        options: ["He listened to advice and attracted capable people.", "He was a better soldier than Xiang Yu.", "Xiang Yu's army was smaller from the start."]
+        answer: 0
+      - id: e3-q4
+        type: multiple_choice
+        prompt: {en: "What is Sima Qian's view of Xiang Yu in the 太史公曰?"}
+        options: ["He admires his achievement but criticises him for relying on force and never admitting his mistakes.", "He thinks Xiang Yu was simply a bad man.", "He agrees that heaven destroyed Xiang Yu."]
+        answer: 0
+      - id: e3-q5
+        type: true_false
+        statement: {en: "Xiang Yu refused to cross the river because he was ashamed to face the families of the soldiers who had died."}
+        answer: true

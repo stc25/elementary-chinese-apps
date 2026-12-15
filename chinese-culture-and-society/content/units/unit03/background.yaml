@@ -1,0 +1,42 @@
+id: bg
+title: {zh: 考试的传统, en: "The examination tradition"}
+body: |
+  **The imperial examinations.** From the Sui dynasty (605) until 1905, China recruited many of its
+  officials through written examinations. In principle almost any man could sit them; in practice years
+  of study cost money, so most successful candidates came from families with some land or learning, but
+  enough came from modest backgrounds to make the system a real channel of social mobility and a powerful
+  ideal. Women could not take part. Under the Ming and Qing the exams centred on the Confucian classics
+  as interpreted by Zhu Xi, and on the rigid "eight-legged essay" (「八股文」). Candidates sat in tiny cells
+  for days; cheating was punished severely, and success rates at the higher levels were well under one
+  per cent. The system created a shared literary culture across the empire, and European writers held it
+  up as a model of government by merit; it is often said to have influenced the British civil service
+  examinations introduced after 1854, although historians debate how far. Critics, then and now, blamed
+  it for rote learning and for neglecting science and practical knowledge. It was abolished in 1905, six
+  years before the fall of the Qing.
+
+  **The gaokao.** The national college entrance examination was set up in 1952, suspended during the
+  Cultural Revolution (1966–1976) and restored in 1977, when millions who had lost their chance competed
+  for a few hundred thousand places. Today about thirteen million candidates sit it each June. Results
+  decide not only *whether* but *where* a student studies, and quotas by province mean that the same score
+  can open different doors in different places. Supporters see it as the fairest route upwards in an
+  unequal society; critics point to stress, narrow teaching and the advantages that money (tutoring,
+  housing near good schools) still buys.
+
+  **Reform.** For decades policy has promoted "quality education" (「素质教育」) against "exam-oriented
+  education" (「应试教育」). Recent reforms let students choose some of their gaokao subjects. In 2021 the
+  "double reduction" policy (「双减」) cut homework for primary and lower-secondary pupils and banned
+  for-profit tutoring in core school subjects. It shrank a huge tutoring industry; some parents welcomed
+  the relief, while others turned to private tutors, and opinions differ on how far it has reduced
+  pressure.
+key_terms:
+  - [科举, kējǔ, "imperial examinations"]
+  - [高考, gāokǎo, "national university entrance exam"]
+  - [应试教育, yìngshì jiàoyù, "exam-oriented education"]
+  - [素质教育, sùzhì jiàoyù, "all-round (quality-oriented) education"]
+  - [双减, shuāngjiǎn, "'double reduction' policy (2021)"]
+further_reading:
+  - "Benjamin A. Elman, *Civil Examinations and Meritocracy in Late Imperial China* (Harvard University Press, 2013): a concise history of the imperial examinations."
+  - "Ichisada Miyazaki, *China's Examination Hell: The Civil Service Examinations of Imperial China*, translated by Conrad Schirokauer (Yale University Press, 1981): a vivid account of how the exams worked."
+  - "Wu Jingzi, *The Scholars* (《儒林外史》), translated by Gladys Yang and Yang Xianyi: the satirical novel from which the story of Fan Jin comes."
+  - "Zachary M. Howlett, *Meritocracy and Its Discontents: Anxiety and the National College Entrance Exam in China* (Cornell University Press, 2021): an anthropological study of the gaokao."
+reflection: {en: "Is a single national exam the fairest way to decide who goes to university? What would you keep, and what would you change, in your own country's system?"}

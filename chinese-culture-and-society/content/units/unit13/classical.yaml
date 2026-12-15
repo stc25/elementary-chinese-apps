@@ -1,0 +1,53 @@
+items:
+  - id: cl1
+    zh: 天下熙熙，皆为利来；天下攘攘，皆为利往。
+    source: {zh: 司马迁《史记·货殖列传》, en: "Sima Qian, 'Biographies of the Money-makers', Records of the Grand Historian (c. 90 BC)"}
+    modern: {zh: 天下的人熙熙攘攘，来来去去，都是为了利益。, en: "All the world bustles, coming for profit; all the world jostles, going after profit."}
+    note: |
+      Sima Qian's chapter on merchants is one of the first pieces of economic writing in China. Unlike many
+      Confucian scholars, who looked down on trade, he describes the pursuit of profit as natural and argues
+      that the best government lets people follow their interests. The line gave us the chengyu
+      「熙熙攘攘」 "bustling", and is quoted today in articles about markets, shopping festivals and Shenzhen.
+
+      「天下」 "all under heaven, everyone"; 「熙熙」, 「攘攘」 "bustling, jostling"; 「皆」 = 「都」;
+      「为」 (wèi) "for"; 「利」 "profit"; 「往」 "to go".
+    words:
+      - [天下, tiānxià, "all under heaven; the world"]
+      - [熙熙, xīxī, "bustling"]
+      - [攘攘, rǎngrǎng, "jostling"]
+      - [皆, jiē, "all"]
+      - [利, lì, "profit; benefit"]
+      - [往, wǎng, "to go"]
+  - id: cl2
+    zh: 仓廪实而知礼节，衣食足而知荣辱。
+    source: {zh: 《管子·牧民》, en: "Guanzi, 'On Governing the People' (compiled 4th–1st century BC)"}
+    modern: {zh: 放粮食的地方满了，人们才会讲礼节；吃得饱、穿得好了，人们才知道什么是对的、什么是错的。, en: "When the granaries are full, people know propriety; when they have enough food and clothing, they know honour and shame."}
+    note: |
+      Attributed to Guan Zhong, chief minister of the state of Qi in the 7th century BC, this line argues
+      that material well-being comes before moral education. Chinese leaders and economists still quote it
+      when they argue that development and people's livelihood come first.
+
+      「仓廪」 "granaries"; 「实」 "full"; 「而」 "then, and so"; 「礼节」 "propriety, manners";
+      「足」 "sufficient"; 「荣辱」 "honour and disgrace".
+    words:
+      - [仓廪, cānglǐn, granaries]
+      - [实, shí, full]
+      - [而, ér, "and then"]
+      - [礼节, lǐjié, "propriety; manners"]
+      - [足, zú, "enough"]
+      - [荣辱, róngrǔ, "honour and disgrace"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {zh: “皆为利来”里的“皆”是什么意思？}
+    options: [都, 不, 很]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {zh: “仓廪实而知礼节”的意思最接近哪一句？}
+    options: [人们先要吃饱，才会讲礼节, 人们讲礼节，粮食就会多, 粮食和礼节没有关系]
+    answer: 0
+  - id: cl-q3
+    type: true_false
+    statement: {zh: “熙熙攘攘”这个词来自司马迁的《史记》。}
+    answer: true

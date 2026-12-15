@@ -1,0 +1,421 @@
+# Unit 3 vocabulary: 64 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 证件和手续, en: "Documents and procedures"}
+    words:
+      - word: 手续
+        pinyin: shǒuxù
+        pos: n.
+        en: formalities; procedures; paperwork
+        example: {zh: 到了杭州以后，要办很多手续。, en: "After arriving in Hangzhou, there's a lot of paperwork to do."}
+      - word: 程序
+        pinyin: chéngxù
+        pos: n.
+        en: procedure; (computer) program
+        example: {zh: 请大家根据这个程序办手续。, en: "Please follow this procedure to complete the formalities."}
+      - word: 办事
+        pinyin: bànshì
+        pos: v.
+        en: to handle matters; to get things done
+        example: {zh: 中午十二点到两点，这里不办事。, en: "This office doesn't deal with business between twelve and two."}
+      - word: 登记
+        pinyin: dēngjì
+        pos: v./n.
+        en: to register; registration
+        example: {zh: 新来的老师要先去国际处登记。, en: "New staff must first register at the international office."}
+      - word: 填
+        pinyin: tián
+        pos: v.
+        en: to fill in (a form)
+        example: {zh: 请用中文或者英文填这张表。, en: "Please fill in this form in Chinese or English."}
+      - word: 号码
+        pinyin: hàomǎ
+        pos: n.
+        en: number
+        example: {zh: 请写一下你的护照号码。, en: "Please write down your passport number."}
+      - word: 地址
+        pinyin: dìzhǐ
+        pos: n.
+        en: address
+        example: {zh: 地址就写你现在住的地方。, en: "For the address, just write where you live now."}
+      - word: 确认
+        pinyin: quèrèn
+        pos: v.
+        en: to confirm
+        example: {zh: 请再确认一下你的手机号。, en: "Please confirm your phone number again."}
+      - word: 许可
+        pinyin: xǔkě
+        pos: n./v.
+        en: permission; permit; to allow
+        example: {zh: 没有许可，不能进这个楼。, en: "You can't enter this building without permission."}
+      - word: 居留许可
+        pinyin: jūliú xǔkě
+        pos: n.
+        en: residence permit
+        example: {zh: 办居留许可要等三个星期左右。, en: "It takes about three weeks to get a residence permit."}
+      - word: 复印件
+        pinyin: fùyìnjiàn
+        pos: n.
+        en: photocopy
+        example: {zh: 请交一份护照的复印件。, en: "Please hand in a photocopy of your passport."}
+      - word: 复制
+        pinyin: fùzhì
+        pos: v.
+        en: to copy; to duplicate
+        example: {zh: 你可以把地址复制下来，发给司机。, en: "You can copy the address and send it to the driver."}
+      - word: 通知书
+        pinyin: tōngzhīshū
+        pos: n.
+        en: written notice; notification
+        example: {zh: 学校给每位新老师发了一份通知书。, en: "The university gave every new member of staff a written notice."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [手续, "formalities"]
+          - [登记, "to register"]
+          - [地址, "address"]
+          - [确认, "to confirm"]
+          - [复印件, "photocopy"]
+          - [居留许可, "residence permit"]
+      - id: v1-g1
+        type: gap_fill
+        text: "请先{1}这张表，然后交一份护照的{2}。"
+        answers: {1: [填], 2: [复印件]}
+        word_bank: [填, 复印件, 复制, 确认]
+
+  - id: v2
+    title: {zh: 在银行, en: "At the bank"}
+    words:
+      - word: 账户
+        pinyin: zhànghù
+        pos: n.
+        en: (bank) account
+        example: {zh: 我想在这家银行开一个账户。, en: "I'd like to open an account at this bank."}
+      - word: 开户
+        pinyin: kāihù
+        pos: v.
+        en: to open an account
+        example: {zh: 外国人开户得带护照。, en: "Foreigners need to bring their passport to open an account."}
+      - word: 利息
+        pinyin: lìxī
+        pos: n.
+        en: interest (on money)
+        example: {zh: 现在银行的利息不太高。, en: "Bank interest isn't very high at the moment."}
+      - word: 汇款
+        pinyin: huìkuǎn
+        pos: v./n.
+        en: to send money (by bank); remittance
+        example: {zh: 往英国汇款要几天？, en: "How many days does it take to send money to Britain?"}
+      - word: 押金
+        pinyin: yājīn
+        pos: n.
+        en: deposit
+        example: {zh: 租房子一般要交一个月的押金。, en: "Renting a flat usually requires a month's deposit."}
+      - word: 营业
+        pinyin: yíngyè
+        pos: v.
+        en: to be open for business
+        example: {zh: 这家银行周六上午也营业。, en: "This bank is also open on Saturday mornings."}
+      - word: 查询
+        pinyin: cháxún
+        pos: v.
+        en: to check; to look up; to inquire
+        example: {zh: 你可以在手机上查询你的账户。, en: "You can check your account on your phone."}
+      - word: 补贴
+        pinyin: bǔtiē
+        pos: n./v.
+        en: allowance; subsidy; to subsidise
+        example: {zh: 学校每个月给访问学者一些生活补贴。, en: "The university gives visiting scholars a living allowance every month."}
+      - word: 免费
+        pinyin: miǎnfèi
+        pos: adj./v.
+        en: free (of charge)
+        example: {zh: 第一次办校园卡是免费的。, en: "Your first campus card is free."}
+      - word: 优惠
+        pinyin: yōuhuì
+        pos: adj./n.
+        en: discounted; special offer
+        example: {zh: 学生和老师买票有优惠。, en: "Students and staff get a discount on tickets."}
+      - word: 共
+        pinyin: gòng
+        pos: adv.
+        en: altogether; in all (formal)
+        example: {zh: 这份表共三页。, en: "This form has three pages in all."}
+      - word: 共计
+        pinyin: gòngjì
+        pos: v.
+        en: to total; to come to (formal)
+        example: {zh: 这个月的费用共计八百元。, en: "This month's costs come to eight hundred yuan in total."}
+      - word: 总共
+        pinyin: zǒnggòng
+        pos: adv.
+        en: altogether; in total
+        example: {zh: 我们课题组总共有五个人。, en: "There are five people in our research group altogether."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [账户, "account"]
+          - [利息, "interest"]
+          - [押金, "deposit"]
+          - [营业, "to be open for business"]
+          - [补贴, "allowance"]
+          - [优惠, "discount"]
+      - id: v2-g1
+        type: gap_fill
+        text: "外国人在银行{1}，得带护照。这家银行周六上午也{2}。"
+        answers: {1: [开户], 2: [营业]}
+        word_bank: [开户, 营业, 汇款, 查询]
+
+  - id: v3
+    title: {zh: 手机和网络, en: "Phones and the internet"}
+    words:
+      - word: 网络
+        pinyin: wǎngluò
+        pos: n.
+        en: network; the internet
+        example: {zh: 宿舍的网络很快。, en: "The internet in the accommodation is fast."}
+      - word: 系统
+        pinyin: xìtǒng
+        pos: n.
+        en: system
+        example: {zh: 银行的系统出了问题，请等一下。, en: "There's a problem with the bank's system; please wait a moment."}
+      - word: 注册
+        pinyin: zhùcè
+        pos: v.
+        en: to register; to sign up (for an account)
+        example: {zh: 用你的手机号就可以注册。, en: "You can sign up with your phone number."}
+      - word: 用户
+        pinyin: yònghù
+        pos: n.
+        en: user
+        example: {zh: 这个软件有很多外国用户。, en: "This app has a lot of foreign users."}
+      - word: 充电
+        pinyin: chōngdiàn
+        pos: v.
+        en: to charge (a battery)
+        example: {zh: 我的手机没电了，得充电。, en: "My phone's battery is flat; I need to charge it."}
+      - word: 套餐
+        pinyin: tàocān
+        pos: n.
+        en: (phone) plan; set meal
+        example: {zh: 她选了一个每个月一百块钱的套餐。, en: "She chose a plan costing a hundred yuan a month."}
+      - word: 数码
+        pinyin: shùmǎ
+        pos: adj./n.
+        en: digital
+        example: {zh: 他对数码的东西很感兴趣。, en: "He's very interested in digital gadgets."}
+      - word: 智能
+        pinyin: zhìnéng
+        pos: adj.
+        en: smart; intelligent
+        example: {zh: 现在很多人都用智能手机。, en: "Nowadays lots of people use smartphones."}
+      - word: 实用
+        pinyin: shíyòng
+        pos: adj.
+        en: practical; useful
+        example: {zh: 莉娜的建议都非常实用。, en: "Lena's advice is all very practical."}
+      - word: 实名认证
+        pinyin: shímíng rènzhèng
+        pos: n.
+        en: real-name verification
+        example: {zh: 办手机卡得实名认证。, en: "You have to verify your real name to get a SIM card."}
+      - word: 支付宝
+        pinyin: Zhīfùbǎo
+        pos: n.
+        en: Alipay
+        example: {zh: 在杭州，我常常用支付宝付钱。, en: "In Hangzhou I often pay with Alipay."}
+      - word: 微信支付
+        pinyin: Wēixìn zhīfù
+        pos: n.
+        en: WeChat Pay
+        example: {zh: 食堂可以用微信支付吗？, en: "Can you use WeChat Pay in the canteen?"}
+      - word: 扫码
+        pinyin: sǎomǎ
+        pos: v.
+        en: to scan a QR code
+        example: {zh: 扫码就可以付钱了。, en: "Just scan the code to pay."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [网络, "the internet"]
+          - [注册, "to sign up"]
+          - [用户, "user"]
+          - [套餐, "phone plan"]
+          - [智能, "smart"]
+          - [扫码, "to scan a QR code"]
+      - id: v3-g1
+        type: gap_fill
+        text: "办手机卡得{1}，要用护照。我选了一个每个月一百块钱的{2}。"
+        answers: {1: [实名认证], 2: [套餐]}
+        word_bank: [实名认证, 套餐, 充电, 系统]
+
+  - id: v4
+    title: {zh: 校园和城市, en: "Campus and city"}
+    words:
+      - word: 国际处
+        pinyin: guójìchù
+        pos: n.
+        en: international office
+        example: {zh: 国际处在二楼。, en: "The international office is on the second floor."}
+      - word: 校园卡
+        pinyin: xiàoyuánkǎ
+        pos: n.
+        en: campus card
+        example: {zh: 用校园卡可以在食堂吃饭。, en: "You can use your campus card to eat in the canteen."}
+      - word: 食堂
+        pinyin: shítáng
+        pos: n.
+        en: canteen; dining hall
+        example: {zh: 学校食堂的饭又便宜又好吃。, en: "The food in the university canteen is cheap and tasty."}
+      - word: 公告
+        pinyin: gōnggào
+        pos: n.
+        en: notice; announcement
+        example: {zh: 国际处在网上发了一个新公告。, en: "The international office has posted a new notice online."}
+      - word: 规则
+        pinyin: guīzé
+        pos: n.
+        en: rule; regulation
+        example: {zh: 住宿舍要遵守宿舍的规则。, en: "If you live in university accommodation, you must follow its rules."}
+      - word: 一律
+        pinyin: yílǜ
+        pos: adv.
+        en: all; without exception
+        example: {zh: 宿舍内一律禁止做饭。, en: "Cooking is not allowed anywhere in the accommodation."}
+      - word: 禁止
+        pinyin: jìnzhǐ
+        pos: v.
+        en: to prohibit; to ban
+        example: {zh: 图书馆里禁止吃东西。, en: "Eating is not allowed in the library."}
+      - word: 遵守
+        pinyin: zūnshǒu
+        pos: v.
+        en: to observe; to abide by (rules)
+        example: {zh: 大家都应该遵守交通规则。, en: "Everyone should obey the traffic rules."}
+      - word: 违反
+        pinyin: wéifǎn
+        pos: v.
+        en: to break; to violate (a rule)
+        example: {zh: 在宿舍做饭违反学校的规定。, en: "Cooking in the accommodation breaks university regulations."}
+      - word: 位于
+        pinyin: wèiyú
+        pos: v.
+        en: to be located in (formal)
+        example: {zh: 运河大学位于杭州的北边。, en: "Grand Canal University is in the north of Hangzhou."}
+      - word: 附近
+        pinyin: fùjìn
+        pos: n.
+        en: nearby; vicinity
+        example: {zh: 学校附近有一家银行。, en: "There's a bank near the university."}
+      - word: 市区
+        pinyin: shìqū
+        pos: n.
+        en: city centre; urban area
+        example: {zh: 从学校到市区，坐地铁要半个小时。, en: "It takes half an hour by metro from the university to the city centre."}
+      - word: 郊区
+        pinyin: jiāoqū
+        pos: n.
+        en: suburbs; outskirts
+        example: {zh: 郊区的房子比市区便宜。, en: "Housing in the suburbs is cheaper than in the city centre."}
+      - word: 以内
+        pinyin: yǐnèi
+        pos: n.
+        en: within (a limit)
+        example: {zh: 请在三天以内回复。, en: "Please reply within three days."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [食堂, "canteen"]
+          - [公告, "notice"]
+          - [规则, "rule"]
+          - [禁止, "to prohibit"]
+          - [市区, "city centre"]
+          - [郊区, "suburbs"]
+      - id: v4-g1
+        type: gap_fill
+        text: "宿舍内{1}禁止做饭。大家都要{2}宿舍的规则。"
+        answers: {1: [一律], 2: [遵守]}
+        word_bank: [一律, 遵守, 违反, 位于]
+
+  - id: v5
+    title: {zh: 说清楚, en: "Making things clear"}
+    words:
+      - word: 解释
+        pinyin: jiěshì
+        pos: v.
+        en: to explain
+        example: {zh: 这个词是什么意思？你能解释一下吗？, en: "What does this word mean? Could you explain it?"}
+      - word: 询问
+        pinyin: xúnwèn
+        pos: v.
+        en: to ask about; to inquire (formal)
+        example: {zh: 有问题请到国际处询问。, en: "If you have questions, please ask at the international office."}
+      - word: 答复
+        pinyin: dáfù
+        pos: v./n.
+        en: to reply (formally); reply
+        example: {zh: 我们会在一个星期以内答复您。, en: "We will reply to you within a week."}
+      - word: 无法
+        pinyin: wúfǎ
+        pos: v.
+        en: to be unable to
+        example: {zh: 没有工作证明，我们无法给您开户。, en: "Without proof of employment, we can't open an account for you."}
+      - word: 暂时
+        pinyin: zànshí
+        pos: adj./adv.
+        en: temporary; for the time being
+        example: {zh: 系统暂时有问题，请明天再来。, en: "The system has a problem for the moment; please come back tomorrow."}
+      - word: 失误
+        pinyin: shīwù
+        pos: n.
+        en: slip; mistake
+        example: {zh: 这是我们的失误，真不好意思。, en: "This was our mistake; we're very sorry."}
+      - word: 改正
+        pinyin: gǎizhèng
+        pos: v.
+        en: to correct
+        example: {zh: 表上有一个错，请改正一下。, en: "There's a mistake on the form; please correct it."}
+      - word: 交代
+        pinyin: jiāodài
+        pos: v.
+        en: to tell (what needs doing); to brief; to explain
+        example: {zh: 陈老师交代林晓帮Alex办手续。, en: "Prof. Chen asked Lin Xiao to help Alex with the paperwork."}
+      - word: 提供
+        pinyin: tígōng
+        pos: v.
+        en: to provide; to supply
+        example: {zh: 学校为访问学者提供临时宿舍。, en: "The university provides temporary accommodation for visiting scholars."}
+      - word: 既然
+        pinyin: jìrán
+        pos: conj.
+        en: since; now that
+        example: {zh: 既然你已经到了，我们就开始吧。, en: "Since you're here now, let's begin."}
+      - word: 根据
+        pinyin: gēnjù
+        pos: prep./n.
+        en: according to; on the basis of; basis
+        example: {zh: 根据学校的规定，宿舍里不能做饭。, en: "According to university regulations, you can't cook in the accommodation."}
+    exercises:
+      - id: v5-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [解释, "to explain"]
+          - [答复, "to reply (formally)"]
+          - [无法, "to be unable to"]
+          - [暂时, "for the time being"]
+          - [失误, "mistake"]
+          - [提供, "to provide"]
+      - id: v5-g1
+        type: gap_fill
+        text: "表上有一个小{1}，请您{2}一下。"
+        answers: {1: [失误, 错], 2: [改正]}
+        word_bank: [失误, 改正, 解释, 询问]

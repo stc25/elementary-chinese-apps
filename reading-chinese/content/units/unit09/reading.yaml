@@ -1,0 +1,325 @@
+texts:
+  - id: r1
+    kind: notice
+    genre: "City government notice (通知)"
+    title: {zh: 关于推进2026年城镇老旧小区改造工作的通知, en: "Notice on pushing forward the renovation of old urban residential compounds in 2026"}
+    source: "Written for the course in the format of a Chinese government notice. 临江市 and its districts are fictional; the 2020 State Council guidance it refers to is real."
+    before: |
+      A notice (通知) from the office of a city government to its districts and departments. Notices
+      follow a fixed format: title, who it is addressed to, the purpose, the numbered requirements, and
+      the issuing office and date. Before you read in detail, look at the headings: what are the three
+      main parts?
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Look at the title and the headings only. What is the notice about?"}
+        options: ["renovating old residential compounds", "building new housing", "moving residents out of the city"]
+        answer: 0
+    lines:
+      - {zh: 临江市人民政府办公室关于推进2026年城镇老旧小区改造工作的通知, heading: true}
+      - zh: 各区人民政府，市政府各部门：
+      - zh: 为了贯彻落实《国务院办公厅关于全面推进城镇老旧小区改造工作的指导意见》，切实改善居民的居住条件，提升城市品质，经市政府同意，现就2026年我市老旧小区改造工作通知如下：
+      - {zh: 一、总体要求, heading: true}
+      - zh: 坚持“居民自愿、政府引导、各方参与”的原则，以2000年底前建成的老旧小区为重点，全年计划改造小区120个，涉及居民约3.6万户。改造工作要做到“先征求意见，后制定方案；先地下，后地上”，不得未经居民同意擅自开工。
+      - {zh: 二、主要任务, heading: true}
+      - zh: （一）基础类改造。重点解决水、电、气、路等基础设施老化的问题，对存在安全隐患的楼道、外墙和屋顶及时加以修复。
+      - zh: （二）完善类改造。在居民同意的前提下，推进加装电梯、增加停车位、建设无障碍设施等工作；对楼道和公共空间的杂物进行清理，拆除违法搭建。
+      - zh: （三）提升类改造。有条件的小区可以统筹建设养老、托育、便民市场等社区服务设施，增加绿化和公共活动空间。
+      - {zh: 三、工作要求, heading: true}
+      - zh: 1. 加强居民参与。各区要通过居民议事会、问卷调查等方式，充分听取居民意见。改造方案须经小区三分之二以上的业主同意后方可实施，并在小区内公示不少于7天。
+      - zh: 2. 落实资金保障。市财政对改造项目给予补助，每个小区原则上不超过300万元；加装电梯的，每台补助20万元。各区应按照规定安排相应的配套经费。
+      - zh: 3. 确保施工安全。施工单位应制定安全措施，尽量减少对居民生活的影响；施工期间不得在夜间10点至早上6点进行噪音较大的作业。
+      - zh: 4. 严格考核。市住房和城乡建设局负责统筹协调，并于每季度末对各区的工作进展进行通报。对工作不力的，予以通报批评。
+      - zh: 各区、各部门要高度重视，于2026年3月31日前将本区改造计划报市住房和城乡建设局。
+      - zh: 特此通知。
+      - {zh: 临江市人民政府办公室　2026年2月10日}
+    glosses:
+      - [特此, "tècǐ", "hereby (特此通知: notice is hereby given)"]
+      - [关于, "guānyú", "about, on (关于⋯⋯的通知: notice on …)"]
+      - [办公, "bàngōng", "(办公厅, 办公室) general office"]
+      - [厅, "tīng", "(办公厅) general office"]
+      - [居住, "jūzhù", "to live, housing"]
+      - [品质, "pǐnzhì", "quality"]
+      - [经, "jīng", "after, having been (经市政府同意: with the city government's approval)"]
+      - [现, "xiàn", "now, hereby"]
+      - [如下, "rúxià", "as follows"]
+      - [自愿, "zìyuàn", "voluntary"]
+      - [方, "fāng", "party, side (各方: all parties)"]
+      - [参与, "cānyù", "to take part"]
+      - [以, "yǐ", "(以⋯⋯为重点) to take … as the focus"]
+      - [小区, "xiǎoqū", "residential compound"]
+      - [涉及, "shèjí", "to involve"]
+      - [户, "hù", "household"]
+      - [征求, "zhēngqiú", "to seek (opinions)"]
+      - [地下, "dìxià", "underground"]
+      - [未经, "wèijīng", "without (approval)"]
+      - [擅自, "shànzì", "without permission"]
+      - [开工, "kāigōng", "to start work"]
+      - [老化, "lǎohuà", "ageing, worn out"]
+      - [隐患, "yǐnhuàn", "hidden danger"]
+      - [楼道, "lóudào", "stairwell, corridor"]
+      - [屋顶, "wūdǐng", "roof"]
+      - [前提, "qiántí", "precondition (在⋯⋯的前提下: provided that …)"]
+      - [电梯, "diàntī", "lift"]
+      - [停车位, "tíngchēwèi", "parking space"]
+      - [空间, "kōngjiān", "space"]
+      - [杂, "zá", "(杂物) clutter, odds and ends"]
+      - [物, "wù", "thing"]
+      - [违法, "wéifǎ", "illegal"]
+      - [搭建, "dājiàn", "to put up (a structure)"]
+      - [托, "tuō", "(托育) childcare"]
+      - [育, "yù", "(托育) childcare"]
+      - [便, "biàn", "(便民) for the convenience of residents"]
+      - [民, "mín", "people"]
+      - [议, "yì", "(议事会) residents' council"]
+      - [问卷, "wènjuàn", "questionnaire"]
+      - [充分, "chōngfèn", "fully"]
+      - [听取, "tīngqǔ", "to listen to"]
+      - [之, "zhī", "(三分之二) two thirds"]
+      - [业, "yè", "(业主) owner (of a flat)"]
+      - [主, "zhǔ", "(业主) owner (of a flat)"]
+      - [可, "kě", "may (方可: only then may)"]
+      - [公示, "gōngshì", "to display publicly (for comment)"]
+      - [于, "yú", "at, by"]
+      - [保障, "bǎozhàng", "guarantee; to guarantee"]
+      - [财政, "cáizhèng", "(public) finance"]
+      - [项目, "xiàngmù", "project"]
+      - [减少, "jiǎnshǎo", "to reduce"]
+      - [至, "zhì", "to, until"]
+      - [噪音, "zàoyīn", "noise"]
+      - [局, "jú", "bureau (住房和城乡建设局: housing and urban–rural construction bureau)"]
+      - [末, "mò", "end (季度末: end of the quarter)"]
+      - [通报, "tōngbào", "to circulate a report (通报批评: to criticise in a circulated notice)"]
+      - [高度, "gāodù", "highly (高度重视: to attach great importance to)"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "Which compounds are the main focus of the programme?"}
+        options: ["compounds built before the end of 2000", "compounds built after 2000", "compounds in the countryside"]
+        answer: 0
+      - id: r1-q2
+        type: matching
+        prompt: {en: "Match each type of renovation with an example from the notice."}
+        pairs:
+          - [基础类, "repairing old water, power and gas pipes"]
+          - [完善类, "adding lifts and parking spaces"]
+          - [提升类, "building elderly-care and childcare facilities"]
+        checked: [基础类, 完善类, 提升类, 基础, 完善, 提升, 类]
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "What must happen before a renovation plan can be carried out?"}
+        options: ["At least two thirds of the owners must agree, and the plan must be displayed for at least 7 days.",
+                  "The city government must visit the compound.", "All residents must move out."]
+        answer: 0
+      - id: r1-q4
+        type: true_false
+        statement: {en: "The city gives each compound a subsidy of up to 3 million yuan, and 200,000 yuan for each new lift."}
+        answer: true
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "By when must the districts send in their renovation plans, and to whom?"}
+        options: ["by 31 March 2026, to the city housing and urban–rural construction bureau",
+                  "by 10 February 2026, to the State Council", "by the end of each quarter, to the residents"]
+        answer: 0
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "「不得未经居民同意擅自开工」 means work …"}
+        options: ["may not start without the residents' agreement", "must start at once", "may start at night"]
+        answer: 0
+        checked: [不得, 未经, 擅自, 开工]
+
+  - id: r2
+    kind: report
+    genre: "Government work report (政府工作报告), extracts"
+    title: {zh: 2026年临江市政府工作报告（节选）, en: "Linjiang Municipal Government Work Report 2026 (extracts)"}
+    source: "Written for the course in the style of a city government work report. 临江市 and its figures are fictional; the national plans mentioned (the 14th and 15th Five-Year Plans, rural revitalisation) are real."
+    before: |
+      Every year, each level of government reports to its People's Congress on the past year's work and
+      the plans for the coming year. The report is long, so you will read two extracts: a review of 2025
+      and part of the tasks for 2026. Look out for 一是⋯⋯二是⋯⋯ and for number abbreviations.
+    lines:
+      - {zh: 2026年临江市政府工作报告（节选）, heading: true}
+      - {zh: 一、2025年和“十四五”时期工作回顾, heading: true}
+      - zh: 2025年是“十四五”规划的收官之年。一年来，在市委的坚强领导下，全市上下坚定不移推进高质量发展，较好地完成了市人民代表大会确定的各项目标任务。全市生产总值增长5.6%，城镇和农村居民人均可支配收入分别增长4.8%和6.3%。
+      - zh: 一年来，我们着力做好以下几方面工作：一是稳步推进城市更新，完成老旧小区改造105个，加装电梯380台，惠及居民3.1万户；二是大力推进乡村振兴，新建高标准农田2.5万亩，粮食生产保持稳定，建成美丽乡村示范村20个；三是深入推进生态文明建设，全市空气质量优良天数比例达到89.6%，主要河流水质全部达到三类以上。
+      - zh: 回顾“十四五”，五年来全市累计改造老旧小区460个，新建和改造城乡道路1200公里，城市更加宜居，乡村更加美丽。同时，我们也清醒地看到，发展中还存在不少困难和问题：城乡发展还不够平衡，部分老旧小区改造进展较慢，基层治理能力还需进一步提升。对这些问题，我们将认真加以解决。
+      - {zh: 二、2026年主要任务, heading: true}
+      - zh: 2026年是“十五五”规划的开局之年。今年经济社会发展的主要预期目标是：全市生产总值增长5%左右，城镇新增就业3万人以上，居民收入增长和经济增长基本同步。
+      - zh: 为了实现上述目标，我们将重点抓好以下工作：
+      - zh: （一）推进以人为本的城市更新。全年改造老旧小区120个，加装电梯400台以上。坚持“先问需于民，再制定方案”，让居民真正成为改造的主体。
+      - zh: （二）全面推进乡村振兴。坚持把解决好“三农”问题作为重中之重，稳定粮食种植面积，支持返乡青年创业，推进农村生活污水和垃圾治理，让农民就地过上现代化生活。
+      - zh: （三）建设美丽临江。深化生活垃圾分类，到年底城区生活垃圾分类覆盖率达到100%；加强大气和水污染治理，推动可持续发展。
+      - zh: 各位代表，新的五年已经开始。我们要以更大的力度保障和改善民生，为建设现代化美丽临江而努力奋斗！
+    glosses:
+      - [回顾, "huígù", "to look back on, review"]
+      - [官, "guān", "(收官) to finish (a game, a period)"]
+      - [之, "zhī", "(之年) year of"]
+      - [委, "wěi", "(市委) the city Party committee"]
+      - [上下, "shàngxià", "(全市上下) the whole city, everyone"]
+      - [项目, "xiàngmù", "item"]
+      - [标, "biāo", "(目标) target; (标准) standard"]
+      - [电梯, "diàntī", "lift"]
+      - [惠, "huì", "(惠及) to benefit"]
+      - [户, "hù", "household"]
+      - [农, "nóng", "farming (农田: farmland)"]
+      - [田, "tián", "field"]
+      - [亩, "mǔ", "mu (Chinese unit of land, about 667 m²)"]
+      - [稳定, "wěndìng", "stable"]
+      - [示范, "shìfàn", "model, demonstration (示范村: model village)"]
+      - [质量, "zhìliàng", "quality"]
+      - [优良, "yōuliáng", "good, fine (优良天数: days of good air quality)"]
+      - [河流, "héliú", "river"]
+      - [质, "zhì", "(水质) water quality"]
+      - [累计, "lěijì", "in total, cumulatively"]
+      - [清醒, "qīngxǐng", "clear-headed (清醒地看到: to be well aware)"]
+      - [平衡, "pínghéng", "balanced"]
+      - [需, "xū", "to need"]
+      - [局, "jú", "bureau"]
+      - [预期, "yùqī", "expected"]
+      - [增, "zēng", "(新增) new, additional"]
+      - [同步, "tóngbù", "in step"]
+      - [上述, "shàngshù", "above-mentioned"]
+      - [以, "yǐ", "(以人为本) to put people first"]
+      - [人为, "rén wéi", "(以人为本) people-centred"]
+      - [于, "yú", "(问需于民) to ask the people what they need"]
+      - [民, "mín", "people"]
+      - [作为, "zuòwéi", "as"]
+      - [重中之重, "zhòng zhōng zhī zhòng", "the top priority"]
+      - [返, "fǎn", "to return (返乡: to return home)"]
+      - [就地, "jiùdì", "where they are, locally"]
+      - [覆盖, "fùgài", "to cover (覆盖率: coverage)"]
+      - [率, "lǜ", "rate"]
+      - [大气, "dàqì", "atmosphere, air"]
+      - [力度, "lìdù", "strength, intensity"]
+      - [保障, "bǎozhàng", "to guarantee"]
+      - [而, "ér", "(为⋯⋯而努力) to strive for"]
+      - [奋斗, "fèndòu", "to struggle, to strive"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "Why is 2025 described as 收官之年 and 2026 as 开局之年?"}
+        options: ["2025 was the last year of the 14th Five-Year Plan, and 2026 is the first year of the 15th.",
+                  "There were elections in both years.", "The mayor changed in 2026."]
+        answer: 0
+        checked: [收官之年, 开局之年, 收官, 开局, 之年]
+      - id: r2-q2
+        type: matching
+        prompt: {en: "Match the 2025 achievements with the areas of work."}
+        pairs:
+          - ["105 compounds renovated, 380 lifts added", "urban renewal"]
+          - ["25,000 mu of high-standard farmland", "rural revitalisation"]
+          - ["89.6% of days with good air quality", "ecological civilisation"]
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Which problem does the report admit?"}
+        options: ["Some renovation projects are progressing slowly.", "The economy shrank.", "Air quality got worse."]
+        answer: 0
+      - id: r2-q4
+        type: true_false
+        statement: {en: "The 2026 target for renovated compounds is higher than the number completed in 2025."}
+        answer: true
+        explanation: {en: "105 compounds were renovated in 2025; the 2026 target is 120."}
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What does 「三农」 refer to?"}
+        options: ["agriculture, villages and farmers", "three kinds of crops", "three farming provinces"]
+        answer: 0
+
+  - id: r3
+    kind: policy
+    genre: "Local measures (管理办法), extracts"
+    title: {zh: 临江市生活垃圾分类管理办法（节选）, en: "Linjiang Municipal Measures on Household Waste Sorting (extracts)"}
+    source: "Written for the course in the style of a Chinese local regulation. 临江市 is fictional; the four waste categories follow the national standard."
+    before: |
+      Local measures (办法) are divided into articles (第一条, 第二条 …). Each article usually says who
+      (单位, 个人, 物业) must or must not do what. As you read, look for 应当, 须, 不得 and 禁止, and note who
+      each one applies to.
+    lines:
+      - {zh: 临江市生活垃圾分类管理办法（节选）, heading: true}
+      - zh: 第一条　为了加强生活垃圾分类管理，改善城乡环境，促进资源的回收利用，根据有关法律、法规，结合本市实际，制定本办法。
+      - zh: 第二条　本市行政区域内生活垃圾的分类投放、收集、运输和处理，适用本办法。
+      - zh: 第三条　生活垃圾分为以下四类：
+      - zh: （一）可回收物，是指适宜回收利用的废纸、塑料、玻璃、金属和织物等；
+      - zh: （二）有害垃圾，是指废电池、废灯管、过期药品等对人体健康或者自然环境造成危害的垃圾；
+      - zh: （三）厨余垃圾，是指家庭产生的剩菜剩饭、果皮等容易腐烂的垃圾；
+      - zh: （四）其他垃圾，是指除上述三类以外的生活垃圾。
+      - zh: 第四条　生活垃圾分类工作坚持政府推动、全民参与、城乡统筹的原则。市城市管理部门负责全市生活垃圾分类的组织、协调和监督；各区人民政府负责本区的具体工作；乡镇人民政府和街道办事处应当引导和组织居民参与垃圾分类。
+      - zh: 第五条　产生生活垃圾的单位和个人应当按照规定的类别，将生活垃圾分类投放到相应的收集容器内。
+      - zh: 第六条　物业服务企业应当按照规定设置收集容器，在投放点公示投放时间和要求，并对不按规定投放的行为进行劝告。
+      - zh: 第七条　收集、运输单位须对分类投放的生活垃圾实行分类收集、分类运输，不得将已经分类的生活垃圾混合收集、运输。
+      - zh: 第八条　禁止在道路、河流、绿地等公共场所随意倾倒、堆放生活垃圾。
+      - zh: 第九条　对在生活垃圾分类工作中做出显著成绩的单位和个人，由市、区人民政府给予表彰。
+      - zh: 第十条　个人违反本办法第五条规定，不按规定分类投放生活垃圾的，由城市管理部门责令改正；拒不改正的，处五十元以上二百元以下罚款。单位违反的，处一千元以上五千元以下罚款。
+      - zh: 第十一条　本办法自2026年7月1日起施行。
+    glosses:
+      - [根据, "gēnjù", "on the basis of"]
+      - [法律, "fǎlǜ", "law"]
+      - [行政, "xíngzhèng", "administrative (行政区域: administrative area)"]
+      - [投, "tóu", "to throw, to put in (投放: to dispose of)"]
+      - [收集, "shōují", "to collect"]
+      - [分为, "fēnwéi", "to be divided into"]
+      - [适宜, "shìyí", "suitable"]
+      - [废, "fèi", "waste, used"]
+      - [塑料, "sùliào", "plastic"]
+      - [玻璃, "bōli", "glass"]
+      - [金属, "jīnshǔ", "metal"]
+      - [织, "zhī", "(织物) textiles"]
+      - [物, "wù", "thing, item"]
+      - [过期, "guòqī", "expired, out of date"]
+      - [药品, "yàopǐn", "medicine"]
+      - [人体, "réntǐ", "the human body"]
+      - [剩, "shèng", "left over (剩菜剩饭: leftovers)"]
+      - [果, "guǒ", "(果皮) fruit peel"]
+      - [腐烂, "fǔlàn", "to rot"]
+      - [除, "chú", "apart from"]
+      - [上述, "shàngshù", "above-mentioned"]
+      - [民, "mín", "(全民) the whole population"]
+      - [参与, "cānyù", "to take part"]
+      - [组织, "zǔzhī", "to organise"]
+      - [街道, "jiēdào", "(街道办事处) sub-district office"]
+      - [类别, "lèibié", "category"]
+      - [容器, "róngqì", "container"]
+      - [设置, "shèzhì", "to set up"]
+      - [公示, "gōngshì", "to display publicly"]
+      - [劝告, "quàngào", "to advise, to urge"]
+      - [混合, "hùnhé", "to mix"]
+      - [河流, "héliú", "river"]
+      - [绿地, "lǜdì", "green space"]
+      - [公共场所, "gōnggòng chǎngsuǒ", "public place"]
+      - [随意, "suíyì", "at will, as one pleases"]
+      - [倾, "qīng", "(倾倒) to dump"]
+      - [堆, "duī", "(堆放) to pile up"]
+      - [表彰, "biǎozhāng", "to commend"]
+      - [责, "zé", "(责令) to order"]
+      - [令, "lìng", "(责令) to order"]
+      - [改正, "gǎizhèng", "to correct"]
+      - [拒, "jù", "to refuse (拒不改正: to refuse to correct)"]
+      - [处, "chǔ", "to impose (a penalty) (处⋯⋯罚款: to fine)"]
+      - [自, "zì", "from"]
+      - [施行, "shīxíng", "to come into force"]
+    exercises:
+      - id: r3-q1
+        type: matching
+        prompt: {en: "Which category does each item belong to?"}
+        pairs:
+          - [废电池, 有害垃圾]
+          - [剩菜剩饭, 厨余垃圾]
+          - [废纸, 可回收物]
+        checked: [废电池, 有害垃圾, 剩菜剩饭, 厨余垃圾, 废纸, 可回收物, 电池, 有害, 剩菜, 剩饭, 厨余, 回收, 废]
+      - id: r3-q2
+        type: matching
+        prompt: {en: "Who is responsible for what?"}
+        pairs:
+          - ["the city management department", "organising and supervising waste sorting across the city"]
+          - ["property management companies", "setting up bins and advising people who sort wrongly"]
+          - ["collection and transport companies", "keeping sorted waste separate"]
+      - id: r3-q3
+        type: true_false
+        statement: {en: "An individual who does not sort their waste is fined at once."}
+        answer: false
+        explanation: {en: "「责令改正；拒不改正的，处⋯⋯罚款」: they are first ordered to correct it, and fined only if they refuse."}
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "When do the measures take effect?"}
+        options: ["1 July 2026", "1 January 2026", "on publication"]
+        answer: 0

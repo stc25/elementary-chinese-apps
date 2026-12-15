@@ -1,0 +1,118 @@
+texts:
+  - id: r1
+    kind: blog
+    title: {zh: 我在杭州的一年, en: "My year in Hangzhou"}
+    lines:
+      - zh: 我在杭州的一年（莫安的博客，2027年7月10日）
+      - zh: 明天就要回英国了。行李收拾好了，房间也打扫干净了，可是我坐在桌子前面，心里很乱。回顾这一年，有太多的事情想写下来。
+      - zh: 刚到杭州的时候，我心理上的压力很大。我的中文是在课堂上学的，可是一出门，我才发现自己根本听不懂别人说话。第一次去饭馆，我看着菜单，一个字也不认识，只好指着别人桌子上的菜说：“我也要这个。”
+      - zh: 自从来到运河大学以来，我积累的不只是研究经验，还有很多生活上的体会。第一，问路也好，买菜也好，开口说是最重要的，说错了也没关系。第二，在中国做研究离不开关系，但这里的“关系”不是走后门，而是互相信任。第三，很多事情不能只看数字。问卷告诉我们百分之七十二的居民最关心加装电梯，可是只有跟周大爷聊了一个下午，我才真正体会到每天爬五楼是什么感觉。
+      - zh: 这一年，我最感激的是课题组的同事们。陈教授说话总是那么温和，可是他对研究的要求非常高；林晓是我最好的朋友，我们一起熬夜，一起吵过架，也一起庆祝过；小张总是默默地做最辛苦的工作。没有他们，就没有这个项目的成功。
+      - zh: 现在，我已经能比较熟练地用中文开会、写邮件了，再也不怕接电话了。这些进步都是一点一滴积累起来的。
+      - zh: 有人问我：“你还会回来吗？”当然会！明年春天我会回来回访运北小区，看看新电梯；林晓一月要去剑桥，我已经开始替他找房子了。杭州，后会有期！
+    glosses:
+      - [博客, bókè, blog]
+      - [行李, xíngli, luggage]
+      - [乱, luàn, in a turmoil]
+      - [课堂, kètáng, classroom]
+      - [出门, chūmén, to go out]
+      - [菜单, càidān, menu]
+      - [指着, zhǐzhe, pointing at]
+      - [开口, kāikǒu, "to open one's mouth, to speak"]
+      - [走后门, zǒu hòumén, "to use connections, to pull strings"]
+      - [信任, xìnrèn, trust]
+      - [数字, shùzì, numbers]
+      - [聊, liáo, to chat]
+      - [熬夜, áoyè, to stay up late]
+      - [吵架, chǎojià, to quarrel]
+      - [庆祝, qìngzhù, to celebrate]
+      - [辛苦, xīnkǔ, "hard, tiring"]
+      - [进步, jìnbù, progress]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What problem did Alex have when she first arrived?"}
+        options: [她听不懂别人说话, 她找不到住的地方, 她不喜欢杭州菜]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "What did Alex do at the restaurant the first time?"}
+        options: [指着别人的菜点菜, 请服务员帮她读菜单, 用手机查菜单]
+        answer: 0
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "According to Alex, what does 关系 mean in her research?"}
+        options: [互相信任, 走后门, 请朋友吃饭]
+        answer: 0
+      - id: r1-q4
+        type: true_false
+        statement: {zh: Alex认为问卷的数字已经能说明一切。}
+        answer: false
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "How does Alex describe Xiao Zhang?"}
+        options: [总是默默地做最辛苦的工作, 说话很温和，要求很高, 跟她吵过架]
+        answer: 0
+      - id: r1-q6
+        type: true_false
+        statement: {zh: Alex现在还是很怕接中文电话。}
+        answer: false
+      - id: r1-q7
+        type: multiple_choice
+        prompt: {en: "What is Alex already doing for Lin Xiao?"}
+        options: [帮他在剑桥找房子, 帮他写论文, 帮他买机票]
+        answer: 0
+
+  - id: r2
+    kind: card
+    title: {zh: 林晓的告别卡片, en: "Lin Xiao's farewell card"}
+    lines:
+      - zh: 亲爱的莫安：
+      - zh: 还记得你来杭州的那天晚上吗？飞机晚点了一个小时，你一出来就微笑着对我说：“对不起，让你等了这么久！我们走吧，路上我正好练习练习中文。”从此，我就知道我们会成为好朋友。
+      - zh: 这一年，我们一起去了几十次运北小区，一起写了第一篇论文，也一起在西湖边看过月亮。你教会了我怎么用英文写论文，我教会了你怎么吃小龙虾（虽然你到现在还是吃得很慢）。
+      - zh: 说实话，发邮件那件事以后，我心里难过了好几天。可是那次我们坐下来好好地谈了一次，我才明白，真正的朋友是可以说真话的。这份友谊，我会一直珍惜。
+      - zh: 再过半年，我就要去剑桥了。我很兴奋，也有点儿紧张，到时候还要麻烦你多多照顾。
+      - zh: 回去以后，工作再忙，也要注意身体，别再每天只吃三明治了！替我向你的爸爸妈妈问好。
+      - zh: 多保重，后会有期！
+      - zh: 你的朋友　林晓　2027年7月9日于杭州
+    glosses:
+      - [亲爱的, qīn'ài de, dear]
+      - [卡片, kǎpiàn, card]
+      - [练习, liànxí, to practise]
+      - [成为, chéngwéi, to become]
+      - [晚点, wǎndiǎn, "to be late (of planes, trains)"]
+      - [月亮, yuèliang, moon]
+      - [教会, jiāohuì, to teach (successfully)]
+      - [小龙虾, xiǎolóngxiā, crayfish]
+      - [说实话, shuō shíhuà, to be honest]
+      - [难过, nánguò, "sad, upset"]
+      - [真话, zhēnhuà, the truth]
+      - [紧张, jǐnzhāng, nervous]
+      - [照顾, zhàogù, to look after]
+      - [三明治, sānmíngzhì, sandwich]
+      - [于, yú, "at, in"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What did Alex do when she arrived in Hangzhou?"}
+        options: [她向林晓说对不起, 她生林晓的气了, 她让林晓等了一个晚上]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "What did Lin Xiao teach Alex?"}
+        options: [吃小龙虾, 用英文写论文, 坐火车]
+        answer: 0
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 林晓觉得那次谈话以后，他们的友谊更深了。}
+        answer: true
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "How does Lin Xiao feel about going to Cambridge?"}
+        options: [又兴奋又有点儿紧张, 不太想去, 一点儿也不紧张]
+        answer: 0
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What advice does Lin Xiao give Alex?"}
+        options: [再忙也要注意身体, 每天多吃三明治, 多给陈教授写邮件]
+        answer: 0

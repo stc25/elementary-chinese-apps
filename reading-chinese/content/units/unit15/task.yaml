@@ -1,0 +1,129 @@
+tasks:
+  - id: t1
+    title: {en: "Humanities track: a report on the article about 《清明上河图》"}
+    text: r1
+    task:
+      en: |
+        Write a short report in English for a colleague who reads no Chinese, as you might for a
+        literature review. Do **one** of the three track tasks, preferably the one closest to your field.
+
+        1. **What the text is:** genre, field and the question it asks.
+        2. **Main points:** the method or approach, and the main findings or arguments (three or four).
+        3. **Limits:** one limitation or open question the writer names.
+        4. **Terms:** quote at least **three key Chinese terms** with your translation, e.g. 对照组 (control
+           group).
+
+        You may use a machine translation to check your understanding, but write the report yourself and
+        check every term you quote against the original.
+    length: {min: 150, max: 250}
+    rubric: summary
+    key_points:
+      - {id: t1k1, en: "Genre and question: an art-history / urban-history article asking how far a painting (Zhang Zeduan's 《清明上河图》, Northern Song) can be used as historical evidence (史料)."}
+      - {id: t1k2, en: "Approach: describes the scroll in three sections (countryside, the Bian river and the Rainbow Bridge, the city gate and streets), its realistic technique and its focus on ordinary people; reviews the debate on the title; compares the painting with written sources such as 《东京梦华录》."}
+      - {id: t1k3, en: "Arguments: the three readings of 清明 (the festival, political order, a place name) decide whether it is a record of customs or a political celebration; details agree with texts, but a painting is selected and composed, not a photograph."}
+      - {id: t1k4, en: "Limit or open question: the debate on 清明 is unresolved; the painting shows little poverty or conflict, so its prosperity may be idealised and conclusions based on it alone may be biased (偏差)."}
+      - {id: t1k5, en: "Quotes at least three key terms accurately, e.g. 史料 (historical source), 题材 (subject matter), 手法 (technique), 风格 (style), 象征 (symbol), 文本 (text), 语境 (context), 偏差 (bias)."}
+    model_answer:
+      en: |
+        **Report on 「《清明上河图》中的城市生活：图像作为史料的可能与局限」 (humanities track).**
+
+        This is an extract from an art-history article that also addresses urban historians. It asks how far
+        the twelfth-century scroll 《清明上河图》 by Zhang Zeduan can be used as historical evidence (史料) for
+        city life in the Northern Song capital.
+
+        The writer first describes the scroll in three sections, from the countryside to the river and the
+        Rainbow Bridge to the city streets, and stresses its realistic technique (手法) and its unusual subject
+        matter (题材): ordinary boatmen, traders and porters rather than emperors. The article then reviews the
+        unresolved debate on the word 清明: the festival, "political order", or a place name. This matters,
+        because a celebration of peaceful rule would carry political symbolism (象征), so its prosperity cannot
+        simply be taken at face value. Many details agree with written sources, but a painting is selected and
+        composed: there are almost no scenes of poverty or conflict, so relying on it alone could produce bias
+        (偏差).
+
+        The writer concludes that the scroll should be read as a kind of "text" (文本), together with documents and
+        archaeology in its historical context (语境).
+  - id: t2
+    title: {en: "Social-sciences track: a report on the article about city diplomacy"}
+    text: r2
+    task:
+      en: |
+        Write a short report in English for a colleague who reads no Chinese, as you might for a
+        literature review. Do **one** of the three track tasks, preferably the one closest to your field.
+
+        1. **What the text is:** genre, field and the question it asks.
+        2. **Main points:** the method or approach, and the main findings or arguments (three or four).
+        3. **Limits:** one limitation or open question the writer names.
+        4. **Terms:** quote at least **three key Chinese terms** with your translation, e.g. 对照组 (control
+           group).
+
+        You may use a machine translation to check your understanding, but write the report yourself and
+        check every term you quote against the original.
+    length: {min: 150, max: 250}
+    rubric: summary
+    key_points:
+      - {id: t2k1, en: "Genre and question: a political-science article that defines city diplomacy (城市外交), traces its history, classifies it and asks what its limits are."}
+      - {id: t2k2, en: "Approach and history: definition (city governments acting in the city's name with foreign cities or international organisations for local interests); it supplements state diplomacy; from post-war sister cities to multilateral networks such as C40 (2005), focused on climate change."}
+      - {id: t2k3, en: "Arguments: three types (economic, with exchange-rate risk; cultural; policy); policy co-operation is the most effective but least visible; overall it should be neither overestimated nor ignored, a bottom-up route to global problems."}
+      - {id: t2k4, en: "Limits: small cities lack resources (a 'big-city club'); costs fall on local taxpayers so public opinion (民意) matters (survey: support for sharing governance experience, divided on conference spending); commitments are not binding."}
+      - {id: t2k5, en: "Quotes at least three key terms accurately, e.g. 城市外交 (city diplomacy), 外交官 (diplomat), 峰会 (summit), 联盟 (alliance), 多边 (multilateral), 汇率 (exchange rate), 民意 (public opinion), 纳税人 (taxpayer)."}
+    model_answer:
+      en: |
+        **Report on 「城市外交：概念、类型与限度」 (social-sciences track).**
+
+        This is an extract from a political-science article on city diplomacy (城市外交), defined as exchange and
+        co-operation that city governments carry out in the city's own name with foreign cities or international
+        organisations, to pursue local interests. The writer stresses that it supplements, not replaces, the
+        diplomacy of states, which keep the power to sign treaties.
+
+        The article traces a development from post-war "sister cities" to multilateral (多边) city networks and
+        alliances (联盟) such as C40, founded in 2005, which focus on climate change because cities concentrate
+        people and emissions. It distinguishes economic, cultural and policy types; economic projects carry
+        exchange-rate (汇率) risk, and policy exchange is judged the most effective but least visible.
+
+        The writer names three limits: small cities lack resources, which risks a "big-city club"; costs fall on
+        local taxpayers, so public opinion (民意) matters: the authors' survey found support for sharing
+        governance experience but division over spending on conferences; and joint commitments are not binding.
+        City diplomacy should therefore be neither overestimated nor ignored.
+  - id: t3
+    title: {en: "Sciences track: a report on the clinical study"}
+    text: r3
+    task:
+      en: |
+        Write a short report in English for a colleague who reads no Chinese, as you might for a
+        literature review. Do **one** of the three track tasks, preferably the one closest to your field.
+
+        1. **What the text is:** genre, field and the question it asks.
+        2. **Main points:** the method or approach, and the main findings or arguments (three or four).
+        3. **Limits:** one limitation or open question the writer names.
+        4. **Terms:** quote at least **three key Chinese terms** with your translation, e.g. 对照组 (control
+           group).
+
+        You may use a machine translation to check your understanding, but write the report yourself and
+        check every term you quote against the original.
+    length: {min: 150, max: 250}
+    rubric: summary
+    key_points:
+      - {id: t3k1, en: "Genre and question: a clinical research article (randomised controlled trial) asking whether community-based rehabilitation improves walking ability and quality of life after hip-fracture surgery in patients aged 65+."}
+      - {id: t3k2, en: "Method: 160 patients from one Linjiang hospital randomised into an experimental and a control group (80 each); usual care vs usual care plus 12 weeks of training (3 sessions a week) at a community health centre with home visits; main outcome walking score at 6 months."}
+      - {id: t3k3, en: "Findings: 148 completed follow-up; better walking scores and quality of life and fewer falls (6 vs 15) in the experimental group; no significant difference in readmission; explained by convenience, continuity and home-safety advice."}
+      - {id: t3k4, en: "Limits: single centre; patients and therapists not blinded (possible bias), though assessors were; only 6 months' follow-up; no cost analysis."}
+      - {id: t3k5, en: "Quotes at least three key terms accurately, e.g. 随机对照试验 (randomised controlled trial), 实验组, 对照组, 样本量 (sample size), 随访 (follow-up), 偏差 (bias), 康复 (rehabilitation)."}
+    model_answer:
+      en: |
+        **Report on 「社区康复训练对老年髋部骨折术后康复效果的随机对照试验」 (sciences track).**
+
+        This is a clinical research article, presented with an abstract and extracts from the methods,
+        results and discussion. It asks whether a community-based rehabilitation programme improves recovery
+        after hip-fracture surgery in patients aged 65 and over.
+
+        The study is a randomised controlled trial (随机对照试验) with 160 patients from one hospital in
+        Linjiang, divided into an experimental group (实验组) and a control group (对照组) of 80 each. The
+        control group received usual care; the experimental group also had a 12-week programme of strength,
+        balance and walking training at a community health centre, with home visits. The main outcome was a
+        walking-ability score at six months. 148 patients completed follow-up. The experimental group had
+        significantly better walking scores and quality of life and fewer falls (6 against 15), but there
+        was no significant difference in readmission rates. The authors suggest that nearness to home and
+        advice on home safety explain the benefit.
+
+        The authors name several limitations (局限性): a single-centre study, patients and therapists who
+        knew the group allocation (a possible bias, 偏差), only six months of follow-up and no cost analysis.

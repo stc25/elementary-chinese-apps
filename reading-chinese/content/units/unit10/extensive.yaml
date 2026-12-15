@@ -1,0 +1,297 @@
+texts:
+  - id: e1
+    kind: policy
+    genre: "Taiwan university regulation (要點)"
+    title: {zh: 南溪大學學位論文違反學術倫理案件處理要點, en: "Nanxi University guidelines on handling cases of research misconduct in degree theses"}
+    script: trad
+    pinyin_overrides: {得延长: dé yán cháng, 得暂停: dé zàn tíng, 得于: dé yú}
+    source: "Written for the course in the style of a Taiwan university regulation. 南溪大學 and its committees are fictional; the Degree Conferral Act (學位授予法) it refers to is real."
+    before: |
+      A regulation from a Taiwan university, in traditional characters. Taiwan regulations use some
+      forms you will rarely see in the mainland: dé meaning "may" (「得以書面檢舉」), 「訂定」 (to draw up), 「不在此限」 (this
+      does not apply), and 「之」 for 的. Read for the procedure: who can report a case, who decides,
+      how long it takes, and what can happen to the student.
+    lines:
+      - {zh: 南溪大學學位論文違反學術倫理案件處理要點, heading: true}
+      - zh: 114年3月12日校務會議通過
+      - zh: 一、南溪大學（以下簡稱本校）為維護學術倫理，妥善處理學位論文違反學術倫理之案件，依據學位授予法及相關規定，訂定本要點。
+      - zh: 二、本要點所稱違反學術倫理，指學位論文有下列情形之一者：
+      - zh: （一）造假：虛構不存在之數據或研究成果。
+      - zh: （二）變造：不當變更研究數據、過程或結果。
+      - zh: （三）抄襲：使用他人之文字、數據、圖表或觀點，而未適當註明出處。
+      - zh: （四）由他人代寫。
+      - zh: （五）其他嚴重違反學術倫理之行為。
+      - zh: 三、任何人發現本校學位論文有前點所列情形者，得以書面向教務處檢舉，並應提出具體事證。匿名檢舉或未提出具體事證者，不予受理。但檢舉內容具體，且確有調查必要者，不在此限。
+      - zh: 四、教務處受理檢舉後，應於十日內通知當事人及其指導教授，並組成審定委員會進行審查。委員會置委員五人至七人，由校長就校內外相關領域之專家學者聘任之，其中校外委員不得少於二分之一。與當事人有師生、親屬或合作關係者，應當迴避。
+      - zh: 五、審定委員會審查時，應給予當事人以書面或口頭陳述意見之機會。當事人無正當理由未於期限內陳述意見者，視為放棄陳述。
+      - zh: 六、審定委員會應於組成後四個月內作成決定；必要時得延長一次，延長期間不得超過二個月。審定委員會開會時，應有三分之二以上委員出席；決定須經出席委員過半數同意。
+      - zh: 七、審定委員會之決定，應以書面通知當事人、檢舉人及指導教授，並載明理由及救濟方式。
+      - zh: 八、學位論文於審定期間，本校得暫停其公開；經審定未違反學術倫理者，應即恢復公開。
+      - zh: 九、學位論文經審定確有違反學術倫理情事者，依下列規定處理：
+      - zh: （一）情節輕微者，得要求當事人修改論文，並於一年內重新送審。
+      - zh: （二）情節重大者，應撤銷其學位，並追繳已發給之學位證書；已公開之論文，應予下架。
+      - zh: （三）指導教授未盡指導責任者，移送教師評審委員會依相關規定處理。
+      - zh: （四）撤銷學位者，本校應將處理結果報教育部備查，並通知其他相關學校及機關。
+      - zh: 十、當事人不服處理結果者，得於收到通知之次日起三十日內，向本校申訴評議委員會提出申訴。
+      - zh: 十一、本校處理檢舉案件，對檢舉人及當事人之身分及相關資料，應予保密；但經當事人同意或依法須公開者，不在此限。
+      - zh: 十二、本要點經校務會議通過後實施，修正時亦同。
+    glosses:
+      - [溪, "xī", "stream (南溪: Nanxi, a fictional name)"]
+      - [論文, "lùnwén", "thesis"]
+      - [學術, "xuéshù", "academic"]
+      - [倫理, "lúnlǐ", "ethics"]
+      - [案件, "ànjiàn", "case"]
+      - [要點, "yàodiǎn", "guidelines (a type of regulation in Taiwan)"]
+      - [校務, "xiàowù", "(校務會議) university council"]
+      - [校, "xiào", "university (本校: this university)"]
+      - [妥善, "tuǒshàn", "properly"]
+      - [之, "zhī", "of (= 的)"]
+      - [授予, "shòuyǔ", "to confer (學位授予法: Degree Conferral Act)"]
+      - [法, "fǎ", "law"]
+      - [定, "dìng", "(訂定) to draw up"]
+      - [列, "liè", "to list (下列: the following)"]
+      - [情形, "qíngxíng", "circumstance, case"]
+      - [之一, "zhī yī", "one of"]
+      - [造假, "zàojiǎ", "fabrication"]
+      - [虛構, "xūgòu", "to make up, to invent"]
+      - [研究, "yánjiū", "research"]
+      - [他人, "tārén", "other people"]
+      - [而, "ér", "but"]
+      - [未, "wèi", "not"]
+      - [適當, "shìdàng", "appropriately"]
+      - [注, "zhù", "(註明) to state clearly"]
+      - [明, "míng", "(註明出處) to cite the source"]
+      - [處, "chù", "(出處) source; (教務處) academic affairs office"]
+      - [嚴重, "yánzhòng", "serious"]
+      - [得以, "dé yǐ", "may … by (得 = may)"]
+      - [書面, "shūmiàn", "written form"]
+      - [務, "wù", "(教務處) academic affairs office"]
+      - [檢, "jiǎn", "(檢舉) to report (wrongdoing)"]
+      - [匿名, "nìmíng", "anonymous"]
+      - [不予, "bùyǔ", "not to (不予受理: not to accept)"]
+      - [受理, "shòulǐ", "to accept (a case)"]
+      - [且, "qiě", "and"]
+      - [確, "què", "really"]
+      - [此, "cǐ", "this (不在此限: this does not apply)"]
+      - [限, "xiàn", "limit"]
+      - [於, "yú", "within, at"]
+      - [及其, "jí qí", "and his/her"]
+      - [審定, "shěndìng", "to examine and decide"]
+      - [委員會, "wěiyuánhuì", "committee"]
+      - [置, "zhì", "to have, to set up"]
+      - [委員, "wěiyuán", "committee member"]
+      - [至, "zhì", "to"]
+      - [內外, "nèiwài", "inside and outside"]
+      - [聘任, "pìnrèn", "to appoint"]
+      - [師生, "shīshēng", "teacher and student"]
+      - [親屬, "qīnshǔ", "relative"]
+      - [迴避, "huíbì", "to withdraw (from a case, because of a conflict of interest)"]
+      - [以, "yǐ", "(給予⋯⋯以⋯⋯) to give … a …"]
+      - [口頭, "kǒutóu", "oral(ly)"]
+      - [陳述, "chénshù", "to state, to present"]
+      - [無, "wú", "without"]
+      - [正當, "zhèngdàng", "legitimate, proper"]
+      - [放棄, "fàngqì", "to give up"]
+      - [作, "zuò", "(作成決定) to make a decision"]
+      - [延長, "yáncháng", "to extend"]
+      - [經, "jīng", "(經審定) after examination"]
+      - [過半, "guòbàn", "more than half (過半數: a majority)"]
+      - [載明, "zǎimíng", "to state (in writing)"]
+      - [救濟, "jiùjì", "remedy (救濟方式: means of appeal)"]
+      - [其, "qí", "its, his, her"]
+      - [情, "qíng", "(情事) case, circumstance"]
+      - [依, "yī", "according to"]
+      - [情節, "qíngjié", "circumstances (of a case)"]
+      - [輕微, "qīngwēi", "minor"]
+      - [審, "shěn", "(送審) to submit for review"]
+      - [繳, "jiǎo", "(追繳) to recover, to take back"]
+      - [予, "yǔ", "(應予下架) shall be taken down"]
+      - [盡, "jìn", "to fulfil (未盡⋯⋯責任: to fail in one's duty)"]
+      - [移, "yí", "(移送) to refer (to)"]
+      - [評審, "píngshěn", "to review, to evaluate"]
+      - [備, "bèi", "(備查) for the record"]
+      - [不服, "bùfú", "to refuse to accept, to contest"]
+      - [次日, "cìrì", "the next day"]
+      - [校申訴, "xiào shēnsù", "(本校申訴評議委員會) the university's appeals committee"]
+      - [評, "píng", "(評議) to review"]
+      - [議, "yì", "(評議) to review"]
+      - [申訴, "shēnsù", "to appeal"]
+      - [身, "shēn", "(身分) identity"]
+      - [資料, "zīliào", "data, information"]
+      - [修正, "xiūzhèng", "to amend"]
+      - [亦, "yì", "also (亦同: the same applies)"]
+      - [同, "tóng", "same"]
+    exercises:
+      - id: e1-q1
+        type: matching
+        prompt: {en: "Match the kinds of misconduct with their descriptions."}
+        pairs:
+          - [造假, "inventing data that do not exist"]
+          - [变造, "improperly changing data or results"]
+          - [抄袭, "using others' words or ideas without citing them"]
+        checked: [造假, 變造, 变造, 抄襲, 造, 假]
+      - id: e1-q2
+        type: true_false
+        statement: {en: "An anonymous report is never investigated."}
+        answer: false
+        explanation: {en: "「匿名檢舉⋯⋯不予受理。但檢舉內容具體，且確有調查必要者，不在此限。」: an anonymous report with specific content may still be taken up."}
+      - id: e1-q3
+        type: multiple_choice
+        prompt: {en: "Who may NOT sit on the review committee?"}
+        options: ["anyone who is a teacher, relative or collaborator of the student", "experts from outside the university", "experts in the field"]
+        answer: 0
+      - id: e1-q4
+        type: multiple_choice
+        prompt: {en: "How long can the committee take to decide, at most?"}
+        options: ["six months (four, plus one extension of up to two)", "four months", "ten days"]
+        answer: 0
+      - id: e1-q5
+        type: multiple_choice
+        prompt: {en: "What happens in a serious case?"}
+        options: ["The degree is revoked and the certificate taken back.", "The student must revise the thesis within a year.", "The supervisor loses their job."]
+        answer: 0
+      - id: e1-q6
+        type: multiple_choice
+        prompt: {en: "In 「得以書面向教務處檢舉」, what does the first character (dé) mean?"}
+        options: ["may", "must", "has obtained"]
+        answer: 0
+        checked: [得以, 書面, 教務處, 檢舉, 教务处, 检举]
+
+  - id: e2
+    kind: article
+    genre: "Q&A feature for researchers"
+    title: {zh: 做研究，也要懂点法, en: "Doing research? Know a little law"}
+    source: "Written for the course in the style of a university newsletter feature. 临江大学 and 王老师 are fictional. The legal points summarise the PRC Personal Information Protection Law (2021) and Copyright Law (2020 revision) in plain language; they are not legal advice."
+    before: |
+      A question-and-answer feature from a university newsletter. It explains in plain language what
+      the laws you have read in this unit mean for researchers. Read it quickly for the main advice
+      under each question.
+    lines:
+      - {zh: 做研究，也要懂点法, heading: true}
+      - zh: 近年来，越来越多的外国学者来到中国开展合作研究。问卷、访谈、拍照、录音⋯⋯这些常见的研究方法，都可能涉及个人信息和知识产权。我们请临江大学法学院的王老师，回答了研究人员最关心的几个问题。
+      - {zh: 问：做访谈，一定要让受访者签同意书吗？, heading: true}
+      - zh: 答：一般来说，是的。《个人信息保护法》规定，处理个人信息一般应当取得个人的同意，而且这种同意应当是在充分了解情况的前提下自愿、明确作出的。法律并没有专门为学术研究规定例外，所以研究人员在访谈前，应当告诉对方研究的目的、信息怎么储存、谁能看到、保存多长时间，然后再请对方签字。录音和录像最好单独说明。受访者也有权随时撤回同意，研究人员不能因此给对方带来任何不利。
+      - {zh: 问：哪些信息需要特别小心？, heading: true}
+      - zh: 答：法律把健康、宗教信仰、金融账户、行踪等信息列为“敏感个人信息”，不满十四周岁的未成年人的个人信息也属于这一类。处理敏感个人信息，需要取得个人的单独同意；处理儿童的信息，还要取得父母或者其他监护人的同意。王老师建议，研究设计时就要想清楚：这些信息是不是真的需要？如果不需要，就不要收集。“少收集，就少风险。”
+      - {zh: 问：调查数据可以带回国分析吗？, heading: true}
+      - zh: 答：这个问题比较复杂。法律对向境外提供个人信息有专门的规定，要求告知个人并取得单独同意，有些情况还需要经过安全评估，或者签订标准合同。王老师说，最简单的办法是先把数据匿名化：匿名化处理后的信息不再属于个人信息。如果一定要传输原始数据，应当事先咨询学校的主管部门，不要擅自决定。
+      - {zh: 问：在论文里引用别人的文章，需要对方授权吗？, heading: true}
+      - zh: 答：不需要。依照《著作权法》，为了介绍、评论某一作品或者说明某一问题，可以适当引用他人已经发表的作品，不需要经过著作权人的同意，也不需要付费，但是应当注明作者姓名和作品名称。不过，“适当”很重要：把别人的整本书复印给研究小组，或者大段使用别人的文字作为自己论文的主要内容，就不属于合理使用了。王老师还提醒，抄袭不仅可能侵犯著作权，也是严重的学术不端行为，即使没有人起诉，也可能受到学校的处分。
+      - {zh: 问：在社区里拍照，要注意什么？, heading: true}
+      - zh: 答：拍照也可能涉及他人的权利。《民法典》规定，未经本人同意，不得制作、使用、公开他人的肖像，法律另有规定的除外。王老师说，拍街景、建筑一般没有问题，但如果照片里的人能被认出来，在论文或者网上发表以前，最好先取得本人同意，或者对面部进行模糊处理。到居民家里拍照，更应当事先征得主人的同意。
+      - {zh: 问：中国的大学也做伦理审查吗？, heading: true}
+      - zh: 答：做。涉及人的生命科学和医学研究，国家有专门的伦理审查办法，研究开始前必须通过伦理委员会的审查。社会科学研究的要求各校不完全一样，但越来越多的大学也设立了伦理委员会。王老师建议，外国学者来华以前，先了解合作学校的规定；如果自己的学校已经批准了研究计划，也最好把批准文件带来，因为“两边的规定都要遵守”。
+      - {zh: 问：合作研究的成果归谁？, heading: true}
+      - zh: 答：首先看合同或者协议怎么约定。如果协议里没有写清楚，以后发生纠纷就很麻烦。王老师建议，合作开始以前，双方就应当把成果归属、论文署名、专利申请、数据使用和保密义务等问题写进协议。“很多纠纷不是因为谁不讲道理，而是因为一开始没有约定。”
+      - zh: 最后，王老师说：“守法不是研究的负担，而是对受访者和合作者的尊重。”她还建议，遇到拿不准的问题，不要只靠网上的说法，应当及时咨询学校的法律顾问或者主管部门。
+    glosses:
+      - [研究, "yánjiū", "research"]
+      - [法, "fǎ", "law"]
+      - [近年来, "jìnniánlái", "in recent years"]
+      - [问卷, "wènjuàn", "questionnaire"]
+      - [访谈, "fǎngtán", "interview"]
+      - [拍照, "pāizhào", "to take photos"]
+      - [涉及, "shèjí", "to involve"]
+      - [王, "Wáng", "Wang (a surname)"]
+      - [访, "fǎng", "(受访者) interviewee"]
+      - [签, "qiān", "to sign"]
+      - [答, "dá", "answer"]
+      - [一般来说, "yìbān láishuō", "generally speaking"]
+      - [充分, "chōngfèn", "fully"]
+      - [了解, "liǎojiě", "to understand"]
+      - [前提, "qiántí", "precondition (在⋯⋯的前提下: on condition that …)"]
+      - [自愿, "zìyuàn", "voluntary, voluntarily"]
+      - [作出, "zuòchū", "to make"]
+      - [学术, "xuéshù", "academic"]
+      - [例外, "lìwài", "exception"]
+      - [录像, "lùxiàng", "video recording"]
+      - [单独, "dāndú", "separate(ly)"]
+      - [权, "quán", "right (有权: to have the right to)"]
+      - [撤, "chè", "(撤回) to withdraw"]
+      - [不利, "búlì", "disadvantage"]
+      - [宗教, "zōngjiào", "religion"]
+      - [信仰, "xìnyǎng", "belief"]
+      - [账户, "zhànghù", "account"]
+      - [踪, "zōng", "(行踪) whereabouts"]
+      - [列为, "lièwéi", "to classify as"]
+      - [四周, "sì zhōu", "(十四周岁) 14 years of age"]
+      - [未成年人, "wèichéngniánrén", "minor"]
+      - [儿童, "értóng", "child"]
+      - [监护, "jiānhù", "(监护人) guardian"]
+      - [分析, "fēnxī", "to analyse"]
+      - [境外, "jìngwài", "outside China"]
+      - [提供, "tígōng", "to provide"]
+      - [告知, "gàozhī", "to inform"]
+      - [匿名, "nìmíng", "anonymous (匿名化: anonymise)"]
+      - [不再, "búzài", "no longer"]
+      - [传输, "chuánshū", "to transfer"]
+      - [原始, "yuánshǐ", "raw, original"]
+      - [事先, "shìxiān", "in advance"]
+      - [咨询, "zīxún", "to consult"]
+      - [论文, "lùnwén", "paper, thesis"]
+      - [引用, "yǐnyòng", "to quote, to cite"]
+      - [评论, "pínglùn", "to comment on"]
+      - [适当, "shìdàng", "appropriate(ly)"]
+      - [他人, "tārén", "other people"]
+      - [付费, "fùfèi", "to pay"]
+      - [注, "zhù", "(注明) to state clearly"]
+      - [明, "míng", "(注明) to state clearly"]
+      - [作为, "zuòwéi", "as"]
+      - [提醒, "tíxǐng", "to remind, to warn"]
+      - [严重, "yánzhòng", "serious"]
+      - [民, "mín", "(民法典) Civil Code"]
+      - [典, "diǎn", "(民法典) Civil Code"]
+      - [未经, "wèijīng", "without"]
+      - [本人, "běnrén", "the person themselves"]
+      - [肖像, "xiàoxiàng", "portrait, likeness"]
+      - [另, "lìng", "other(wise) (另有规定: provide otherwise)"]
+      - [除外, "chúwài", "except"]
+      - [景, "jǐng", "(街景) street scene"]
+      - [模糊, "móhu", "blurred (模糊处理: to blur)"]
+      - [征, "zhēng", "(征得) to obtain (consent)"]
+      - [伦理, "lúnlǐ", "ethics"]
+      - [委员会, "wěiyuánhuì", "committee"]
+      - [校, "xiào", "(各校) each university"]
+      - [华, "Huá", "China (来华: to come to China)"]
+      - [两边, "liǎngbiān", "both sides"]
+      - [归, "guī", "to belong to"]
+      - [署, "shǔ", "(署名) to sign one's name (论文署名: authorship)"]
+      - [而是, "ér shì", "but rather"]
+      - [守, "shǒu", "(守法) to obey the law"]
+      - [负担, "fùdān", "burden"]
+      - [尊重, "zūnzhòng", "respect"]
+      - [遇到, "yùdào", "to come across"]
+      - [不准, "bù zhǔn", "(拿不准) to be unsure"]
+      - [顾问, "gùwèn", "adviser (法律顾问: legal adviser)"]
+    exercises:
+      - id: e2-q1
+        type: true_false
+        statement: {en: "According to the article, academic research has its own exception in the law, so consent is not needed."}
+        answer: false
+        explanation: {en: "「法律并没有专门为学术研究规定例外」: there is no special exception for research."}
+        checked: [并, 专门, 例外]
+      - id: e2-q2
+        type: multiple_choice
+        prompt: {en: "What extra step does the law require for sensitive personal information?"}
+        options: ["separate consent from the person", "approval from a court", "nothing extra"]
+        answer: 0
+      - id: e2-q3
+        type: multiple_choice
+        prompt: {en: "What does 王老师 suggest as the simplest way to deal with taking data abroad?"}
+        options: ["anonymise the data first", "send the raw data by email", "do not collect any data"]
+        answer: 0
+      - id: e2-q4
+        type: multiple_choice
+        prompt: {en: "Which of these is allowed without permission under the Copyright Law?"}
+        options: ["quoting a published article in your paper, with the author and title", "copying a whole book for your research group", "using long passages of someone else's text as the core of your paper"]
+        answer: 0
+      - id: e2-q5
+        type: multiple_choice
+        prompt: {en: "Why, according to 王老师, do many disputes over collaboration happen?"}
+        options: ["because nothing was agreed at the start", "because partners are unreasonable", "because the law is unclear"]
+        answer: 0
+      - id: e2-q6
+        type: multiple_choice
+        prompt: {en: "You photograph a street in an old compound, and residents can be recognised. What does 王老师 advise before you publish it?"}
+        options: ["get their consent or blur their faces", "nothing: street scenes are always fine", "ask the police for permission"]
+        answer: 0

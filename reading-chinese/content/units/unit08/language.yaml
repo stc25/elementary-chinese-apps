@@ -1,0 +1,231 @@
+points:
+  - beyond: "simplification rules"
+    title: {zh: 简化的规律, en: "How characters were simplified"}
+    checked: [颱風過後, 頭髮, 剪, 這, 麵, 學校裡面]
+    explanation: |
+      Most simplified characters came from a small number of changes. Once you know them, you can work
+      back from the simplified form you know to the traditional form in front of you.
+
+      **1. A simplified component replaces a fuller one.** One rule covers dozens of characters.
+
+      | Simplified | Traditional | Examples |
+      |---|---|---|
+      | 讠 | 言 | 说 說, 语 語, 读 讀, 认 認, 请 請 |
+      | 门 | 門 | 问 問, 间 間, 开 開, 关 關 |
+      | 钅 | 金 | 钱 錢, 银 銀, 铁 鐵, 钟 鐘 |
+      | 贝 | 貝 | 买 買, 卖 賣, 贵 貴, 费 費 |
+      | 纟 | 糸 | 红 紅, 经 經, 线 線, 网 網 |
+      | 饣 | 食 | 饭 飯, 饮 飲, 馆 館 |
+      | 车 | 車 | 车 車, 转 轉, 输 輸 |
+      | 马 / 鸟 / 鱼 | 馬 / 鳥 / 魚 | 骑 騎, 鸡 雞, 鲜 鮮 |
+
+      **2. Part of the character was kept.** 「电」 keeps the bottom of 「電」; 「习」 is part of
+      「習」; 「声」 the top of 「聲」.
+
+      **3. A simpler sound component.** 「运」 for 「運」 (云 sounds like yùn), 「远」 for 「遠」.
+
+      **4. A cursive or old form.** 「书」 書, 「东」 東, 「乐」 樂, 「为」 為, 「长」 長.
+
+      **5. Two or more characters merged into one.** This is the trap when you read *from* simplified:
+      one simplified character can stand for several traditional ones.
+
+      | Simplified | Traditional | Meaning |
+      |---|---|---|
+      | 发 | 發 / 髮 | 發展 to develop · 頭髮 hair |
+      | 后 | 後 / 后 | 以後 after · 皇后 empress |
+      | 干 | 乾 / 幹 / 干 | 乾淨 clean · 幹部 cadre · 干涉 to interfere |
+      | 面 | 面 / 麵 | 見面 to meet · 麵條 noodles |
+      | 里 | 裡(裏) / 里 | 這裡 here · 公里 kilometre |
+      | 台 | 臺 / 颱 / 台 | 臺灣 Taiwan · 颱風 typhoon |
+      | 只 | 隻 / 只 | 一隻貓 a cat · 只有 only |
+
+      This is why computer conversion from simplified to traditional sometimes goes wrong (「很多隻有」 for
+      「很多只有」), while conversion the other way almost never does.
+    examples:
+      - {zh: 颱風過後，他把頭髮剪短了。, en: "After the typhoon, he had his hair cut short."}
+      - {zh: 這家麵店在學校裡面。, en: "This noodle shop is inside the university."}
+    exercises:
+      - id: l1-q1
+        type: matching
+        prompt: {en: "Match each component with its traditional form."}
+        pairs:
+          - [讠, 言]
+          - [门, 門]
+          - [钅, 金]
+          - [贝, 貝]
+          - [纟, 糸]
+        checked: [讠, 言, 門, 钅, 金, 貝, 纟, 糸, 贝]
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "「發展」 and 「頭髮」 are both 发 in simplified. Which traditional character is used in 「发现」 (to discover)?"}
+        options: [發, 髮]
+        answer: 0
+        checked: [發展, 頭髮, 發, 髮, 发现]
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "Which is the traditional form of 「银行」?"}
+        options: [銀行, 鋃行, 銀衍]
+        answer: 0
+        checked: [銀行, 鋃行, 銀衍, 银行]
+      - id: l1-q4
+        type: select_word
+        prompt: {en: "Which word in this sentence would be written 麵 in traditional characters?"}
+        tokens: [我们, 见面, 以后, 去吃, 面条]
+        answer: 4
+        checked: [面条, 见面, 去吃]
+
+  - beyond: "Taiwan and Hong Kong vocabulary"
+    title: {zh: 台湾和香港的词语, en: "Words used in Taiwan and Hong Kong"}
+    checked: [騎機車, 轉捷運, 學, 视频, 设置]
+    explanation: |
+      Most words are the same everywhere, but some everyday and technical words differ. The differences
+      are like those between British and American English: they rarely stop you understanding, but they
+      tell you where a text comes from.
+
+      | Mainland | Taiwan | Hong Kong | English |
+      |---|---|---|---|
+      | 地铁 | 捷運 | 港鐵 / 地鐵 | metro |
+      | 出租车 | 計程車 | 的士 | taxi |
+      | 公交车 | 公車 | 巴士 | bus |
+      | 电梯 | 電梯 | 升降機 / 電梯 | lift |
+      | 摩托车 | 機車 | 電單車 | motorbike, scooter |
+      | 软件 / 硬件 | 軟體 / 硬體 | 軟件 / 硬件 | software / hardware |
+      | 网络 | 網路 | 網絡 | internet |
+      | 视频 | 影片 / 影音 | 影片 | video |
+      | 屏幕 | 螢幕 | 屏幕 / 熒幕 | screen |
+      | 质量 | 品質 | 質素 / 質量 | quality |
+      | 信息 | 資訊 / 訊息 | 資訊 | information |
+      | 智能 | 智慧 | 智能 | smart |
+      | 打印 | 列印 | 打印 | to print |
+      | 便利店 | 便利商店 | 便利店 | convenience store |
+      | 读研究生 | 讀研究所 | 讀研究院 | to do a postgraduate degree |
+
+      Watch for **false friends**: in Taiwan 「機車」 is a scooter (on the mainland 机车 is a locomotive),
+      and 「研究所」 is a graduate school as well as a research institute. Hong Kong borrows from English:
+      巴士 bus, 的士 taxi, 多士 toast, 三文治 sandwich, 芝士 cheese.
+    examples:
+      - {zh: 他每天騎機車再轉捷運上學。, en: "Every day he rides his scooter and then changes to the metro to get to university. (Taiwan)"}
+      - {zh: 我把视频软件设置了使用时间。, en: "I set a time limit on my video app. (Mainland; in Taiwan: 影音軟體設定)"}
+    exercises:
+      - id: l2-q1
+        type: matching
+        prompt: {en: "Match the Taiwan words with the mainland words."}
+        pairs:
+          - [捷運, 地铁]
+          - [計程車, 出租车]
+          - [軟體, 软件]
+          - [網路, 网络]
+          - [螢幕, 屏幕]
+        checked: [捷運, 計程車, 軟體, 網路, 螢幕, 软件, 网络, 屏幕, 地铁, 出租车]
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "In a Taiwan text, 「他騎機車上班」 means he goes to work by …"}
+        options: ["scooter", "train", "taxi"]
+        answer: 0
+        checked: [騎機車, 騎, 機車, 上班]
+      - id: l2-q3
+        type: matching
+        prompt: {en: "Match the Hong Kong words with their meanings."}
+        pairs:
+          - [的士, "taxi"]
+          - [巴士, "bus"]
+          - [升降機, "lift"]
+          - [三文治, "sandwich"]
+        checked: [的士, 巴士, 升降機, 三文治]
+
+  - beyond: "punctuation and layout"
+    title: {zh: 标点和排版, en: "Punctuation and layout"}
+    checked: [間, 坪, 房, 個, 萬兩, 貴, 說]
+    explanation: |
+      **Quotation marks.** Taiwan and Hong Kong use corner brackets: 「」 for quotations, and 『』 for a
+      quotation inside a quotation. The mainland uses “ ” and ‘ ’.
+
+      > 他說：「老師告訴我們：『明天不上課。』」
+
+      Corner brackets also mark titles, terms and words used in a special sense, as 「滑」 in Text 4.
+      Book titles use 《》 everywhere.
+
+      **Position.** In Taiwan, commas and full stops are set in the **centre** of the character square
+      (「，」 and 「。」 sit midway); on the mainland and in Hong Kong they sit at the bottom left. On
+      screen this depends on the font, so don't be surprised to see either.
+
+      **Vertical text.** Books, newspapers and signs in Taiwan and Hong Kong are still often printed
+      **vertically**, read from top to bottom and from **right to left**. In vertical text 「」 turn
+      through 90 degrees (﹁ ﹂).
+
+      **Other conventions.** Taiwan news begins with the reporter's name and place in brackets:
+      「（記者陳怡君／臺北報導）」. Spaces between headline phrases (「大學宿舍一床難求　學生租屋壓力大」)
+      do the work of a comma.
+    examples:
+      - {zh: 「一間不到六坪的套房，每個月要一萬兩千元，比我想像的貴很多。」他說。, en: "'A studio of under 6 ping costs NT$12,000 a month, much more than I expected,' he said."}
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {en: "Which quotation marks would a Taiwan newspaper use?"}
+        options: ["「 」", "“ ”", "《 》"]
+        answer: 0
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {en: "You open an old Taiwan novel printed vertically. Where do you start reading?"}
+        options: ["top right", "top left", "bottom right"]
+        answer: 0
+      - id: l3-q3
+        type: true_false
+        statement: {en: "『』 marks a quotation inside another quotation."}
+        answer: true
+
+  - beyond: "Hong Kong written Cantonese"
+    title: {zh: 香港的粤语书面语, en: "Written Cantonese in Hong Kong"}
+    checked: [頭, 睇咗, 天文, 便利店, 係, 時嘅, 唔, 擔]
+    explanation: |
+      Formal Hong Kong writing (news, notices, textbooks) is standard written Chinese, which you can read.
+      But informal writing (text messages, social media, advertisements, some magazines) is often in
+      **written Cantonese**, which has its own grammar words, many written with the mouth radical 「口」.
+
+      You don't need to learn Cantonese to recognise the commonest ones:
+
+      | Cantonese | Standard | Meaning |
+      |---|---|---|
+      | 係 | 是 | to be |
+      | 唔 | 不 | not |
+      | 冇 | 沒有 | not have |
+      | 嘅 | 的 | (possessive) |
+      | 咗 | 了 | (completed action) |
+      | 喺 | 在 | at, in |
+      | 佢 | 他 / 她 | he, she |
+      | 睇 | 看 | to look, to watch |
+      | 啲 | 些, 一點 | some, a bit |
+      | 嚟 | 來 | to come |
+      | 點解 | 為什麼 | why |
+      | 聽日 | 明天 | tomorrow |
+      | 屋企 | 家 | home |
+      | 唔該 / 多謝 | 謝謝 | thank you (for a service / a gift) |
+
+      If a Hong Kong text is full of 「口」 characters you can't place, you are probably reading
+      Cantonese, not a hard Mandarin text. Read it with the table above, or ask a Cantonese speaker.
+    examples:
+      - {zh: 我頭先睇咗天文台。, en: "I've just looked at the Observatory's website. (= 我剛才看了天文台。)"}
+      - {zh: 便利店係二十四小時嘅，唔使擔心。, en: "The convenience store is open 24 hours, no need to worry. (= 便利店是二十四小時的，不用擔心。)"}
+    exercises:
+      - id: l4-q1
+        type: matching
+        prompt: {en: "Match the Cantonese with standard Chinese."}
+        pairs:
+          - [係, 是]
+          - [唔, 不]
+          - [冇, 沒有]
+          - [佢, 他]
+          - [喺, 在]
+        checked: [係, 唔, 冇, 沒有, 佢, 喺]
+      - id: l4-q2
+        type: multiple_choice
+        prompt: {en: "「我同佢講咗。」 What does it mean?"}
+        options: ["I told him.", "I didn't tell him.", "He told me."]
+        answer: 0
+        checked: [我同佢講咗, 同, 佢, 講, 咗]
+      - id: l4-q3
+        type: multiple_choice
+        prompt: {en: "「超市啲麵包已經賣晒。」 What has happened?"}
+        options: ["The supermarket has sold out of bread.", "The supermarket has a lot of bread.", "The supermarket is closed."]
+        answer: 0
+        checked: [啲, 麵包, 已經, 賣晒, 晒, 賣, 經]

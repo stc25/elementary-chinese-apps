@@ -1,0 +1,529 @@
+texts:
+  - id: r1
+    kind: notice
+    genre: "A notice and banners on a building site"
+    title: {zh: 运河老街改造工地, en: "Text 1: notices and banners at a renewal site"}
+    source: "Written for the course. Linjiang is fictional."
+    before: |
+      A notice and three banners on the hoarding of a building site on the old canal street. Read them as
+      you would in the street: what are you asked to do, and what is the project?
+    lines:
+      - {zh: 施工告示, heading: true}
+      - zh: 运河老街（东段）改造工程将于2027年3月1日开工，预计工期八个月。施工期间，东段道路禁止机动车通行，行人请走临时通道。凡施工区域内的店铺，均照常营业。夜间22:00至次日6:00不得施工；如需夜间施工，须提前三天在社区公告栏公示。
+      - zh: 居民如有意见或建议，请于每月第一个星期六上午到老街居民议事厅参加居民议事会，或拨打热线电话86701234。给您带来的不便，敬请谅解。
+      - {zh: 临江市运河街道办事处　2027年2月15日}
+      - {zh: 横幅, heading: true}
+      - {who: 一, zh: 老街改造，人人参与}
+      - {who: 二, zh: 共建美好家园，共享幸福生活}
+      - {who: 三, zh: 安全施工，从我做起}
+    glosses:
+      - [开工, "kāigōng", "to start work"]
+      - [工, "gōng", "(工期) construction period"]
+      - [机动车, "jīdòngchē", "motor vehicle"]
+      - [铺, "pù", "shop (店铺)"]
+      - [照常, "zhàocháng", "as usual"]
+      - [至, "zhì", "to, until"]
+      - [次日, "cìrì", "the next day"]
+      - [如, "rú", "if"]
+      - [需, "xū", "to need"]
+      - [栏, "lán", "board (公告栏: notice board)"]
+      - [公示, "gōngshì", "to make public"]
+      - [有意, "yǒu yì", "(如有意见) if there are views"]
+      - [议, "yì", "to discuss (议事: to discuss matters)"]
+      - [厅, "tīng", "hall"]
+      - [拨打, "bōdǎ", "to dial"]
+      - [热线, "rèxiàn", "hotline"]
+      - [不便, "búbiàn", "inconvenience"]
+      - [敬请, "jìngqǐng", "(polite) please"]
+      - [谅解, "liàngjiě", "to understand, forgive"]
+      - [街道, "jiēdào", "sub-district (街道办事处: sub-district office)"]
+      - [共, "gòng", "together (共建: to build together)"]
+      - [家园, "jiāyuán", "home"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What is the notice mainly about?"}
+        options: ["building work on the old street, and what it means for residents and shops", "a festival on the old street", "new opening hours for shops"]
+        answer: 0
+        focus: [gist]
+        units: [1]
+      - id: r1-q2
+        type: true_false
+        statement: {en: "Shops in the building area will close while the work is going on."}
+        answer: false
+        explanation: {en: "「凡施工区域内的店铺，均照常营业」: all shops stay open as usual."}
+        focus: [detail, written]
+        units: [1, 2]
+        structures: [六51, 均、皆]
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "What must happen before any night work?"}
+        options: ["It must be announced on the community notice board three days in advance.", "Residents must agree at a meeting.", "Nothing: night work is allowed."]
+        answer: 0
+        focus: [scanning, written]
+        units: [1, 9]
+        structures: ["要 / 应 / 须 / 不得"]
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "How can residents give their views? Scan the notice."}
+        options: ["at the residents' meeting on the first Saturday morning of each month, or by phone", "by email to the construction company", "at the district office on weekdays"]
+        answer: 0
+        focus: [scanning]
+        units: [1]
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "「共建美好家园，共享幸福生活」 What does the banner say?"}
+        options: ["Let us build a good home together and share a happy life together.", "Everyone must build their own home.", "Our homes are shared by many families."]
+        answer: 0
+        focus: [words]
+        units: [1]
+        structures: ["slogan patterns: parallel four-character phrases; 共建⋯⋯，共享⋯⋯; ⋯⋯从我做起; ⋯⋯，人人有责"]
+
+  - id: r2
+    kind: news
+    script: trad
+    genre: "A short news item from Taiwan (traditional characters)"
+    title: {zh: 臺南老街活化, en: "Text 2: a news item from Taiwan"}
+    source: "Written for the course in the style of a Taiwan newspaper. The project and the figures are invented."
+    before: |
+      A headline and a short news item from a Taiwan newspaper, in traditional characters with Taiwan
+      usage. Read the headline first and predict the story; then read the first sentence for who, what,
+      when and where.
+    lines:
+      - {zh: 臺南老街活化有成　年輕人返鄉開店, heading: true}
+      - zh: 【記者林佳慧／臺南報導】臺南市一條有百年歷史的老街，在居民與市府合作推動活化計畫三年後，重新熱鬧起來。據市府統計，老街目前共有店家六十二家，其中近半數是由三十五歲以下的年輕人經營，比計畫開始前增加了一倍。
+      - zh: 這項計畫最大的特色，是由居民自己決定老街的發展方向。市府每兩個月舉辦一次說明會，並邀請建築系師生協助修復老屋。一位在老街長大、去年從臺北返鄉開咖啡店的年輕店主表示，「以前大家都覺得老街沒有希望，現在週末的遊客比以前多很多，我也願意回來打拚。」
+      - zh: 不過，也有老住戶擔心遊客太多，影響生活品質。對此，市府表示，將與居民討論限制晚上營業時間及增加停車空間等措施。
+    glosses:
+      - [返, "fǎn", "to return (返鄉: to return home)"]
+      - [林佳慧, "Lín Jiāhuì", "Lin Jiahui, a reporter"]
+      - [導, "dǎo", "(報導 = 報道) to report"]
+      - [府, "fǔ", "(市府: city government)"]
+      - [熱鬧, "rènao", "lively"]
+      - [半數, "bànshù", "half"]
+      - [項, "xiàng", "(measure word for plans)"]
+      - [邀請, "yāoqǐng", "to invite"]
+      - [師生, "shīshēng", "teachers and students"]
+      - [協助, "xiézhù", "to assist"]
+      - [屋, "wū", "house"]
+      - [主, "zhǔ", "owner (店主: shop owner)"]
+      - [拚, "pīn", "(打拚, Taiwan) to work hard"]
+      - [住戶, "zhùhù", "resident household"]
+      - [擔心, "dānxīn", "to worry"]
+      - [此, "cǐ", "this (對此: in response to this)"]
+      - [限制, "xiànzhì", "to limit"]
+      - [空間, "kōngjiān", "space"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What does the headline say?"}
+        options: ["The revival of an old street in Tainan has succeeded and young people are coming home to open shops.", "Young people are leaving the old street in Tainan.", "An old street in Tainan will be rebuilt."]
+        answer: 0
+        focus: [gist]
+        units: [2, 8]
+        structures: [headline style]
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "「據市府統計」 What does 據 tell you?"}
+        options: ["the source of the figures: according to the city government's statistics", "that the figures are estimates by the reporter", "that the city government disagrees"]
+        answer: 0
+        focus: [written, words]
+        units: [2]
+        structures: [六19]
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "How many shops are run by people aged 35 or under?"}
+        options: ["nearly half of 62", "62", "twice as many as 62"]
+        answer: 0
+        focus: [scanning, detail]
+        units: [2, 3]
+        structures: [四61]
+      - id: r2-q4
+        type: matching
+        prompt: {en: "Match the Taiwan words with their mainland equivalents."}
+        pairs:
+          - [市府, 市政府]
+          - [店家, 商店]
+          - [打拚, 努力工作]
+        focus: [words]
+        units: [8]
+        structures: [Taiwan and Hong Kong vocabulary]
+        checked: [市府, 店家, 打拚, 市政府, 商店]
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What concern does the last paragraph report, and what is the city's response?"}
+        options: ["Long-time residents worry about too many tourists; the city will discuss limiting evening opening hours and adding parking.", "Shop owners worry about rents; the city will lower them.", "Tourists complain about the coffee shops; the city will close some."]
+        answer: 0
+        focus: [detail, argument]
+        units: [2, 7]
+
+  - id: r3
+    kind: article
+    genre: "A statistical report with a chart"
+    title: {zh: 老旧小区改造居民满意度调查, en: "Text 3: a survey report with a chart"}
+    source: "Written for the course in the style of a city statistics bureau report. The figures are invented."
+    before: |
+      An extract from a short report by a city statistics bureau. Read the chart first: its title, unit
+      and categories. Then scan the text for the figures you need.
+    lines:
+      - {zh: 2026年临江市老旧小区改造居民满意度调查报告（节选）, heading: true}
+      - zh: 2026年，全市共完成老旧小区改造项目126个，涉及居民约4.8万户，比上年增长20%。为了解居民对改造工作的意见，市统计局于2026年11月对已完成改造的小区进行了抽样调查，共回收有效问卷2,350份。
+      - figure:
+          type: bar
+          title: 图1　居民对各项改造内容表示“满意”的比例
+          unit: "%"
+          x: [道路和照明, 加装电梯, 绿化, 停车, 社区活动空间]
+          values: [86.5, 81.2, 78.4, 52.3, 69.0]
+          source: 临江市统计局
+      - zh: 调查结果显示，居民总体满意度为79.6%，较上年提高3.2个百分点。从各项改造内容来看，居民对道路和照明改造的满意度最高，达86.5%；对停车问题的满意度最低，仅为52.3%，与上年相比基本没有变化。分年龄来看，60岁及以上居民的满意度（83.1%）高于60岁以下居民（76.8%），其中对加装电梯的评价尤其积极。
+      - zh: 在“改造过程中是否有机会表达意见”一题中，68.7%的受访居民回答“有”，比上年提高了近十个百分点。报告认为，居民参与程度的提高，是总体满意度上升的重要原因之一；同时，停车难问题仍是今后改造工作中需要重点解决的问题。
+    pinyin_overrides: {度为: dù wéi, 仅为: jǐn wéi}
+    glosses:
+      - [共, "gòng", "in all"]
+      - [项目, "xiàngmù", "project"]
+      - [户, "hù", "household"]
+      - [解, "jiě", "(了解) to understand"]
+      - [小区, "xiǎoqū", "residential compound"]
+      - [抽, "chōu", "(抽样) to sample"]
+      - [样, "yàng", "sample"]
+      - [项, "xiàng", "item"]
+      - [照明, "zhàomíng", "lighting"]
+      - [空间, "kōngjiān", "space"]
+      - [电梯, "diàntī", "lift"]
+      - [尤其, "yóuqí", "especially"]
+      - [是否, "shìfǒu", "whether"]
+      - [有机, "yǒu jī", "(有机会) to have the chance"]
+      - [访, "fǎng", "(受访) interviewed"]
+      - [之一, "zhī yī", "one of"]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "Look at the chart. Which part of the renewal work were residents least satisfied with?"}
+        options: ["parking", "lifts", "community activity space"]
+        answer: 0
+        focus: [scanning]
+        units: [3]
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "「较上年提高3.2个百分点」 What was overall satisfaction in 2025?"}
+        options: ["76.4%", "82.8%", "79.6% × 1.032"]
+        answer: 0
+        explanation: {en: "79.6 − 3.2 = 76.4. 个百分点 is percentage points, not per cent."}
+        focus: [detail]
+        units: [3]
+        structures: ["同比 / 环比; 占 / 达 / 约 / 较", 四62]
+      - id: r3-q3
+        type: true_false
+        statement: {en: "Residents aged 60 and over were more satisfied than younger residents."}
+        answer: true
+        focus: [detail]
+        units: [3]
+        structures: [五43]
+      - id: r3-q4
+        type: true_false
+        statement: {en: "The number of households in renewed compounds was about 48,000."}
+        answer: true
+        explanation: {en: "4.8万户 = 48,000 households."}
+        focus: [scanning]
+        units: [3]
+        structures: [四61]
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "What does the report see as one important reason for higher satisfaction?"}
+        options: ["more residents took part and could give their views", "more lifts were installed", "the survey had a larger sample"]
+        answer: 0
+        focus: [argument]
+        units: [3, 7]
+
+  - id: r4
+    kind: policy
+    genre: "Articles from a local regulation"
+    title: {zh: 临江市老旧小区改造居民议事规则, en: "Text 4: rules for residents' meetings (a local regulation)"}
+    source: "Written for the course in the style of a local regulation. Linjiang and its rules are fictional."
+    before: |
+      Four articles (条) from local rules for residents' meetings on renewal projects. Legal Chinese is
+      precise: notice who **shall** (应当) do what, who **may** (可以) do what, what **shall not** be done
+      (不得), and the conditions that begin with 「⋯⋯的，」.
+    lines:
+      - {zh: 临江市老旧小区改造居民议事规则（节选）, heading: true}
+      - {who: 第三条, zh: 老旧小区改造项目在设计方案确定前，应当召开居民议事会，听取居民意见。}
+      - {who: 第五条, zh: 居民议事会由社区居民委员会组织召开。小区居民十户以上联名提出要求的，社区居民委员会应当在十五日内召开居民议事会。}
+      - {who: 第八条, zh: 居民议事会所作出的决定，应当经到会居民过半数同意，并在小区公告栏公示七日。居民对决定有异议的，可以在公示期内向街道办事处提出书面意见。}
+      - {who: 第十一条, zh: 任何单位和个人不得以任何理由阻止居民参加居民议事会。违反本规则的，由街道办事处依照有关规定予以处理。}
+    glosses:
+      - [议, "yì", "(议事) to discuss matters"]
+      - [规则, "guīzé", "rules"]
+      - [项目, "xiàngmù", "project"]
+      - [听取, "tīngqǔ", "to listen to"]
+      - [委员会, "wěiyuánhuì", "committee (居民委员会: residents' committee)"]
+      - [组织, "zǔzhī", "to organise"]
+      - [小区, "xiǎoqū", "residential compound"]
+      - [户, "hù", "household"]
+      - [联, "lián", "(联名) jointly signed"]
+      - [作出, "zuòchū", "to make (a decision)"]
+      - [经, "jīng", "through, by"]
+      - [过半, "guòbàn", "more than half (过半数: a majority)"]
+      - [栏, "lán", "board (公告栏)"]
+      - [公示, "gōngshì", "to post publicly"]
+      - [异议, "yìyì", "objection"]
+      - [内向, "nèi xiàng", "(期内向) within the period, to"]
+      - [街道, "jiēdào", "sub-district"]
+      - [书面, "shūmiàn", "written"]
+      - [阻止, "zǔzhǐ", "to prevent"]
+    exercises:
+      - id: r4-q1
+        type: multiple_choice
+        prompt: {en: "Article 3: when must a residents' meeting be held?"}
+        options: ["before the design plan of a renewal project is decided", "after the work is finished", "once a year"]
+        answer: 0
+        focus: [detail, written]
+        units: [10]
+        structures: ["应当 / 可以 / 不得"]
+      - id: r4-q2
+        type: multiple_choice
+        prompt: {en: "Article 5: 「小区居民十户以上联名提出要求的，⋯⋯」 What does 「⋯⋯的，」 express?"}
+        options: ["a condition: if ten or more households jointly ask, …", "a possession: the households' request", "a result: so that ten households …"]
+        answer: 0
+        focus: [structure, written]
+        units: [10]
+        structures: ["⋯⋯的，⋯⋯"]
+      - id: r4-q3
+        type: multiple_choice
+        prompt: {en: "Article 8: 「居民议事会所作出的决定」 What is the head noun of this phrase?"}
+        options: ["决定 (the decisions)", "居民议事会 (the residents' meeting)", "作出 (to make)"]
+        answer: 0
+        focus: [structure]
+        units: [6, 10]
+        structures: [六22]
+      - id: r4-q4
+        type: true_false
+        statement: {en: "A resident who disagrees with a decision may submit written views to the sub-district office while it is posted."}
+        answer: true
+        focus: [detail, written]
+        units: [10]
+        structures: ["应当 / 可以 / 不得"]
+      - id: r4-q5
+        type: multiple_choice
+        prompt: {en: "Article 11: 「依照有关规定予以处理」 What does it mean?"}
+        options: ["will be dealt with in accordance with the relevant regulations", "will be given the relevant regulations", "will deal with the regulations"]
+        answer: 0
+        focus: [written, words]
+        units: [9, 10]
+        structures: [五14, "加强 / 推进 / 加以 / 予以 / 给予 + two-syllable verb"]
+
+  - id: r5
+    kind: abstract
+    genre: "An academic abstract"
+    title: {zh: 居民议事会与城市更新, en: "Text 5: an academic abstract"}
+    source: "Written for the course. The article, journal and authors are fictional."
+    before: |
+      The abstract of an article in sociology. Find the four moves of an abstract: background and
+      question, method, findings, conclusion. Notice how the writers distinguish their own claims from
+      others' and how sure they are.
+    lines:
+      - {zh: 居民议事会能否提升城市更新中的公众参与？——以临江市两个社区为例, heading: true}
+      - {zh: 周明远　许丽华, heading: true}
+      - {who: 摘要, zh: 近年来，居民议事会作为一种基层协商机制，在城市更新中得到广泛推广。然而，已有研究多关注其制度设计，对其实际运行效果则讨论较少。本文以临江市两个老旧小区改造项目为例，基于2025—2026年的参与观察和42次半结构式访谈，对居民议事会的运行过程进行了比较分析。研究发现：在议事会召开较早、议题由居民提出的社区，居民参与的积极性和对改造结果的满意度均较高；而在议事会主要用于通报既定方案的社区，参与则逐渐流于形式。本文认为，议事会能否发挥作用，关键不在于是否召开，而在于居民能否真正影响决策。由于本研究仅涉及两个社区，上述结论有待更大范围的研究加以检验。}
+      - {who: 关键词, zh: 居民议事会；城市更新；公众参与；基层治理}
+    glosses:
+      - [议, "yì", "(议事会) residents' meeting"]
+      - [能否, "néngfǒu", "whether … can"]
+      - [例, "lì", "example (以⋯⋯为例: taking … as an example)"]
+      - [明, "Míng", "(周明远) Zhou Mingyuan, a name"]
+      - [许, "Xǔ", "(许丽华) Xu Lihua, a name"]
+      - [丽华, "Lìhuá", "(许丽华) Xu Lihua"]
+      - [近年来, "jìn nián lái", "in recent years"]
+      - [作为, "zuòwéi", "as"]
+      - [广泛, "guǎngfàn", "widely"]
+      - [研究, "yánjiū", "research"]
+      - [际, "jì", "(实际) actual"]
+      - [项目, "xiàngmù", "project"]
+      - [基于, "jīyú", "based on"]
+      - [式, "shì", "(半结构式访谈) semi-structured interview"]
+      - [议题, "yìtí", "topic, agenda item"]
+      - [通报, "tōngbào", "to announce"]
+      - [既, "jì", "already (既定: already decided)"]
+      - [定, "dìng", "decided"]
+      - [发挥, "fāhuī", "to play (a role)"]
+      - [是否, "shìfǒu", "whether"]
+      - [决策, "juécè", "decision-making"]
+      - [上述, "shàngshù", "the above"]
+    exercises:
+      - id: r5-q1
+        type: multiple_choice
+        prompt: {en: "What gap in earlier research does the abstract name?"}
+        options: ["Studies have focused on how residents' meetings are designed, not on how they work in practice.", "There has been no research on urban renewal.", "Earlier studies used too few interviews."]
+        answer: 0
+        focus: [argument, detail]
+        units: [11, 12]
+        structures: ["则 in contrast"]
+      - id: r5-q2
+        type: multiple_choice
+        prompt: {en: "What method did the study use?"}
+        options: ["participant observation and 42 semi-structured interviews in two communities", "a survey of 2,350 residents", "an experiment with a control group"]
+        answer: 0
+        focus: [scanning]
+        units: [11]
+        structures: ["以⋯⋯为例 / 以⋯⋯为对象", "通过⋯⋯; 基于⋯⋯"]
+      - id: r5-q3
+        type: multiple_choice
+        prompt: {en: "What did the study find?"}
+        options: ["Where meetings were held early and residents set the agenda, participation and satisfaction were higher; where meetings only announced decided plans, participation became a formality.", "Meetings made no difference anywhere.", "Residents preferred not to attend meetings."]
+        answer: 0
+        focus: [gist]
+        units: [11, 12]
+      - id: r5-q4
+        type: multiple_choice
+        prompt: {en: "「关键不在于是否召开，而在于居民能否真正影响决策」 What is the writers' main claim?"}
+        options: ["What matters is not whether meetings are held but whether residents can really influence decisions.", "Meetings should be held more often.", "Residents should make all decisions themselves."]
+        answer: 0
+        focus: [argument, structure]
+        units: [7, 12]
+        structures: [四43]
+      - id: r5-q5
+        type: multiple_choice
+        prompt: {en: "How sure are the writers of their conclusion?"}
+        options: ["cautious: it is based on two communities and needs testing on a larger scale", "completely sure", "they reject their own findings"]
+        answer: 0
+        focus: [argument]
+        units: [12]
+        structures: [hedging and stance]
+
+  - id: r6
+    kind: essay
+    genre: "An early modern essay that quotes the classics"
+    title: {zh: 敬业与乐业（节选）, en: "Text 6: 'Respect for work and joy in work' (Liang Qichao, 1922)"}
+    source: "梁启超《敬业与乐业》, a lecture of 1922 (public domain), from Chinese Wikisource; abridged, in simplified characters."
+    before: |
+      The opening of a lecture given by Liang Qichao, whom you met in Unit 13, to students in 1922. It
+      is written in the vernacular of the time, with older forms and many quotations from the classics.
+      Find each quotation and its source, and decide what Liang uses it for.
+    lines:
+      - {zh: 敬业与乐业（节选）, heading: true}
+      - {zh: 梁启超, heading: true}
+      - zh: 我这题目，是把《礼记》里头“敬业乐群”和《老子》里头“安其居，乐其业”那两句话，断章取义造出来。我所说是否与《礼记》、《老子》原意相合，不必深求；但我确信“敬业乐业”四个字，是人类生活的不二法门。
+      - zh: ⋯⋯
+      - zh: 孔子说：“饱食终日，无所用心，难矣哉！”又说：“群居终日，言不及义，好行小慧，难矣哉！”孔子是一位教育大家，他心目中没有什么人不可教诲，独独对这两种人便摇头叹气说道：“难！难！”可见人生一切毛病都有药可医，惟有无业游民，虽大圣人碰着他，也没有办法。
+      - zh: 唐朝有一位名僧百丈禅师，他常常用一句格言教训弟子，说道：“一日不做事，一日不吃饭。”他每日除上堂说法之外，还要自己扫地、擦桌子、洗衣服，直到八十岁，日日如此。有一回，他的门生想替他服务，把他本日应做的工悄悄地都做了，这位言行相顾的老禅师，老实不客气，那一天便绝对地不肯吃饭。
+      - zh: ⋯⋯
+      - zh: 第一要敬业。“敬”字为古圣贤教人做人最简易、直捷的法门，可惜被后来有些人说得太精微，倒变了不适实用了。惟有朱子解得最好，他说：“主一无适便是敬。”用现在的话讲：凡做一件事，便忠于一件事，将全副精力集中到这事上头，一点不旁骛，便是敬。
+    pinyin_overrides: {字为古: zì wéi gǔ, 好行: hào xíng}
+    glosses:
+      - [业, "yè", "work, occupation"]
+      - [梁启, "Liáng Qǐ", "(梁启超) Liang Qichao"]
+      - [超, "chāo", "(梁启超) Liang Qichao"]
+      - [安, "ān", "to be at peace in"]
+      - [居, "jū", "dwelling"]
+      - [章, "zhāng", "chapter (断章取义: to quote out of context)"]
+      - [是否, "shìfǒu", "whether"]
+      - [原, "yuán", "original"]
+      - [意相, "yì xiāng", "(原意相合) the original meaning (意) agrees (相合)"]
+      - [确信, "quèxìn", "to be convinced"]
+      - [法, "fǎ", "way (不二法门: the only way)"]
+      - [孔, "Kǒng", "(孔子) Confucius"]
+      - [食终, "shí zhōng", "(饱食终日) to eat one's fill all day"]
+      - [无, "wú", "no (无所用心: to use one's mind on nothing)"]
+      - [用心, "yòngxīn", "to apply one's mind"]
+      - [居终, "jū zhōng", "(群居终日) to spend all day in company"]
+      - [言, "yán", "to talk"]
+      - [慧, "huì", "cleverness (小慧: petty cleverness)"]
+      - [心目, "xīnmù", "(心目中) in his mind"]
+      - [可, "kě", "can"]
+      - [诲, "huì", "to teach (教诲)"]
+      - [独, "dú", "only (独独: only, alone)"]
+      - [便, "biàn", "then"]
+      - [摇头, "yáotóu", "to shake one's head"]
+      - [叹气, "tànqì", "to sigh"]
+      - [说道, "shuōdào", "to say"]
+      - [医, "yī", "to cure"]
+      - [民, "mín", "people (无业游民: idle vagrants)"]
+      - [虽, "suī", "even if"]
+      - [僧, "sēng", "monk"]
+      - [丈禅师, "zhàng chánshī", "(百丈禅师) Chan Master Baizhang (8th–9th century)"]
+      - [格, "gé", "(格言) maxim"]
+      - [弟子, "dìzǐ", "disciple"]
+      - [除, "chú", "apart from"]
+      - [堂, "táng", "hall (上堂说法: to preach in the hall)"]
+      - [之外, "zhī wài", "apart from"]
+      - [扫, "sǎo", "to sweep"]
+      - [擦, "cā", "to wipe"]
+      - [如此, "rúcǐ", "like this"]
+      - [替, "tì", "for, in place of"]
+      - [工, "gōng", "work"]
+      - [悄悄, "qiāoqiāo", "quietly"]
+      - [言行, "yánxíng", "words and deeds (言行相顾: deeds match words)"]
+      - [相, "xiāng", "each other"]
+      - [顾, "gù", "to match"]
+      - [禅师, "chánshī", "Chan (Zen) master"]
+      - [老实, "lǎoshi", "honestly, flatly"]
+      - [不肯, "bù kěn", "to refuse"]
+      - [敬, "jìng", "respect, reverence"]
+      - [圣贤, "shèngxián", "sages"]
+      - [简易, "jiǎnyì", "simple"]
+      - [捷, "jié", "(直捷) direct"]
+      - [可惜, "kěxī", "unfortunately"]
+      - [微, "wēi", "subtle (精微)"]
+      - [不适, "búshì", "not suited (to)"]
+      - [实用, "shíyòng", "practical use"]
+      - [朱, "Zhū", "(朱子) Zhu Xi (1130–1200), philosopher"]
+      - [解, "jiě", "to explain"]
+      - [主, "zhǔ", "to concentrate on"]
+      - [适, "shì", "to go (无适: not to stray)"]
+      - [便是, "biàn shì", "is (= 就是)"]
+      - [忠于, "zhōngyú", "loyal to"]
+      - [副, "fù", "(全副) entire"]
+      - [精力, "jīnglì", "energy"]
+      - [上头, "shàngtou", "(这事上头) on this matter"]
+      - [旁, "páng", "aside"]
+      - [骛, "wù", "to stray (旁骛: to be distracted)"]
+    exercises:
+      - id: r6-q1
+        type: multiple_choice
+        prompt: {en: "What does Liang say about the two classical phrases in his title?"}
+        options: ["He took them out of context (断章取义) to make his title, and does not insist that his meaning matches the originals.", "He explains their original meaning in detail.", "He says the Book of Rites and Laozi agree with each other."]
+        answer: 0
+        focus: [argument, written]
+        units: [14]
+        structures: ["how chengyu are built"]
+      - id: r6-q2
+        type: matching
+        prompt: {en: "Match each quotation with its source as Liang gives it."}
+        pairs:
+          - [敬业乐群, 《礼记》]
+          - [安其居，乐其业, 《老子》]
+          - [饱食终日，无所用心, 孔子]
+          - [一日不做事，一日不吃饭, 百丈禅师]
+          - [主一无适便是敬, 朱子]
+        focus: [scanning, written]
+        units: [14]
+        checked: [敬业乐群, 礼记, 安其居, 乐其业, 老子, 饱食终日, 无所用心, 孔子, 百丈禅师, 主一无适便是敬, 朱子]
+      - id: r6-q3
+        type: multiple_choice
+        prompt: {en: "What point does Liang make with the two sayings of Confucius?"}
+        options: ["Everything can be cured except idleness: there is nothing to be done with people who have no occupation.", "Confucius could not teach everyone.", "Eating too much is bad for the health."]
+        answer: 0
+        focus: [argument]
+        units: [13, 14]
+      - id: r6-q4
+        type: multiple_choice
+        prompt: {en: "「虽大圣人碰着他，也没有办法」 What does 虽 mean?"}
+        options: ["even if, although", "only", "because"]
+        answer: 0
+        focus: [words, written]
+        units: [13]
+        structures: [六49]
+      - id: r6-q5
+        type: multiple_choice
+        prompt: {en: "Why did the old Chan master refuse to eat one day?"}
+        options: ["His students had done his day's work for him, so he had not worked.", "He was ill.", "He was fasting for a festival."]
+        answer: 0
+        focus: [detail]
+        units: [13]
+      - id: r6-q6
+        type: multiple_choice
+        prompt: {en: "How does Liang explain 敬 in modern words?"}
+        options: ["giving all your attention to the one thing you are doing, without distraction", "respecting your teachers", "being polite to customers"]
+        answer: 0
+        focus: [gist, argument]
+        units: [13, 14]
+        structures: ["early modern function words"]

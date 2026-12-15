@@ -1,0 +1,133 @@
+points:
+  - code: 六13
+    title: {zh: 于, en: "于: in, at, from (written)"}
+    structure: verb + 于 + time / place / source ｜ 于 + time / place + verb
+    explanation: |
+      「于」 is the written equivalent of 「在」, 「从」 or 「到」. It is typical of history writing, museum
+      labels, encyclopaedias and news. Most often it comes straight after a verb:
+
+      - time or place: 「生于1371年」 born in 1371, 「位于杭州」 located in Hangzhou, 「建于唐代」 built in the
+        Tang, 「死于疾病」 died of illness
+      - origin: 「产生于印度」 arose in India, 「来自于」 come from
+
+      It can also stand before the verb, like 「在」: 「于1974年发现」 discovered in 1974.
+
+      Many common words contain it: 「属于」 belong to, 「对于」 regarding, 「关于」 about, 「由于」 because of,
+      「终于」 finally.
+    examples:
+      - {zh: 郑和出生于云南。, en: "Zheng He was born in Yunnan."}
+      - {zh: 兵马俑于1974年被农民发现。, en: "The Terracotta Army was discovered by farmers in 1974."}
+      - {zh: 灵隐寺位于杭州西湖的西北边。, en: "Lingyin Temple is located north-west of the West Lake in Hangzhou."}
+    exercises:
+      - id: g-六13-p1
+        type: gap_fill
+        text: "这座寺建{1}唐代，位{2}西安市南部。"
+        answers: {1: [于], 2: [于]}
+        word_bank: [于, 是, 被]
+      - id: g-六13-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence means 'Zheng He died on the return journey'?"}
+        options: [郑和死于回国的路上。, 郑和回国以前没有死。, 郑和回国以后才死。]
+        answer: 0
+      - id: g-六13-p3
+        type: word_order
+        tokens: [秦始皇, 生于, 公元前259年, 十三岁, 继承了王位]
+        translation: {en: "The First Emperor was born in 259 BC and inherited the throne at thirteen."}
+
+  - code: 四46
+    title: {zh: ⋯⋯，于是⋯⋯, en: "于是: so; thereupon (moving a story on)"}
+    structure: event / situation，于是 + what happened next
+    explanation: |
+      「于是」 links two events in a story: the first leads to the second. It means "so", "and then",
+      "thereupon". It is used in narratives about the past, not for general cause and effect:
+
+      「他认为自己的功劳超过了所有的王，于是给自己起了一个新的称号。」
+
+      Compare 「所以」, which states a logical result and can be used for any time: 「他病了，所以没来。」
+      「于是」 can usually be replaced by 「所以」 in a story, but not the other way round in an argument
+      or a general statement.
+    examples:
+      - {zh: 当时中国的佛教书不多，于是玄奘决定去印度取经。, en: "There were few Buddhist books in China at the time, so Xuanzang decided to go to India for scriptures."}
+      - {zh: 从南方到北方的路太远，于是隋朝修建了大运河。, en: "The way from south to north was too long, so the Sui built the Grand Canal."}
+      - {zh: 他觉得这本书很有意思，于是一个晚上就把它看完。, en: "He found the book fascinating, so he finished it in one evening."}
+    exercises:
+      - id: g-四46-p1
+        type: multiple_choice
+        prompt: {en: "Which sentence uses 于是 correctly?"}
+        options: [农民在地里发现了一个陶俑头，于是告诉了考古学家。, 我觉得博物馆很有意思，于是每个人都应该去。, 于是今天下雨，我们不去博物馆了。]
+        answer: 0
+      - id: g-四46-p2
+        type: sentence_order
+        prompt: {zh: 把句子排成一个小故事。}
+        sentences: [秦始皇想一直活下去，, 于是派人去海上找药，, 可是他们一直没有回来。]
+
+  - code: 六44
+    title: {zh: ⋯⋯便⋯⋯, en: "便: then; at once (written 就)"}
+    structure: subject + 便 + verb ｜ 一⋯⋯便⋯⋯
+    explanation: |
+      「便」 is the written form of 「就」 and is used in the same positions, before the verb:
+
+      - "then, as a result": 「秦始皇便下令统一文字。」
+      - "as soon as" with 「一」: 「陶俑一出土，颜色便掉了。」
+      - "only then; just": 「看了这个展览，你便会明白。」
+
+      In speech, 「就」 is more natural; 「便」 belongs to history writing, stories and formal style.
+    examples:
+      - {zh: 统一以后，秦始皇便要求全国用一样的文字。, en: "After unification, the First Emperor then required the whole country to use the same script."}
+      - {zh: 陶俑一出来，颜色便掉下来了。, en: "As soon as the figures came out of the ground, their colours fell away."}
+      - {zh: 他看到国家越来越乱，便骑着牛向西走了。, en: "Seeing the country fall into disorder, he rode west on an ox."}
+    exercises:
+      - id: g-六44-p1
+        type: gap_fill
+        text: "郑和去世以后，明朝{1}没有再派这样的船队出海。"
+        answers: {1: [便, 就]}
+        word_bank: [便, 于, 所]
+      - id: g-六44-p2
+        type: word_order
+        tokens: [他们, 一, 到达, 长安, 便, 去了, 西市]
+        translation: {en: "As soon as they arrived in Chang'an, they went to the West Market."}
+
+  - beyond: 为⋯⋯所⋯⋯
+    id: g-wsb
+    title: {zh: 为⋯⋯所⋯⋯, en: "为⋯⋯所⋯⋯: the written passive"}
+    structure: subject + 为 + agent + 所 + verb ｜ 为人所知、为世人所知
+    explanation: |
+      Written Chinese has an older passive: **为 (wéi) + agent + 所 + verb**. It means the same as
+      「被⋯⋯（所）+ verb」 but sounds formal and literary. The verb is usually two syllables and has no 了
+      or object after it:
+
+      - 「这个故事为中国人所熟悉。」 This story is familiar to Chinese people.
+      - 「兵马俑从此为世人所知。」 From then on the Terracotta Army became known to the world.
+
+      You will also see 「被⋯⋯所⋯⋯」, a mixture of the two: 「宋朝被元朝所灭。」 In your own writing,
+      plain 「被」 is always correct; recognising 「为⋯⋯所⋯⋯」 is what matters at this level.
+    examples:
+      - {zh: 1974年以后，兵马俑为世人所知。, en: "After 1974, the Terracotta Army became known to the world."}
+      - {zh: 秦朝的制度为后来的汉朝所继承。, en: "The Qin's institutions were inherited by the later Han."}
+      - {zh: 郑和的故事为很多人所知道。, en: "Zheng He's story is known to many people."}
+    exercises:
+      - id: g-wsb-p1
+        type: multiple_choice
+        prompt: {en: "Which sentence means the same as 「大运河为后来的朝代所利用」?"}
+        options: [大运河被后来的朝代利用了。, 大运河利用了后来的朝代。, 大运河是为了后来的朝代修的。]
+        answer: 0
+      - id: g-wsb-p2
+        type: gap_fill
+        text: "这件文物{1}很多人{2}喜欢。"
+        answers: {1: [为], 2: [所]}
+        word_bank: [为, 所, 于]
+
+reviews:
+  - code: 三14
+    note: |
+      History writing depends on time words. Alongside the adverbs 「曾经」, 「本来」, 「早已」 and 「始终」,
+      notice the narrative expressions in this unit's texts: 「当时」 at that time, 「此后」 after that,
+      「从此」 from then on, 「直到」 not until, 「后来」 later, 「不久」 soon after.
+    examples:
+      - {zh: 当时的人并不明白这是什么，直到考古学家来了才明白。, en: "People at the time didn't know what it was; only when the archaeologists came did they understand."}
+  - code: 四39
+    note: |
+      The ordinary 「被」 passive (Unit 4) is still the most common in history texts, especially for
+      things that happened to someone: 「长安被敌人占领了。」 「他被带进了宫。」
+    examples:
+      - {zh: 长安被敌人占领了。, en: "Chang'an was captured by the enemy."}

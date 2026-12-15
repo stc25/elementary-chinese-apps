@@ -1,0 +1,41 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[法院, court], [律师, lawyer], [选举, election], [民意, "public opinion"]]
+  - id: s-q2
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[实施, "to implement"], [出台, "to introduce (a policy)"], [召开, "to hold (a meeting)"], [监督, "to oversee"]]
+  - id: s-q3
+    type: gap_fill
+    prompt: {zh: 用下面的词完成句子。}
+    text: "{1}住在这里的人，{2}可以参加讨论。"
+    answers: {1: [凡是], 2: [都]}
+    word_bank: [凡是, 都, 依照]
+  - id: s-q4
+    type: gap_fill
+    prompt: {zh: 用下面的词完成句子。}
+    text: "{1}规定，这件事要由大家投票决定。"
+    answers: {1: [依照, 按照]}
+    word_bank: [依照, 凡是, 进一步]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {zh: “两会”指的是什么？}
+    options: [人大和政协的会议, 两个学校的会议, 一年开两次的会]
+    answer: 0
+  - id: s-q6
+    type: true_false
+    statement: {zh: 居委会是最低一级的政府机关。}
+    answer: false
+  - id: s-q7
+    type: multiple_choice
+    prompt: {zh: 谁在全国人大会议上做政府工作报告？}
+    options: [国务院总理, 国家主席, 居委会主任]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {zh: 这句话最重要的部分是什么？“社区去年在会议室认真地讨论了新计划。”}
+    options: [社区讨论了计划, 去年在会议室, 认真地新]
+    answer: 0

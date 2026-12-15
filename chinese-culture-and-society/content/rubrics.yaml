@@ -1,0 +1,100 @@
+# Rubrics for LLM feedback on writing and discussion. Scores run from 1 to 4.
+# Writing and speaking are aimed at A2+ to B1 (lower than the course's reading level); 3 means "at the
+# expected level". Writing tasks respond to the unit's texts, so content is judged against those texts.
+
+rubrics:
+  summary:
+    title: Summaries and reading notes
+    criteria:
+      - id: task
+        name: Content
+        levels:
+          1: The main points of the text are missing or misunderstood.
+          2: Some main points are given; others are missing, or details crowd them out.
+          3: The main points are given correctly and in the learner's own words.
+          4: The main points are given correctly and concisely, with the links between them.
+      - id: range
+        name: Vocabulary and grammar range
+        levels:
+          1: Very basic words and sentences only; meaning often unclear.
+          2: Simple words and patterns; much is copied from the text.
+          3: Uses some of the unit's target vocabulary and patterns appropriately.
+          4: Uses a good range of target language, including linked sentences.
+      - id: accuracy
+        name: Accuracy
+        levels:
+          1: Frequent errors make the text hard to follow.
+          2: Errors are noticeable, but the meaning is mostly clear.
+          3: Some errors, but they rarely affect meaning.
+          4: Few errors; the text reads naturally.
+      - id: organisation
+        name: Organisation and objectivity
+        levels:
+          1: No clear structure; the writer's opinions are mixed with what the text says.
+          2: Some structure, but points are listed without links.
+          3: Clear structure; the text's views are reported fairly and linked.
+          4: Well organised, balanced and concise, with clear links between points.
+
+  response:
+    title: Opinions, reviews and reflections
+    criteria:
+      - id: task
+        name: Content
+        levels:
+          1: Little relevant content; no clear opinion.
+          2: An opinion is given, but with few or unclear reasons or examples.
+          3: A clear opinion with reasons and at least one example, related to the unit's texts.
+          4: A clear, well-supported opinion that refers to the texts and considers another view.
+      - id: range
+        name: Vocabulary and grammar range
+        levels:
+          1: Very basic words and sentences only; meaning often unclear.
+          2: Simple words and patterns; little use of the unit's target language.
+          3: Uses some of the unit's target vocabulary and patterns appropriately.
+          4: Uses a good range of target language, including linked sentences.
+      - id: accuracy
+        name: Accuracy
+        levels:
+          1: Frequent errors make the text hard to follow.
+          2: Errors are noticeable, but the meaning is mostly clear.
+          3: Some errors, but they rarely affect meaning.
+          4: Few errors; the text reads naturally.
+      - id: organisation
+        name: Organisation
+        levels:
+          1: No clear structure.
+          2: Some structure, but ideas are listed without links.
+          3: Clear structure with linking words (因为、所以、但是、另外、总之).
+          4: Well organised and easy to follow, with a clear conclusion.
+
+  discussion:
+    title: Text-based discussions
+    criteria:
+      - id: task
+        name: Talking points covered
+        levels:
+          1: Few of the talking points were covered.
+          2: Some talking points were covered, with help from the other speaker.
+          3: Most talking points were covered, with opinions and simple reasons.
+          4: All talking points were covered, and the learner moved the discussion forward.
+      - id: range
+        name: Vocabulary and grammar range
+        levels:
+          1: Isolated words and very short phrases.
+          2: Short, simple sentences; little use of target language.
+          3: Uses some target vocabulary and patterns appropriately.
+          4: Uses a good range of target language, including linked sentences.
+      - id: accuracy
+        name: Accuracy
+        levels:
+          1: Frequent errors make messages hard to understand.
+          2: Errors are noticeable, but the meaning is mostly clear.
+          3: Some errors, but they rarely affect meaning.
+          4: Few errors; messages read naturally.
+      - id: interaction
+        name: Interaction
+        levels:
+          1: Replies rarely connect to what the other person said.
+          2: Replies to questions but rarely asks or follows up.
+          3: Replies appropriately, asks questions and follows up.
+          4: Keeps the discussion going naturally, with appropriate politeness.

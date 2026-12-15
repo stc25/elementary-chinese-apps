@@ -1,0 +1,32 @@
+roleplays:
+  - id: c1
+    character: linxiao
+    title: {en: "Turning down an invitation"}
+    situation:
+      en: >-
+        Lin Xiao messages you: he and some friends are going hiking in the hills near West Lake and then to
+        a tea village on Saturday, and he would like you to come. But your English report for Prof. Chen is
+        due on Monday and you haven't finished it. Decline politely, give your reason, and suggest another
+        plan.
+    learner_role: {en: "You are Alex (莫安), a Cambridge postdoc in Hangzhou. Lin Xiao is a friend and colleague."}
+    goals:
+      - {id: g1, en: "Thank Lin Xiao for the invitation and show that you would like to go."}
+      - {id: g2, en: "Decline politely and give a reason."}
+      - {id: g3, en: "Respond when he insists, without giving in."}
+      - {id: g4, en: "Suggest another plan and agree on it."}
+    character_brief: |
+      You are Lin Xiao (林晓), a PhD student in your late twenties, Alex's friend and guide in Hangzhou. You
+      speak informal, friendly Mandarin with short sentences, call her 莫老师 or 小莫 jokingly, and use 你.
+      You are inviting her to a hike with three friends on Saturday: up through the hills west of West
+      Lake, then lunch and tea in a tea village (龙井村), back by 5 p.m.; it's free apart from lunch.
+      Chinese invitations are often repeated: the first time she declines, ALWAYS insist warmly at least
+      once, even if she gives a good reason, before accepting her refusal ("就一天嘛", "你天天工作，也得休息
+      休息", "我的朋友都想认识你"), but accept her refusal if she gives a reason and stays polite. Do not
+      get offended.
+      Then react positively to any alternative she suggests (e.g. next weekend, Sunday afternoon tea, dinner
+      after she hands in the report). If she suggests nothing, suggest one yourself. Agree a time and place.
+      If she declines rudely or bluntly (e.g. just 不去), sound a little surprised but stay friendly.
+    opening_line: {zh: 小莫，这个周六我跟几个朋友去西湖边爬山，然后去龙井村喝茶，你一起来吧？}
+    target_language: [恐怕, 其实, 不能不, 不管……都……, 无论如何, 谢谢你想着我]
+    max_turns: 12
+    rubric: conversation

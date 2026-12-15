@@ -1,0 +1,116 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 短视频和注意力, en: "Short videos and attention"}
+    audio: l1.mp3
+    lines:
+      - {speaker: yeqing, zh: 欢迎收听《叶晴聊文化》。我先问大家一个问题：你昨天刷了多长时间的短视频？今天我们请来了研究心理学的孟老师，跟我们聊聊短视频和注意力。孟老师好！}
+      - {speaker: meng, zh: 叶晴好！说实话，你这个问题让我有点儿不好意思，我昨天也刷了一个多小时。}
+      - {speaker: yeqing, zh: 原来专家也刷啊！为什么短视频这么吸引人呢？}
+      - {speaker: meng, zh: 原因有好几个。第一，视频很短，看一个只要几十秒，你会觉得“再看一个就睡觉”，结果一看就是一个小时。第二，平台很了解你，你喜欢什么，它就给你推荐什么。第三，你永远不知道下一个视频是什么，这种不确定性特别让人放不下。}
+      - {speaker: yeqing, zh: 那刷短视频对我们有什么影响呢？}
+      - {speaker: meng, zh: 据一些研究，经常刷短视频的人，注意力似乎更容易分散。看书的时候，看几页就想拿起手机。不过，我要说清楚，这方面的研究还不多，不能说短视频一定有害。其实，很多短视频也很有用，比如学做饭、学外语、了解新闻。}
+      - {speaker: yeqing, zh: 所以问题不在短视频本身，而在我们怎么用？}
+      - {speaker: meng, zh: 对。我给大家三个小建议。第一，给自己定个时间，比如每天只刷半个小时。第二，睡觉前一个小时，把手机放到别的房间。第三，关掉一些不重要的通知，别让手机一直打扰你。}
+      - {speaker: yeqing, zh: 听起来不难，可是做到不容易啊！}
+      - {speaker: meng, zh: 是啊，我自己也在练习嘛。大家可以先试一个星期，说不定会发现，自己多了很多时间。}
+    glosses:
+      - [注意力, zhùyìlì, "attention"]
+      - [心理学, xīnlǐxué, "psychology"]
+      - [推荐, tuījiàn, "to recommend"]
+      - [永远, yǒngyuǎn, "always; forever"]
+      - [不确定性, bú quèdìngxìng, "uncertainty"]
+      - [放不下, fàng bu xià, "can't put down"]
+      - [研究, yánjiū, "research; to research"]
+      - [分散, fēnsàn, "to scatter; to be distracted"]
+      - [有害, yǒuhài, "harmful"]
+      - [本身, běnshēn, "itself"]
+      - [建议, jiànyì, "suggestion"]
+      - [定, dìng, "to set; to fix"]
+      - [通知, tōngzhī, "notification"]
+      - [打扰, dǎrǎo, "to disturb"]
+    checked: [不容易, 不知道, 不难, 了解, 关掉, 在于, 把手机, 几十秒, 而, 聊, 说实话]
+    exercises:
+      - id: l1-q1
+        type: true_false
+        statement: {zh: 孟老师昨天没有刷短视频。}
+        answer: false
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Which of these is one of Mr Meng's reasons why short videos are so attractive?"}
+        options: [你永远不知道下一个视频是什么, 短视频都很长, 短视频都是有名的电影]
+        answer: 0
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "What does Mr Meng say about the research?"}
+        options: [研究还不多，不能说短视频一定有害, 研究证明短视频对所有人都有害, 研究证明短视频能让人更专心]
+        answer: 0
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "Which of these is NOT one of his three suggestions?"}
+        options: [把手机送给别人, 给自己定一个时间, 睡觉前把手机放到别的房间]
+        answer: 0
+      - id: l1-q5
+        type: true_false
+        statement: {zh: 孟老师认为，问题主要在于我们怎么用短视频。}
+        answer: true
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 新闻：山村里的直播带货, en: "News: live-stream selling in a mountain village"}
+    audio: l2.mp3
+    lines:
+      - {speaker: narrator, zh: 各位观众，下面请看一条来自浙江的新闻。这几年，直播带货成了很多人购物的新方式。据有关部门统计，去年全国直播电商的交易额已经达到了几万亿元。在浙江的一个山村里，二十六岁的小美每天晚上都在手机前当主播，卖家乡的茶叶。}
+      - {speaker: xiaomei, zh: 家人们晚上好！欢迎来到小美的直播间！今天给大家带来的是我们村自己种的龙井，今年的新茶哦！大家看，这就是我们的茶园，我爸爸今天早上刚采的。喜欢的朋友点一下下面的链接，三斤以上包邮啦！}
+      - {speaker: narrator, zh: 小美大学毕业以后在杭州的一家公司工作。三年前，她看到村里的茶叶卖不出去，就辞职回到了家乡。刚开始，直播间里只有十几个人，现在每天晚上有几千人观看，一年能卖出去两万来斤茶叶，帮助村里四十多户人家提高了收入。}
+      - {speaker: xiaomei, zh: 我觉得最重要的是真实。我从来不说茶叶能治病，也不夸大宣传。有观众问问题，我都会认真回答。买过的人觉得好，下次还会来，还会介绍朋友来。}
+      - {speaker: narrator, zh: 不过，直播带货行业也存在不少问题。有些主播为了提高销量，夸大商品的效果，甚至卖假货，消费者的投诉越来越多。据报道，有关部门近年来出台了新的规定，要求主播必须如实介绍商品，平台也要承担管理的责任。专家认为，直播带货要想走得更远，必须重视质量和诚信。}
+    glosses:
+      - [观众, guānzhòng, "viewers; audience"]
+      - [购物, gòuwù, "to shop"]
+      - [方式, fāngshì, "way; method"]
+      - [有关部门, yǒuguān bùmén, "the relevant authorities"]
+      - [交易额, jiāoyì'é, "volume of trade; sales"]
+      - [万亿, wànyì, "trillion"]
+      - [家人们, jiārénmen, "(streamers' slang) everyone, 'family'"]
+      - [直播间, zhíbōjiān, "live-stream room; channel"]
+      - [茶园, cháyuán, "tea garden"]
+      - [采, cǎi, "to pick"]
+      - [链接, liànjiē, "link"]
+      - [包邮, bāoyóu, "free postage"]
+      - [辞职, cízhí, "to resign"]
+      - [观看, guānkàn, "to watch"]
+      - [真实, zhēnshí, "true; honest"]
+      - [治病, zhìbìng, "to cure illness"]
+      - [夸大宣传, kuādà xuānchuán, "exaggerated advertising"]
+      - [行业, hángyè, "industry"]
+      - [销量, xiāoliàng, "sales (volume)"]
+      - [商品, shāngpǐn, "goods; products"]
+      - [假货, jiǎhuò, "fake goods"]
+      - [消费者, xiāofèizhě, "consumer"]
+      - [出台, chūtái, "to introduce (a policy)"]
+      - [规定, guīdìng, "rule; regulation"]
+      - [如实, rúshí, "truthfully"]
+      - [责任, zérèn, "responsibility"]
+      - [诚信, chéngxìn, "honesty; integrity"]
+    checked: [四十多户人家, 从来不, 哦, 夸大, 三年前, 毕业, 甚至, 质量, 近年来, 都会]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "What does Xiao Mei sell?"}
+        options: [村里种的龙井茶, 衣服和鞋, 手机]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 小美一直在村里生活，从来没去城市工作过。}
+        answer: false
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "What does Xiao Mei think matters most?"}
+        options: [真实，不夸大宣传, 价格要最便宜, 观众越多越好]
+        answer: 0
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "What do the new rules require?"}
+        options: [主播必须如实介绍商品，平台也要负责管理, 不能再做直播带货, 主播只能卖茶叶]
+        answer: 0

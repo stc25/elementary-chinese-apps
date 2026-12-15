@@ -1,0 +1,38 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs: [[录取, "to admit (to university)"], [奖学金, scholarship], [硕士, "master's degree"], [讲座, lecture]]
+  - id: s-q2
+    type: gap_fill
+    text: "他没参加面试，{1}不想去，{2}生病了。"
+    answers: {1: [不是], 2: [而是]}
+    word_bank: [不是, 而是, 但是]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "Which word fits? 他每天玩手机到半夜，____考试没及格。"}
+    options: [以致, 以便, 为了]
+    answer: 0
+  - id: s-q4
+    type: word_order
+    tokens: [请, 早一点, 到考场, 以便, 检查, 准考证]
+    translation: {en: "Please arrive at the exam room early so that admission cards can be checked."}
+  - id: s-q5
+    type: gap_fill
+    text: "{1}留学生来说，第一年是最难的。"
+    answers: {1: [对于, 对]}
+    word_bank: [对于, 为了, 随着]
+  - id: s-q6
+    type: sentence_order
+    prompt: {en: "Put the levels of the imperial examination in order, from lowest to highest."}
+    sentences: [秀才, 举人, 进士]
+  - id: s-q7
+    type: true_false
+    statement: {zh: 1977年，中国又开始有高考了。}
+    answer: true
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "In 学而时习之，不亦说乎, what does 说 mean?"}
+    options: [高兴, 说话, 学习]
+    answer: 0

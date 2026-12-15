@@ -1,0 +1,15 @@
+.venv
+.git
+.claude
+.env
+.env.*
+instance
+__pycache__
+*.pyc
+.pytest_cache
+tests
+tools
+docs
+branding
+images_prompts
+ZH_reader

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav %}
+{% block title %}Unit {{ n }} overview{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Overview</span>
+  <span lang="zh-Hans">{{ unit.unit.title.zh | script }}</span> · {{ unit.unit.title.en }}</h1>
+
+{% if intro.genre or intro.skill %}
+<dl class="card unit-facts">
+  {% if intro.genre %}<div><dt>Texts</dt><dd>{{ intro.genre }}</dd></div>{% endif %}
+  {% if intro.theme %}<div><dt>Theme</dt><dd>{{ intro.theme }}</dd></div>{% endif %}
+  {% if intro.skill %}<div><dt>Reading skill</dt><dd>{{ intro.skill }}</dd></div>{% endif %}
+</dl>
+{% endif %}
+<article class="card prose prose--headings">{{ intro.overview | rich }}</article>
+
+{% if intro.questions %}
+<section class="card reflection">
+  <h2>Questions to keep in mind</h2>
+  <ul>{% for q in intro.questions %}<li>{{ q | bilingual }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

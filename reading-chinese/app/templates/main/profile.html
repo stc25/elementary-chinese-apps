@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav %}
+{% block title %}Unit {{ n }} profile{% endblock %}
+{% macro percent(value) %}{% if value is none %}<span class="profile__none">not tried yet</span>{% else %}<meter class="profile__meter" min="0" max="1" low="{{ report.revisit_below }}" optimum="1" value="{{ '%.2f' | format(value) }}"></meter> {{ (value * 100) | round | int }}%{% endif %}{% endmacro %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Your profile</span> Where you are now</h1>
+<p class="lead">This profile is for you only. There is no pass mark and no certificate: use it to decide
+what to revise. It shows your best score for each task, and it changes as you try the tasks again.</p>
+
+<section class="unit-section" aria-labelledby="skills-title">
+  <h2 id="skills-title">By skill</h2>
+  <div class="table-wrap">
+  <table class="profile-table">
+    <thead><tr><th scope="col">Reading skill</th><th scope="col">Tasks done</th><th scope="col">Average score</th></tr></thead>
+    <tbody>
+    {% for s in report.skills %}
+      <tr><th scope="row">{{ s.label }}</th><td>{{ s.done }} of {{ s.total }}</td><td>{{ percent(s.average) }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p class="profile__note">The English summary score comes from the automatic feedback on your answer. Look at
+  that feedback for the details; your answer itself is not kept.</p>
+</section>
+
+<section class="unit-section" aria-labelledby="speed-title">
+  <h2 id="speed-title">Reading speed</h2>
+  {% if report.speeds %}
+  <ul class="profile-list">
+    {% for s in report.speeds %}
+    <li>{{ texts[s.text_id].title.en if s.text_id in texts else s.text_id }}: <strong>{{ s.cpm }} characters a minute</strong>
+      ({{ s.chars }} characters in {{ (s.seconds / 60) | round(1) }} minutes)</li>
+    {% endfor %}
+  </ul>
+  <p class="profile__note">For reading for gist, the course aims at about 150–200 characters a minute by the end.</p>
+  {% else %}
+  <p>Time yourself on the <a href="{{ url_for('main.extensive', n=n) }}">timed text</a> to see your reading speed.</p>
+  {% endif %}
+</section>
+
+<section class="unit-section" aria-labelledby="units-title">
+  <h2 id="units-title">By unit</h2>
+  {% if report.units %}
+  <p>Each question draws on one or more units. Units with an average below
+  {{ (report.revisit_below * 100) | int }}% are marked for revision.</p>
+  <div class="table-wrap">
+  <table class="profile-table">
+    <thead><tr><th scope="col">Unit</th><th scope="col">Questions</th><th scope="col">Average score</th><th scope="col">Suggestion</th></tr></thead>
+    <tbody>
+    {% for u in report.units %}
+      <tr{% if u.revisit %} class="profile-table__row--revisit"{% endif %}>
+        <th scope="row"><a href="{{ url_for('main.unit', n=u.unit) }}">Unit {{ u.unit }} · <span lang="zh-Hans">{{ u.title_zh | script }}</span></a></th>
+        <td>{{ u.questions }}</td><td>{{ percent(u.average) }}</td>
+        <td>{% if u.revisit %}<strong>Revise this unit</strong>{% else %}Fine{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% else %}
+  <p>Try the reading tasks to see your results by unit.</p>
+  {% endif %}
+</section>
+
+<section class="unit-section" aria-labelledby="grammar-title">
+  <h2 id="grammar-title">Language points to look at again</h2>
+  {% if report.structures %}
+  <ul class="profile-list">
+    {% for g in report.structures %}
+    <li><a href="{{ url_for('main.language', n=g.unit) }}#g-{{ g.code }}">{{ g.title }}</a>
+      <span class="profile__unit">Unit {{ g.unit }}</span></li>
+    {% endfor %}
+  </ul>
+  {% elif report.units %}
+  <p>No language points to flag from the questions you have answered.</p>
+  {% else %}
+  <p>Language points to revise will appear here once you have answered some questions.</p>
+  {% endif %}
+</section>
+
+<section class="unit-section" aria-labelledby="aims-title">
+  <h2 id="aims-title">Course aims</h2>
+  {% if report.aims | selectattr("now") | list %}
+  <p>Your rating in the can-do review, next to your average rating in the self-checks of the related units
+  (1 = not yet, 4 = confidently) and your score in the related skills here.</p>
+  {% else %}
+  <p>Rate yourself in the <a href="{{ url_for('main.selfcheck', n=n) }}">can-do review</a> to compare your
+  ratings with your results.</p>
+  {% endif %}
+  <div class="table-wrap">
+  <table class="profile-table">
+    <thead><tr><th scope="col">Aim</th><th scope="col">Your rating now</th><th scope="col">Earlier self-checks</th><th scope="col">Score here</th></tr></thead>
+    <tbody>
+    {% for a in report.aims %}
+      <tr>
+        <th scope="row">{{ a.en }}</th>
+        <td>{% if a.now %}{{ a.now }} · {{ ratings[a.now] }}{% else %}<span class="profile__none">not rated</span>{% endif %}</td>
+        <td>{% if a.earlier is not none %}{{ a.earlier }}{% else %}<span class="profile__none">none</span>{% endif %}</td>
+        <td>{{ percent(a.measured) }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

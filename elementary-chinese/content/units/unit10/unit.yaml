@@ -1,0 +1,41 @@
+unit: 10
+title: {zh: 居民议事会, en: "The residents' meeting"}
+hero: {image: unit10.jpg, alt: "Director He stands by a drawing of a block with a new lift as residents give their views; Alex and Lin Xiao take notes at a side table."}
+
+can_do:
+  - {id: cd1, en: "I can understand and report other people's opinions."}
+  - {id: cd2, en: "I can summarise different points of view on an issue."}
+  - {id: cd3, en: "I can ask someone about their concerns and check that I have understood them."}
+  - {id: cd4, en: "I can understand a meeting notice and a local news report."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 装不装电梯？, en: "A lift or not?"}
+  lines:
+    - {speaker: narrator, zh: 十二月初，运北小区3号楼要开居民议事会，讨论加装电梯的事。何主任请课题组也来参加，Alex负责记录大家的意见。}
+    - {speaker: narrator, zh: 3号楼一共六层，住着二十四户人家，一半以上是老人。一般来说，住得越高，越需要电梯。拿周大爷来说，他住五楼，老伴儿腿不好，一个月也下不了几次楼。}
+    - {speaker: narrator, zh: 何主任先介绍了情况：政府可以补贴一部分费用，剩下的由业主分摊。楼层越高，出的钱越多，一楼不用出钱。}
+    - {speaker: narrator, zh: 周大爷第一个发言：“装电梯是好事，对大家都有好处。尽管要出钱，但是我们愿意。”}
+    - {speaker: narrator, zh: 可是一楼的马师傅却反对。他说电梯装在楼前，会挡住他家的阳光，甚至还会有噪音。“在我看来，电梯对一楼一点好处也没有，代价却都是我们的。”}
+    - {speaker: narrator, zh: 二楼的冯阿姨也有顾虑：“我们二楼很少用电梯，可是也要出钱，这公正吗？”}
+    - {speaker: narrator, zh: 大家你一句、我一句，会开了两个多小时。看来，今天是达不成协议了。}
+    - {speaker: narrator, zh: 最后，何主任说：“邻居是邻居，意见是意见。有不同的想法很正常，大家慢慢协商。”她建议请设计师再来一次，看看电梯能不能换个位置，少挡一点阳光。}
+    - {speaker: narrator, zh: 回去的路上，Alex看着笔记说：“每个人的立场都不一样，可是大家都在认真地听彼此的意见。这正是我们的研究想看到的。”}
+  glosses:
+    - [老伴儿, lǎobànr, (elderly) husband or wife]
+    - [政府, zhèngfǔ, government]
+    - [反对, fǎnduì, to oppose]
+    - [达不成, dá bu chéng, cannot reach (an agreement)]
+    - [户, hù, (measure word for households)]
+    - [补贴, bǔtiē, to subsidise]
+    - [剩下, shèngxià, the rest; remaining]
+    - [发言, fāyán, to speak (at a meeting)]
+    - [挡住, dǎngzhù, to block]
+    - [挡, dǎng, to block]
+    - [阳光, yángguāng, sunlight]
+    - [噪音, zàoyīn, noise]
+    - [设计师, shèjìshī, designer]
+    - [位置, wèizhi, position]
+    - [笔记, bǐjì, notes]
+  audio: ep.mp3

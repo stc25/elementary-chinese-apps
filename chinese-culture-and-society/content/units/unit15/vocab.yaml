@@ -1,0 +1,269 @@
+sets:
+  - id: v1
+    title: {zh: 外交和国际关系, en: "Diplomacy and international relations"}
+    words:
+      - word: 外交官
+        pinyin: wàijiāoguān
+        pos: n.
+        en: diplomat
+        example: {zh: 她是一位很有经验的外交官，会说五种语言。, en: "She is a very experienced diplomat who speaks five languages."}
+      - word: 大使
+        pinyin: dàshǐ
+        pos: n.
+        en: ambassador
+        example: {zh: 新的大使明年到北京。, en: "The new ambassador arrives in Beijing next year."}
+      - word: 首相
+        pinyin: shǒuxiàng
+        pos: n.
+        en: "prime minister (UK, Japan)"
+        example: {zh: 英国首相明年要去中国访问。, en: "The British prime minister will visit China next year."}
+      - word: 总统
+        pinyin: zǒngtǒng
+        pos: n.
+        en: president
+        example: {zh: 美国总统每四年选举一次。, en: "The US president is elected every four years."}
+      - word: 出访
+        pinyin: chūfǎng
+        pos: v.
+        en: "to visit (abroad, officially)"
+        example: {zh: 这次出访，他去了三个国家。, en: "On this trip abroad he visited three countries."}
+      - word: 峰会
+        pinyin: fēnghuì
+        pos: n.
+        en: summit
+        example: {zh: 很多国家的领导人参加了这次峰会。, en: "Leaders of many countries attended the summit."}
+      - word: 会谈
+        pinyin: huìtán
+        pos: n./v.
+        en: "talks; to hold talks"
+        example: {zh: 两国领导人进行了两个小时的会谈。, en: "The two leaders held two hours of talks."}
+      - word: 协议
+        pinyin: xiéyì
+        pos: n.
+        en: agreement
+        example: {zh: 两家公司终于签订了协议。, en: "The two companies finally signed an agreement."}
+      - word: 签订
+        pinyin: qiāndìng
+        pos: v.
+        en: "to sign (an agreement)"
+        example: {zh: 两国签订了新的文化交流协议。, en: "The two countries signed a new cultural exchange agreement."}
+      - word: 联盟
+        pinyin: liánméng
+        pos: n.
+        en: "alliance; union"
+        example: {zh: 这几个国家组成了一个经济联盟。, en: "These countries formed an economic union."}
+      - word: 援助
+        pinyin: yuánzhù
+        pos: v./n.
+        en: "to aid; aid"
+        example: {zh: 那次大水以后，很多国家送来了援助。, en: "After the floods, many countries sent aid."}
+      - word: 对外
+        pinyin: duìwài
+        pos: adj.
+        en: "external; foreign"
+        example: {zh: 中国的对外贸易越来越多。, en: "China's foreign trade keeps growing."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[外交官, "diplomat"], [大使, "ambassador"], [峰会, "summit"], [协议, "agreement"], [援助, "aid"]]
+
+  - id: v2
+    title: {zh: 国家和国籍, en: "Countries and nationality"}
+    words:
+      - word: 祖国
+        pinyin: zǔguó
+        pos: n.
+        en: "motherland; homeland"
+        example: {zh: 他在国外住了二十年，可是一直想念祖国。, en: "He lived abroad for twenty years but always missed his homeland."}
+      - word: 国籍
+        pinyin: guójí
+        pos: n.
+        en: nationality
+        example: {zh: 她是中国人，可是有英国国籍。, en: "She is Chinese, but has British nationality."}
+      - word: 签证
+        pinyin: qiānzhèng
+        pos: n.
+        en: visa
+        example: {zh: 去中国以前，要先办签证。, en: "You need to get a visa before going to China."}
+      - word: 海外
+        pinyin: hǎiwài
+        pos: n.
+        en: "overseas; abroad"
+        example: {zh: 他的公司在海外也有很多生意。, en: "His company also does a lot of business overseas."}
+      - word: 同胞
+        pinyin: tóngbāo
+        pos: n.
+        en: "compatriot; fellow countryman"
+        example: {zh: 在国外见到同胞，大家都很高兴。, en: "Everyone is happy to meet compatriots abroad."}
+      - word: 大陆
+        pinyin: dàlù
+        pos: n.
+        en: "mainland; continent"
+        example: {zh: 她是台湾人，现在在大陆工作。, en: "She is from Taiwan and now works on the mainland."}
+      - word: 两岸
+        pinyin: liǎng'àn
+        pos: n.
+        en: "both sides of the Taiwan Strait; both banks"
+        example: {zh: 河的两岸都是高高的树。, en: "Both banks of the river are lined with tall trees."}
+      - word: 海洋
+        pinyin: hǎiyáng
+        pos: n.
+        en: "ocean; sea"
+        example: {zh: 我们要保护海洋和海里的鱼。, en: "We should protect the ocean and the fish in it."}
+      - word: 港口
+        pinyin: gǎngkǒu
+        pos: n.
+        en: "port; harbour"
+        example: {zh: 上海有世界上最忙的港口。, en: "Shanghai has the busiest port in the world."}
+      - word: 沿海
+        pinyin: yánhǎi
+        pos: n.
+        en: "coastal (area)"
+        example: {zh: 沿海城市的经济发展得比较快。, en: "Coastal cities have developed faster economically."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[祖国, "homeland"], [国籍, "nationality"], [签证, "visa"], [港口, "port"], [沿海, "coastal"]]
+
+  - id: v3
+    title: {zh: 文化交流, en: "Cultural exchange"}
+    words:
+      - word: 交换
+        pinyin: jiāohuàn
+        pos: v.
+        en: "to exchange"
+        example: {zh: 我们交换了礼物。, en: "We exchanged presents."}
+      - word: 友谊
+        pinyin: yǒuyì
+        pos: n.
+        en: friendship
+        example: {zh: 我们的友谊已经有二十年了。, en: "Our friendship goes back twenty years."}
+      - word: 误解
+        pinyin: wùjiě
+        pos: n./v.
+        en: "misunderstanding; to misunderstand"
+        example: {zh: 多交流可以少一些误解。, en: "More contact can reduce misunderstanding."}
+      - word: 看待
+        pinyin: kàndài
+        pos: v.
+        en: "to regard; to view"
+        example: {zh: 你怎么看待这个问题？, en: "How do you see this question?"}
+      - word: 视为
+        pinyin: shìwéi
+        pos: v.
+        en: "to regard as"
+        example: {zh: 很多人把茶视为中国文化的代表。, en: "Many people regard tea as a symbol of Chinese culture."}
+      - word: 立场
+        pinyin: lìchǎng
+        pos: n.
+        en: "position; stance"
+        example: {zh: 两国在这个问题上的立场不一样。, en: "The two countries take different positions on this question."}
+      - word: 融合
+        pinyin: rónghé
+        pos: v.
+        en: "to blend; to fuse"
+        example: {zh: 这家饭馆的菜融合了中国和英国的特点。, en: "This restaurant's dishes blend Chinese and British features."}
+      - word: 融入
+        pinyin: róngrù
+        pos: v.
+        en: "to integrate into; to fit into"
+        example: {zh: 他很快就融入了新的环境。, en: "He quickly fitted into his new surroundings."}
+      - word: 借鉴
+        pinyin: jièjiàn
+        pos: v.
+        en: "to learn from; to draw on"
+        example: {zh: 我们可以借鉴别的国家的经验。, en: "We can learn from other countries' experience."}
+      - word: 认同
+        pinyin: rèntóng
+        pos: v./n.
+        en: "to identify with; identity"
+        example: {zh: 不少年轻人对自己的文化有很强的认同。, en: "Many young people identify strongly with their own culture."}
+      - word: 差异
+        pinyin: chāyì
+        pos: n.
+        en: "difference"
+        example: {zh: 南方和北方的饮食有很大的差异。, en: "There are big differences between southern and northern food."}
+      - word: 本土
+        pinyin: běntǔ
+        pos: n./adj.
+        en: "local; native"
+        example: {zh: 这是一个本土品牌，在国外还不太有名。, en: "This is a local brand, not yet well known abroad."}
+      - word: 外来
+        pinyin: wàilái
+        pos: adj.
+        en: "foreign; from outside"
+        example: {zh: 中文里有很多外来的词，比如“咖啡”。, en: "Chinese has many loanwords, such as 'kafei' (coffee)."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[友谊, "friendship"], [误解, "misunderstanding"], [借鉴, "to learn from"], [差异, "difference"], [融合, "to blend"]]
+
+  - id: v4
+    title: {zh: 冲突和总结, en: "Conflict, and summing up"}
+    words:
+      - word: 冲突
+        pinyin: chōngtū
+        pos: n./v.
+        en: "conflict; to clash"
+        example: {zh: 两个计划的时间有冲突。, en: "The two plans clash in timing."}
+      - word: 威胁
+        pinyin: wēixié
+        pos: n./v.
+        en: "threat; to threaten"
+        example: {zh: 气候变化是全世界面对的威胁。, en: "Climate change is a threat the whole world faces."}
+      - word: 全世界
+        pinyin: quán shìjiè
+        pos: n.
+        en: "the whole world"
+        example: {zh: 这本书很有名，全世界都有人读。, en: "This book is very famous and is read all over the world."}
+      - word: 总之
+        pinyin: zǒngzhī
+        pos: conj.
+        en: "in short; in a word"
+        example: {zh: 总之，这次旅行非常有意思。, en: "In short, the trip was very interesting."}
+      - word: 此外
+        pinyin: cǐwài
+        pos: conj.
+        en: "besides; in addition"
+        example: {zh: 这个城市交通方便，此外，东西也不贵。, en: "This city has good transport; besides, things are not expensive."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[冲突, "conflict"], [威胁, "threat"], [总之, "in short"], [此外, "in addition"]]
+
+recognition:
+  - {word: 华侨, pinyin: huáqiáo, en: "overseas Chinese (Chinese citizens living abroad)", text: r2}
+  - {word: 软实力, pinyin: ruǎnshílì, en: "soft power", text: r3}
+  - {word: 和平共处, pinyin: hépíng gòngchǔ, en: "peaceful coexistence", text: r1}
+  - {word: 多边, pinyin: duōbiān, en: multilateral, text: r1}
+  - {word: 撑, pinyin: chēng, en: "to punt; to push with a pole", text: x1}
+  - {word: 往来, pinyin: wǎnglái, en: "contact; dealings", text: r1}
+  - {word: 拜会, pinyin: bàihuì, en: "to pay a call on", text: r3}
+  - {word: 公约, pinyin: gōngyuē, en: "convention; pact", text: r1}
+  - {word: 订立, pinyin: dìnglì, en: "to conclude (a treaty)", text: r1}
+  - {word: 国防, pinyin: guófáng, en: "national defence", text: r1}
+  - {word: 国土, pinyin: guótǔ, en: "national territory", text: r1}
+  - {word: 海内外, pinyin: hǎi nèi wài, en: "at home and abroad", text: r2}
+  - {word: 海域, pinyin: hǎiyù, en: "sea area; waters", text: r1}
+  - {word: 互访, pinyin: hùfǎng, en: "to exchange visits", text: r1}
+  - {word: 建交, pinyin: jiànjiāo, en: "to establish diplomatic relations", text: r1}
+  - {word: 跨国, pinyin: kuàguó, en: "transnational", text: r2}
+  - {word: 一带一路, pinyin: Yīdài Yīlù, en: "the Belt and Road Initiative", text: r1}
+  - {word: 海上丝绸之路, pinyin: Hǎishàng Sīchóu zhī Lù, en: "the Maritime Silk Road", text: r1}
+  - {word: 唐人街, pinyin: Tángrénjiē, en: Chinatown, text: r2}
+  - {word: 侨乡, pinyin: qiáoxiāng, en: "home town of many overseas Chinese", text: r2}
+  - {word: 汉学, pinyin: Hànxué, en: "sinology; Chinese studies", text: r3}
+  - {word: 汉学家, pinyin: Hànxuéjiā, en: sinologist, text: r3}
+  - {word: 贸易战, pinyin: màoyìzhàn, en: "trade war", text: r1}
+  - {word: 孔子学院, pinyin: Kǒngzǐ Xuéyuàn, en: "Confucius Institute", text: r3}
+  - {word: 全球化, pinyin: quánqiúhuà, en: globalisation, text: r1}
+  - {word: 移居, pinyin: yíjū, en: "to move (to another place); to migrate", text: r2}
+  - {word: 汉语热, pinyin: Hànyǔ rè, en: "boom in learning Chinese", text: r3}
+  - {word: 使馆, pinyin: shǐguǎn, en: embassy, text: r3}
+  - {word: 外交部, pinyin: Wàijiāobù, en: "Ministry of Foreign Affairs", text: r1}
+  - {word: 访华, pinyin: fǎng Huá, en: "to visit China (officially)", text: r1}
+  - {word: 国际化, pinyin: guójìhuà, en: "internationalisation; to internationalise", text: r3}

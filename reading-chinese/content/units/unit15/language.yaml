@@ -1,0 +1,98 @@
+points:
+  - code: 六01
+    title: {zh: 超-、多-、反-、无-、亚-、准-, en: "Prefixes in technical terms: 超-, 多-, 反-, 无-, 亚-, 准-"}
+    structure: 超- / 多- / 反- / 无- / 亚- / 准- + noun or adjective
+    checked: [超, 多, 反, 无, 亚, 准, 超大城市, 多边, 多中心, 多元, 反作用, 反馈, 无人机, 无效, 亚健康, 亚热带, 准实验, 跨学科, 超声, 非营利, 非, 单中心, 研究, 能否]
+    explanation: |
+      Chinese builds many technical terms with prefixes that match English ones. The six of this point,
+      with 「非-」 and 「跨-」 from the vocabulary, cover a large part of academic terminology:
+
+      | Prefix | English | Examples |
+      |---|---|---|
+      | 超- | super-, ultra- | 超大城市 (megacity), 超声 (ultrasound) |
+      | 多- | multi- | 多边 (multilateral), 多中心研究 (multicentre study) |
+      | 反- | anti-, counter- | 反作用 (counter-effect), 反馈 (feedback) |
+      | 无- | non-, -less | 无人机 (drone), 无效 (ineffective) |
+      | 亚- | sub- | 亚热带 (subtropical), 亚健康 (sub-health) |
+      | 准- | quasi- | 准实验 (quasi-experiment) |
+      | 非- | non-, un- | 非营利 (non-profit) |
+      | 跨- | trans-, inter- | 跨学科 (interdisciplinary), 跨国 (transnational) |
+
+      When you meet a long unknown term, look for a prefix first: 「多中心随机对照试验」 is 多 + 中心 + 随机
+      + 对照 + 试验, a multicentre randomised controlled trial.
+    examples:
+      - {zh: 结果能否推广到其他地区，还需要多中心研究加以验证。, en: "Whether the results apply to other regions needs to be verified by multicentre studies."}
+      - {zh: 临江属于亚热带气候。, en: "Linjiang has a subtropical climate."}
+    exercises:
+      - id: l1-q1
+        type: matching
+        prompt: {en: "Match the terms with their meanings."}
+        pairs:
+          - [超大城市, "megacity"]
+          - [多边, "multilateral"]
+          - [反作用, "counter-effect"]
+          - [亚热带, "subtropical"]
+          - [准实验, "quasi-experiment"]
+      - id: l1-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps with prefixes."}
+        text: "本研究是单中心研究，还需要{1}中心研究加以验证；该药在部分患者中{2}效。"
+        answers: {1: [多], 2: [无]}
+        word_bank: [多, 无, 超]
+        checked: [单中心, 加以, 验证, 该, 患者, 效]
+
+  - beyond: "review of the course's main structures"
+    title: {zh: 复习：读长句, en: "Review: reading long sentences in academic Chinese"}
+    checked: [以社区为基础的, 康复训练, 老年, 髋部骨折, 患者, 术后, 行走, 能力, 生活质量, 影响, 评价, 所谓, 是指, 为了, 以, 名义, 与, 开展, 交往, 合作, 城市政府, 利益, 目标, 国际组织, 其他, 一方面, 另一方面, 由于, 因此, 尽管, 然而, 之所以, 是因为, 主, 次, 对, 的, 地, 并, 加以, 予以, 进行, 作出, 而, 则, 其, 所, 于, 之, 为, 能否, 研究]
+    explanation: |
+      Across the course you have met the three things that make academic Chinese hard to parse. Here they
+      are together, with a method for long sentences.
+
+      **1. Long noun phrases (Units 8, 10–12).** Everything before 的 modifies the noun at the end. Find
+      the last noun first, then read the modifiers from right to left:
+
+      > 评价【以社区为基础的】康复训练对【老年髋部骨折】患者【术后】行走能力和生活质量的**影响**。
+      > Evaluate the **effect** of community-based rehabilitation on post-operative walking ability and
+      > quality of life in older hip-fracture patients.
+
+      **2. Function words of the written language (Units 2–14).** 之 (的), 其 (its), 于 (在, 对, 比), 以
+      (用, in order to), 为 (是, 成为), 所, 而, 则; and the "empty" verbs 进行, 加以, 予以, 作出, which
+      carry a verbal noun: 进行研究, 加以验证, 作出决定.
+
+      **3. Connectives that carry the argument (Units 6–12).** 由于⋯⋯因此, 之所以⋯⋯是因为, 尽管⋯⋯但,
+      一方面⋯⋯另一方面, 然而, 首先⋯⋯其次⋯⋯第三, 总之.
+
+      **A method for long sentences.** (1) Find the main verb and its subject. (2) Mark the connectives and
+      split the sentence at them. (3) Bracket each 的-phrase and find its head noun. (4) Paraphrase into
+      short modern sentences or English.
+
+      > 所谓城市外交，是指城市政府为了实现本地的利益和目标，以城市的名义与其他国家的城市或国际组织开展的交往与合作。
+      > Main structure: 城市外交 + 是指 + ⋯⋯的 **交往与合作**. Everything from 城市政府 to 开展 describes
+      > the exchange and co-operation.
+    examples:
+      - {zh: 所谓城市外交，是指城市政府以城市的名义与其他国家的城市开展的交往与合作。, en: "City diplomacy means exchange and co-operation carried out by city governments, in the city's name, with cities in other countries."}
+      - {zh: 结果能否推广到其他地区，还需要多中心研究加以验证。, en: "Whether the results can be generalised needs verification by multicentre studies."}
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "「评价以社区为基础的康复训练对老年髋部骨折患者术后行走能力和生活质量的影响」 What is being evaluated?"}
+        options: ["the effect (影响) of community-based rehabilitation", "the patients", "quality of life"]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "「城市之所以比乡村热，主要有几个原因。」 What does 之所以 introduce?"}
+        options: ["the fact whose reasons will be explained (why cities are hotter)", "a condition", "a contrast"]
+        answer: 0
+        checked: [之所以, 乡村]
+      - id: l2-q3
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "研究者{1}这些数据{2}了分析；结果{3}需要进一步验证。"
+        answers: {1: [对], 2: [进行], 3: [还, 仍, 尚]}
+        word_bank: [对, 进行, 还]
+        checked: [研究者, 数据, 分析, 进一步, 验证]
+      - id: l2-q4
+        type: sentence_order
+        prompt: {en: "Put the parts of the sentence in order."}
+        sentences: [由于干预的性质, 患者和治疗师不可能不知道分组情况, 因此, 这可能带来一定的偏差]
+        checked: [由于, 干预, 性质, 患者, 治疗师, 分组, 情况, 可能, 带来, 一定, 偏差, 不知]

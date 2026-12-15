@@ -1,0 +1,52 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: multiple_choice
+    prompt: {en: "A sign says 请勿触摸. What should you do?"}
+    options: ["not touch", "touch gently", "ask before touching"]
+    checked: [触摸]
+    answer: 0
+    explanation: {en: "「请勿」 + verb: please do not … (「触摸」 = to touch; note the hand radical 扌 in 摸)."}
+  - id: s-q2
+    type: multiple_choice
+    prompt: {en: "Which sign is a strict prohibition with a penalty?"}
+    options: [严禁吸烟　罚款二百元, 请勿吸烟, 吸烟区]
+    answer: 0
+  - id: s-q3
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [暂停, "to suspend"]
+      - [截止, "to close (of a deadline)"]
+      - [物业, "property management"]
+      - [居民, "resident"]
+      - [倡导, "to promote, to advocate"]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "A notice says 报名3月15日截止. What does it tell you?"}
+    options: ["Registration closes on 15 March.", "Registration opens on 15 March.", "The event is on 15 March."]
+    answer: 0
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "「凡是本校学生，都可以参加。」 Who can take part?"}
+    options: ["every student of this university", "only new students", "nobody from outside the university and no students"]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the first halves of the slogans with the second halves."}
+    pairs:
+      - [保护环境, 人人有责]
+      - [自觉排队, 维护秩序]
+      - [垃圾分类, 从我做起]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "Which radical tells you a character is probably about water?"}
+    options: [氵, 扌, 讠]
+    answer: 0
+    checked: [氵, 扌, 讠]
+  - id: s-q8
+    type: select_word
+    prompt: {en: "「外来车辆一律不得入内。」 Which word says that there are no exceptions?"}
+    tokens: [外来, 车辆, 一律, 不得, 入内]
+    checked: [外来, 车辆, 入内]
+    answer: 2

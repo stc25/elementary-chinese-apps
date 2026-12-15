@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Flask / app data
+instance/
+*.db
+*.sqlite3
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Prompts for the hero images (kept locally, not part of the repo)
+images_prompts/
+
+# Full-size PNG originals of the hero images (web JPEGs are in app/static/img/hero/)
+branding/hero-originals/

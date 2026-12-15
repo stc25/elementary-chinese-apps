@@ -1,0 +1,108 @@
+points:
+  - title: {zh: 公文的格式, en: "The format of an official document"}
+    checked: [居住, 现, 如下]
+    explanation: |
+      Chinese official documents (公文) follow a national format, so the same information is always in
+      the same place.
+
+      | Part | Example | What it tells you |
+      |---|---|---|
+      | **Title** | 「临江市人民政府办公室**关于**推进⋯⋯工作**的通知**」 | who issues it, the subject (after 关于), the type (通知, 意见, 方案, 办法) |
+      | **Addressees** (主送机关) | 「各区人民政府，市政府各部门：」 | who must act on it |
+      | **Purpose** | 「**为了**贯彻落实⋯⋯，**现**就⋯⋯通知**如下**：」 | why it was issued, and what it is based on (《》 = an earlier document) |
+      | **Body** | 一、（一）1. or 第一条, 第二条 | the requirements, numbered |
+      | **Closing** | 「**特此通知**。」 | a formula: "hereby notified" |
+      | **Issuer and date** | 「临江市人民政府办公室　2026年2月10日」 | the office responsible |
+
+      The **type** in the title tells you how binding the text is. A 办法 (measures) or 规定 (rules) has
+      articles and penalties; a 通知 (notice) gives instructions to lower levels; an 意见 (guidance) sets
+      direction and principles; a 方案 (plan) lists tasks, targets and deadlines.
+
+      Read the title, the purpose and the numbered headings first: together they give you the outline
+      of the whole document.
+    examples:
+      - {zh: 为了切实改善居民的居住条件，现就2026年我市老旧小区改造工作通知如下：, en: "In order to improve residents' living conditions effectively, we hereby give notice on the renovation of old compounds in our city in 2026, as follows:"}
+    exercises:
+      - id: sk-q1
+        type: matching
+        prompt: {en: "Match the types of document with what they usually do."}
+        pairs:
+          - [通知, "gives instructions to lower levels"]
+          - [办法, "sets rules, with articles and penalties"]
+          - [方案, "lists tasks, targets and deadlines"]
+          - [意见, "sets direction and principles"]
+        checked: [通知, 办法, 方案, 意见]
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "「⋯⋯关于加强校园安全管理的通知」 What is this document about?"}
+        options: ["strengthening campus safety management", "a campus safety incident", "a new campus"]
+        answer: 0
+        checked: [校园]
+
+  - title: {zh: 谁、做什么、什么时候, en: "Who must do what, and by when?"}
+    checked: [于, 局]
+    explanation: |
+      For anyone who has to act on a policy, three questions matter: **who** is responsible, **what**
+      they must do, and **by when**. Official texts answer all three, but not always in the same place.
+
+      - **Who.** Look at the start of each requirement: 「各区要⋯⋯」, 「施工单位应⋯⋯」, 「物业服务企业应当⋯⋯」.
+        A department is often named as 「负责」 (responsible for) or 「牵头」 (leading), with others
+        「配合」 (supporting). When there is **no subject**, the duty usually falls on the addressees in
+        the opening line.
+      - **What.** The verb after 要, 应, 须 or 不得 (see Language). Concrete actions (改造, 加装, 公示,
+        报) matter more than general ones (加强, 推进, 提升).
+      - **By when.** Look for 「于⋯⋯前」 (before …), 「到⋯⋯年底」, 「每季度末」, 「自⋯⋯起施行」.
+
+      A useful way to take notes on a policy is a three-column table: **who / what / when**. Anything
+      that doesn't fit in it is often background or formula.
+    examples:
+      - {zh: 各区、各部门要于2026年3月31日前将本区改造计划报市住房和城乡建设局。, en: "All districts and departments shall send their renovation plans to the city housing and urban–rural construction bureau by 31 March 2026."}
+    exercises:
+      - id: sk-q3
+        type: multiple_choice
+        prompt: {en: "In the example sentence, who must act?"}
+        options: ["the districts and departments", "the housing bureau", "the residents"]
+        answer: 0
+      - id: sk-q4
+        type: multiple_choice
+        prompt: {en: "「本办法自2026年7月1日起施行。」 What does the article tell you?"}
+        options: ["when the measures take effect", "when they were written", "when they expire"]
+        answer: 0
+        checked: [本办法, 办法, 施行, 自, 起]
+
+  - title: {zh: 读懂“官话”, en: "Reading through the formulas"}
+    checked: [电梯]
+    explanation: |
+      Much of an official text is **formula**: phrases that appear in every document and carry little
+      specific information. You need to recognise them, but you can read them quickly.
+
+      | Formula | Roughly |
+      |---|---|
+      | 「在⋯⋯的坚强领导下」 | under the leadership of … |
+      | 「深入贯彻落实⋯⋯」 | implementing … (an earlier document or meeting) |
+      | 「坚定不移推进⋯⋯」 | firmly pushing forward … |
+      | 「以⋯⋯为重点」, 「着力⋯⋯」 | focusing on … |
+      | 「高度重视」 | to attach great importance to |
+      | 「取得了明显成效」 | (this) achieved clear results |
+
+      The **content** is in the numbers, the deadlines, the named measures and the concrete verbs:
+      「全年改造老旧小区120个」, 「每台补助20万元」, 「三分之二以上的业主同意」. A good reading strategy
+      is to underline every number and every concrete noun and verb: what is left is usually formula.
+
+      Also read the **admissions**. Work reports usually include a paragraph beginning 「同时，我们也清醒地
+      看到⋯⋯」 or 「发展中还存在不少困难和问题」: this is where the government says what has not gone well.
+    examples:
+      - {zh: 坚定不移推进高质量发展，全年改造老旧小区120个，加装电梯400台以上。, en: "Firmly pushing forward high-quality development, we will renovate 120 old compounds this year and add more than 400 lifts. (formula + content)"}
+    exercises:
+      - id: sk-q5
+        type: select_word
+        prompt: {en: "Which part of this sentence carries the concrete content?"}
+        tokens: [在市委的坚强领导下，, 全市上下, 坚定不移推进高质量发展，, 完成老旧小区改造105个]
+        answer: 3
+        checked: [市委, 领导, 全市上下, 上下, 改造]
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "「同时，我们也清醒地看到，发展中还存在不少困难和问题。」 What usually comes next?"}
+        options: ["the problems the government admits", "a list of achievements", "the date of the report"]
+        answer: 0
+        checked: [清醒, 发展, 存在, 困难]

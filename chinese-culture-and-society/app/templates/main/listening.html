@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, audio_player, text_lines, glossary, exercise %}
+{% block title %}Unit {{ n }} listening{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/exercises.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Listening</span> Listen and answer</h1>
+<p class="lead">Listen as often as you like, then answer the questions. The transcript opens once you have
+  checked all the answers.</p>
+
+{% for text in texts %}
+{% set answered = text.exercises | map(attribute="id") | select("in", progress) | list | length == text.exercises | length %}
+<section class="unit-section" id="{{ text.id }}" aria-labelledby="{{ text.id }}-title" data-text-group>
+  <h2 id="{{ text.id }}-title"><span lang="zh-Hans">{{ text.title.zh | script }}</span> · {{ text.title.en }}</h2>
+  <div class="card">
+    {{ audio_player(text.id ~ "-audio", url_for('main.audio', n=n, filename=text.audio)) }}
+    {{ glossary(text.glosses) }}
+  </div>
+  <h3>Questions</h3>
+  {% for ex in text.exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+  <div class="transcript">
+    <button type="button" class="button button--secondary" data-transcript-button
+            aria-expanded="false" aria-controls="{{ text.id }}-transcript" {% if not answered %}disabled{% endif %}>Show transcript</button>
+    <span class="small" data-transcript-hint {% if answered %}hidden{% endif %}>Check all the answers first.</span>
+    <article class="card" id="{{ text.id }}-transcript" data-transcript hidden>
+      <h3 class="visually-hidden">Transcript</h3>
+      {{ text_lines(text, cast, url_for('main.gloss', n=n)) }}
+    </article>
+  </div>
+</section>
+{% endfor %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

@@ -1,0 +1,32 @@
+unit: 4
+title: {zh: 城市与环境, en: Cities and the environment}
+hero: {image: unit04.jpg, alt: "A white high-speed train crosses a viaduct over rice terraces and a village of grey-tiled houses towards a modern riverside city, with colour-coded recycling bins in the foreground."}
+
+can_do:
+  - {id: cd1, en: "I can understand texts about urban change, migration and the environment."}
+  - {id: cd2, en: "I can follow a documentary narration and a radio feature that use figures."}
+  - {id: cd3, en: "I can describe changes with numbers, percentages and trends."}
+  - {id: cd4, en: "I can compare life in a Chinese city with life in a city I know."}
+
+intro:
+  id: in
+  overview: |
+    In 1978 fewer than one Chinese person in five lived in a town or city; today about two in three do.
+    This is the largest and fastest movement of people from the countryside to the cities in history.
+    It has built new cities almost from nothing, linked them with the world's largest high-speed rail
+    network, and brought hundreds of millions out of poverty. It has also brought crowded cities, high
+    housing prices, families split between village and city, and serious pollution, which China is now
+    working hard to reduce.
+
+    In this unit you read how Shenzhen grew from a small fishing town into a city of seventeen million,
+    how the household registration system (「户口」) shapes the lives of migrant workers, and how Shanghai
+    taught its residents to sort their rubbish. You hear a documentary narration about Beijing's changes
+    and a radio feature on high-speed rail. The extensive reading is an essay about going home to a
+    mountain village for the Spring Festival.
+
+    The grammar helps you talk about numbers, fractions and percentages, describe trends
+    (「增长了」「下降到」「翻了一番」), give approximate figures (「三十来万」) and use the passive with 「被」.
+  questions:
+    - {en: "What has driven the growth of Chinese cities, and who has paid the price?"}
+    - {en: "Why is the household registration system so important in people's lives?"}
+    - {en: "What has China done about air pollution and waste, and how well has it worked?"}

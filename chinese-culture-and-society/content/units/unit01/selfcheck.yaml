@@ -1,0 +1,45 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {en: "Match the cuisines with their best-known features."}
+    pairs: [[川菜, "numbing and hot"], [粤菜, "light, fresh seafood"], [鲁菜, "salty and rich"], [淮扬菜, "fine knife skills"]]
+  - id: s-q2
+    type: gap_fill
+    text: "做中国菜，{1}要有好原料，{2}要讲究火候。"
+    answers: {1: [首先], 2: [其次]}
+    word_bank: [首先, 其次, 最后, 然后]
+  - id: s-q3
+    type: word_order
+    tokens: [跟, 北方菜, 相比, 南方菜, 清淡, 一些]
+    alternatives:
+      - [南方菜, 跟, 北方菜, 相比, 清淡, 一些]
+    translation: {en: "Compared with northern food, southern food is a little lighter."}
+  - id: s-q4
+    type: gap_fill
+    text: "我去超市买了一{1}大米和两{2}香蕉。"
+    answers: {1: [袋], 2: [根]}
+    word_bank: [袋, 根, 批]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Which adverb is most formal? 中国菜对火候的要求____讲究。"}
+    options: [极其, 有点儿, 太]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the cooking methods with their meanings."}
+    pairs: [[蒸, steam], [炸, deep-fry], [炒, stir-fry], [炖, "stew; simmer"]]
+  - id: s-q7
+    type: true_false
+    statement: {zh: 在中国朋友家吃饭，可以把筷子直直地放在米饭里。}
+    answer: false
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "What does 民以食为天 mean?"}
+    options: [老百姓觉得吃饭是最重要的事, 天气对粮食很重要, 人们喜欢在天上吃饭]
+    answer: 0
+  - id: s-q9
+    type: multiple_choice
+    prompt: {en: "Which tea is not fermented?"}
+    options: [龙井, 红茶, 普洱茶]
+    answer: 0

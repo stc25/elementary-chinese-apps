@@ -1,0 +1,69 @@
+items:
+  - id: cl1
+    zh: 民为贵，社稷次之，君为轻。
+    source: {zh: 《孟子·尽心下》, en: "Mencius, 'Jin Xin II' (4th century BC)"}
+    modern: {zh: 人民最重要，国家其次，君主最不重要。, en: "The people are most important, the state comes next, the ruler counts least."}
+    note: |
+      Mencius (孟子, c. 372–289 BC) is the second great thinker of the Confucian tradition. He taught that a
+      ruler must govern for the good of the people, and that a ruler who treats them cruelly loses the
+      "mandate of heaven" and may be removed. 「社稷」 were the altars to the gods of the soil and grain,
+      and came to mean the state itself. The line is still quoted in China in discussions of good government.
+
+      「为」 (wéi) "to be"; 「贵」 "valuable, important"; 「次之」 "comes next"; 「君」 "ruler";
+      「轻」 "light, unimportant".
+    words:
+      - [民, mín, "the people"]
+      - [为, wéi, "to be"]
+      - [贵, guì, "important"]
+      - [社稷, shèjì, "the state"]
+      - [次之, cì zhī, "comes next"]
+      - [君, jūn, ruler]
+      - [君主, jūnzhǔ, "ruler; monarch"]
+      - [轻, qīng, "unimportant"]
+  - id: cl2
+    zh: 水则载舟，水则覆舟。
+    source: {zh: 《荀子·王制》, en: "Xunzi, 'The Regulations of a King' (3rd century BC)"}
+    modern: {zh: 水能让船在上面走，也能让船翻过去。, en: "Water can carry a boat, and water can overturn it."}
+    note: |
+      Xunzi compares the ruler to a boat and the common people to water: they support the ruler, but can
+      also sweep him away. Emperor Taizong of the Tang dynasty and his minister Wei Zheng liked to quote
+      the idea, and it lives on in the saying 「水能载舟，亦能覆舟」, often used today to warn leaders and
+      companies not to lose public trust.
+
+      「则」 "then, also"; 「载」 "to carry"; 「舟」 "boat"; 「覆」 "to overturn"; 「亦」 = 「也」.
+    words:
+      - [则, zé, "then; in turn"]
+      - [载, zài, "to carry"]
+      - [舟, zhōu, boat]
+      - [覆, fù, "to overturn"]
+  - id: cl3
+    zh: 苛政猛于虎也。
+    source: {zh: 《礼记·檀弓下》, en: "Book of Rites, 'Tan Gong II' (compiled 2nd–1st century BC)"}
+    modern: {zh: 不好的政府比老虎还可怕。, en: "Harsh government is fiercer than a tiger."}
+    note: |
+      Confucius passes a woman weeping by a grave: a tiger has killed her father-in-law, her husband and
+      now her son. Asked why she does not leave, she answers that here there is no harsh government.
+      Confucius tells his students to remember: harsh government is worse than a tiger. The phrase
+      「苛政猛于虎」 is still used today.
+
+      「苛」 "harsh"; 「政」 "government"; 「猛」 "fierce"; 「于」 "than" (in comparisons).
+    words:
+      - [苛政, kēzhèng, "harsh government"]
+      - [猛, měng, fierce]
+      - [于, yú, "than"]
+      - [虎, hǔ, tiger]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {zh: 孟子认为什么最不重要？}
+    options: [君主, 人民, 国家]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {zh: “水则载舟，水则覆舟”里，“水”指的是什么？}
+    options: [老百姓, 君主, 河]
+    answer: 0
+  - id: cl-q3
+    type: true_false
+    statement: {zh: “苛政猛于虎”里的“于”，意思是“比”。}
+    answer: true

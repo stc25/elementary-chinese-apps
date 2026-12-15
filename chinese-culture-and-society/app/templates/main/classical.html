@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, glossary, exercise %}
+{% block title %}Unit {{ n }} classical corner{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/exercises.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Classical corner</span> <span lang="zh-Hans">文言一角</span></h1>
+<p class="lead">Classical Chinese lives on in sayings, chengyu and quotations. Read each line with its modern
+  Chinese version, then look at the classical words it uses.</p>
+
+{% for item in items %}
+<section class="unit-section" id="{{ item.id }}">
+  <article class="card classical">
+    <figure class="classical__quote">
+      <blockquote class="zh-text"><p>{{ item.zh | zh(item.pinyin_overrides) }}</p></blockquote>
+      {% if item.source %}<figcaption class="classical__source"><span lang="zh-Hans">{{ item.source.zh | script }}</span>{% if item.source.en %} · {{ item.source.en }}{% endif %}</figcaption>{% endif %}
+    </figure>
+    {% if item.modern %}
+    <div class="classical__modern">
+      <h2 class="small-heading">Modern Chinese</h2>
+      <p class="zh-text">{{ item.modern.zh | zh }}</p>
+      {% if item.modern.en %}<p class="small">{{ item.modern.en }}</p>{% endif %}
+    </div>
+    {% endif %}
+    {% if item.note %}<div class="prose">{{ item.note | rich }}</div>{% endif %}
+    {{ glossary(item.words, "Classical words") }}
+  </article>
+</section>
+{% endfor %}
+
+{% if exercises %}
+<section class="unit-section">
+  <h2>Practice</h2>
+  {% for ex in exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+</section>
+{% endif %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "reading",
+      "runtimeExecutable": ".venv/bin/flask",
+      "runtimeArgs": ["--app", "wsgi", "run", "--debug", "--port", "5052"],
+      "port": 5052
+    },
+    {
+      "name": "reading-fixtures",
+      "runtimeExecutable": "env",
+      "runtimeArgs": ["CONTENT_DIR=tests/fixtures/content", ".venv/bin/flask", "--app", "wsgi", "run", "--debug", "--port", "5053"],
+      "port": 5053
+    }
+  ]
+}

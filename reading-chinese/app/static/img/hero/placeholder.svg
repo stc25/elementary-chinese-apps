@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <rect width="1600" height="900" fill="#e3f7f3"/>
+  <g fill="none" stroke="#8ee8d8" stroke-width="6">
+    <path d="M0 640 Q 260 520 520 610 T 1040 600 T 1600 560"/>
+    <path d="M0 720 Q 300 640 600 700 T 1200 690 T 1600 660"/>
+  </g>
+  <text x="800" y="460" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="56"
+        fill="#0a6b60">Image to come</text>
+</svg>

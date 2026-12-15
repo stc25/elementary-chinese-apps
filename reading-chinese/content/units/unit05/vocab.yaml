@@ -1,0 +1,324 @@
+# Unit 5 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 地理, en: "Geography"}
+    words:
+      - {word: 位于, pinyin: wèiyú, pos: v., en: "to be located in",
+         example: {zh: 杭州位于中国的东南部。, en: "Hangzhou is in the south-east of China."}}
+      - {word: 面积, pinyin: miànjī, pos: n., en: "area (size)",
+         example: {zh: 这个公园的面积很大。, en: "This park covers a large area."}}
+      - {word: 地形, pinyin: dìxíng, pos: n., en: "terrain, landform",
+         example: {zh: 这里的地形西高东低。, en: "The land here is high in the west and low in the east."}}
+      - {word: 平原, pinyin: píngyuán, pos: n., en: "plain (flat land)",
+         example: {zh: 这里是平原，一座山也没有。, en: "This is a plain; there isn't a single hill."}}
+      - {word: 高原, pinyin: gāoyuán, pos: n., en: "plateau",
+         example: {zh: 高原上的空气比较少，走路很累。, en: "The air is thin on the plateau, so walking is tiring."}}
+      - {word: 山区, pinyin: shānqū, pos: n., en: "mountain area",
+         example: {zh: 他是在山区长大的。, en: "He grew up in the mountains."}}
+      - {word: 沙漠, pinyin: shāmò, pos: n., en: "desert",
+         example: {zh: 沙漠里很少下雨。, en: "It rarely rains in the desert."}}
+      - {word: 草原, pinyin: cǎoyuán, pos: n., en: "grassland, steppe",
+         example: {zh: 夏天的草原非常美。, en: "The grasslands are beautiful in summer."}}
+      - {word: 海洋, pinyin: hǎiyáng, pos: n., en: "ocean, the seas",
+         example: {zh: 地球上大部分是海洋。, en: "Most of the Earth is ocean."}}
+      - {word: 岛, pinyin: dǎo, pos: n., en: "island",
+         example: {zh: 湖中间有一个小岛。, en: "There is a small island in the middle of the lake."}}
+      - {word: 港口, pinyin: gǎngkǒu, pos: n., en: "port, harbour",
+         example: {zh: 上海是一个很大的港口城市。, en: "Shanghai is a big port city."}}
+      - {word: 沿海, pinyin: yánhǎi, pos: "n./adj.", en: "coastal (area)",
+         example: {zh: 沿海城市的经济发展得比较快。, en: "Coastal cities have developed faster economically."}}
+      - {word: 边境, pinyin: biānjìng, pos: n., en: "border (between countries)",
+         example: {zh: 这个小城就在边境上。, en: "This small town is right on the border."}}
+      - {word: 江, pinyin: jiāng, pos: n., en: "large river",
+         example: {zh: 这条江从西向东流。, en: "This river flows from west to east."}}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [平原, "plain"]
+          - [高原, "plateau"]
+          - [沙漠, "desert"]
+          - [草原, "grassland"]
+          - [岛, "island"]
+          - [港口, "port"]
+      - id: v1-q2
+        type: multiple_choice
+        prompt: {en: "「这座城市位于长江边。」 What does the sentence tell you?"}
+        options: ["where the city is", "how big the city is", "when the city was built"]
+        answer: 0
+        checked: [长江]
+
+  - id: v2
+    title: {zh: 历史和时间, en: "History and time"}
+    words:
+      - {word: 公元, pinyin: gōngyuán, pos: n., en: "AD, the Common Era",
+         example: {zh: 公元前221年，中国第一次统一。, en: "China was first unified in 221 BC."}, checked: [统一]}
+      - {word: 皇帝, pinyin: huángdì, pos: n., en: "emperor",
+         example: {zh: 这座宫是为皇帝修建的。, en: "This palace was built for the emperor."}}
+      - {word: 记载, pinyin: jìzǎi, pos: "v./n.", en: "to record (in writing); written record",
+         example: {zh: 这本书记载了很多古代的故事。, en: "This book records many ancient stories."}, checked: [书记, 载]}
+      - {word: 时期, pinyin: shíqī, pos: n., en: "period (of time)",
+         example: {zh: 那是中国历史上一个很重要的时期。, en: "That was a very important period in Chinese history."}, checked: [历史]}
+      - {word: 早期, pinyin: zǎoqī, pos: n., en: "early period, early stage",
+         example: {zh: 这是他早期的作品。, en: "This is one of his early works."}}
+      - {word: 初期, pinyin: chūqī, pos: n., en: "initial stage, early years",
+         example: {zh: 学校成立初期，只有三十个学生。, en: "In its early years the school had only thirty students."}}
+      - {word: 近代, pinyin: jìndài, pos: n., en: "modern times (in China, 1840–1919)",
+         example: {zh: 近代以来，上海发展成了一个大城市。, en: "Since the 19th century, Shanghai has grown into a big city."}}
+      - {word: 当代, pinyin: dāngdài, pos: n., en: "the present age, contemporary",
+         example: {zh: 他是一位当代作家。, en: "He is a contemporary writer."}}
+      - {word: 当年, pinyin: dāngnián, pos: n., en: "in those days; that same year",
+         example: {zh: 当年这里只是一个小村子。, en: "In those days this was just a small village."}}
+      - {word: 此后, pinyin: cǐhòu, pos: n., en: "after this, from then on",
+         example: {zh: 他1990年去了英国，此后一直在那里工作。, en: "He went to Britain in 1990 and has worked there ever since."}}
+      - {word: 随后, pinyin: suíhòu, pos: adv., en: "soon after, then",
+         example: {zh: 会议九点开始，随后大家参观了博物馆。, en: "The meeting began at nine; after that, everyone visited the museum."}}
+      - {word: 先后, pinyin: xiānhòu, pos: adv., en: "one after another, successively",
+         example: {zh: 她先后在北京和上海工作过。, en: "She has worked first in Beijing and then in Shanghai."}}
+      - {word: 中华, pinyin: Zhōnghuá, pos: n., en: "China, Chinese (in names and formal use)",
+         example: {zh: 春节是中华文化中最重要的节日。, en: "The Spring Festival is the most important festival in Chinese culture."}}
+      - {word: 军事, pinyin: jūnshì, pos: n., en: "military affairs",
+         example: {zh: 古代很多城市是为军事修建的。, en: "Many ancient cities were built for military purposes."}}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [皇帝, "emperor"]
+          - [记载, "to record"]
+          - [时期, "period"]
+          - [当代, "contemporary"]
+          - [此后, "from then on"]
+          - [先后, "one after another"]
+      - id: v2-q2
+        type: multiple_choice
+        prompt: {en: "「公元前221年」 When is this?"}
+        options: ["221 BC", "AD 221", "221 years ago"]
+        answer: 0
+
+  - id: v3
+    title: {zh: 建筑和遗产, en: "Buildings and heritage"}
+    words:
+      - {word: 建筑, pinyin: jiànzhù, pos: n., en: "building; architecture",
+         example: {zh: 这座建筑已经有五百多年了。, en: "This building is over five hundred years old."}, checked: [多年]}
+      - {word: 修建, pinyin: xiūjiàn, pos: v., en: "to build (roads, bridges, canals)",
+         example: {zh: 这条路是去年修建的。, en: "This road was built last year."}}
+      - {word: 建造, pinyin: jiànzào, pos: v., en: "to build, to construct",
+         example: {zh: 这座桥是用石头建造的。, en: "This bridge is built of stone."}}
+      - {word: 古老, pinyin: gǔlǎo, pos: adj., en: "ancient, very old",
+         example: {zh: 这是一座古老的城市。, en: "This is an ancient city."}}
+      - {word: 古典, pinyin: gǔdiǎn, pos: adj., en: "classical",
+         example: {zh: 她喜欢中国古典音乐。, en: "She likes Chinese classical music."}}
+      - {word: 宫, pinyin: gōng, pos: n., en: "palace",
+         example: {zh: 北京的故宫以前是皇帝住的地方。, en: "The Forbidden City in Beijing was where the emperors lived."}, checked: [故宫]}
+      - {word: 遗产, pinyin: yíchǎn, pos: n., en: "heritage; inheritance",
+         example: {zh: 这些古老的建筑是我们共同的遗产。, en: "These ancient buildings are our shared heritage."}}
+      - {word: 名胜, pinyin: míngshèng, pos: n., en: "famous scenic spot",
+         example: {zh: 杭州有很多名胜。, en: "Hangzhou has many famous sights."}}
+      - {word: 景点, pinyin: jǐngdiǎn, pos: n., en: "sight, tourist attraction",
+         example: {zh: 这个景点每天有几万人来参观。, en: "Tens of thousands of people visit this sight every day."}}
+      - {word: 博物馆, pinyin: bówùguǎn, pos: n., en: "museum",
+         example: {zh: 这个博物馆星期一不开门。, en: "The museum is closed on Mondays."}}
+      - {word: 收藏, pinyin: shōucáng, pos: "v./n.", en: "to collect, to hold (a collection); collection",
+         example: {zh: 博物馆收藏了很多古代的书。, en: "The museum holds many ancient books."}}
+      - {word: 本土, pinyin: běntǔ, pos: n., en: "native, local; homeland",
+         example: {zh: 这家公司只在本土发展。, en: "This company only operates in its home country."}}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [建筑, "building"]
+          - [古老, "ancient"]
+          - [宫, "palace"]
+          - [遗产, "heritage"]
+          - [景点, "tourist attraction"]
+          - [收藏, "to hold (a collection)"]
+      - id: v3-q2
+        type: multiple_choice
+        prompt: {en: "Which verb would you use for building a canal or a road?"}
+        options: [修建, 收藏, 记载]
+        answer: 0
+
+  - id: v4
+    title: {zh: 人物和成就, en: "People and achievements"}
+    words:
+      - {word: 著名, pinyin: zhùmíng, pos: adj., en: "famous",
+         example: {zh: 他是一位著名的科学家。, en: "He is a famous scientist."}}
+      - {word: 知名, pinyin: zhīmíng, pos: adj., en: "well-known",
+         example: {zh: 这是一家知名的出版社。, en: "This is a well-known publisher."}, checked: [出版社]}
+      - {word: 杰出, pinyin: jiéchū, pos: adj., en: "outstanding, eminent",
+         example: {zh: 她是一位杰出的医生。, en: "She is an outstanding doctor."}}
+      - {word: 公认, pinyin: gōngrèn, pos: v., en: "to be generally accepted, to be recognised by all",
+         example: {zh: 大家公认他是最好的老师。, en: "Everyone agrees he is the best teacher."}}
+      - {word: 称号, pinyin: chēnghào, pos: n., en: "title, honorary name",
+         example: {zh: 这座城市得到了“文明城市”的称号。, en: "The city was given the title 'Civilised City'."}}
+      - {word: 贡献, pinyin: gòngxiàn, pos: "n./v.", en: "contribution; to contribute",
+         example: {zh: 他为医学做出了很大的贡献。, en: "He made a great contribution to medicine."}}
+      - {word: 著作, pinyin: zhùzuò, pos: n., en: "(written) work, book",
+         example: {zh: 他一生写了二十多部著作。, en: "He wrote over twenty books in his life."}, checked: [一生, 部]}
+      - {word: 创立, pinyin: chuànglì, pos: v., en: "to found, to establish (a theory, an organisation)",
+         example: {zh: 这个学会是1920年创立的。, en: "This society was founded in 1920."}, checked: [学会]}
+      - {word: 创办, pinyin: chuàngbàn, pos: v., en: "to found, to set up (a school, a newspaper)",
+         example: {zh: 这所学校是一位老教师创办的。, en: "This school was set up by an old teacher."}}
+      - {word: 诞生, pinyin: dànshēng, pos: v., en: "to be born, to come into being",
+         example: {zh: 很多新的想法在这里诞生。, en: "Many new ideas are born here."}}
+      - {word: 担任, pinyin: dānrèn, pos: v., en: "to hold (a post), to serve as",
+         example: {zh: 她担任过三年的校长。, en: "She served as head teacher for three years."}}
+      - {word: 职务, pinyin: zhíwù, pos: n., en: "post, position",
+         example: {zh: 他在公司担任什么职务？, en: "What position does he hold in the company?"}}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [杰出, "outstanding"]
+          - [贡献, "contribution"]
+          - [著作, "written work"]
+          - [担任, "to serve as"]
+          - [职务, "post"]
+          - [诞生, "to be born"]
+      - id: v4-q2
+        type: multiple_choice
+        prompt: {en: "Which verb goes with founding a school?"}
+        options: [创办, 担任, 公认]
+        answer: 0
+
+  - id: v5
+    title: {zh: 学术, en: "Academic life"}
+    words:
+      - {word: 学者, pinyin: xuézhě, pos: n., en: "scholar",
+         example: {zh: 这次会议来了很多国外的学者。, en: "Many scholars from abroad came to this conference."}}
+      - {word: 教授, pinyin: jiàoshòu, pos: n., en: "professor",
+         example: {zh: 陈教授研究城市历史。, en: "Professor Chen researches urban history."}, checked: [陈, 研究, 历史]}
+      - {word: 学科, pinyin: xuékē, pos: n., en: "(academic) discipline, subject",
+         example: {zh: 这所大学有很多学科。, en: "This university covers many disciplines."}}
+      - {word: 科研, pinyin: kēyán, pos: n., en: "(scientific) research",
+         example: {zh: 她每天上午上课，下午做科研。, en: "She teaches in the morning and does research in the afternoon."}, checked: [午]}
+      - {word: 学位, pinyin: xuéwèi, pos: n., en: "(academic) degree",
+         example: {zh: 他在英国拿到了学位。, en: "He got his degree in Britain."}}
+      - {word: 本科, pinyin: běnkē, pos: n., en: "undergraduate (course)",
+         example: {zh: 我本科学的是历史。, en: "I studied history as an undergraduate."}, checked: [历史]}
+      - {word: 硕士, pinyin: shuòshì, pos: n., en: "master's degree; holder of a master's",
+         example: {zh: 她明年要读硕士。, en: "She is going to do a master's next year."}}
+      - {word: 博士, pinyin: bóshì, pos: n., en: "doctorate, PhD; doctor (title)",
+         example: {zh: 他是剑桥大学的博士。, en: "He has a PhD from Cambridge."}}
+      - {word: 系, pinyin: xì, pos: "n./v.", en: "department (of a university); (written) to be",
+         example: {zh: 她是中文系的学生。, en: "She is a student in the Chinese department."}}
+      - {word: 辞典, pinyin: cídiǎn, pos: n., en: "dictionary",
+         example: {zh: 这本辞典收了五万多个词。, en: "This dictionary has over fifty thousand words."}}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [学者, "scholar"]
+          - [学科, "discipline"]
+          - [科研, "research"]
+          - [本科, "undergraduate"]
+          - [硕士, "master's degree"]
+          - [博士, "PhD"]
+      - id: v5-q2
+        type: true_false
+        statement: {zh: 「历史系」是一个学习历史的地方。}
+        answer: true
+        explanation: {en: "「系」 here is a university department: 历史系 is the history department."}
+        checked: [历史, 历史系]
+
+theme:
+  - {word: 简称, pinyin: jiǎnchēng, en: "short name; to be called for short", text: r1}
+  - {word: 省会, pinyin: shěnghuì, en: "provincial capital", text: r1}
+  - {word: 别称, pinyin: biéchēng, en: "alternative name", text: r1}
+  - {word: 平方公里, pinyin: píngfāng gōnglǐ, en: "square kilometre", text: r1}
+  - {word: 朝代, pinyin: cháodài, en: "dynasty, period of a dynasty", text: e1}
+  - {word: 王朝, pinyin: wángcháo, en: "dynasty", text: r1}
+  - {word: 世界文化遗产, pinyin: shìjiè wénhuà yíchǎn, en: "World Cultural Heritage site", text: r1}
+  - {word: 直辖市, pinyin: zhíxiáshì, en: "municipality directly under the central government", text: e1}
+  - {word: 自治区, pinyin: zìzhìqū, en: "autonomous region"}
+  - {word: 原名, pinyin: yuánmíng, en: "original name", text: r3}
+  - {word: 史称, pinyin: shǐ chēng, en: "known in history as", text: r2}
+  - {word: 籍贯, pinyin: jíguàn, en: "native place (of one's family)", text: r2}
+  - {word: 逝世, pinyin: shìshì, en: "to pass away (formal)", text: r2}
+  - {word: 享年, pinyin: xiǎngnián, en: "died at the age of", text: r2}
+  - {word: 故居, pinyin: gùjū, en: "former residence (of a famous person)", text: r2}
+  - {word: 誉为, pinyin: yùwéi, en: "to be hailed as", text: r2}
+  - {word: 百科全书, pinyin: bǎikē quánshū, en: "encyclopedia", text: r2}
+  - {word: 词条, pinyin: cítiáo, en: "dictionary or encyclopedia entry"}
+  - {word: 创始人, pinyin: chuàngshǐrén, en: "founder", text: r3}
+  - {word: 音译, pinyin: yīnyì, en: "transliteration", text: r3}
+  - {word: 意译, pinyin: yìyì, en: "translation by meaning", text: r3}
+  - {word: 占地, pinyin: zhàndì, en: "to cover an area of", text: r3}
+  - {word: 检索, pinyin: jiǎnsuǒ, en: "to search (a database or catalogue)", text: r3}
+  - {word: 文物, pinyin: wénwù, en: "cultural relic, historical object", text: r3}
+  - {word: 部首检字, pinyin: bùshǒu jiǎnzì, en: "look-up by radical"}
+  - {word: 运河, pinyin: yùnhé, en: "canal", text: e1}
+  - {word: 京杭大运河, pinyin: Jīng-Háng Dà Yùnhé, en: "the Beijing–Hangzhou Grand Canal", text: e1}
+  - {word: 隋朝, pinyin: Suícháo, en: "Sui dynasty (581–618)", text: e1}
+  - {word: 始建于, pinyin: shǐ jiàn yú, en: "first built in", text: e1}
+  - {word: 全长, pinyin: quáncháng, en: "total length", text: e1}
+  - {word: 流域, pinyin: liúyù, en: "river basin", text: e1}
+  - {word: 海拔, pinyin: hǎibá, en: "height above sea level", text: e1}
+  - {word: 遗址, pinyin: yízhǐ, en: "(historic) site, ruins", text: e1}
+
+word_building:
+  intro: |
+    Three characters name people, fields of study and histories. Each sits at the end of a word, so
+    when you meet a long noun ending in one of them, look at what comes before it.
+  morphemes:
+    - morpheme: 家
+      pinyin: jiā
+      meaning: "expert, professional; -ist, -er"
+      explanation: |
+        「家」 after a field or activity names a person who is an expert or professional in it:
+        「科学」 → 「科学家」 (scientist), 「作」 (write) → 「作家」 (writer).
+      examples:
+        - [科学家, kēxuéjiā, "scientist"]
+        - [作家, zuòjiā, "writer"]
+        - [音乐家, yīnyuèjiā, "musician"]
+        - [政治家, zhèngzhìjiā, "statesman, politician"]
+        - [专家, zhuānjiā, "expert"]
+    - morpheme: 学
+      pinyin: xué
+      meaning: "-ology, study of"
+      explanation: |
+        「学」 after a subject names the discipline that studies it: 「医」 (medicine) → 「医学」,
+        「地理」 → 「地理学」 (geography), 「社会」 → 「社会学」 (sociology).
+      examples:
+        - [医学, yīxué, "medicine (the science)"]
+        - [地理学, dìlǐxué, "geography"]
+        - [社会学, shèhuìxué, "sociology"]
+        - [天文学, tiānwénxué, "astronomy"]
+        - [数学, shùxué, "mathematics"]
+    - morpheme: 史
+      pinyin: shǐ
+      meaning: "history (of …)"
+      explanation: |
+        「史」 after a subject means "the history of it": 「科学史」 (history of science), 「中国史」.
+        On its own it appears in written words such as 「史称」 (known in history as).
+      examples:
+        - [历史, lìshǐ, "history"]
+        - [科学史, kēxuéshǐ, "history of science"]
+        - [中国史, Zhōngguóshǐ, "Chinese history"]
+        - [近代史, jìndàishǐ, "modern history"]
+        - [文学史, wénxuéshǐ, "history of literature"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "What is a 历史学家?"}
+      options: ["a historian", "a history book", "the history of a family"]
+      answer: 0
+    - id: wb-q2
+      type: multiple_choice
+      prompt: {en: "「语言学」 is …"}
+      options: ["linguistics", "a language school", "a linguist"]
+      answer: 0
+    - id: wb-q3
+      type: matching
+      prompt: {en: "Match the words with their meanings."}
+      pairs:
+        - [作家, "writer"]
+        - [天文学, "astronomy"]
+        - [科学史, "history of science"]
+        - [音乐家, "musician"]

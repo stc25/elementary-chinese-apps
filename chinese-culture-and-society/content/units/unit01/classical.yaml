@@ -1,0 +1,44 @@
+items:
+  - id: cl1
+    zh: 王者以民为天，而民以食为天。
+    source: {zh: 《汉书·郦食其传》, en: "The Book of Han, Biography of Li Yiji"}
+    modern: {zh: 对国家来说，老百姓最重要；对老百姓来说，吃饭最重要。, en: "The king regards the people as heaven, and the people regard food as heaven."}
+    note: |
+      The second half, 「民以食为天」, is one of the best-known sayings in Chinese. It comes from advice
+      given to the founder of the Han dynasty more than two thousand years ago: a ruler must look after the
+      people, and the people's first need is food. Today you see it on restaurant walls and in newspaper
+      headlines about food prices and food safety, often in its short form.
+
+      Notice the pattern 「以A为B」, "to take A as B, to regard A as B". It is still used in modern written
+      Chinese: 「以健康为主」 (to put health first). You will meet it again in Unit 8.
+    words:
+      - [王者, wángzhě, "king; ruler"]
+      - [民, mín, "the people"]
+      - [以⋯⋯为⋯⋯, yǐ⋯wéi⋯, "to regard … as …"]
+      - [而, ér, "and; while (linking two clauses)"]
+      - [食, shí, "food; to eat"]
+  - id: cl2
+    zh: 谁知盘中餐，粒粒皆辛苦。
+    source: {zh: 唐·李绅《悯农》, en: "Li Shen (Tang dynasty), 'Pity the Farmers'"}
+    modern: {zh: 碗里的每一粒米，都是农民很努力种出来的，有谁想到过呢？, en: "Who knows that every grain of the food on our plates comes from the farmers' hard work?"}
+    note: |
+      These are the last two lines of a short Tang poem that almost every Chinese child learns by heart.
+      The first two lines describe a farmer hoeing in the midday sun, his sweat dripping onto the soil.
+      Parents and teachers quote the last line when children leave rice in their bowls, and it is used in
+      campaigns against food waste, such as the 「光盘行动」 ("Clean Plate Campaign").
+    words:
+      - [谁知, shéi zhī, "who knows (that …)"]
+      - [盘中餐, pán zhōng cān, "the food on the plate"]
+      - [粒, lì, "grain (measure word)"]
+      - [皆, jiē, "all; every (classical)"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "In 民以食为天, what does 以⋯⋯为⋯⋯ mean?"}
+    options: [认为⋯⋯是⋯⋯, 用⋯⋯做⋯⋯, 因为⋯⋯所以⋯⋯]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {en: "Which modern word is closest to 皆 in 粒粒皆辛苦?"}
+    options: [都, 也, 很]
+    answer: 0

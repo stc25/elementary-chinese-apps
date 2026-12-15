@@ -1,0 +1,161 @@
+points:
+  - beyond: "是指 / 即 / 称为 / 所谓 / 也就是说"
+    title: {zh: 下定义和解释, en: "Defining and explaining: 是指, 即, 称为, 所谓, 也就是说"}
+    checked: [是指, 即, 称为, 所谓, 也就是说, 叫作, 叫做, 就是, 指, 大气, 成年, 失眠]
+    explanation: |
+      Popular science defines its terms with a small set of patterns. Learn to spot them: whatever comes
+      after them tells you what the term means.
+
+      | Pattern | Use | Example |
+      |---|---|---|
+      | 「A是指B」 | A refers to / means B | 「PM2.5是指……的颗粒物」 |
+      | 「所谓A，是指 / 就是B」 | "what is called A" is B | 「所谓游离糖，是指……」 |
+      | 「A即B」 | A, that is B (written) | 「碳中和即……相等」 |
+      | 「B（被）称为A」 | B is called A | 「这种气体称为温室气体」 |
+      | 「……，也就是说，……」 | in other words | 「也就是说，喝一罐可乐就超过了」 |
+      | 「B叫作 / 叫做A」 | B is called A (less formal) | 「一种叫作PM2.5的颗粒物」 |
+
+      Note the order: with 「是指」 and 「即」 the term comes **first**; with 「称为」 and 「叫作」 the
+      description comes first and the term last.
+    examples:
+      - {zh: 所谓失眠，是指长期睡不着或者睡不好。, en: "Insomnia means not being able to sleep, or sleeping badly, over a long period."}
+      - {zh: 把热量留在大气中的气体称为温室气体。, en: "Gases that trap heat in the atmosphere are called greenhouse gases."}
+      - {zh: 成年人每天最好睡七到九个小时，也就是说，晚上十一点睡，早上六点就该起床了。, en: "Adults should sleep seven to nine hours a day; in other words, if you go to bed at 11 p.m., it's time to get up at six."}
+    exercises:
+      - id: l1-q1
+        type: select_word
+        prompt: {en: "「所谓雾霾，是指空气中颗粒物很多、天空灰蒙蒙的天气。」 Which word starts the definition itself?"}
+        tokens: [所谓, 雾霾，, 是指, 空气中颗粒物很多、, 天空灰蒙蒙的天气。]
+        answer: 2
+        checked: [灰蒙蒙]
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "「把太阳能、风能等能源称为可再生能源。」 Which is the term being defined?"}
+        options: [可再生能源, 太阳能, 风能]
+        answer: 0
+        checked: [风能, 能源]
+      - id: l1-q3
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "{1}碳中和，{2}排放和吸收的二氧化碳相等。"
+        answers: {1: [所谓], 2: [是指, 就是, 即]}
+        word_bank: [所谓, 是指, 称为]
+
+  - code: 六02
+    title: {zh: -化、-式、-型、-性, en: "Word endings: -化, -式, -型, -性"}
+    structure: X化; X式; X型; X性
+    checked: [化, 式, 型, 性, 美式, 小型, 普遍性, 现代化, 新型, 中式, 大型, 慢性, 绿化, 美化, 重要性, 全球化, 西式, 普遍, 类型, 了解]
+    explanation: |
+      Four endings turn words into new, often technical, words:
+
+      | Ending | Meaning | Examples |
+      |---|---|---|
+      | 「-化」 | -isation, to become | 「现代化」, 「绿化」, 「全球化」 |
+      | 「-式」 | style, form | 「中式」 (Chinese-style), 「美式」, 「新式」 |
+      | 「-型」 | type, model, size | 「小型」 (small-sized), 「大型」, 「新型」 (new type) |
+      | 「-性」 | quality, -ity; nature | 「重要性」, 「慢性」, 「普遍性」 (universality) |
+
+      Words with 「-性」 can be nouns (「重要性」) or adjectives (「慢性疾病」). Words with 「-型」 and
+      「-式」 are used before a noun: 「新型病毒」, 「中式早饭」.
+    examples:
+      - {zh: 很多人还不了解睡眠的重要性。, en: "Many people don't yet understand the importance of sleep."}
+      - {zh: 这是一种新型的太阳能汽车。, en: "This is a new type of solar-powered car."}
+    exercises:
+      - id: l2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [全球化, "globalisation"]
+          - [中式, "Chinese-style"]
+          - [小型, "small-sized"]
+          - [慢性, "chronic"]
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "「这种药的安全性很高。」 What is high?"}
+        options: ["the medicine's safety", "the medicine's price", "the number of people taking it"]
+        answer: 0
+        checked: [安全性]
+
+  - code: 五15
+    title: {zh: 从而, en: "Thus, thereby: 从而"}
+    structure: A，从而B
+    checked: [从而, 实现, 理想, 翻译, 努力]
+    explanation: |
+      「从而」 links an action or cause (A) to the result it brings about (B): "and so, thereby".
+      It is written and formal; B is often something reached or made possible.
+
+      「从而」 starts the second clause and usually has no subject of its own: 「使地球像一个温室一样，
+      越来越热」 follows 「从而」 directly.
+    examples:
+      - {zh: 他努力学习，从而实现了当翻译的理想。, en: "He studied hard and so achieved his dream of becoming an interpreter."}
+      - {zh: 人类排放了大量温室气体，从而使地球越来越热。, en: "Humans have emitted large amounts of greenhouse gases, thereby making the Earth hotter and hotter."}
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {en: "「多运动可以促进新陈代谢，从而消耗更多热量。」 What is the result?"}
+        options: ["burning more calories", "doing more exercise", "a better metabolism"]
+        answer: 0
+      - id: l3-q2
+        type: word_order
+        prompt: {en: "\"… and so the air has improved.\""}
+        tokens: [从而, 改善, 了, 空气]
+
+  - code: 五50
+    title: {zh: 因而、因此、由于、导致, en: "Cause and effect: 由于, 因此, 因而, 导致"}
+    structure: 由于A，(因此/因而) B; A，因而B; A导致B
+    checked: [因而, 因此, 由于, 导致, 所以, 造成, 原因, 结果]
+    explanation: |
+      Science writing marks causes and effects explicitly. The spoken 「因为……所以……」 becomes:
+
+      | Word | Marks | Example |
+      |---|---|---|
+      | 「由于」 | the cause (first clause) | 「由于体积很小，PM2.5可以……」 |
+      | 「因此」, 「因而」 | the result (second clause) | 「……，因而PM2.5浓度明显下降」 |
+      | 「A导致B」 | A leads to B (usually bad) | 「吃得太多容易导致肥胖」 |
+      | 「A引起B」 | A causes B | 「感冒是由病毒引起的」 |
+      | 「A造成B」 | A causes B (a bad effect) | 「污染造成了很多问题」 |
+
+      「由于……，因此……」 can be used together. 「因而」 is a little more formal than 「因此」.
+    examples:
+      - {zh: 他生病了，因而没来上课。, en: "He was ill and therefore didn't come to class."}
+      - {zh: 由于糖分高的食品热量也高，长期吃得太多容易导致肥胖。, en: "Because sugary foods are also high in calories, eating too much of them over time easily leads to obesity."}
+    exercises:
+      - id: l4-q1
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "{1}很多城市减少用煤，{2}空气质量明显改善了。"
+        answers: {1: [由于], 2: [因此, 因而, 所以]}
+        word_bank: [由于, 因此, 导致]
+        checked: [质量, 减少]
+      - id: l4-q2
+        type: multiple_choice
+        prompt: {en: "「熬夜会导致很多健康问题。」 What is the cause?"}
+        options: ["staying up late", "health problems", "both"]
+        answer: 0
+        checked: [熬夜]
+
+  - code: 六17
+    title: {zh: 因, en: "Because of: 因 (written)"}
+    structure: 因 + noun / clause + verb; 因A而B
+    checked: [因, 而, 公司, 业务, 出差, 请假, 迟到, 出门]
+    explanation: |
+      「因」 is the written form of 「因为」. It comes before the cause, often a short noun:
+      「因病请假」 (to take leave because of illness), 「因雨推迟」 (postponed because of rain).
+
+      「因A而B」 is a common written frame: "B because of A". 「而」 links the cause to the result:
+      「一些物种也因生活环境改变而面临危险」.
+    examples:
+      - {zh: 昨天她因病请假。, en: "She took sick leave yesterday."}
+      - {zh: 很多人因睡眠不好而感到很累。, en: "Many people feel tired because they sleep badly."}
+    exercises:
+      - id: l5-q1
+        type: multiple_choice
+        prompt: {en: "「比赛因大雨取消了。」 Why was the match cancelled?"}
+        options: ["because of heavy rain", "because of illness", "because it was too hot"]
+        answer: 0
+        checked: [比赛, 大雨, 取消]
+      - id: l5-q2
+        type: word_order
+        prompt: {en: "\"Many species face danger because of climate change.\""}
+        tokens: [很多物种, 因, 气候变化, 而, 面临危险]
+        checked: [面临, 危险]

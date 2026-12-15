@@ -1,0 +1,48 @@
+unit: 15
+title: {zh: 后会有期, en: "Until we meet again"}
+hero: {image: unit15.jpg, alt: "Professor Chen proposes a toast at a farewell dinner as Alex, Lin Xiao, Lena, Xiao Zhang, Mr Zhou and Director He raise their glasses."}
+
+can_do:
+  - {id: cd1, en: "I can reflect on my experiences over a period of time."}
+  - {id: cd2, en: "I can express feelings and gratitude appropriately."}
+  - {id: cd3, en: "I can talk about future plans and possibilities."}
+  - {id: cd4, en: "I can understand a personal blog post and a farewell card."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 告别杭州, en: "Farewell to Hangzhou"}
+  lines:
+    - {speaker: narrator, zh: 七月初，Alex在杭州的研究快要结束了。论文改好了，建议书交了，运北小区3号楼的电梯也开始安装了。}
+    - {speaker: narrator, zh: 走以前，Alex去运北小区跟大家告别。周大爷拉着她的手说：“莫老师，等电梯装好了，你一定要回来坐一坐！”马师傅也来了：“电梯换了位置，不挡我家的阳光了。说实话，你们的研究帮了大忙。”}
+    - {speaker: narrator, zh: 何主任送给她一张大家的合影，背面写着：“运北永远欢迎你！”Alex看着照片，眼泪差点儿流下来。}
+    - {speaker: narrator, zh: 星期五晚上，陈教授在运河人家为她开了一个欢送会。课题组的人都来了，莉娜也来了。}
+    - {speaker: narrator, zh: 陈教授举起杯子说：“没有莫老师，就没有我们这个项目今天的成果。来，我们敬莫老师一杯！”林晓接着宣布了一个好消息：明年一月，他要去剑桥大学访问半年。}
+    - {speaker: narrator, zh: 轮到Alex讲话了。她看着一张张熟悉的脸，激动得一时说不出话来。“一年以前，我连菜单都看不懂。是你们让我爱上了杭州。我会想念你们的。”}
+    - {speaker: narrator, zh: 回家的路上，莉娜说：“别难过，世界很小，我们一定会再见的。”Alex点点头：“对，后会有期！”}
+    - {speaker: narrator, zh: 九月，剑桥。Alex坐在办公室里，窗外下着小雨。她打开电脑，给课题组写了一封邮件：“陈老师、林晓、小张，你们好！我在剑桥一切都好，就是偶尔会想念杭州的小笼包……”}
+  glosses:
+    - [安装, ānzhuāng, to install]
+    - [拉, lā, to hold; to pull]
+    - [位置, wèizhi, position]
+    - [挡, dǎng, to block]
+    - [阳光, yángguāng, sunlight]
+    - [说实话, shuō shíhuà, to be honest]
+    - [帮了大忙, bāng le dà máng, to be a great help]
+    - [合影, héyǐng, group photo]
+    - [背面, bèimiàn, the back]
+    - [永远, yǒngyuǎn, always; forever]
+    - [流下来, liú xiàlái, to roll down]
+    - [举起, jǔqǐ, to raise]
+    - [成果, chéngguǒ, results; achievement]
+    - [敬, jìng, to toast]
+    - [宣布, xuānbù, to announce]
+    - [访问, fǎngwèn, to visit (as a scholar)]
+    - [轮到, lúndào, to be someone's turn]
+    - [熟悉, shúxī, familiar]
+    - [一时, yìshí, for a moment]
+    - [菜单, càidān, menu]
+    - [难过, nánguò, sad]
+    - [小笼包, xiǎolóngbāo, steamed soup dumplings]
+    - [窗外, chuāngwài, outside the window]
+  audio: ep.mp3

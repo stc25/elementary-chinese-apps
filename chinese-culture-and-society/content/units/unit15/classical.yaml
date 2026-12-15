@@ -1,0 +1,69 @@
+items:
+  - id: cl1
+    zh: 有朋自远方来，不亦乐乎？
+    source: {zh: 《论语·学而》, en: "The Analects, 'Xue Er' (5th century BC)"}
+    modern: {zh: 有朋友从很远的地方来看我，不也是很快乐的事吗？, en: "Is it not a joy to have friends come from afar?"}
+    note: |
+      The second line of the Analects, after 「学而时习之，不亦说乎」 ("To learn and practise what you have
+      learned: is that not a pleasure?"). It is probably the most quoted line of Confucius, used to welcome
+      visitors from abroad, and was performed by three thousand drummers at the opening of the 2008 Beijing
+      Olympics.
+
+      「朋」 "friend"; 「自」 "from"; 「远方」 "far away"; 「亦」 = 「也」; 「乐」 (lè) "happy";
+      「乎」 is a question particle.
+    words:
+      - [朋, péng, friend]
+      - [自, zì, from]
+      - [远方, yuǎnfāng, "far away"]
+      - [亦, yì, also]
+      - [乐, lè, "joy; happy"]
+      - [乎, hū, "(question particle)"]
+  - id: cl2
+    zh: 四海之内，皆兄弟也。
+    source: {zh: 《论语·颜渊》, en: "The Analects, 'Yan Yuan'"}
+    modern: {zh: 天下的人都像兄弟一样。, en: "Within the four seas, all men are brothers."}
+    note: |
+      Confucius' disciple Zixia comforts a friend who has no brothers: if a gentleman is respectful and
+      courteous to others, everyone within the four seas will be his brother. 「四海之内」 meant "the whole
+      known world". Pearl Buck used the phrase *All Men Are Brothers* as the title of her translation of
+      the novel 《水浒传》.
+
+      「四海」 "the four seas"; 「之内」 "within"; 「皆」 = 「都」; 「也」 marks a statement.
+    words:
+      - [四海, sìhǎi, "the four seas; the whole world"]
+      - [之内, zhī nèi, within]
+      - [皆, jiē, all]
+      - [兄弟, xiōngdì, brothers]
+  - id: cl3
+    zh: 海内存知己，天涯若比邻。
+    source: {zh: 王勃《送杜少府之任蜀州》, en: "Wang Bo, 'Seeing Off Prefect Du to His Post in Shu' (7th century)"}
+    modern: {zh: 只要世界上有懂自己的朋友，就是在很远的地方，也像住在旁边一样。, en: "If you have a true friend within the seas, the ends of the earth are as close as next door."}
+    note: |
+      The Tang poet Wang Bo (王勃, c. 650–676) wrote these lines to a friend leaving for a post in Sichuan:
+      do not cry at parting, for true friendship ignores distance. The couplet is often quoted in
+      diplomatic speeches and on farewell cards, and makes a fitting end to the course.
+
+      「海内」 "within the seas, in the world"; 「存」 "to exist, to have"; 「知己」 "a friend who truly
+      understands you"; 「天涯」 "the ends of the earth"; 「若」 "like"; 「比邻」 "neighbour".
+    words:
+      - [海内, hǎinèi, "within the seas; the world"]
+      - [存, cún, "to exist"]
+      - [知己, zhījǐ, "close friend"]
+      - [天涯, tiānyá, "the ends of the earth"]
+      - [若, ruò, like]
+      - [比邻, bǐlín, neighbour]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {zh: “有朋自远方来”的下一句里，“乐”是什么意思？}
+    options: [快乐, 音乐, 喜欢]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {zh: “天涯若比邻”的意思最接近哪一句？}
+    options: [好朋友离得再远，也像邻居一样近, 邻居都住在天边, 不要离开家乡]
+    answer: 0
+  - id: cl-q3
+    type: true_false
+    statement: {zh: “四海之内，皆兄弟也”里的“皆”，意思是“都”。}
+    answer: true

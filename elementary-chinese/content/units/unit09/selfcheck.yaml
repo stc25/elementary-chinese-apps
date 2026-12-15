@@ -1,0 +1,43 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "文件打不开，{1}她马上给林晓打了电话。"
+    answers: {1: [于是, 所以]}
+    word_bank: [于是, 万一, 反而]
+  - id: s-q2
+    type: gap_fill
+    text: "{1}文件修不好，我们{2}再输入一遍。"
+    answers: {1: [万一, 如果], 2: [就]}
+    word_bank: [万一, 就, 竟然, 才]
+  - id: s-q3
+    type: word_order
+    tokens: [她, 一次, 也, 没有, 备份过]
+    translation: {en: "She never backed it up, not once."}
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "What does 吃了药，病反而更严重了 mean?"}
+    options: ["After taking the medicine, the illness actually got worse.", "After taking the medicine, the illness got better.", "Although she took the medicine, the illness stayed the same."]
+    answer: 0
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Which word fits? 等了三个小时，我们____看上病了。"}
+    options: [总算, 差点儿, 万一]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [挂号, "to register at a hospital"]
+      - [备份, "to back up"]
+      - [过敏, "to be allergic"]
+      - [病假, "sick leave"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "You have a high fever and difficulty breathing at 11 p.m. Where should you go?"}
+    options: [急诊, 明天早上去内科门诊, 在家多喝水]
+    answer: 0
+  - id: s-q8
+    type: sentence_order
+    prompt: {en: "Put the parts of the email in order."}
+    sentences: [尊敬的陈教授：, 非常抱歉，报告要推迟几天。, 由于我病了，医生让我休息三天。, 我会在下周五以前把报告发给您。, 真对不起。, 此致, 敬礼]

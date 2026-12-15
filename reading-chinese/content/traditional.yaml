@@ -1,0 +1,4 @@
+# Corrections to the automatic traditional characters (OpenCC, Taiwan standard).
+# Simplified phrase: traditional phrase, the same number of characters. A phrase is corrected wherever it
+# occurs, so give enough context to be unambiguous (e.g. 头发: 頭髮 rather than 发: 髮).
+phrases: {}

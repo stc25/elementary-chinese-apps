@@ -1,0 +1,23 @@
+sessions:
+  - id: tu1
+    title: {en: "Waste-sorting measures: who must do what?"}
+    text: r3
+    focus: {en: "Reading a local regulation article by article: definitions, duties, prohibitions and penalties."}
+    opening:
+      en: "Let's work through the Linjiang waste-sorting measures. First, look at Article 1: why were these measures made, and what are they based on?"
+    questions:
+      - "What is the purpose of the measures (Article 1), and where do they apply (Article 2)?"
+      - "What are the four categories of household waste? Give an example of each."
+      - "Who is responsible for what: the city management department, the districts, the townships and sub-district offices?"
+      - "What must residents do, and what must property management companies do?"
+      - "What may collection companies not do? What is forbidden for everyone?"
+      - "What happens to an individual who doesn't sort their waste? And to an organisation?"
+      - "Which words mark duties and prohibitions in the text (应当, 须, 不得, 禁止)?"
+    goals:
+      - {id: g1, en: "Purpose: to improve waste-sorting management and the environment and promote recycling; based on national laws and regulations; applies to sorting, collection, transport and treatment in the city."}
+      - {id: g2, en: "Four categories: recyclables (paper, plastic, glass, metal, textiles), hazardous waste (batteries, lamps, expired medicine), kitchen waste (leftovers, peel), other waste."}
+      - {id: g3, en: "The city management department organises, coordinates and supervises; districts do the concrete work; townships and sub-district offices guide residents; property companies set up bins, post times and advise people."}
+      - {id: g4, en: "Collectors must keep sorted waste separate (不得混合收集); dumping in public places is forbidden (禁止)."}
+      - {id: g5, en: "Penalty: individuals are first ordered to correct it, then fined 50–200 yuan if they refuse; organisations 1,000–5,000 yuan; the measures take effect on 1 July 2026."}
+    rubric: tutor
+    max_turns: 10

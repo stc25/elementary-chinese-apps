@@ -1,0 +1,411 @@
+# Unit 5 vocabulary: 62 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 开会, en: "Meetings"}
+    words:
+      - word: 组会
+        pinyin: zǔhuì
+        pos: n.
+        en: (research) group meeting
+        example: {zh: 我们课题组每个星期一上午开组会。, en: "Our research group has its group meeting every Monday morning."}
+      - word: 召开
+        pinyin: zhàokāi
+        pos: v.
+        en: to hold, to convene (a meeting; formal)
+        example: {zh: 学院下个星期召开全体教师会议。, en: "The school is holding a meeting of all academic staff next week."}
+      - word: 出席
+        pinyin: chūxí
+        pos: v.
+        en: to attend (a meeting, an event)
+        example: {zh: 陈教授出席了这次国际会议。, en: "Prof. Chen attended this international conference."}
+      - word: 汇报
+        pinyin: huìbào
+        pos: v./n.
+        en: to report (to a superior); report
+        example: {zh: 每次组会，大家都要汇报自己的工作。, en: "At every group meeting, everyone reports on their own work."}
+      - word: 议论
+        pinyin: yìlùn
+        pos: v.
+        en: to talk about, to discuss (often informally)
+        example: {zh: 会后，大家还在议论新的方案。, en: "After the meeting, people were still talking about the new plan."}
+      - word: 争论
+        pinyin: zhēnglùn
+        pos: v./n.
+        en: to argue, to debate; dispute
+        example: {zh: 他们为这个问题争论了半个小时。, en: "They argued about this question for half an hour."}
+      - word: 赞成
+        pinyin: zànchéng
+        pos: v.
+        en: to agree with, to be in favour of
+        example: {zh: 我赞成先采访居民，再设计问卷。, en: "I'm in favour of interviewing residents first and then designing the questionnaire."}
+      - word: 一致
+        pinyin: yízhì
+        pos: adj./adv.
+        en: in agreement; unanimous; unanimously
+        example: {zh: 大家一致同意这个计划。, en: "Everyone agreed to this plan unanimously."}
+      - word: 征求
+        pinyin: zhēngqiú
+        pos: v.
+        en: to ask for, to seek (opinions)
+        example: {zh: 陈教授想征求一下大家的意见。, en: "Prof. Chen would like to ask for everyone's opinions."}
+      - word: 会议纪要
+        pinyin: huìyì jìyào
+        pos: n.
+        en: minutes (of a meeting)
+        example: {zh: 会议纪要由小张来写。, en: "Xiao Zhang will write the minutes."}
+      - word: 由此
+        pinyin: yóucǐ
+        pos: conj.
+        en: from this; thus (formal)
+        example: {zh: 小区里的老人很多，由此我们知道，电梯非常重要。, en: "There are lots of older people on the estate, which tells us that lifts are very important."}
+      - word: 相反
+        pinyin: xiāngfǎn
+        pos: adj./conj.
+        en: opposite; on the contrary
+        example: {zh: 他们的看法正好相反。, en: "Their views are exactly the opposite."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [出席, "to attend"]
+          - [汇报, "to report"]
+          - [争论, "to argue"]
+          - [赞成, "to be in favour of"]
+          - [征求, "to ask for (opinions)"]
+          - [相反, "opposite"]
+      - id: v1-g1
+        type: gap_fill
+        text: "陈教授想{1}一下大家的意见。最后，大家{2}同意了这个方案。"
+        answers: {1: [征求, 听听], 2: [一致, 都]}
+        word_bank: [征求, 一致, 议论, 召开]
+
+  - id: v2
+    title: {zh: 分工, en: "Tasks and roles"}
+    words:
+      - word: 分工
+        pinyin: fēngōng
+        pos: n./v.
+        en: division of labour; to divide up the work
+        example: {zh: 组会上，我们讨论了项目的分工。, en: "At the group meeting, we discussed how to divide up the work on the project."}
+      - word: 承担
+        pinyin: chéngdān
+        pos: v.
+        en: to take on, to bear (work, responsibility, costs)
+        example: {zh: 这个阶段的工作主要由林晓承担。, en: "The work in this phase is mainly being taken on by Lin Xiao."}
+      - word: 助理
+        pinyin: zhùlǐ
+        pos: n.
+        en: assistant (job title)
+        example: {zh: 她是陈教授的研究助理。, en: "She is Prof. Chen's research assistant."}
+      - word: 助手
+        pinyin: zhùshǒu
+        pos: n.
+        en: helper, assistant
+        example: {zh: 小王是一个很好的助手，做事又快又认真。, en: "Xiao Wang is a great helper: quick and careful."}
+      - word: 上级
+        pinyin: shàngjí
+        pos: n.
+        en: superior; higher authority
+        example: {zh: 这件事要先跟上级汇报。, en: "This has to be reported to our superiors first."}
+      - word: 主管
+        pinyin: zhǔguǎn
+        pos: n./v.
+        en: person in charge, manager; to be in charge of
+        example: {zh: 学院主管国际合作的老师下午来听汇报。, en: "The member of staff in charge of international partnerships is coming to hear the report this afternoon."}
+      - word: 导师
+        pinyin: dǎoshī
+        pos: n.
+        en: supervisor (of a research student)
+        example: {zh: 林晓的导师是陈教授。, en: "Lin Xiao's supervisor is Prof. Chen."}
+      - word: 组织
+        pinyin: zǔzhī
+        pos: v./n.
+        en: to organise; organisation
+        example: {zh: 十月，学院要组织一次学术会议。, en: "In October the school is organising an academic conference."}
+      - word: 执行
+        pinyin: zhíxíng
+        pos: v.
+        en: to carry out, to implement
+        example: {zh: 有了计划，就要认真执行。, en: "Once there is a plan, it has to be carried out properly."}
+      - word: 落实
+        pinyin: luòshí
+        pos: v.
+        en: to put into effect; to make sure (something) happens
+        example: {zh: 会上说的事情，会后要一件一件落实。, en: "What's agreed in the meeting has to be followed up one item at a time."}
+      - word: 优先
+        pinyin: yōuxiān
+        pos: v./adv.
+        en: to have priority; first, as a priority
+        example: {zh: 这个星期，我们优先完成问卷的设计。, en: "This week, our priority is to finish designing the questionnaire."}
+      - word: 截止日期
+        pinyin: jiézhǐ rìqī
+        pos: n.
+        en: deadline
+        example: {zh: 报告的截止日期是十月三十一号。, en: "The deadline for the report is 31 October."}
+      - word: 进度
+        pinyin: jìndù
+        pos: n.
+        en: progress; rate of progress, schedule
+        example: {zh: 请大家每个星期汇报一下工作进度。, en: "Please report on your progress every week."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [分工, "division of labour"]
+          - [导师, "supervisor"]
+          - [上级, "superior"]
+          - [执行, "to carry out"]
+          - [截止日期, "deadline"]
+          - [进度, "progress"]
+      - id: v2-g1
+        type: gap_fill
+        text: "问卷的{1}是下个星期五，所以这个星期我们{2}完成问卷。"
+        answers: {1: [截止日期], 2: [优先]}
+        word_bank: [截止日期, 优先, 助手, 组织]
+
+  - id: v3
+    title: {zh: 研究方法, en: "Research methods"}
+    words:
+      - word: 研究方法
+        pinyin: yánjiū fāngfǎ
+        pos: n.
+        en: research method
+        example: {zh: 这个项目用了几种不同的研究方法。, en: "This project uses several different research methods."}
+      - word: 调研
+        pinyin: diàoyán
+        pos: v./n.
+        en: to research, to investigate; research (often fieldwork)
+        example: {zh: 十月，我们要去运北小区调研。, en: "In October we're going to the Yunbei estate to do fieldwork."}
+      - word: 问卷
+        pinyin: wènjuàn
+        pos: n.
+        en: questionnaire
+        example: {zh: 这份问卷一共有二十个问题。, en: "This questionnaire has twenty questions altogether."}
+      - word: 样本
+        pinyin: yàngběn
+        pos: n.
+        en: sample
+        example: {zh: 三百个人的样本够不够？, en: "Is a sample of three hundred people big enough?"}
+      - word: 数据
+        pinyin: shùjù
+        pos: n.
+        en: data
+        example: {zh: 收到问卷以后，小张负责整理数据。, en: "Once the questionnaires come in, Xiao Zhang is in charge of sorting out the data."}
+      - word: 统计
+        pinyin: tǒngjì
+        pos: v./n.
+        en: to count, to add up; statistics
+        example: {zh: 请统计一下有多少居民参加了调查。, en: "Please count how many residents took part in the survey."}
+      - word: 采访
+        pinyin: cǎifǎng
+        pos: v./n.
+        en: to interview; interview
+        example: {zh: Alex打算采访二十位居民。, en: "Alex plans to interview twenty residents."}
+      - word: 居民
+        pinyin: jūmín
+        pos: n.
+        en: resident
+        example: {zh: 运北小区的居民大部分是老人。, en: "Most of the residents of the Yunbei estate are older people."}
+      - word: 考察
+        pinyin: kǎochá
+        pos: v.
+        en: to inspect, to visit (to study something on site)
+        example: {zh: 陈教授带我们去小区考察了一天。, en: "Prof. Chen took us to the estate for a day's site visit."}
+      - word: 分析
+        pinyin: fēnxī
+        pos: v./n.
+        en: to analyse; analysis
+        example: {zh: 第三个阶段，我们要分析所有的数据。, en: "In the third phase, we'll analyse all the data."}
+      - word: 结论
+        pinyin: jiélùn
+        pos: n.
+        en: conclusion
+        example: {zh: 现在得出结论还太早。, en: "It's still too early to draw a conclusion."}
+      - word: 方案
+        pinyin: fāng'àn
+        pos: n.
+        en: plan, proposal, scheme
+        example: {zh: 林晓写了两个方案，请大家选一个。, en: "Lin Xiao has written two proposals; please choose one."}
+      - word: 措施
+        pinyin: cuòshī
+        pos: n.
+        en: measure, step (to deal with something)
+        example: {zh: 小区采取了一些措施，让老人出门更方便。, en: "The estate has taken some measures to make it easier for older people to go out."}
+      - word: 指标
+        pinyin: zhǐbiāo
+        pos: n.
+        en: indicator; target
+        example: {zh: 我们用五个指标来看小区的变化。, en: "We use five indicators to look at how the estate has changed."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [问卷, "questionnaire"]
+          - [样本, "sample"]
+          - [数据, "data"]
+          - [采访, "to interview"]
+          - [结论, "conclusion"]
+          - [措施, "measure (step)"]
+      - id: v3-g1
+        type: gap_fill
+        text: "问卷都交上来以后，小张负责{1}数据，然后我们一起{2}结果。"
+        answers: {1: [统计, 整理], 2: [分析]}
+        word_bank: [统计, 分析, 考察, 采访]
+
+  - id: v4
+    title: {zh: 计划和安排, en: "Plans and stages"}
+    words:
+      - word: 阶段
+        pinyin: jiēduàn
+        pos: n.
+        en: stage, phase
+        example: {zh: 项目现在还在第一阶段。, en: "The project is still in its first phase."}
+      - word: 周期
+        pinyin: zhōuqī
+        pos: n.
+        en: cycle; period (of time)
+        example: {zh: 这个项目的周期是一年。, en: "The project runs for one year."}
+      - word: 环节
+        pinyin: huánjié
+        pos: n.
+        en: link, step (in a process)
+        example: {zh: 采访是整个调研中最重要的环节。, en: "The interviews are the most important step in the whole study."}
+      - word: 关键
+        pinyin: guānjiàn
+        pos: n./adj.
+        en: key, crux; crucial
+        example: {zh: 问题的关键是居民想不想参加。, en: "The crux of the matter is whether residents are willing to take part."}
+      - word: 制订
+        pinyin: zhìdìng
+        pos: v.
+        en: to draw up, to work out (a plan)
+        example: {zh: 我们先制订一个计划。, en: "First, let's draw up a plan."}
+      - word: 确立
+        pinyin: quèlì
+        pos: v.
+        en: to establish, to set (formal)
+        example: {zh: 第一次组会确立了项目的三个目标。, en: "The first group meeting set three goals for the project."}
+      - word: 分为
+        pinyin: fēnwéi
+        pos: v.
+        en: to divide into (formal)
+        example: {zh: 项目分为三个阶段。, en: "The project is divided into three phases."}
+      - word: 分成
+        pinyin: fēnchéng
+        pos: v.
+        en: to divide into, to split into
+        example: {zh: 我们把居民分成三个小组。, en: "We divided the residents into three groups."}
+      - word: 构成
+        pinyin: gòuchéng
+        pos: v./n.
+        en: to make up, to form; composition
+        example: {zh: 老人构成了小区居民的一大部分。, en: "Older people make up a large part of the estate's residents."}
+      - word: 综合
+        pinyin: zōnghé
+        pos: v./adj.
+        en: to bring together, to combine; comprehensive
+        example: {zh: 我们要综合问卷和采访的结果。, en: "We need to bring together the results of the questionnaire and the interviews."}
+      - word: 细节
+        pinyin: xìjié
+        pos: n.
+        en: detail
+        example: {zh: 时间没问题了，细节我们下次再讨论。, en: "The timing is fine; we'll discuss the details next time."}
+      - word: 意味着
+        pinyin: yìwèizhe
+        pos: v.
+        en: to mean, to imply
+        example: {zh: 样本太小，意味着结论可能不太可靠。, en: "A sample that is too small means the conclusions may not be very reliable."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [阶段, "phase"]
+          - [环节, "step (in a process)"]
+          - [关键, "crucial"]
+          - [制订, "to draw up (a plan)"]
+          - [细节, "detail"]
+          - [意味着, "to mean"]
+      - id: v4-g1
+        type: gap_fill
+        text: "我们的调研{1}三个阶段。第一个阶段要先{2}一个计划。"
+        answers: {1: [分为, 分成], 2: [制订]}
+        word_bank: [分为, 制订, 构成, 综合]
+
+  - id: v5
+    title: {zh: 办公室生活, en: "Office life"}
+    words:
+      - word: 效率
+        pinyin: xiàolǜ
+        pos: n.
+        en: efficiency
+        example: {zh: 他工作效率很高，一个上午就做好了。, en: "He works very efficiently: he finished it in one morning."}
+      - word: 精力
+        pinyin: jīnglì
+        pos: n.
+        en: energy (for work)
+        example: {zh: 这个阶段要花很多时间和精力。, en: "This phase will take a lot of time and energy."}
+      - word: 加班
+        pinyin: jiābān
+        pos: v.
+        en: to work overtime
+        example: {zh: 为了按时交报告，他们昨天加班到十点。, en: "They worked until ten last night to hand in the report on time."}
+      - word: 业余
+        pinyin: yèyú
+        pos: adj.
+        en: spare-time; amateur
+        example: {zh: 你业余时间喜欢做什么？, en: "What do you like doing in your spare time?"}
+      - word: 纪律
+        pinyin: jìlǜ
+        pos: n.
+        en: discipline; rules
+        example: {zh: 课题组有一条纪律：开会一定要准时。, en: "The group has one rule: you must be on time for meetings."}
+      - word: 表扬
+        pinyin: biǎoyáng
+        pos: v./n.
+        en: to praise; praise
+        example: {zh: 陈教授在组会上表扬了小张。, en: "Prof. Chen praised Xiao Zhang at the group meeting."}
+      - word: 鼓励
+        pinyin: gǔlì
+        pos: v./n.
+        en: to encourage; encouragement
+        example: {zh: 导师鼓励我们多发表自己的意见。, en: "Our supervisor encourages us to say what we think."}
+      - word: 主观
+        pinyin: zhǔguān
+        pos: adj.
+        en: subjective
+        example: {zh: 这只是我的主观看法，不一定对。, en: "This is just my subjective view; it isn't necessarily right."}
+      - word: 片面
+        pinyin: piànmiàn
+        pos: adj.
+        en: one-sided, partial
+        example: {zh: 只采访年轻人，结论会比较片面。, en: "If we only interview young people, the conclusions will be rather one-sided."}
+      - word: 充分
+        pinyin: chōngfèn
+        pos: adj./adv.
+        en: full, sufficient; fully
+        example: {zh: 开会以前，大家要做好充分的准备。, en: "Before the meeting, everyone should prepare thoroughly."}
+      - word: 以及
+        pinyin: yǐjí
+        pos: conj.
+        en: and, as well as (formal)
+        example: {zh: 参加组会的有陈教授、林晓以及两位硕士生。, en: "Those at the group meeting were Prof. Chen, Lin Xiao and two master's students."}
+    exercises:
+      - id: v5-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [效率, "efficiency"]
+          - [精力, "energy (for work)"]
+          - [加班, "to work overtime"]
+          - [表扬, "to praise"]
+          - [鼓励, "to encourage"]
+          - [片面, "one-sided"]
+      - id: v5-g1
+        type: gap_fill
+        text: "这只是我的{1}看法，我们还需要更{2}的数据。"
+        answers: {1: [主观], 2: [充分]}
+        word_bank: [主观, 充分, 业余, 纪律]

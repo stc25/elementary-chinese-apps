@@ -1,0 +1,330 @@
+# Unit 4 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 身体和健康, en: "The body and health"}
+    words:
+      - {word: 睡眠, pinyin: shuìmián, pos: n., en: "sleep",
+         example: {zh: 好的睡眠对身体很重要。, en: "Good sleep is very important for the body."}}
+      - {word: 疾病, pinyin: jíbìng, pos: n., en: "disease, illness",
+         example: {zh: 很多疾病和吃东西有关系。, en: "Many diseases are related to what we eat."}}
+      - {word: 症状, pinyin: zhèngzhuàng, pos: n., en: "symptom",
+         example: {zh: 感冒的症状一般是头很疼，身体很累。, en: "The symptoms of a cold are usually a headache and a fever."}}
+      - {word: 病毒, pinyin: bìngdú, pos: n., en: "virus",
+         example: {zh: 感冒是由病毒引起的。, en: "Colds are caused by viruses."}}
+      - {word: 细菌, pinyin: xìjūn, pos: n., en: "bacteria",
+         example: {zh: 饭前要洗手，因为手上有很多细菌。, en: "Washing your hands before meals gets rid of bacteria."}}
+      - {word: 细胞, pinyin: xìbāo, pos: n., en: "cell",
+         example: {zh: 人的身体由很多细胞组成。, en: "The human body is made up of many cells."}}
+      - {word: 器官, pinyin: qìguān, pos: n., en: "organ (of the body)",
+         example: {zh: 心脏是一个很重要的器官。, en: "The heart is a very important organ."}}
+      - {word: 肌肉, pinyin: jīròu, pos: n., en: "muscle",
+         example: {zh: 运动以后，我的肌肉很疼。, en: "My muscles ache after exercise."}}
+      - {word: 血液, pinyin: xuèyè, pos: n., en: "blood",
+         example: {zh: 心脏把血液送到全身。, en: "The heart sends blood all round the body."}}
+      - {word: 心脏, pinyin: xīnzàng, pos: n., en: "heart (the organ)",
+         example: {zh: 多运动对心脏有好处。, en: "Exercise is good for the heart."}}
+      - {word: 大脑, pinyin: dànǎo, pos: n., en: "brain",
+         example: {zh: 睡觉的时候，大脑也在工作。, en: "The brain keeps working while we sleep."}}
+      - {word: 神经, pinyin: shénjīng, pos: n., en: "nerve",
+         example: {zh: 他最近工作太忙，神经很紧张。, en: "He has been so busy at work that his nerves are on edge."}}
+      - {word: 疼痛, pinyin: téngtòng, pos: n., en: "pain",
+         example: {zh: 这种药可以让疼痛小一些。, en: "This medicine can ease pain."}}
+      - {word: 呼吸, pinyin: hūxī, pos: v., en: "to breathe",
+         example: {zh: 山上的空气很好，呼吸很舒服。, en: "The air up the mountain is good and pleasant to breathe."}}
+      - {word: 体重, pinyin: tǐzhòng, pos: n., en: "body weight",
+         example: {zh: 他的体重比去年多了五公斤。, en: "He weighs five kilos more than last year."}}
+      - {word: 心理, pinyin: xīnlǐ, pos: "n./adj.", en: "mind, psychology; psychological",
+         example: {zh: 心理健康和身体健康一样重要。, en: "Mental health is as important as physical health."}}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [睡眠, "sleep"]
+          - [症状, "symptom"]
+          - [细胞, "cell"]
+          - [肌肉, "muscle"]
+          - [血液, "blood"]
+          - [大脑, "brain"]
+      - id: v1-q2
+        type: multiple_choice
+        prompt: {en: "Which of these is NOT a part of the body?"}
+        options: [病毒, 心脏, 神经]
+        answer: 0
+
+  - id: v2
+    title: {zh: 治病, en: "Medicine"}
+    words:
+      - {word: 过敏, pinyin: guòmǐn, pos: "v./n.", en: "to be allergic; allergy",
+         example: {zh: 我对猫过敏。, en: "I'm allergic to cats."}}
+      - {word: 发炎, pinyin: fāyán, pos: v., en: "to become inflamed",
+         example: {zh: 他的眼睛发炎了。, en: "His eye is inflamed."}}
+      - {word: 防治, pinyin: fángzhì, pos: v., en: "to prevent and treat",
+         example: {zh: 这个中心负责防治心脏疾病。, en: "This centre is responsible for preventing and treating heart disease."}}
+      - {word: 治疗, pinyin: zhìliáo, pos: "v./n.", en: "to treat; treatment",
+         example: {zh: 他在医院治疗了两个星期。, en: "He was treated in hospital for two weeks."}}
+      - {word: 药物, pinyin: yàowù, pos: n., en: "medicine, drug",
+         example: {zh: 有些药物不能和酒一起吃。, en: "Some medicines must not be taken with alcohol."}}
+      - {word: 患者, pinyin: huànzhě, pos: n., en: "patient, sufferer",
+         example: {zh: 医生每天要看几十位患者。, en: "The doctor sees dozens of patients a day."}}
+      - {word: 医学, pinyin: yīxué, pos: n., en: "medicine (the science)",
+         example: {zh: 她在大学学的是医学。, en: "She studied medicine at university."}}
+      - {word: 缓解, pinyin: huǎnjiě, pos: v., en: "to ease, to relieve",
+         example: {zh: 运动可以缓解压力。, en: "Exercise can relieve stress."}}
+      - {word: 改善, pinyin: gǎishàn, pos: v., en: "to improve",
+         example: {zh: 这几年，城市的空气有了很大改善。, en: "The city's air has improved greatly in recent years."}}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [过敏, "allergy"]
+          - [治疗, "treatment"]
+          - [药物, "medicine"]
+          - [患者, "patient"]
+          - [缓解, "to relieve"]
+      - id: v2-q2
+        type: multiple_choice
+        prompt: {en: "「心脏病患者」 Who are they?"}
+        options: ["people with heart disease", "heart doctors", "heart medicines"]
+        answer: 0
+
+  - id: v3
+    title: {zh: 营养和能量, en: "Nutrition and energy"}
+    words:
+      - {word: 维生素, pinyin: wéishēngsù, pos: n., en: "vitamin",
+         example: {zh: 水果里有很多维生素。, en: "Fruit contains lots of vitamins."}}
+      - {word: 热量, pinyin: rèliàng, pos: n., en: "calories, heat",
+         example: {zh: 这种面包的热量很高。, en: "This bread is high in calories."}}
+      - {word: 能量, pinyin: néngliàng, pos: n., en: "energy",
+         example: {zh: 早饭给我们一上午的能量。, en: "Breakfast gives us energy for the morning."}}
+      - {word: 消耗, pinyin: xiāohào, pos: v., en: "to use up, to consume",
+         example: {zh: 跑步一个小时大约消耗五百多卡热量。, en: "An hour's running uses up over 500 calories."}}
+      - {word: 吸收, pinyin: xīshōu, pos: v., en: "to absorb",
+         example: {zh: 身体很难吸收这种维生素。, en: "The body has difficulty absorbing this vitamin."}}
+      - {word: 成分, pinyin: chéngfèn, pos: n., en: "ingredient, component",
+         example: {zh: 买东西的时候，我会看一下成分。, en: "When I shop, I look at the ingredients."}}
+      - {word: 物质, pinyin: wùzhì, pos: n., en: "substance, matter",
+         example: {zh: 这种物质对身体有害。, en: "This substance is harmful to the body."}}
+      - {word: 元素, pinyin: yuánsù, pos: n., en: "element",
+         example: {zh: 水由两种元素组成。, en: "Water is made of two elements."}}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [维生素, "vitamin"]
+          - [热量, "calories"]
+          - [吸收, "to absorb"]
+          - [成分, "ingredient"]
+          - [物质, "substance"]
+
+  - id: v4
+    title: {zh: 科学说明, en: "Explaining science"}
+    words:
+      - {word: 证实, pinyin: zhèngshí, pos: v., en: "to confirm, to prove",
+         example: {zh: 这个看法已经被科学家证实了。, en: "This view has been confirmed by scientists."}}
+      - {word: 原理, pinyin: yuánlǐ, pos: n., en: "principle (how something works)",
+         example: {zh: 你知道飞机的原理吗？, en: "Do you know how a plane works?"}}
+      - {word: 机制, pinyin: jīzhì, pos: n., en: "mechanism",
+         example: {zh: 科学家还不清楚其中的机制。, en: "Scientists don't yet understand the mechanism."}}
+      - {word: 因素, pinyin: yīnsù, pos: n., en: "factor",
+         example: {zh: 天气是一个重要的因素。, en: "The weather is an important factor."}}
+      - {word: 导致, pinyin: dǎozhì, pos: v., en: "to lead to, to cause (usually something bad)",
+         example: {zh: 睡得太少会导致很多问题。, en: "Too little sleep leads to many problems."}}
+      - {word: 引起, pinyin: yǐnqǐ, pos: v., en: "to cause, to give rise to",
+         example: {zh: 这个问题引起了大家的注意。, en: "This problem drew everyone's attention."}}
+      - {word: 促进, pinyin: cùjìn, pos: v., en: "to promote, to help (something develop)",
+         example: {zh: 运动能促进睡眠。, en: "Exercise helps you sleep."}}
+      - {word: 气体, pinyin: qìtǐ, pos: n., en: "gas",
+         example: {zh: 这种气体没有颜色。, en: "This gas has no colour."}}
+      - {word: 氧气, pinyin: yǎngqì, pos: n., en: "oxygen",
+         example: {zh: 山上的氧气比较少。, en: "There is less oxygen up the mountain."}}
+      - {word: 体积, pinyin: tǐjī, pos: n., en: "volume, size",
+         example: {zh: 东西热了以后，体积会变大。, en: "Things get bigger when they get hot."}}
+      - {word: 高温, pinyin: gāowēn, pos: n., en: "high temperature",
+         example: {zh: 今年夏天，很多地方出现了高温天气。, en: "Many places had very hot weather this summer."}}
+      - {word: 低温, pinyin: dīwēn, pos: n., en: "low temperature",
+         example: {zh: 这种药要在低温下放。, en: "This medicine must be kept cold."}}
+      - {word: 天然, pinyin: tiānrán, pos: adj., en: "natural",
+         example: {zh: 这种水果是天然的，没有加糖。, en: "This fruit is natural, with no added sugar."}}
+      - {word: 野生, pinyin: yěshēng, pos: adj., en: "wild",
+         example: {zh: 这里有很多野生动物。, en: "There are many wild animals here."}}
+      - {word: 植物, pinyin: zhíwù, pos: n., en: "plant",
+         example: {zh: 植物需要阳光和水。, en: "Plants need sunlight and water."}}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [证实, "to confirm"]
+          - [原理, "principle"]
+          - [因素, "factor"]
+          - [导致, "to lead to"]
+          - [促进, "to promote"]
+          - [植物, "plant"]
+      - id: v4-q2
+        type: multiple_choice
+        prompt: {en: "Which verb usually introduces a BAD result?"}
+        options: [导致, 促进, 改善]
+        answer: 0
+
+  - id: v5
+    title: {zh: 环境和能源, en: "Environment and energy"}
+    words:
+      - {word: 污染, pinyin: wūrǎn, pos: "n./v.", en: "pollution; to pollute",
+         example: {zh: 空气污染对呼吸有影响。, en: "Air pollution affects breathing."}}
+      - {word: 污水, pinyin: wūshuǐ, pos: n., en: "waste water, sewage",
+         example: {zh: 工厂不能把污水放进河里。, en: "Factories must not put waste water into the river."}}
+      - {word: 资源, pinyin: zīyuán, pos: n., en: "resource",
+         example: {zh: 水是很重要的资源。, en: "Water is a very important resource."}}
+      - {word: 节能, pinyin: jiénéng, pos: v., en: "to save energy",
+         example: {zh: 这种灯很节能。, en: "These lights save a lot of energy."}}
+      - {word: 再生, pinyin: zàishēng, pos: v., en: "to regenerate, to renew",
+         example: {zh: 太阳能是可以再生的。, en: "Solar energy is renewable."}}
+      - {word: 太阳能, pinyin: tàiyángnéng, pos: n., en: "solar energy",
+         example: {zh: 他们家洗澡用太阳能。, en: "His family uses solar energy to heat their shower."}}
+      - {word: 天然气, pinyin: tiānránqì, pos: n., en: "natural gas",
+         example: {zh: 现在很多家庭用天然气做饭。, en: "Many households now cook with natural gas."}}
+      - {word: 煤, pinyin: méi, pos: n., en: "coal",
+         example: {zh: 以前，北方冬天常常用煤。, en: "In the past, people in the north often burned coal in winter."}}
+      - {word: 电力, pinyin: diànlì, pos: n., en: "electricity, electric power",
+         example: {zh: 夏天用电多，电力很紧张。, en: "Demand for electricity is high in summer and supply is tight."}}
+      - {word: 循环, pinyin: xúnhuán, pos: v., en: "to circulate, to recycle",
+         example: {zh: 这些水可以循环使用。, en: "This water can be reused."}}
+      - {word: 有害, pinyin: yǒuhài, pos: adj., en: "harmful",
+         example: {zh: 吸烟对健康有害。, en: "Smoking is harmful to health."}}
+      - {word: 有毒, pinyin: yǒudú, pos: adj., en: "poisonous, toxic",
+         example: {zh: 这种草有毒，不能吃。, en: "This plant is poisonous; don't eat it."}}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [污染, "pollution"]
+          - [资源, "resource"]
+          - [节能, "to save energy"]
+          - [太阳能, "solar energy"]
+          - [煤, "coal"]
+          - [有害, "harmful"]
+      - id: v5-q2
+        type: true_false
+        statement: {zh: 煤和天然气都是可以再生的能源。}
+        answer: false
+        explanation: {en: "Coal and natural gas are not renewable; solar energy is."}
+        checked: [能源]
+
+theme:
+  - {word: 科普, pinyin: kēpǔ, en: "popular science", text: r1}
+  - {word: 脂肪, pinyin: zhīfáng, en: "fat", text: r1}
+  - {word: 蛋白质, pinyin: dànbáizhì, en: "protein", text: r1}
+  - {word: 糖分, pinyin: tángfèn, en: "sugar content", text: r1}
+  - {word: 肥胖, pinyin: féipàng, en: "obesity; obese", text: r1}
+  - {word: 血糖, pinyin: xuètáng, en: "blood sugar", text: r1}
+  - {word: 血压, pinyin: xuèyā, en: "blood pressure", text: r1}
+  - {word: 慢性, pinyin: mànxìng, en: "chronic", text: r1}
+  - {word: 新陈代谢, pinyin: xīnchén-dàixiè, en: "metabolism", text: r1}
+  - {word: 研究表明, pinyin: yánjiū biǎomíng, en: "research shows", text: r1}
+  - {word: 雾霾, pinyin: wùmái, en: "smog, haze", text: r2}
+  - {word: 颗粒物, pinyin: kēlìwù, en: "particulate matter", text: r2}
+  - {word: 排放, pinyin: páifàng, en: "to emit, to discharge; emissions", text: r2}
+  - {word: 免疫, pinyin: miǎnyì, en: "immunity; immune", text: r2}
+  - {word: 感染, pinyin: gǎnrǎn, en: "to infect; infection", text: r2}
+  - {word: 气候变化, pinyin: qìhòu biànhuà, en: "climate change", text: r3}
+  - {word: 变暖, pinyin: biànnuǎn, en: "to become warmer", text: r3}
+  - {word: 温室气体, pinyin: wēnshì qìtǐ, en: "greenhouse gas", text: r3}
+  - {word: 二氧化碳, pinyin: èryǎnghuàtàn, en: "carbon dioxide", text: r3}
+  - {word: 碳, pinyin: tàn, en: "carbon", text: r3}
+  - {word: 化石燃料, pinyin: huàshí ránliào, en: "fossil fuel", text: r3}
+  - {word: 冰川, pinyin: bīngchuān, en: "glacier", text: r3}
+  - {word: 海平面, pinyin: hǎipíngmiàn, en: "sea level", text: r3}
+  - {word: 极端天气, pinyin: jíduān tiānqì, en: "extreme weather", text: r3}
+  - {word: 物种, pinyin: wùzhǒng, en: "species", text: r3}
+  - {word: 生态, pinyin: shēngtài, en: "ecology; ecological", text: r3}
+  - {word: 可再生能源, pinyin: kě zàishēng néngyuán, en: "renewable energy", text: r3}
+  - {word: 碳中和, pinyin: tàn zhōnghé, en: "carbon neutrality", text: r3}
+  - {word: 失眠, pinyin: shīmián, en: "insomnia; to be unable to sleep", text: e1}
+  - {word: 熬夜, pinyin: áoyè, en: "to stay up late", text: e1}
+  - {word: 生物钟, pinyin: shēngwùzhōng, en: "body clock", text: e1}
+  - {word: 褪黑素, pinyin: tuìhēisù, en: "melatonin", text: e1}
+  - {word: 深度睡眠, pinyin: shēndù shuìmián, en: "deep sleep", text: e1}
+  - {word: 激素, pinyin: jīsù, en: "hormone", text: e1}
+  - {word: 微生物, pinyin: wēishēngwù, en: "microorganism", text: e1}
+  - {word: 基因, pinyin: jīyīn, en: "gene", text: e1}
+  - {word: 胆固醇, pinyin: dǎngùchún, en: "cholesterol", text: r1}
+  - {word: 抗生素, pinyin: kàngshēngsù, en: "antibiotic", text: e1}
+  - {word: 疫苗, pinyin: yìmiáo, en: "vaccine", text: e1}
+
+word_building:
+  intro: |
+    Four suffixes build hundreds of science words. Each turns a familiar word into a technical one, so
+    when you meet a new word ending in one of them, look at what comes before it.
+  morphemes:
+    - morpheme: 化
+      pinyin: huà
+      meaning: "-isation, to become …"
+      explanation: |
+        「化」 after a noun or adjective means "to become …, to make …": 「现代」 (modern) → 「现代化」
+        (modernisation). In chemistry it also appears in compounds: 「二氧化碳」 (carbon dioxide).
+      examples:
+        - [现代化, xiàndàihuà, "modernisation"]
+        - [老龄化, lǎolínghuà, "ageing (of a population)"]
+        - [绿化, lǜhuà, "to plant trees and greenery"]
+        - [变化, biànhuà, "change"]
+        - [消化, xiāohuà, "to digest"]
+    - morpheme: 性
+      pinyin: xìng
+      meaning: "-ness, -ity; nature, property"
+      explanation: |
+        「性」 makes a quality or type: 「慢」 (slow) → 「慢性」 (chronic), 「重要」 → 「重要性」
+        (importance).
+      examples:
+        - [慢性, mànxìng, "chronic"]
+        - [重要性, zhòngyàoxìng, "importance"]
+        - [可能性, kěnéngxìng, "possibility"]
+        - [安全性, ānquánxìng, "safety"]
+        - [季节性, jìjiéxìng, "seasonal"]
+    - morpheme: 素
+      pinyin: sù
+      meaning: "basic element, essential substance"
+      explanation: |
+        「素」 names a basic substance or factor: 「维生素」 (vitamin), 「激素」 (hormone), 「因素」
+        (factor).
+      examples:
+        - [维生素, wéishēngsù, "vitamin"]
+        - [激素, jīsù, "hormone"]
+        - [抗生素, kàngshēngsù, "antibiotic"]
+        - [元素, yuánsù, "element"]
+        - [因素, yīnsù, "factor"]
+    - morpheme: 体
+      pinyin: tǐ
+      meaning: "body; substance, form"
+      explanation: |
+        「体」 is the body (「身体」, 「体重」), but also the form a substance takes: 「气体」 (gas),
+        「液体」 (liquid).
+      examples:
+        - [气体, qìtǐ, "gas"]
+        - [液体, yètǐ, "liquid"]
+        - [体重, tǐzhòng, "body weight"]
+        - [体积, tǐjī, "volume"]
+        - [人体, réntǐ, "the human body"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "What does 安全性 mean?"}
+      options: ["safety", "safe place", "to make safe"]
+      answer: 0
+    - id: wb-q2
+      type: multiple_choice
+      prompt: {en: "「城市化」 is …"}
+      options: ["urbanisation", "a city's culture", "a large city"]
+      answer: 0
+    - id: wb-q3
+      type: matching
+      prompt: {en: "Match the words with their meanings."}
+      pairs:
+        - [液体, "liquid"]
+        - [激素, "hormone"]
+        - [可能性, "possibility"]
+        - [绿化, "planting greenery"]

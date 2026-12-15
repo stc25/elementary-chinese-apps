@@ -1,0 +1,152 @@
+points:
+  - title: {zh: 一眼读懂, en: "Reading signs at a glance: set formulas"}
+    checked: [喧哗, 烟火, 停放, 工地, 戴, 安全帽, 售票处, 检票口, 此处, 拍照]
+    explanation: |
+      Signs and short notices are built from a small number of set formulas. Most say one of four things:
+
+      | Formula | Meaning | Example |
+      |---|---|---|
+      | 「请」 + verb | please do | 「请排队」 |
+      | 「请勿」 / 「勿」 + verb | please do not | 「请勿吸烟」 |
+      | 「禁止」 / 「严禁」 / 「不得」 + verb | it is (strictly) forbidden | 「禁止停车」 |
+      | 「须」 + verb | must | 「须登记」 |
+      | 「小心」 / 「注意」 + noun | watch out for | 「小心地滑」 |
+      | place or verb + 「处」 / 「口」 / 「区」 | the place where | 「售票处」, 「出口」, 「禁烟区」 |
+
+      Two habits make signs short:
+
+      - **No subject.** The reader is the subject: 「请勿吸烟」 = (you) please don't smoke.
+      - **Four characters.** Many signs are one or two four-character phrases, separated by a space or
+        a comma: 「施工重地　严禁入内」.
+
+      **How to read a sign:** first find the formula (请, 勿, 禁止…). It tells you whether you are being
+      asked, told or forbidden. Then read the verb after it. Only then read the rest, which usually says
+      where or who.
+    examples:
+      - {zh: 请勿大声喧哗。, en: "Please do not make loud noise."}
+      - {zh: 严禁烟火。, en: "Smoking and open flames strictly prohibited."}
+      - {zh: 车辆不得停放。, en: "Vehicles may not park here."}
+      - {zh: 进入工地须戴安全帽。, en: "Hard hats must be worn on the building site."}
+    exercises:
+      - id: sk-q1
+        type: matching
+        prompt: {en: "What does the formula tell you?"}
+        pairs:
+          - [请勿, "please do not"]
+          - [严禁, "strictly forbidden"]
+          - [须, "must"]
+          - [小心, "watch out for"]
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "A sign says 请勿拍照. What should you not do?"}
+        options: ["take photos", "touch the exhibits", "eat"]
+        answer: 0
+      - id: sk-q3
+        type: multiple_choice
+        prompt: {en: "A sign says 请在此处排队. What does it ask?"}
+        options: ["Please queue here.", "Do not queue here.", "The queue is closed."]
+        answer: 0
+        explanation: {en: "「请」 asks you to do something; 「此处」 = here (written: 这里)."}
+      - id: sk-q4
+        type: multiple_choice
+        prompt: {en: "Which sign tells you where to buy tickets?"}
+        options: [售票处, 检票口, 禁烟区]
+        answer: 0
+
+  - title: {zh: 快速查找, en: "Scanning a notice for what matters to you"}
+    checked: [关于, 供水, 至, 停电, 因, 不便, 敬请, 谅解]
+    explanation: |
+      Official notices (通知, 公告) follow a fixed layout, so you can go straight to the part you need:
+
+      1. **Heading (标题):** often 「关于……的通知」 (notice about …). It tells you the topic.
+      2. **Who it is for (称呼):** 「各位读者」, 「各位居民」, 「全体同学」, followed by 「：」.
+      3. **Body (正文):** often starts 「根据……」 (according to …) or 「现将……如下」 (we hereby … as
+         follows), then lists the points as 「一、二、三」 or 「1. 2. 3.」.
+      4. **Notes (注意事项, 温馨提示):** what you have to do or bring.
+      5. **Sign-off (落款):** who wrote it, and the date.
+
+      **Scanning** means reading only for the facts you need. Before you start, decide what you are
+      looking for (a date, a time, a place, an action). Then let your eyes run over the text looking only
+      for those: numbers, 月 and 日, 时 and 点, 起 (from) and 至 (until), and words like 须, 请 and 一律.
+      Read those sentences closely and ignore the rest.
+    examples:
+      - {zh: 关于暂停供水的通知, en: "Notice about the suspension of the water supply"}
+      - {zh: 5月1日至5月3日放假，5月4日起正常上班。, en: "Holiday from 1 to 3 May; normal working from 4 May."}
+    exercises:
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "Where in a notice do you find who wrote it?"}
+        options: ["At the end, with the date", "In the heading", "After 各位"]
+        answer: 0
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "A notice says 6月1日起. What does 起 tell you?"}
+        options: ["from 1 June on", "until 1 June", "only on 1 June"]
+        answer: 0
+      - id: sk-q7
+        type: sentence_order
+        prompt: {en: "Put the parts of a notice in the usual order."}
+        sentences: [关于停电的通知, 各位居民：, 因维修设施，本周六9:00至12:00停电。, 给您带来的不便，敬请谅解。, 物业办公室]
+
+  - title: {zh: 二十个常用部首, en: "Twenty useful radicals"}
+    checked: [氵, 扌, 讠, 钅, 疒, 辶, 贷, 抬, 践踏, 草坪, 烟火, 疫, 湖, 推]
+    explanation: |
+      Most characters have two parts: a **radical** (部首), which often tells you what the character is
+      about, and a part that often hints at the sound. Knowing the common radicals won't give you the
+      exact meaning, but it narrows it down, and it helps you find characters in a paper dictionary.
+
+      | Radical | Meaning | Examples |
+      |---|---|---|
+      | 亻 (人) | person | 「住」, 「休」, 「保」 |
+      | 氵 (水) | water | 「洗」, 「河」, 「消」 |
+      | 火 / 灬 | fire, heat | 「烟」, 「灾」, 「热」 |
+      | 扌 (手) | hand, action | 「推」, 「拉」, 「扔」 |
+      | 口 | mouth, speech | 「吃」, 「喝」, 「吸」 |
+      | 讠 (言) | speech, words | 「说」, 「请」, 「记」 |
+      | 木 | tree, wood | 「树」, 「林」, 「桌」 |
+      | 艹 | grass, plants | 「花」, 「草」, 「药」 |
+      | 钅 (金) | metal | 「钱」, 「铁」, 「锁」 |
+      | 纟 (糸) | silk, thread | 「红」, 「绳」, 「线」 |
+      | 辶 | walking, movement | 「进」, 「通」, 「道」 |
+      | 足 / ⻊ | foot | 「跑」, 「路」, 「踏」 |
+      | 宀 | roof, building | 「家」, 「室」, 「安」 |
+      | 门 | door, gate | 「闭」, 「间」, 「闲」 |
+      | 车 | vehicle | 「辆」, 「转」, 「输」 |
+      | 贝 | money, value | 「货」, 「费」, 「赔」 |
+      | 月 | body (and moon) | 「脑」, 「脚」, 「服」 |
+      | 心 / 忄 | heart, feeling | 「想」, 「忙」, 「快」 |
+      | 疒 | illness | 「病」, 「疼」, 「痛」 |
+      | 禾 / 米 | grain, food | 「种」, 「粮」, 「米」 |
+
+      Radicals are a guide, not a rule: 「月」 in 「服」 has nothing to do with the body today.
+    examples:
+      - {zh: 请勿践踏草坪。, en: "Keep off the grass. (践 and 踏 both have the foot radical; 草 and 坪 are about plants and ground.)"}
+      - {zh: 严禁烟火。, en: "No smoking or open flames. (烟 and 火 both have the fire radical.)"}
+    exercises:
+      - id: sk-q8
+        type: matching
+        prompt: {en: "Match the radicals with their meanings."}
+        pairs:
+          - [氵, water]
+          - [扌, "hand, action"]
+          - [讠, "speech"]
+          - [钅, metal]
+          - [疒, illness]
+          - [辶, "movement"]
+      - id: sk-q9
+        type: multiple_choice
+        prompt: {en: "A sign on a door says 推. Use the radical: what should you do?"}
+        options: ["something with your hand (push)", "something with your feet", "speak to someone"]
+        answer: 0
+        explanation: {en: "「扌」 is the hand radical: 「推」 = push, 「拉」 = pull."}
+      - id: sk-q10
+        type: multiple_choice
+        prompt: {en: "Which of these characters is probably about money?"}
+        options: [贷, 抬, 湖]
+        answer: 0
+        explanation: {en: "「贷」 (loan) has 「贝」 (money) at the bottom; 「抬」 has the hand radical, 「湖」 (lake) the water radical."}
+      - id: sk-q11
+        type: multiple_choice
+        prompt: {en: "On a hospital sign you see 疫. What is it probably about?"}
+        options: ["illness", "water", "buildings"]
+        answer: 0

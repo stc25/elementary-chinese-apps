@@ -1,0 +1,43 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "{1}伦敦{2}，杭州的房租便宜一些。"
+    answers: {1: [跟, 和], 2: [相比]}
+    word_bank: [跟, 相比, 比, 更]
+  - id: s-q2
+    type: word_order
+    tokens: [我们, 看的, 房子, 一套, 比, 一套, 贵]
+    translation: {en: "Each flat we saw was more expensive than the last."}
+  - id: s-q3
+    type: gap_fill
+    text: "我去超市买了一{1}米和两{2}纸。"
+    answers: {1: [袋], 2: [卷]}
+    word_bank: [袋, 卷, 棵, 批]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "Which phrase has the right order?"}
+    options: [一张漂亮的二手书桌, 一张二手漂亮的书桌, 漂亮的一张二手书桌]
+    answer: 0
+  - id: s-q5
+    type: word_order
+    tokens: [隔壁, 搬来了, 一家, 新邻居]
+    translation: {en: "A new family has moved in next door."}
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [房租, "rent"]
+      - [合同, "contract"]
+      - [物业, "property management"]
+      - [热水器, "water heater"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "You want to ask for a lower rent politely. What do you say?"}
+    options: [要是签一年的合同，能不能便宜一点？, 你的房子太贵了，我不租。, 房租一年比一年贵。]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "What does 押一付三 mean?"}
+    options: ["one month's deposit, rent paid three months at a time", "pay one month's rent and get three months free", "one year's contract, three months' notice"]
+    answer: 0

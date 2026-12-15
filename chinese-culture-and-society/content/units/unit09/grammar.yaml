@@ -1,0 +1,125 @@
+points:
+  - beyond: reading classical lines
+    id: g-gs
+    title: {zh: 怎样读古诗句, en: "Reading classical lines"}
+    structure: one character ≈ one word ｜ subject left out ｜ 也 / 矣 / 乎 at the end
+    explanation: |
+      Classical poems look short because classical Chinese is economical. Three habits explain most of it.
+
+      **One character is often one word.** Where modern Chinese has a two-character word, a poem often has
+      only one character, usually one of the two: 「望」 = 「看」 or 「望着」, 「思」 = 「想念」, 「乡」 =
+      「家乡」, 「月」 = 「月亮」, 「饮」 = 「喝」, 「归」 = 「回去」. When you read a line, try adding a
+      second character to each word to find the modern word.
+
+      **The subject is often left out.** In 「举头望明月，低头思故乡」 nobody is named: it is understood to
+      be the poet, "I". Modern versions add 「我」.
+
+      **Small words at the end carry the tone.** 「也」 at the end of a sentence marks a statement or
+      judgement ("it is so"); 「矣」 marks a change or completion, like modern 「了」; 「乎」 marks a
+      question or exclamation, like 「吗」 or 「啊」: 「不亦说乎？」 "Isn't it a joy?"
+
+      Word order is sometimes changed for the rhyme or the rhythm, so the modern version is your best guide.
+    examples:
+      - {zh: 举头望明月，低头思故乡。（我）看着天上的明月，想念远方的家乡。, en: "(I) raise my head and gaze at the bright moon, lower my head and think of home."}
+      - {zh: 朝闻道，夕死可矣。早上明白了道理，晚上死去也没关系了。, en: "Having heard the Way in the morning, one could die content in the evening."}
+      - {zh: 仁者，人也。, en: "Benevolence is what makes us human."}
+    exercises:
+      - id: g-gs-p1
+        type: matching
+        prompt: {zh: 把古诗里的字和现代汉语的词连起来。}
+        pairs: [[望, 看着], [思, 想念], [饮, 喝], [归, 回去]]
+      - id: g-gs-p2
+        type: multiple_choice
+        prompt: {en: "Which modern word is closest to 矣 at the end of a sentence?"}
+        options: [了, 吗, 的]
+        answer: 0
+      - id: g-gs-p3
+        type: multiple_choice
+        prompt: {en: "In 低头思故乡, who is thinking of home?"}
+        options: [诗人自己（我）, 诗人的朋友, 月亮]
+        answer: 0
+
+  - code: 五71
+    title: {zh: 省略, en: "Leaving things out (omission)"}
+    structure: （subject）+ verb ⋯⋯，（subject）+ verb ⋯⋯
+    explanation: |
+      Modern Chinese, like classical Chinese, leaves out what is clear from context, especially the
+      subject. Once the subject of a passage is established, it is not repeated in every clause:
+
+      「孟郊考了好几次科举都没考上，（他）四十六岁才考中，（他）五十岁才当了一个小官。」
+
+      Repeating 「他」 or 「我」 in every clause sounds clumsy and foreign. In your own writing, name the
+      subject at the start of a paragraph or when it changes, and leave it out otherwise.
+
+      Objects and other parts can also be omitted when they are obvious: 「你看过这首诗吗？——看过。」
+    examples:
+      - {zh: 李白年轻时离开家乡，到处旅行，喜欢喝酒，喜欢交朋友。, en: "As a young man Li Bai left home, travelled everywhere, loved wine and loved making friends."}
+      - {zh: 苏轼喝醉以后，想起了弟弟，写下了这首词。, en: "After getting drunk, Su Shi thought of his brother and wrote this lyric."}
+      - {zh: 这首诗你会背吗？——会背，小时候就背过。, en: "Can you recite this poem? — Yes, I learnt it as a child."}
+    exercises:
+      - id: g-五71-p1
+        type: multiple_choice
+        prompt: {en: "Which version sounds most natural?"}
+        options: [杜甫被困在长安，看着破坏的都城，写下了《春望》。, 杜甫被困在长安，杜甫看着破坏的都城，杜甫写下了《春望》。, 杜甫被困在长安，他看着破坏的都城，他写下了他的《春望》。]
+        answer: 0
+      - id: g-五71-p2
+        type: sentence_order
+        prompt: {zh: 把句子排成一段话。}
+        sentences: [李白的朋友要去很远的地方，, 李白送他到河边，, 在那里写了一首诗。]
+
+  - code: 六20
+    title: {zh: 连接词：而、同、与, en: "而, 同, 与: linking words"}
+    structure: adj. + 而 + adj. ｜ A，而 B（contrast）｜ A 同 / 与 B
+    explanation: |
+      **而** is a classical linking word still common in written Chinese. It joins:
+
+      - two adjectives that go together, "and (yet)": 「认真而深沉」, 「简单而美」
+      - two contrasting ideas, "but, whereas": 「李白的诗浪漫，而杜甫的诗深沉。」
+      - a manner and an action: 「因病而死」, 「为⋯⋯而⋯⋯」 (for the sake of)
+
+      **同** and **与** both mean "and, with", like 「和」 and 「跟」. 「与」 is written and formal, common in
+      titles (《战争与和平》); 「同」 is used in some regions and in formal speech.
+    examples:
+      - {zh: 这首诗的语言简单而优美。, en: "The language of this poem is simple yet graceful."}
+      - {zh: 李白的诗浪漫自由，而杜甫的诗更关心老百姓。, en: "Li Bai's poems are romantic and free, whereas Du Fu's care more about ordinary people."}
+      - {zh: 这本书讲的是诗与画的关系。, en: "This book is about the relationship between poetry and painting."}
+    exercises:
+      - id: g-六20-p1
+        type: gap_fill
+        text: "月光明亮{1}安静。李白喜欢喝酒，{2}杜甫更关心国家。"
+        answers: {1: [而], 2: [而]}
+        word_bank: [而, 同, 被]
+      - id: g-六20-p2
+        type: multiple_choice
+        prompt: {en: "Which word is the most formal way to say 'and' in a book title such as 《诗____画》?"}
+        options: [与, 跟, 而且]
+        answer: 0
+
+  - code: 五01
+    title: {zh: 彼此、如此, en: "彼此 (each other) and 如此 (so, like this)"}
+    structure: 彼此 + verb ｜ 不分彼此 ｜ 如此 + adj. ｜ 如此 + verb
+    explanation: |
+      Two pronouns from classical Chinese are common in modern writing.
+
+      **彼此** means "each other, one another" (literally "that and this"). It can come before a verb or be
+      an object: 「彼此欣赏」 admire each other, 「彼此帮助」 help one another, 「不分彼此」 make no
+      distinction between yours and mine (very close).
+
+      **如此** means "so, like this, such". Before an adjective it is a written 「这么」: 「如此美丽」.
+      It can also stand for a whole situation: 「原来如此」 "so that's how it is", 「不仅如此」 "not only
+      that".
+    examples:
+      - {zh: 李白和杜甫彼此欣赏，成了好朋友。, en: "Li Bai and Du Fu admired each other and became good friends."}
+      - {zh: 只有二十个字，却写得如此动人。, en: "Only twenty characters, and yet it is so moving."}
+      - {zh: 我们是二十年的老朋友，不分彼此。, en: "We've been friends for twenty years; what's mine is yours."}
+    exercises:
+      - id: g-五01-p1
+        type: gap_fill
+        text: "虽然离得很远，他们还是常常{1}想念。这首词写得{2}美，所以很多人会背。"
+        answers: {1: [彼此], 2: [如此]}
+        word_bank: [彼此, 如此, 而]
+      - id: g-五01-p2
+        type: multiple_choice
+        prompt: {en: "What does 原来如此 mean?"}
+        options: ["So that's how it is", "Each other", "Not only that"]
+        answer: 0

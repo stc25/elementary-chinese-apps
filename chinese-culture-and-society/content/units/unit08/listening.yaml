@@ -1,0 +1,136 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 采访书法家吴先生, en: "An interview with the calligrapher Mr Wu"}
+    audio: l1.mp3
+    lines:
+      - {speaker: yeqing, zh: 听众朋友们好，欢迎收听《文化客厅》。今天我们来到了杭州西湖边的一间书房，主人是书法家吴先生。吴先生，您好！您是从什么时候开始学书法的？}
+      - {speaker: wushifu, zh: 你好！我是七岁开始的。那时候，我爷爷每天早上都要写一个小时的字，我在旁边帮他磨墨。看多了，我也想写。爷爷就给了我一支毛笔，让我临摹颜真卿的楷书。一开始，我觉得很没意思，每天都写一样的字，写了好几个月，也看不出有什么进步。}
+      - {speaker: yeqing, zh: 为什么要临摹呢？自己写不行吗？}
+      - {speaker: wushifu, zh: 学书法跟学说话差不多。孩子先模仿大人，才能慢慢地有自己的话。书法也是这样，先要把古人的字临摹好，了解他们的笔法和结构，打好基础，以后才能形成自己的风格。我练了二十多年楷书，才开始写行书。现在我六十多岁了，还是每天临摹古人的字帖。可见，学书法是一辈子的事。}
+      - {speaker: yeqing, zh: 中国人常说“字如其人”，您同意吗？}
+      - {speaker: wushifu, zh: 有一定的道理。性格急的人，字常常写得很快，笔画比较硬；性格安静的人，字一般比较稳。不过，我不完全同意。历史上有的人字写得非常漂亮，可是人品并不好。所以，我跟学生说，字如其人，不是说看字就能知道一个人好不好，而是说，写字的时候，要像做人一样认真、诚实。}
+      - {speaker: yeqing, zh: 现在大家都用电脑和手机打字，很多人“提笔忘字”。您觉得书法会不会慢慢消失？}
+      - {speaker: wushifu, zh: 我倒不太担心。用手写字的人确实少了，可是喜欢书法的人反而多了。我的书法班里，有退休的老人，有上班族，还有几个外国留学生。很多人告诉我，他们每天对着电脑，压力很大，周末来写两个小时的字，心就静下来了。所以，对很多人来说，书法已经不只是写字的工具，而是一种艺术，一种生活方式。}
+      - {speaker: yeqing, zh: 最后，您对想学书法的外国朋友有什么建议？}
+      - {speaker: wushifu, zh: 不要怕写得不好。我的外国学生一开始拿笔都拿不稳，字写得歪歪扭扭的，可是他们看汉字的眼光很新鲜，有时候写出来的字反而很有创意。我建议先从楷书开始，每天写半个小时，坚持一年，一定会有进步。}
+      - {speaker: yeqing, zh: 谢谢吴先生！听众朋友们，我们下周再见。}
+    glosses:
+      - [听众, tīngzhòng, "listeners"]
+      - [收听, shōutīng, "to listen in"]
+      - [客厅, kètīng, "living room"]
+      - [主人, zhǔrén, "host; owner"]
+      - [磨墨, mó mò, "to grind ink"]
+      - [颜真卿, Yán Zhēnqīng, "Yan Zhenqing (709–785), calligrapher"]
+      - [进步, jìnbù, "progress"]
+      - [基础, jīchǔ, "foundation"]
+      - [形成, xíngchéng, "to form"]
+      - [字帖, zìtiè, "copybook (of model calligraphy)"]
+      - [一辈子, yíbèizi, "all one's life"]
+      - [字如其人, zì rú qí rén, "your handwriting is like you"]
+      - [道理, dàoli, "reason; truth"]
+      - [性格, xìnggé, "character; personality"]
+      - [硬, yìng, "hard; stiff"]
+      - [稳, wěn, "steady"]
+      - [人品, rénpǐn, "moral character"]
+      - [诚实, chéngshí, "honest"]
+      - [打字, dǎzì, "to type"]
+      - [提笔忘字, tí bǐ wàng zì, "forgetting how to write characters"]
+      - [消失, xiāoshī, "to disappear"]
+      - [反而, fǎn'ér, "on the contrary"]
+      - [上班族, shàngbānzú, "office workers"]
+      - [生活方式, shēnghuó fāngshì, "way of life"]
+      - [歪歪扭扭, wāiwāi niǔniǔ, "crooked; wobbly"]
+      - [眼光, yǎnguāng, "eye; way of seeing"]
+      - [坚持, jiānchí, "to keep at it"]
+    checked: [书房, 没意思, 古人, 了解, 多年, 历史, 担心, 新鲜, 放松]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: 吴先生是怎么开始学书法的？}
+        options: [他帮爷爷磨墨，看多了也想写, 他在学校上了书法课, 他在电视上看到了书法比赛]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Why does Mr Wu compare learning calligraphy to learning to speak?"}
+        options: [都要先模仿，才能慢慢有自己的风格, 都很容易, 都需要老师每天说话]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 吴先生完全同意“看字就能知道一个人好不好”。}
+        answer: false
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "Why does Mr Wu think calligraphy will not disappear?"}
+        options: [喜欢书法的人反而多了，很多人用它来放松, 电脑很快就会没有了, 学校规定每个人都要写]
+        answer: 0
+      - id: l1-q5
+        type: true_false
+        statement: {zh: 吴先生建议外国朋友先从草书开始学。}
+        answer: false
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 讲解《富春山居图》, en: "A gallery talk on Dwelling in the Fuchun Mountains"}
+    audio: l2.mp3
+    lines:
+      - {speaker: helaoshi, zh: 各位好，欢迎来到浙江省博物馆。今天我给大家介绍一幅很短、却很有名的画——《剩山图》。大家看，它只有五十多厘米长，画的是一座山、几棵树和一点儿水。为什么叫“剩山”呢？因为它本来只是一幅很长的画的开头部分，这幅长画就是元代大画家黄公望的《富春山居图》。}
+      - {speaker: helaoshi, zh: 黄公望五十岁左右才开始专心画画，七十多岁的时候，他住在离杭州不远的富春江边，每天在江边散步，观察山水的变化。大约从1347年开始，他花了三四年的时间，画了这幅六米多长的手卷。画里有连绵不断的山峰、弯弯曲曲的江水、安静的村子和小船，几乎全部是用水墨画的，色彩很少，线条却非常丰富。很多人认为，这是中国山水画里最好的作品之一，被称为“画中之兰亭”。}
+      - {speaker: helaoshi, zh: 这幅画后来经过了很多收藏家的手。到了明朝末年，一位叫吴洪裕的收藏家特别喜欢它，喜欢到什么程度呢？他临死的时候，竟然要家人把画烧了，给他陪葬。家人只好把画扔进了火里。幸好，他的侄子马上从火里把画救了出来，可是画已经被烧成了两段。前面短的一段，就是大家眼前的《剩山图》；后面长的一段，叫《无用师卷》。}
+      - {speaker: helaoshi, zh: 还有一个有意思的故事。清朝的乾隆皇帝非常喜欢书画。1745年，他得到了一幅《富春山居图》，非常高兴，在上面写了五十多处题字，还盖了很多印章，画上的空白几乎都被占满了。第二年，真正的《无用师卷》也被送进了宫里，可是乾隆却认为这幅是假的。其实，他喜欢的那一幅才是后人的仿作。由此可见，就算是皇帝，看画也会看错。}
+      - {speaker: helaoshi, zh: 二十世纪四十年代，《无用师卷》被带到了台湾，现在收藏在台北故宫博物院；《剩山图》则一直留在浙江。两段画分开了三百多年。2011年，《剩山图》被送到台北，两段画第一次在同一个展览里展出，当时吸引了很多观众。好，请大家走近一点儿，仔细看看画上的山石，看看黄公望是怎样用一层一层的墨画出山的层次来的。}
+    pinyin_overrides: {厘米长: lí mǐ cháng, 长画: cháng huà, 米多长: mǐ duō cháng, 后面长的: hòu miàn cháng de}
+    glosses:
+      - [浙江省博物馆, Zhèjiāng Shěng Bówùguǎn, "Zhejiang Provincial Museum"]
+      - [剩山图, Shèngshān Tú, "The Remaining Mountain"]
+      - [厘米, límǐ, "centimetre"]
+      - [黄公望, Huáng Gōngwàng, "Huang Gongwang (1269–1354)"]
+      - [富春山居图, Fùchūn Shān Jū Tú, "Dwelling in the Fuchun Mountains"]
+      - [富春江, Fùchūn Jiāng, "the Fuchun River"]
+      - [观察, guānchá, "to observe"]
+      - [手卷, shǒujuàn, "handscroll"]
+      - [连绵不断, liánmián búduàn, "continuous; unbroken"]
+      - [丰富, fēngfù, "rich"]
+      - [收藏家, shōucángjiā, "collector"]
+      - [吴洪裕, Wú Hóngyù, "Wu Hongyu (collector)"]
+      - [程度, chéngdù, "degree; extent"]
+      - [临死, línsǐ, "on one's deathbed"]
+      - [竟然, jìngrán, "actually (surprisingly)"]
+      - [陪葬, péizàng, "to be buried with the dead"]
+      - [扔, rēng, "to throw"]
+      - [幸好, xìnghǎo, "fortunately"]
+      - [侄子, zhízi, "nephew"]
+      - [救, jiù, "to rescue"]
+      - [段, duàn, "section"]
+      - [无用师卷, Wúyòngshī Juàn, "the Master Wuyong scroll"]
+      - [乾隆, Qiánlóng, "the Qianlong Emperor (r. 1735–1796)"]
+      - [占满, zhànmǎn, "to fill up"]
+      - [仿作, fǎngzuò, "imitation; copy"]
+      - [台北故宫博物院, Táiběi Gùgōng Bówùyuàn, "the National Palace Museum, Taipei"]
+      - [吸引, xīyǐn, "to attract"]
+      - [观众, guānzhòng, "visitors"]
+    checked: [弯弯曲曲, 几棵, 剩山, 开头, 在江, 山峰, 弯弯曲, 弯曲, 弯曲曲, 的江, 之兰亭, 明朝末, 多处, 还盖, 空白, 后人, 就算, 则一直, 多年, 同一, 展出, 走近, 仔细, 山石, 出山, 剩下, 它剪, 当成, 顺序, 排列]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: 《剩山图》为什么叫“剩山”？}
+        options: [它是一幅长画剩下的开头部分, 画家没有画完, 画里只有一座山剩下来了]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 黄公望画《富春山居图》的时候已经七十多岁了。}
+        answer: true
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "How did the scroll come to be in two pieces?"}
+        options: [收藏家临死时要烧掉它，侄子从火里救了出来, 皇帝把它剪开了, 战争的时候被分开了]
+        answer: 0
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "What mistake did the Qianlong Emperor make?"}
+        options: [他把仿作当成真的，把真的当成假的, 他把画烧了, 他把画送给了别人]
+        answer: 0
+      - id: l2-q5
+        type: sentence_order
+        prompt: {zh: 按照时间顺序排列。}
+        sentences: [黄公望画《富春山居图》, 画被烧成了两段, 乾隆皇帝得到了仿作, 两段画在台北一起展出]

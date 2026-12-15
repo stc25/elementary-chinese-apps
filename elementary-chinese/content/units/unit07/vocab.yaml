@@ -1,0 +1,421 @@
+# Unit 7 vocabulary: 64 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 社区和邻居, en: "Community and neighbours"}
+    words:
+      - word: 社区
+        pinyin: shèqū
+        pos: n.
+        en: (local) community; neighbourhood
+        example: {zh: 社区里经常组织老人参加活动。, en: "The community often organises activities for older people."}
+      - word: 居委会
+        pinyin: jūwěihuì
+        pos: n.
+        en: residents' committee
+        example: {zh: 有问题可以去居委会问问。, en: "If you have a problem, you can ask at the residents' committee."}
+      - word: 大爷
+        pinyin: dàye
+        pos: n.
+        en: uncle (polite term for an older man)
+        example: {zh: 周大爷在这个小区住了四十年。, en: "Old Mr Zhou has lived on this estate for forty years."}
+      - word: 大妈
+        pinyin: dàmā
+        pos: n.
+        en: auntie (polite term for an older woman)
+        example: {zh: 每天晚上，很多大妈在小区里跳舞。, en: "Every evening lots of older women dance on the estate."}
+      - word: 阿姨
+        pinyin: āyí
+        pos: n.
+        en: auntie (polite term for a woman of one's parents' age)
+        example: {zh: 王阿姨退休以前是小学老师。, en: "Auntie Wang was a primary-school teacher before she retired."}
+      - word: 叔叔
+        pinyin: shūshu
+        pos: n.
+        en: uncle (polite term for a man of one's parents' age)
+        example: {zh: 叔叔，请问居委会在哪儿？, en: "Excuse me, sir, where is the residents' committee?"}
+      - word: 老街坊
+        pinyin: lǎo jiēfang
+        pos: n.
+        en: old neighbours (who have lived near each other for a long time)
+        example: {zh: 周大爷每天跟老街坊们一起喝茶。, en: "Old Mr Zhou drinks tea with his old neighbours every day."}
+      - word: 热心
+        pinyin: rèxīn
+        pos: adj.
+        en: warm-hearted, enthusiastic, keen to help
+        example: {zh: 何主任很热心，谁有困难她都帮忙。, en: "Director He is very kind; she helps anyone who has a problem."}
+      - word: 善良
+        pinyin: shànliáng
+        pos: adj.
+        en: kind, good-hearted
+        example: {zh: 小区里的老人都很善良。, en: "The older people on the estate are all very kind."}
+      - word: 亲密
+        pinyin: qīnmì
+        pos: adj.
+        en: close, intimate
+        example: {zh: 那时候邻居的关系很亲密。, en: "In those days neighbours were very close."}
+      - word: 深厚
+        pinyin: shēnhòu
+        pos: adj.
+        en: deep, profound (feelings, friendship)
+        example: {zh: 他们几十年的感情非常深厚。, en: "Their friendship, decades old, runs very deep."}
+      - word: 关怀
+        pinyin: guānhuái
+        pos: v./n.
+        en: to show care for; care, concern
+        example: {zh: 社区很关怀一个人住的老人。, en: "The community takes good care of older people who live alone."}
+      - word: 慰问
+        pinyin: wèiwèn
+        pos: v.
+        en: to visit and comfort, to bring good wishes (to)
+        example: {zh: 过节的时候，居委会去慰问小区里的老人。, en: "At festivals the residents' committee visits older people on the estate with good wishes."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [社区, "community"]
+          - [居委会, "residents' committee"]
+          - [老街坊, "old neighbours"]
+          - [热心, "warm-hearted"]
+          - [亲密, "close"]
+          - [慰问, "to visit with good wishes"]
+      - id: v1-g1
+        type: gap_fill
+        text: "何主任非常{1}，过节的时候，她总是去{2}一个人住的老人。"
+        answers: {1: [热心], 2: [慰问, 看望]}
+        word_bank: [热心, 慰问, 深厚, 善良]
+
+  - id: v2
+    title: {zh: 过去和回忆, en: "The past and memories"}
+    words:
+      - word: 童年
+        pinyin: tóngnián
+        pos: n.
+        en: childhood
+        example: {zh: 他的童年是在运河边过的。, en: "He spent his childhood by the canal."}
+      - word: 青春
+        pinyin: qīngchūn
+        pos: n.
+        en: youth
+        example: {zh: 她把青春都给了这个工厂。, en: "She gave her youth to this factory."}
+      - word: 岁月
+        pinyin: suìyuè
+        pos: n.
+        en: years, time (as it passes)
+        example: {zh: 岁月过得真快，转眼就是四十年。, en: "The years go by so fast: forty years in the blink of an eye."}
+      - word: 时光
+        pinyin: shíguāng
+        pos: n.
+        en: time, days (of one's life)
+        example: {zh: 那是我一生中最快乐的时光。, en: "Those were the happiest days of my life."}
+      - word: 当年
+        pinyin: dāngnián
+        pos: n.
+        en: in those days, back then
+        example: {zh: 当年这里还没有高楼。, en: "Back then there were no tall buildings here."}
+      - word: 以往
+        pinyin: yǐwǎng
+        pos: n.
+        en: the past, previously
+        example: {zh: 跟以往相比，小区的老人多了很多。, en: "Compared with the past, there are many more older people on the estate."}
+      - word: 原先
+        pinyin: yuánxiān
+        pos: n./adv.
+        en: originally, formerly
+        example: {zh: 这里原先是一个工厂。, en: "This used to be a factory."}
+      - word: 先前
+        pinyin: xiānqián
+        pos: n.
+        en: before, previously
+        example: {zh: 先前住在这里的人大部分都搬走了。, en: "Most of the people who lived here before have moved away."}
+      - word: 早期
+        pinyin: zǎoqī
+        pos: n.
+        en: early period, early stage
+        example: {zh: 小区早期的居民都是工厂的工人。, en: "The estate's first residents were all factory workers."}
+      - word: 最初
+        pinyin: zuìchū
+        pos: n.
+        en: at first, initially
+        example: {zh: 最初，他不太习惯住在楼里。, en: "At first he wasn't used to living in a block of flats."}
+      - word: 回忆
+        pinyin: huíyì
+        pos: v./n.
+        en: to recall; memory, recollection
+        example: {zh: 周大爷回忆起了当年的生活。, en: "Old Mr Zhou recalled life back then."}
+      - word: 怀念
+        pinyin: huáiniàn
+        pos: v.
+        en: to miss, to remember fondly (the past, people)
+        example: {zh: 他很怀念以前和邻居在一起的时光。, en: "He misses the days he used to spend with his neighbours."}
+      - word: 记忆
+        pinyin: jìyì
+        pos: n./v.
+        en: memory; to remember
+        example: {zh: 这座桥留在了很多杭州人的记忆里。, en: "This bridge remains in the memories of many people from Hangzhou."}
+      - word: 艰苦
+        pinyin: jiānkǔ
+        pos: adj.
+        en: hard, harsh (conditions)
+        example: {zh: 当年的生活条件很艰苦，一家五口住一个房间。, en: "Living conditions back then were hard: a family of five lived in one room."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [童年, "childhood"]
+          - [青春, "youth"]
+          - [当年, "back then"]
+          - [原先, "originally"]
+          - [怀念, "to miss (the past)"]
+          - [艰苦, "hard (conditions)"]
+      - id: v2-g1
+        type: gap_fill
+        text: "周大爷{1}起了当年的生活。那时候条件很{2}，可是邻居关系很好。"
+        answers: {1: [回忆, 想], 2: [艰苦]}
+        word_bank: [回忆, 艰苦, 怀念, 岁月]
+
+  - id: v3
+    title: {zh: 家人和老人, en: "Family and older people"}
+    words:
+      - word: 老家
+        pinyin: lǎojiā
+        pos: n.
+        en: hometown, place one's family comes from
+        example: {zh: 周大爷的老家在杭州郊区。, en: "Old Mr Zhou's family comes from the outskirts of Hangzhou."}
+      - word: 长寿
+        pinyin: chángshòu
+        pos: adj.
+        en: long-lived
+        example: {zh: 这个小区有好几位九十多岁的长寿老人。, en: "There are several long-lived residents on this estate who are over ninety."}
+      - word: 孙子
+        pinyin: sūnzi
+        pos: n.
+        en: grandson (son's son)
+        example: {zh: 周末，孙子常常来看他。, en: "His grandson often comes to see him at weekends."}
+      - word: 孙女
+        pinyin: sūnnǚ
+        pos: n.
+        en: granddaughter (son's daughter)
+        example: {zh: 他的孙女在上海上大学。, en: "His granddaughter is at university in Shanghai."}
+      - word: 儿女
+        pinyin: érnǚ
+        pos: n.
+        en: sons and daughters, children
+        example: {zh: 儿女们都工作了，住在别的城市。, en: "His children have all grown up and work in other cities."}
+      - word: 辈
+        pinyin: bèi
+        pos: n.
+        en: generation
+        example: {zh: 他们一家三辈都住在这个小区。, en: "Three generations of the family live on this estate."}
+      - word: 一辈子
+        pinyin: yíbèizi
+        pos: n.
+        en: all one's life, a lifetime
+        example: {zh: 周大爷一辈子没离开过杭州。, en: "Old Mr Zhou has never left Hangzhou in his whole life."}
+      - word: 养老
+        pinyin: yǎnglǎo
+        pos: v.
+        en: to live in retirement; to care for the elderly
+        example: {zh: 很多老人希望在自己家里养老。, en: "Many older people want to spend their old age in their own homes."}
+      - word: 退休
+        pinyin: tuìxiū
+        pos: v.
+        en: to retire
+        example: {zh: 他退休已经十几年了。, en: "He retired more than ten years ago."}
+      - word: 陪
+        pinyin: péi
+        pos: v.
+        en: to keep someone company, to go with
+        example: {zh: 周末，女儿常常陪他去公园。, en: "At weekends his daughter often goes to the park with him."}
+      - word: 看望
+        pinyin: kànwàng
+        pos: v.
+        en: to visit (someone, especially an older or ill person)
+        example: {zh: 春节的时候，儿女们都回来看望他。, en: "At Spring Festival his children all come back to see him."}
+      - word: 胡子
+        pinyin: húzi
+        pos: n.
+        en: beard, moustache
+        example: {zh: 周大爷留着白胡子。, en: "Old Mr Zhou has a white beard."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [老家, "hometown"]
+          - [孙子, "grandson"]
+          - [一辈子, "all one's life"]
+          - [退休, "to retire"]
+          - [陪, "to keep company"]
+          - [看望, "to visit (an older person)"]
+      - id: v3-g1
+        type: gap_fill
+        text: "儿女们周末常常回来{1}他，{2}他去公园走走。"
+        answers: {1: [看望, 看], 2: [陪]}
+        word_bank: [看望, 陪, 养老, 退休]
+
+  - id: v4
+    title: {zh: 访谈, en: "Interviewing"}
+    words:
+      - word: 访谈
+        pinyin: fǎngtán
+        pos: n./v.
+        en: (research) interview; to interview
+        example: {zh: 每次访谈大概一个小时。, en: "Each interview takes about an hour."}
+      - word: 访谈提纲
+        pinyin: fǎngtán tígāng
+        pos: n.
+        en: interview guide
+        example: {zh: 访谈提纲一共有十个问题。, en: "The interview guide has ten questions in all."}
+      - word: 实地调研
+        pinyin: shídì diàoyán
+        pos: n.
+        en: fieldwork
+        example: {zh: 这个星期我们去小区做实地调研。, en: "This week we're doing fieldwork on the estate."}
+      - word: 知情同意
+        pinyin: zhīqíng tóngyì
+        pos: n.
+        en: informed consent
+        example: {zh: 访谈以前，一定要得到对方的知情同意。, en: "Before an interview, you must get the other person's informed consent."}
+      - word: 匿名
+        pinyin: nìmíng
+        pos: adj.
+        en: anonymous
+        example: {zh: 所有的访谈都是匿名的。, en: "All the interviews are anonymous."}
+      - word: 录音
+        pinyin: lùyīn
+        pos: n./v.
+        en: recording; to record (sound)
+        example: {zh: 我可以录音吗？录音只是为了做研究。, en: "May I record this? The recording will only be used for research."}
+      - word: 拜访
+        pinyin: bàifǎng
+        pos: v.
+        en: to pay a visit (polite)
+        example: {zh: 明天上午我们去拜访居委会的何主任。, en: "Tomorrow morning we're going to visit Director He at the residents' committee."}
+      - word: 打扰
+        pinyin: dǎrǎo
+        pos: v.
+        en: to disturb, to trouble
+        example: {zh: 不好意思，打扰您了。, en: "Sorry to bother you."}
+      - word: 耐心
+        pinyin: nàixīn
+        pos: adj./n.
+        en: patient; patience
+        example: {zh: 跟老人说话，要有耐心。, en: "When talking with older people, you need to be patient."}
+      - word: 尊重
+        pinyin: zūnzhòng
+        pos: v.
+        en: to respect
+        example: {zh: 我们要尊重每一位居民的意见。, en: "We must respect every resident's opinion."}
+      - word: 礼貌
+        pinyin: lǐmào
+        pos: n./adj.
+        en: politeness, manners; polite
+        example: {zh: 小莫说话很有礼貌，老人们都喜欢她。, en: "Xiao Mo speaks very politely; the older residents all like her."}
+      - word: 记载
+        pinyin: jìzǎi
+        pos: v./n.
+        en: to record (in writing); record
+        example: {zh: 这本书记载了运河边的生活。, en: "This book records life along the canal."}
+      - word: 描述
+        pinyin: miáoshù
+        pos: v./n.
+        en: to describe; description
+        example: {zh: 请您描述一下当年小区的样子。, en: "Could you describe what the estate was like back then?"}
+      - word: 偶然
+        pinyin: ǒurán
+        pos: adj./adv.
+        en: by chance; accidental
+        example: {zh: 我偶然在公园里认识了周大爷。, en: "I met Old Mr Zhou by chance in the park."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [访谈, "interview"]
+          - [匿名, "anonymous"]
+          - [录音, "recording"]
+          - [打扰, "to disturb"]
+          - [尊重, "to respect"]
+          - [描述, "to describe"]
+      - id: v4-g1
+        type: gap_fill
+        text: "访谈以前，要先说明访谈是{1}的，然后问对方：“我可以{2}吗？”"
+        answers: {1: [匿名], 2: [录音]}
+        word_bank: [匿名, 录音, 拜访, 偶然]
+
+  - id: v5
+    title: {zh: 性格和频率, en: "Character and how often"}
+    words:
+      - word: 脾气
+        pinyin: píqi
+        pos: n.
+        en: temper, temperament
+        example: {zh: 周大爷脾气很好，从来不生气。, en: "Old Mr Zhou is very good-tempered; he never gets angry."}
+      - word: 幽默
+        pinyin: yōumò
+        pos: adj./n.
+        en: humorous; humour
+        example: {zh: 他说话很幽默，大家都喜欢听。, en: "He talks with a lot of humour, and everyone likes listening to him."}
+      - word: 依旧
+        pinyin: yījiù
+        pos: adv.
+        en: still, as before
+        example: {zh: 四十年过去了，那棵大树依旧在那儿。, en: "Forty years on, that big tree is still there."}
+      - word: 仍旧
+        pinyin: réngjiù
+        pos: adv.
+        en: still, as before (formal)
+        example: {zh: 很多老人仍旧住在原来的房子里。, en: "Many older people still live in their original flats."}
+      - word: 一向
+        pinyin: yíxiàng
+        pos: adv.
+        en: always, all along (habitually)
+        example: {zh: 周大爷一向起得很早。, en: "Old Mr Zhou has always got up early."}
+      - word: 时常
+        pinyin: shícháng
+        pos: adv.
+        en: often, frequently
+        example: {zh: 他时常想起童年的事情。, en: "He often thinks about his childhood."}
+      - word: 不时
+        pinyin: bùshí
+        pos: adv.
+        en: from time to time, every now and then
+        example: {zh: 他说话的时候，不时看看外面的大树。, en: "As he talked, he glanced every now and then at the big tree outside the window."}
+      - word: 一再
+        pinyin: yízài
+        pos: adv.
+        en: again and again, repeatedly
+        example: {zh: 访谈结束以后，她一再表示感谢。, en: "After the interview she thanked him again and again."}
+      - word: 再三
+        pinyin: zàisān
+        pos: adv.
+        en: over and over again, repeatedly
+        example: {zh: 她再三说明，录音只是为了做研究。, en: "She explained repeatedly that the recording would only be used for research."}
+      - word: 的确
+        pinyin: díquè
+        pos: adv.
+        en: indeed, really
+        example: {zh: 小区的变化的确很大。, en: "The estate really has changed a lot."}
+      - word: 究竟
+        pinyin: jiūjìng
+        pos: adv.
+        en: exactly, after all (in questions)
+        example: {zh: 老人们究竟需要什么？我们得问问他们。, en: "What exactly do the older residents need? We have to ask them."}
+    exercises:
+      - id: v5-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [脾气, "temper"]
+          - [幽默, "humorous"]
+          - [依旧, "still, as before"]
+          - [时常, "often"]
+          - [一再, "again and again"]
+          - [的确, "indeed"]
+      - id: v5-g1
+        type: gap_fill
+        text: "周大爷说话很{1}，{2}都很好，从来不生气。"
+        answers: {1: [幽默], 2: [脾气]}
+        word_bank: [幽默, 脾气, 礼貌, 耐心]

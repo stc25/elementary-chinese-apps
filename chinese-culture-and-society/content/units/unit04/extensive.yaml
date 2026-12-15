@@ -1,0 +1,56 @@
+texts:
+  - id: x1
+    kind: narrative
+    title: {zh: 回家过年, en: "Going home for the New Year"}
+    lines:
+      - zh: 每年春节前，我都要从上海回老家。我的老家在浙江西北部的山里，是一个只有两百来户人家的小村子。以前回一趟家要花一整天：先坐火车，再坐长途汽车，最后还要走一个多小时的山路。现在有了高铁，从上海出发，三个小时就到家了。
+      - zh: 小时候，村子里很热闹。夏天，孩子们在河里游泳、抓鱼；秋天，大人们在田里收稻子。可是那时候，村里的生活也很苦。路是土路，一下雨就全是泥；为了多挣点儿钱，村子附近开了几家石头厂，河水被污染了，山上的树也越来越少。
+      - zh: 我上中学的时候，村里的年轻人一个一个地离开了，去城里打工、上学，我也是其中之一。慢慢地，村子变得很安静，只剩下老人和孩子。每次过完年要走的时候，奶奶总是站在村口，看着我上车，一直到车开远了，还不肯回去。
+      - zh: 大概十五年前，村里发生了很大的变化。县里决定关掉那几家石头厂，治理污水，在山上重新种树。一开始，很多村民不理解：工厂关了，钱从哪儿来？村委会的墙上写着一句话：“绿水青山就是金山银山。”当时很多人不相信。
+      - zh: 可是几年以后，河水又变清了，山也变绿了。城里人开始周末开车来村里玩，看山、喝茶、吃农家菜。有的村民把自己的房子改成了民宿，有的卖起了茶叶和竹笋。生态好了，村民的收入也提高了。我的表哥原来在宁波的工厂里打工，五年前回到村里，现在开了一家民宿，生意很好。
+      - zh: 今年回家，我看到村里修了新的路灯，还有一个小小的图书馆。可是我也发现，村里的小学已经关了，孩子们都去镇上读书了。奶奶前年去世了，村口再也没有人等我回家。
+      - zh: 晚上，我一个人走到河边。河水还是那么清，可是小时候一起游泳的朋友们，现在都在不同的城市里生活。我突然明白了什么是乡愁：它不只是怀念一个地方，更是怀念一段再也回不去的时光。不过，看着村里的新变化，我也相信，乡村不一定只有过去，它也会有自己的未来。
+    glosses:
+      - [户, hù, "household (measure word)"]
+      - [长途汽车, chángtú qìchē, "long-distance bus"]
+      - [抓, zhuā, "to catch"]
+      - [田, tián, "field"]
+      - [稻子, dàozi, "rice (the plant)"]
+      - [泥, ní, "mud"]
+      - [挣钱, zhèngqián, "to earn money"]
+      - [石头厂, shítou chǎng, "quarry; stone works"]
+      - [其中之一, qízhōng zhī yī, "one of them"]
+      - [剩下, shèngxià, "to be left"]
+      - [不肯, bù kěn, "to be unwilling"]
+      - [县, xiàn, "county"]
+      - [村民, cūnmín, "villager"]
+      - [村委会, cūnwěihuì, "village committee"]
+      - [农家菜, nóngjiācài, "farmhouse cooking"]
+      - [民宿, mínsù, "homestay; guesthouse"]
+      - [竹笋, zhúsǔn, "bamboo shoot"]
+      - [收入, shōurù, "income"]
+      - [表哥, biǎogē, "(older) cousin"]
+      - [镇, zhèn, "small town"]
+      - [去世, qùshì, "to pass away"]
+      - [时光, shíguāng, "time; days (of one's life)"]
+      - [未来, wèilái, "future"]
+    checked: [五年前, 那么清, 一句话, 不理解, 两百来户, 人家, 挣点儿钱, 关掉, 再也, 城里, 山路, 十五年前, 更是, 变清, 热闹, 来村里玩, 老家, 一趟, 路灯, 附近]
+    exercises:
+      - id: x1-q1
+        type: multiple_choice
+        prompt: {en: "How has the journey home changed?"}
+        options: [有了高铁，三个小时就到家了, 现在要花一整天, 现在只能走山路]
+        answer: 0
+      - id: x1-q2
+        type: sentence_order
+        prompt: {en: "Put the changes in the village in order."}
+        sentences: [村子附近开了石头厂，河水被污染了, 年轻人一个一个地离开了村子, 县里关掉了石头厂，重新种树, 城里人来村里玩，村民开了民宿]
+      - id: x1-q3
+        type: true_false
+        statement: {zh: 刚关掉工厂的时候，所有的村民都很支持。}
+        answer: false
+      - id: x1-q4
+        type: multiple_choice
+        prompt: {en: "What does the writer understand 乡愁 to be?"}
+        options: [怀念一个地方，也怀念再也回不去的时光, 不喜欢城市的生活, 想回村里开民宿]
+        answer: 0

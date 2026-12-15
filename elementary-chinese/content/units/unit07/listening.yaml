@@ -1,0 +1,127 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 周大爷的故事, en: "Old Mr Zhou's story"}
+    lines:
+      - {speaker: zhou, zh: 我是一九八六年搬来的。那时候我在运河机械厂上班，厂里分给我一套房子，一室一厅，三十多平方。你们别小看这三十平方，当年能住进楼房，大家都羡慕得不得了！}
+      - {speaker: alex, zh: 那时候小区是什么样子的？}
+      - {speaker: zhou, zh: 小区刚建好，一共十二座楼，住的都是我们厂的工人。早上大家一起骑自行车去上班，晚上回来，楼下全是孩子，热闹极了。谁家有事，喊一声，邻居就都来了。我们家孩子小的时候，时常在隔壁吃饭。}
+      - {speaker: alex, zh: 后来呢？您说下去。}
+      - {speaker: zhou, zh: 九十年代末，工厂关了，好多人去外地打工，有的买了新房子，就搬走了。孩子们长大了，也都住到外面去了。我儿子在滨江，女儿在上海。}
+      - {speaker: alex, zh: 您没想过搬走吗？}
+      - {speaker: zhou, zh: 想过。儿子一再让我搬去跟他住，可是我舍不得这儿，这里有我一辈子的记忆。再说，老街坊都在这儿，每天下下棋、说说话，多好！}
+      - {speaker: linxiao, zh: 现在住在这儿，有什么不方便的地方吗？}
+      - {speaker: zhou, zh: 最大的问题是上楼。我住五楼，没有电梯。老伴儿腿不好，一个月也下不了几次楼。还有，楼太旧了，下雨天墙上时常漏水。}
+      - {speaker: alex, zh: 要是小区改造，您最希望改什么？}
+      - {speaker: zhou, zh: 当然是装电梯！不过装电梯得一楼、二楼的邻居也同意。这个究竟怎么商量，你们研究研究吧！}
+    glosses:
+      - [机械厂, jīxièchǎng, machinery factory]
+      - [厂, chǎng, factory]
+      - [分, fēn, to allocate (housing)]
+      - [一室一厅, yí shì yì tīng, one bedroom and a living room]
+      - [楼房, lóufáng, block of flats]
+      - [小看, xiǎokàn, to look down on; underestimate]
+      - [羡慕, xiànmù, to envy]
+      - [不得了, bùdéliǎo, extremely]
+      - [工人, gōngrén, worker]
+      - [热闹, rènao, lively]
+      - [喊, hǎn, to shout]
+      - [一声, yì shēng, (give) a shout]
+      - [年代, niándài, decade]
+      - [末, mò, end]
+      - [关, guān, to close down]
+      - [外地, wàidì, other parts of the country]
+      - [打工, dǎgōng, to work (as a labourer)]
+      - [舍不得, shěbude, to be reluctant to leave]
+      - [下棋, xiàqí, to play chess]
+      - [再说, zàishuō, besides]
+      - [老伴儿, lǎobànr, (elderly) husband or wife]
+      - [腿, tuǐ, leg]
+      - [墙, qiáng, wall]
+      - [改造, gǎizào, renewal]
+      - [装, zhuāng, to install]
+    checked: [上楼, 下楼]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "When did Old Mr Zhou move to the estate?"}
+        options: [一九八六年, 一九九六年, 一九七六年]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "How big was his flat?"}
+        options: [三十多平方, 七十平方, 一百平方]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 当年小区里住的都是一个工厂的工人。}
+        answer: true
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "Why did many people move away in the late 1990s?"}
+        options: [工厂关了, 小区要改造, 房租太贵了]
+        answer: 0
+      - id: l1-q5
+        type: true_false
+        statement: {zh: 周大爷的儿子希望他搬去一起住。}
+        answer: true
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {en: "What is his biggest problem now?"}
+        options: [住五楼，没有电梯, 邻居太吵, 离医院太远]
+        answer: 0
+      - id: l1-q7
+        type: multiple_choice
+        prompt: {en: "What does he say must happen before a lift can be installed?"}
+        options: [一楼、二楼的邻居也要同意, 儿子要出钱, 居委会要开会]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 在居委会, en: "At the residents' committee"}
+    lines:
+      - {speaker: he, zh: 你们就是运河大学的老师吧？欢迎欢迎！陈教授上个星期已经跟我联系过了。}
+      - {speaker: alex, zh: 何主任，您好！打扰您了。我们想在小区里做一些访谈，了解居民的生活和想法。}
+      - {speaker: he, zh: 没问题，我们居委会一向支持这样的研究。小区里一共有六百多户，六十岁以上的老人占了三分之一。}
+      - {speaker: linxiao, zh: 您觉得我们先访谈哪些居民比较好？}
+      - {speaker: he, zh: 我建议你们先找周大爷。他在小区住了四十年，脾气好，又热心，大家都认识他。从他那儿开始，别的老人也会愿意跟你们谈。}
+      - {speaker: alex, zh: 太好了。访谈的时候，有什么需要注意的吗？}
+      - {speaker: he, zh: 老人说话慢，有时候一件事要说好几遍，你们得耐心一点。还有，中午很多老人要睡午觉，最好上午来。}
+      - {speaker: alex, zh: 明白了。我们也会再三说明，访谈是匿名的。}
+      - {speaker: he, zh: 好。对了，这个星期天是重阳节，居委会要去慰问长寿老人。你们愿意的话，可以一起去。}
+      - {speaker: linxiao, zh: 那太好了，我们一定来！}
+    glosses:
+      - [了解, liǎojiě, to find out about]
+      - [支持, zhīchí, to support]
+      - [户, hù, household]
+      - [占, zhàn, to make up (a proportion)]
+      - [愿意, yuànyì, to be willing]
+      - [睡午觉, shuì wǔjiào, to take an afternoon nap]
+      - [重阳节, Chóngyángjié, Double Ninth Festival]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: true_false
+        statement: {zh: 陈教授已经跟何主任联系过了。}
+        answer: true
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "What proportion of residents are over sixty?"}
+        options: [三分之一, 一半, 四分之一]
+        answer: 0
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "Why does Director He suggest starting with Old Mr Zhou?"}
+        options: [大家都认识他，别的老人也会愿意谈, 他是居委会的主任, 他住得离居委会最近]
+        answer: 0
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "When is the best time to visit older residents?"}
+        options: [上午, 中午, 晚上]
+        answer: 0
+      - id: l2-q5
+        type: true_false
+        statement: {zh: 重阳节那天，居委会要请老人们吃饭。}
+        answer: false
+        explanation: {en: "The committee is going to visit (慰问) the long-lived residents; a meal isn't mentioned."}

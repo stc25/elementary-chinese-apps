@@ -1,0 +1,182 @@
+points:
+  - code: 五34
+    title: {zh: 趋向补语（4）：表示时间, en: "Direction complements (4): starting and continuing"}
+    structure: verb + 起来 (start) ｜ verb + 下去 (go on) ｜ verb + 下来 (from then until now)
+    explanation: |
+      「起来」, 「下去」 and 「下来」 can describe **time** rather than direction:
+
+      - verb + 「起来」: something **starts** and carries on. 「说起当年，他的话就多起来了。」 (When he got
+        on to the old days, he started talking a lot.) 「两个人聊起来了。」
+      - verb + 「下去」: something **continues** from now on. 「您说下去，我在听。」 (Please go on, I'm
+        listening.) 「这个调研我们要做下去。」
+      - verb + 「下来」: something has continued **from the past up to now**, or has been kept. 「这些老
+        习惯一直保留下来了。」 「他在这个小区住下来，一住就是四十年。」
+
+      「您说下去」 and 「后来呢？」 are very useful in an interview to keep someone talking.
+    examples:
+      - {zh: 说起当年的生活，周大爷的话就多起来了。, en: "When he got on to life back then, Old Mr Zhou started talking a lot."}
+      - {zh: 您说下去，我们都在听。, en: "Please go on; we're all listening."}
+      - {zh: 很多老习惯都一直保留下来了。, en: "Many old habits have been kept up to the present day."}
+    exercises:
+      - id: g-五34-p1
+        type: gap_fill
+        text: "您说{1}，后来呢？"
+        answers: {1: [下去]}
+        word_bank: [下去, 起来, 下来]
+      - id: g-五34-p2
+        type: gap_fill
+        text: "说起童年，周大爷就笑{1}了。"
+        answers: {1: [起来]}
+        word_bank: [起来, 下去, 下来]
+      - id: g-五34-p3
+        type: multiple_choice
+        prompt: {en: "What does 这个传统一直保留下来了 mean?"}
+        options: ["This tradition has been kept up until now.", "This tradition is about to start.", "This tradition will continue in future."]
+        answer: 0
+
+  - code: 五05
+    title: {zh: 一向、依旧、仍旧、时常、不时, en: "一向, 依旧, 仍旧, 时常, 不时: always, still, often"}
+    structure: subject + 一向 / 依旧 / 仍旧 / 时常 / 不时 + verb phrase
+    explanation: |
+      Five time adverbs that are useful when someone talks about their life:
+
+      - 「一向」 *always, all along*: a habit or quality that has never changed. 「周大爷一向起得很早。」
+      - 「依旧」 and 「仍旧」 *still, as before*: something hasn't changed **although time has passed**.
+        「四十年过去了，他依旧住在这里。」 「仍旧」 is a little more formal.
+      - 「时常」 *often*: like 「常常」, a bit more literary. 「他时常想起童年。」
+      - 「不时」 *every now and then*: repeated but irregular, often during one situation. 「他说话的时候，
+        不时看看外面的大树。」
+
+      Like other adverbs, they all go **before the verb**.
+    examples:
+      - {zh: 周大爷一向起得很早，六点就到公园了。, en: "Old Mr Zhou has always got up early; he's in the park by six."}
+      - {zh: 四十年过去了，他依旧住在这个小区。, en: "Forty years on, he still lives on this estate."}
+      - {zh: 退休以后，他时常回工厂看看老同事。, en: "Since retiring he often goes back to the factory to see his old colleagues."}
+    exercises:
+      - id: g-五05-p1
+        type: gap_fill
+        text: "四十年过去了，那棵大树{1}在那儿。"
+        answers: {1: [依旧, 仍旧, 还]}
+        word_bank: [依旧, 一向, 不时]
+      - id: g-五05-p2
+        type: gap_fill
+        text: "周大爷{1}脾气很好，从来不生气。"
+        answers: {1: [一向]}
+        word_bank: [一向, 依旧, 不时]
+      - id: g-五05-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence means 'He glanced at his watch every now and then while talking'?"}
+        options: [他说话的时候，不时看看手表。, 他说话的时候，一向看看手表。, 他说话的时候，依旧看看手表。]
+        answer: 0
+
+  - code: 四08
+    title: {zh: 一再、再三, en: "一再, 再三: again and again"}
+    structure: 一再 + verb ｜ 再三 + verb ｜ verb + 再三
+    explanation: |
+      Both mean *repeatedly, again and again*, usually for saying, asking, thanking or explaining:
+
+      - 「她再三说明，访谈是匿名的。」 (She explained repeatedly that the interview was anonymous.)
+      - 「访谈结束以后，她一再表示感谢。」
+
+      Both can go before the verb. 「再三」 can also come after a few verbs such as 「考虑」:
+      「考虑再三」 (after thinking it over carefully). 「一再」 often suggests that something keeps
+      happening although it shouldn't: 「会议一再推迟」 (the meeting was postponed again and again).
+    examples:
+      - {zh: 她再三说明，录音只是为了做研究。, en: "She explained over and over that the recording was only for research."}
+      - {zh: 访谈结束以后，Alex一再感谢周大爷。, en: "After the interview, Alex thanked Old Mr Zhou again and again."}
+      - {zh: 考虑再三，周大爷同意了访谈。, en: "After thinking it over carefully, Old Mr Zhou agreed to the interview."}
+    exercises:
+      - id: g-四08-p1
+        type: word_order
+        tokens: [她, 再三, 说明, 访谈, 是, 匿名的]
+        translation: {en: "She explained repeatedly that the interview was anonymous."}
+      - id: g-四08-p2
+        type: gap_fill
+        text: "考虑{1}，周大爷同意了访谈。"
+        answers: {1: [再三]}
+        word_bank: [再三, 一再, 一向]
+
+  - code: 五26
+    title: {zh: 从……来看, en: "从……来看: judging from, from the point of view of"}
+    structure: 从 + evidence / point of view + 来看，conclusion
+    explanation: |
+      「从……来看」 introduces the **evidence** or **angle** on which a conclusion is based. It is very common
+      in research and discussion:
+
+      - 「从访谈的情况来看，老人最需要的是电梯。」 (Judging from the interviews, what older people need
+        most is a lift.)
+      - 「从居民的角度来看，……」 (From the residents' point of view, …)
+
+      The 「从……来看」 phrase comes first, followed by a comma and the conclusion. 「来」 can be left out:
+      「从这一点看」. Compare 「根据」 (四17), which gives the basis of an action rather than of a judgement.
+    examples:
+      - {zh: 从访谈的情况来看，老人最需要的是电梯。, en: "Judging from the interviews, what the older residents need most is a lift."}
+      - {zh: 从居民的角度来看，最重要的是生活方便。, en: "From the residents' point of view, the most important thing is everyday convenience."}
+      - {zh: 从以往的经验来看，老人一般愿意接受访谈。, en: "Judging from past experience, older people are usually willing to be interviewed."}
+    exercises:
+      - id: g-五26-p1
+        type: gap_fill
+        text: "{1}访谈的情况{2}，老人最需要的是电梯。"
+        answers: {1: [从], 2: [来看, 看]}
+        word_bank: [从, 来看, 根据, 以来]
+      - id: g-五26-p2
+        type: word_order
+        tokens: [从, 居民的, 角度, 来看, 最重要的, 是, 生活方便]
+        translation: {en: "From the residents' point of view, the most important thing is everyday convenience."}
+
+  - code: 四12
+    title: {zh: 的确、究竟, en: "的确, 究竟: indeed; exactly (in questions)"}
+    structure: subject + 的确 + verb / adjective ｜ 究竟 + question
+    explanation: |
+      - 「的确」 *indeed, really* confirms that something is true, often agreeing with what someone has
+        said: 「小区的变化的确很大。」 (The estate really has changed a lot.) 「的确是这样。」 (That's
+        quite true.)
+      - 「究竟」 *exactly, after all* strengthens a **question** when you really want to know the answer:
+        「老人们究竟需要什么？」 (What exactly do older people need?) It cannot be used with 「吗」; use it
+        with question words or A-not-A: 「你究竟去不去？」
+
+      In speech, 「到底」 is more common than 「究竟」.
+    examples:
+      - {zh: 您说得对，小区的变化的确很大。, en: "You're right: the estate really has changed a lot."}
+      - {zh: 老人们究竟需要什么？我们得问问他们。, en: "What exactly do the older residents need? We have to ask them."}
+      - {zh: 这个问题的确不好回答。, en: "This question really isn't easy to answer."}
+    exercises:
+      - id: g-四12-p1
+        type: gap_fill
+        text: "老人们{1}需要什么？我们得问问他们。"
+        answers: {1: [究竟, 到底]}
+        word_bank: [究竟, 的确, 一向]
+      - id: g-四12-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [你究竟去不去？, 你究竟去吗？, 你去究竟吗？]
+        answer: 0
+        explanation: {en: "究竟 goes with question words or A-not-A questions, not with 吗."}
+      - id: g-四12-p3
+        type: gap_fill
+        text: "您说得对，这一带的变化{1}很大。"
+        answers: {1: [的确, 确实]}
+        word_bank: [的确, 究竟, 再三]
+
+reviews:
+  - code: 三14
+    note: |
+      Time adverbs you know: 「本来」 (originally), 「曾经」 (once, at one time), 「从来」 (ever, always,
+      with a negative: 「从来没……」), 「始终」 (from start to finish), 「早已」 (long since).
+    examples:
+      - {zh: 这里本来是一个工厂。, en: "This was originally a factory."}
+      - {zh: 周大爷从来没离开过杭州。, en: "Old Mr Zhou has never left Hangzhou."}
+  - code: 三21
+    note: |
+      「自从……（以后），……」: *since …*, for an event that started a change. Compare 「（自）……以来」 from
+      Unit 6.
+    examples:
+      - {zh: 自从退休以后，他每天都去公园。, en: "Since retiring, he has gone to the park every day."}
+      - {zh: 自从儿女搬走了，家里就安静多了。, en: "Since his children moved out, it's been much quieter at home."}
+  - code: 二71
+    note: |
+      「过」 for experience: 「您以前做过什么工作？」 Negate with 「没」: 「我没去过北京。」 It is the key
+      structure for asking about someone's life.
+    examples:
+      - {zh: 您以前在哪儿工作过？, en: "Where did you work before?"}
+      - {zh: 我一辈子没上过电视。, en: "I've never been on television in my life."}

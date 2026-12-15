@@ -1,0 +1,333 @@
+# Unit 1 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 规定和禁止, en: "Rules and prohibitions"}
+    words:
+      - {word: 禁止, pinyin: jìnzhǐ, pos: v., en: "to prohibit; it is forbidden to",
+         example: {zh: 地铁里禁止吃东西。, en: "Eating is prohibited on the underground."}}
+      - {word: 遵守, pinyin: zūnshǒu, pos: v., en: "to observe, to abide by (rules, laws)",
+         example: {zh: 请大家遵守图书馆的规定。, en: "Please observe the library rules."}}
+      - {word: 违反, pinyin: wéifǎn, pos: v., en: "to violate, to break (a rule, a law)",
+         example: {zh: 违反规定的人要交罚款。, en: "Anyone who breaks the rules has to pay a fine."}}
+      - {word: 违规, pinyin: wéiguī, pos: v., en: "to break the rules; against the rules",
+         example: {zh: 这里违规停车的人很多。, en: "Many people park here against the rules."}}
+      - {word: 罚款, pinyin: fákuǎn, pos: "n./v.", en: "fine; to fine",
+         example: {zh: 在这里吸烟会被罚款两百元。, en: "Smoking here can get you a fine of 200 yuan."}}
+      - {word: 处罚, pinyin: chǔfá, pos: "v./n.", en: "to punish; penalty",
+         example: {zh: 违反规定的人会被处罚。, en: "People who break the rules will be punished."}}
+      - {word: 严格, pinyin: yángé, pos: adj., en: "strict",
+         example: {zh: 学校对考试的要求非常严格。, en: "The university is very strict about examinations."}}
+      - {word: 一律, pinyin: yīlǜ, pos: adv., en: "all, without exception (in rules)",
+         example: {zh: 图书馆里一律不能吃东西。, en: "Eating is not allowed anywhere in the library, without exception."}}
+      - {word: 凡是, pinyin: fánshì, pos: adv., en: "every, all (… without exception)",
+         example: {zh: 凡是来图书馆的人，都要遵守这里的规定。, en: "Everyone who comes to the library must observe its rules."}}
+      - {word: 允许, pinyin: yǔnxǔ, pos: v., en: "to allow, to permit",
+         example: {zh: 这个公园不允许带狗进入。, en: "Dogs are not allowed in this park."}}
+      - {word: 许可, pinyin: xǔkě, pos: "v./n.", en: "to permit; permission, licence",
+         example: {zh: 没有许可，不能进入这个地方。, en: "You may not enter this place without permission."}}
+      - {word: 监督, pinyin: jiāndū, pos: "v./n.", en: "to supervise, to monitor; supervision",
+         example: {zh: 欢迎市民监督我们的工作。, en: "We welcome the public's oversight of our work."}}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [禁止, "to prohibit"]
+          - [遵守, "to observe (rules)"]
+          - [违反, "to break (a rule)"]
+          - [罚款, "a fine"]
+          - [允许, "to allow"]
+          - [一律, "without exception"]
+      - id: v1-q2
+        type: multiple_choice
+        prompt: {en: "A sign says 违者罚款. What does it mean?"}
+        options: ["Offenders will be fined.", "Visitors are welcome.", "Payment at the counter."]
+        answer: 0
+        explanation: {en: "「违者」 = 违反规定的人 (those who break the rule); 「罚款」 = a fine."}
+
+  - id: v2
+    title: {zh: 通知和公告, en: "Notices and announcements"}
+    words:
+      - {word: 公告, pinyin: gōnggào, pos: n., en: "public notice, announcement",
+         example: {zh: 学校网站上有一个新公告。, en: "There is a new announcement on the university website."}}
+      - {word: 启事, pinyin: qǐshì, pos: n., en: "notice (put up by a person or office: lost and found, wanted…)",
+         example: {zh: 门口有一张启事，有人在找他的小狗。, en: "There's a notice by the door: someone is looking for their dog."}}
+      - {word: 营业, pinyin: yíngyè, pos: v., en: "to do business, to be open (of a shop, bank, office)",
+         example: {zh: 这家店晚上十点以后不营业。, en: "This shop is not open after 10 p.m."}}
+      - {word: 暂停, pinyin: zàntíng, pos: v., en: "to suspend, to stop for a while",
+         example: {zh: 因为天气不好，比赛暂停了。, en: "The match was suspended because of the bad weather."}}
+      - {word: 维修, pinyin: wéixiū, pos: v., en: "to repair, to maintain (buildings, machines)",
+         example: {zh: 图书馆的空调正在维修。, en: "The library's air conditioning is being repaired."}}
+      - {word: 临时, pinyin: línshí, pos: "adj./adv.", en: "temporary; at short notice",
+         example: {zh: 会议临时改到了下午三点。, en: "The meeting has been moved to 3 p.m. at short notice."}}
+      - {word: 期间, pinyin: qījiān, pos: n., en: "period; during (… 期间)",
+         example: {zh: 放假期间，图书馆只开半天。, en: "During the holidays the library is open for half a day only."}}
+      - {word: 截止, pinyin: jiézhǐ, pos: v., en: "to close, to end (of a deadline)",
+         example: {zh: 报名五月十日截止。, en: "Registration closes on 10 May."}}
+      - {word: 登记, pinyin: dēngjì, pos: v., en: "to register, to sign in",
+         example: {zh: 不是这里的学生，请在门口登记。, en: "If you are not a student here, please sign in at the entrance."}}
+      - {word: 办事处, pinyin: bànshìchù, pos: n., en: "office (of an organisation), agency",
+         example: {zh: 这个办事处周末不开门。, en: "This office is closed at the weekend."}}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [营业, "to be open (for business)"]
+          - [暂停, "to suspend"]
+          - [维修, "to repair"]
+          - [截止, "to close (of a deadline)"]
+          - [登记, "to register"]
+      - id: v2-q2
+        type: gap_fill
+        prompt: {en: "Choose the word that fits."}
+        text: "图书馆的空调正在{1}。"
+        answers: {1: [维修]}
+        word_bank: [维修, 营业, 登记]
+
+  - id: v3
+    title: {zh: 社区和公共设施, en: "Neighbourhoods and public facilities"}
+    words:
+      - {word: 社区, pinyin: shèqū, pos: n., en: "community; residential neighbourhood",
+         example: {zh: 我们社区有一个很大的公园。, en: "There is a big park in our neighbourhood."}}
+      - {word: 居民, pinyin: jūmín, pos: n., en: "resident, inhabitant",
+         example: {zh: 这个社区的居民很多是老人。, en: "Many residents of this neighbourhood are elderly."}}
+      - {word: 物业, pinyin: wùyè, pos: n., en: "property management (company or office)",
+         example: {zh: 家里的灯坏了，可以找物业。, en: "If a light at home stops working, you can call property management."}}
+      - {word: 设施, pinyin: shèshī, pos: n., en: "facilities",
+         example: {zh: 这个公园的设施很新。, en: "The facilities in this park are very new."}}
+      - {word: 维护, pinyin: wéihù, pos: v., en: "to maintain, to uphold, to safeguard",
+         example: {zh: 维护公共秩序是每个人的事。, en: "Keeping public order is everyone's business."}}
+      - {word: 爱护, pinyin: àihù, pos: v., en: "to take good care of, to protect",
+         example: {zh: 请爱护花草。, en: "Please take care of the plants (keep off the grass)."}}
+      - {word: 损害, pinyin: sǔnhài, pos: v., en: "to damage, to harm (health, interests)",
+         example: {zh: 吸烟损害健康。, en: "Smoking damages your health."}}
+      - {word: 赔偿, pinyin: péicháng, pos: "v./n.", en: "to compensate, to pay for (damage); compensation",
+         example: {zh: 借的书坏了，要赔偿。, en: "If a borrowed book is damaged, you must pay for it."}}
+      - {word: 垃圾, pinyin: lājī, pos: n., en: "rubbish, waste",
+         example: {zh: 请把垃圾带走。, en: "Please take your rubbish with you."}}
+      - {word: 回收, pinyin: huíshōu, pos: v., en: "to recycle; to collect back",
+         example: {zh: 这些旧书可以回收。, en: "These old books can be recycled."}}
+      - {word: 分类, pinyin: fēnlèi, pos: "v./n.", en: "to sort, to classify; classification",
+         example: {zh: 在这个城市，垃圾要分类。, en: "In this city, rubbish has to be sorted."}}
+      - {word: 共享, pinyin: gòngxiǎng, pos: v., en: "to share (resources); shared",
+         example: {zh: 现在很多人骑共享自行车上班。, en: "Many people now ride shared bikes to work."}}
+      - {word: 厕所, pinyin: cèsuǒ, pos: n., en: "toilet",
+         example: {zh: 公共厕所在公园的东门旁边。, en: "The public toilets are next to the east gate of the park."}}
+      - {word: 吸烟, pinyin: xīyān, pos: v., en: "to smoke (written; spoken 抽烟)",
+         example: {zh: 楼里禁止吸烟。, en: "Smoking is prohibited in the building."}}
+      - {word: 宠物, pinyin: chǒngwù, pos: n., en: "pet",
+         example: {zh: 宠物不能进入超市。, en: "Pets may not enter the supermarket."}}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [居民, "resident"]
+          - [物业, "property management"]
+          - [设施, "facilities"]
+          - [回收, "to recycle"]
+          - [宠物, "pet"]
+          - [赔偿, "to pay for (damage)"]
+      - id: v3-q2
+        type: multiple_choice
+        prompt: {en: "A sign in a park says 爱护花草. What should you do?"}
+        options: ["Keep off the plants and don't damage them.", "Buy flowers here.", "Water the plants."]
+        answer: 0
+
+  - id: v4
+    title: {zh: 安全和出入, en: "Safety and access"}
+    words:
+      - {word: 出入, pinyin: chūrù, pos: v., en: "to go in and out; entry and exit",
+         example: {zh: 出入请带学生证。, en: "Please carry your student card when going in and out."}}
+      - {word: 通行, pinyin: tōngxíng, pos: v., en: "to pass through, to go through (of people, vehicles)",
+         example: {zh: 前面的路坏了，车不能通行。, en: "The road ahead is damaged; cars cannot get through."}}
+      - {word: 通道, pinyin: tōngdào, pos: n., en: "passage, corridor, route",
+         example: {zh: 请不要在通道里放自行车。, en: "Please do not leave bicycles in the passage."}}
+      - {word: 消防, pinyin: xiāofáng, pos: n., en: "fire prevention and fire-fighting",
+         example: {zh: 这是消防通道，不能停车。, en: "This is a fire lane: no parking."}}
+      - {word: 火灾, pinyin: huǒzāi, pos: n., en: "fire (disaster)",
+         example: {zh: 发生火灾时，要马上出去。, en: "In case of fire, get out at once."}}
+      - {word: 安检, pinyin: ānjiǎn, pos: n., en: "security check (short for 安全检查)",
+         example: {zh: 进地铁站要先过安检。, en: "You have to go through a security check before entering the underground station."}}
+      - {word: 应急, pinyin: yìngjí, pos: "v./adj.", en: "to respond to an emergency; emergency (use)",
+         example: {zh: 楼里有应急灯。, en: "There are emergency lights in the building."}}
+      - {word: 救援, pinyin: jiùyuán, pos: "v./n.", en: "to rescue; rescue",
+         example: {zh: 山里有人受伤了，救援人员很快就到了。, en: "Someone was injured in the mountains, and the rescuers arrived quickly."}}
+      - {word: 报警, pinyin: bàojǐng, pos: v., en: "to call the police; to raise the alarm",
+         example: {zh: 出了事，请马上报警。, en: "If something happens, call the police at once."}}
+      - {word: 标志, pinyin: biāozhì, pos: n., en: "sign, mark, symbol",
+         example: {zh: 你看，门上有一个禁止吸烟的标志。, en: "Look, there's a no-smoking sign on the door."}}
+      - {word: 符号, pinyin: fúhào, pos: n., en: "symbol, sign (in writing)",
+         example: {zh: 这个符号是什么意思？, en: "What does this symbol mean?"}}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [通行, "to pass through"]
+          - [消防, "fire-fighting"]
+          - [安检, "security check"]
+          - [报警, "to call the police"]
+          - [标志, "sign"]
+      - id: v4-q2
+        type: multiple_choice
+        prompt: {en: "A sign on a door says 消防通道 禁止停车. What does it tell you?"}
+        options: ["This is a fire lane: no parking.", "The fire station is closed.", "Parking for fire engines only, 8–6."]
+        answer: 0
+
+  - id: v5
+    title: {zh: 标语和口号, en: "Slogans and public campaigns"}
+    words:
+      - {word: 口号, pinyin: kǒuhào, pos: n., en: "slogan (to be called out or repeated)",
+         example: {zh: 这句口号很短，大家都记得。, en: "This slogan is short; everyone remembers it."}}
+      - {word: 提倡, pinyin: tíchàng, pos: v., en: "to advocate, to encourage",
+         example: {zh: 学校提倡大家多走路、少开车。, en: "The university encourages everyone to walk more and drive less."}}
+      - {word: 倡导, pinyin: chàngdǎo, pos: v., en: "to advocate, to promote (formal)",
+         example: {zh: 社区倡导居民垃圾分类。, en: "The neighbourhood is promoting waste sorting among residents."}}
+      - {word: 号召, pinyin: hàozhào, pos: "v./n.", en: "to call on (people to do something); a call",
+         example: {zh: 学校号召学生参加这个活动。, en: "The university is calling on students to take part in the event."}}
+      - {word: 公众, pinyin: gōngzhòng, pos: n., en: "the public",
+         example: {zh: 这个公园每周一不对公众开放。, en: "This park is not open to the public on Mondays."}}
+      - {word: 市民, pinyin: shìmín, pos: n., en: "city residents, citizens (of a city)",
+         example: {zh: 很多市民周末去湖边散步。, en: "Many city residents walk by the lake at the weekend."}}
+      - {word: 文明, pinyin: wénmíng, pos: "n./adj.", en: "civilisation; civil, considerate (in public behaviour)",
+         example: {zh: 在地铁里大声说话不太文明。, en: "Talking loudly on the underground is not very considerate."}}
+      - {word: 创建, pinyin: chuàngjiàn, pos: v., en: "to create, to found, to build up",
+         example: {zh: 这个城市正在创建文明城市。, en: "This city is working towards the title of 'civilised city'."}}
+      - {word: 和谐, pinyin: héxié, pos: adj., en: "harmonious",
+         example: {zh: 这个社区的居民关系很和谐。, en: "Relations between the residents of this neighbourhood are harmonious."}}
+      - {word: 繁荣, pinyin: fánróng, pos: adj., en: "prosperous, flourishing",
+         example: {zh: 这条街以前很繁荣。, en: "This street used to be very prosperous."}}
+      - {word: 民主, pinyin: mínzhǔ, pos: "n./adj.", en: "democracy; democratic",
+         example: {zh: 很多人认为民主很重要。, en: "Many people think democracy is important."}}
+      - {word: 公正, pinyin: gōngzhèng, pos: adj., en: "just, fair, impartial",
+         example: {zh: 这个决定很公正。, en: "This decision is very fair."}}
+      - {word: 诚信, pinyin: chéngxìn, pos: n., en: "honesty, integrity (being trustworthy)",
+         example: {zh: 做人要讲诚信。, en: "You should be honest and trustworthy."}}
+      - {word: 爱国, pinyin: àiguó, pos: "v./adj.", en: "to love one's country; patriotic",
+         example: {zh: 他是一个很爱国的人。, en: "He is very patriotic."}}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [提倡, "to encourage, to advocate"]
+          - [号召, "to call on (people)"]
+          - [公众, "the public"]
+          - [和谐, "harmonious"]
+          - [繁荣, "prosperous"]
+          - [诚信, "honesty, integrity"]
+      - id: v5-q2
+        type: multiple_choice
+        prompt: {en: "What does a banner that 提倡 something do?"}
+        options: ["It encourages people to do it.", "It forbids it.", "It announces a fine for it."]
+        answer: 0
+
+theme:
+  - {word: 标语, pinyin: biāoyǔ, en: "slogan (written, on a banner or wall)", text: r3}
+  - {word: 横幅, pinyin: héngfú, en: "horizontal banner (with a slogan)", text: r3}
+  - {word: 告示, pinyin: gàoshi, en: "notice, placard (official)", text: r1}
+  - {word: 请勿, pinyin: qǐng wù, en: "please do not (written)", text: r1}
+  - {word: 勿, pinyin: wù, en: "do not (written)", text: r1}
+  - {word: 严禁, pinyin: yánjìn, en: "strictly prohibited", text: r1}
+  - {word: 须, pinyin: xū, en: "must (written)", text: r1}
+  - {word: 禁烟, pinyin: jìnyān, en: "smoking ban; no smoking", text: r1}
+  - {word: 闲人免进, pinyin: xiánrén miǎn jìn, en: "staff only; no admittance", text: r1}
+  - {word: 游客止步, pinyin: yóukè zhǐbù, en: "no visitors beyond this point", text: r1}
+  - {word: 小心地滑, pinyin: xiǎoxīn dì huá, en: "caution: slippery floor", text: r1}
+  - {word: 施工, pinyin: shīgōng, en: "construction (work)", text: r1}
+  - {word: 无障碍, pinyin: wú zhàng'ài, en: "barrier-free; accessible", text: r1}
+  - {word: 损坏, pinyin: sǔnhuài, en: "to damage (an object)", text: r2}
+  - {word: 营业时间, pinyin: yíngyè shíjiān, en: "opening hours", text: r2}
+  - {word: 温馨提示, pinyin: wēnxīn tíshì, en: "friendly reminder (heading of a notice)", text: r2}
+  - {word: 注意事项, pinyin: zhùyì shìxiàng, en: "points to note", text: r2}
+  - {word: 秩序, pinyin: zhìxù, en: "order (public order, queueing)", text: r3}
+  - {word: 文明出行, pinyin: wénmíng chūxíng, en: "travel considerately (slogan)", text: r3}
+  - {word: 垃圾分类, pinyin: lājī fēnlèi, en: "waste sorting", text: r3}
+  - {word: 人人有责, pinyin: rénrén yǒu zé, en: "it is everyone's responsibility", text: r3}
+  - {word: 从我做起, pinyin: cóng wǒ zuòqǐ, en: "starting with me (slogan ending)", text: r3}
+  - {word: 共建共享, pinyin: gòngjiàn gòngxiǎng, en: "build together, share together (slogan)", text: r3}
+  - {word: 安全生产, pinyin: ānquán shēngchǎn, en: "workplace safety", text: r3}
+  - {word: 文明城市, pinyin: wénmíng chéngshì, en: "'civilised city' (an official title awarded to cities)", text: r3}
+  - {word: 社会主义核心价值观, pinyin: shèhuì zhǔyì héxīn jiàzhíguān, en: "core socialist values", text: r3}
+  - {word: 价值观, pinyin: jiàzhíguān, en: "values", text: r3}
+  - {word: 富强, pinyin: fùqiáng, en: "prosperous and strong (of a country)", text: r3}
+  - {word: 法治, pinyin: fǎzhì, en: "rule of law", text: r3}
+  - {word: 敬业, pinyin: jìngyè, en: "dedicated to one's work", text: r3}
+  - {word: 友善, pinyin: yǒushàn, en: "friendly, kind", text: r3}
+  - {word: 弘扬, pinyin: hóngyáng, en: "to promote, to carry forward (values, traditions; formal)", text: r3}
+  - {word: 践行, pinyin: jiànxíng, en: "to put into practice (formal)", text: r3}
+  - {word: 环卫, pinyin: huánwèi, en: "street cleaning; sanitation", text: e1}
+  - {word: 可回收物, pinyin: kě huíshōu wù, en: "recyclable waste", text: e1}
+  - {word: 有害垃圾, pinyin: yǒuhài lājī, en: "hazardous waste", text: e1}
+  - {word: 厨余垃圾, pinyin: chúyú lājī, en: "food waste", text: e1}
+
+word_building:
+  intro: |
+    Many words in public texts are built from a few very productive characters. If you know what the
+    character means, you can often guess a new word without a dictionary.
+  morphemes:
+    - morpheme: 公
+      pinyin: gōng
+      meaning: "public, common; official"
+      explanation: |
+        「公」 marks things that belong to everyone or to the state, as opposed to 「私」 (private).
+        Compare 「公用」 (for public use) and 「私用」 (for private use).
+      examples:
+        - [公共, gōnggòng, "public"]
+        - [公告, gōnggào, "public notice"]
+        - [公众, gōngzhòng, "the public"]
+        - [公用电话, gōngyòng diànhuà, "public telephone"]
+        - [公安, gōng'ān, "public security; the police"]
+        - [公正, gōngzhèng, "fair, impartial"]
+    - morpheme: 处
+      pinyin: chù
+      meaning: "place; office, department"
+      explanation: |
+        As a noun, 「处」 (chù) means a place or an office. On signs it often follows a verb: the place
+        where you do something. Don't confuse it with the verb 「处」 (chǔ) in 「处罚」 and 「处理」.
+      examples:
+        - [办事处, bànshìchù, "office, agency"]
+        - [售票处, shòupiàochù, "ticket office"]
+        - [问讯处, wènxùnchù, "information desk"]
+        - [收费处, shōufèichù, "cashier, payment desk"]
+        - [住处, zhùchù, "place where one lives"]
+    - morpheme: 员
+      pinyin: yuán
+      meaning: "person who does a job; member"
+      explanation: |
+        「员」 after a verb or noun names a person with that role: 「安检」 (security check) + 「员」 =
+        security officer. 「人员」 means staff or personnel in general, as in 「工作人员」 (staff).
+      examples:
+        - [人员, rényuán, "staff, personnel"]
+        - [管理员, guǎnlǐyuán, "administrator, caretaker"]
+        - [安检员, ānjiǎnyuán, "security officer"]
+        - [售票员, shòupiàoyuán, "ticket seller"]
+        - [救援人员, jiùyuán rényuán, "rescue workers"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "What is a 公用厕所?"}
+      options: ["a public toilet", "a private toilet", "a toilet under repair"]
+      answer: 0
+    - id: wb-q2
+      type: multiple_choice
+      prompt: {en: "You want to ask for directions in a station. Which sign do you look for?"}
+      options: [问讯处, 收费处, 售票处]
+      answer: 0
+      explanation: {en: "「问」 (to ask) + 「讯」 (information) + 「处」 (place): the information desk."}
+    - id: wb-q3
+      type: multiple_choice
+      prompt: {en: "Who is a 管理员?"}
+      options: ["a person who looks after a place or system", "a visitor", "a resident"]
+      answer: 0
+    - id: wb-q4
+      type: matching
+      prompt: {en: "Match the places with what you do there."}
+      pairs:
+        - [售票处, "buy tickets"]
+        - [收费处, "pay"]
+        - [问讯处, "ask for information"]
+        - [办事处, "deal with official matters"]

@@ -1,0 +1,44 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "我{1}城市规划很感兴趣。"
+    answers: {1: [对, 对于]}
+  - id: s-q2
+    type: gap_fill
+    text: "这是一篇{1}老旧小区改造的论文。"
+    answers: {1: [关于]}
+    word_bank: [关于, 作为, 对于]
+  - id: s-q3
+    type: word_order
+    tokens: [作为, 项目, 负责人, 陈教授, 非常, 忙]
+    alternatives:
+      - [陈教授, 作为, 项目, 负责人, 非常, 忙]
+    translation: {en: "As project leader, Prof. Chen is very busy."}
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "You are writing a formal email to Prof. Chen. How do you start?"}
+    options: [尊敬的陈教授：, 陈立华，你好！, 喂，陈教授！]
+    answer: 0
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "In speech, how does Lin Xiao normally address his supervisor?"}
+    options: [陈老师, 陈先生, 陈立华]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [资助, "funding"]
+      - [课题组, "research group"]
+      - [附件, "attachment"]
+      - [研究方向, "research area"]
+  - id: s-q7
+    type: gap_fill
+    text: "林晓{1}研究{2}非常出色。"
+    answers: {1: [在], 2: [方面]}
+    explanation: {en: "在……方面: in the area of. The sentence becomes 林晓在研究方面非常出色。"}
+  - id: s-q8
+    type: sentence_order
+    prompt: {en: "Put the parts of the email in order."}
+    sentences: [尊敬的陈教授：, 您好！谢谢您的好消息！, 我下周二下午有时间开视频会议。, 期待您的回复！, 此致, 敬礼]

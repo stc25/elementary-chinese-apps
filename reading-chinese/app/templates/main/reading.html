@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, text_lines, script_note, glossary, exercise %}
+{% block title %}Unit {{ n }} texts{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/exercises.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Texts</span> Read and answer</h1>
+<p class="lead">Do the "before reading" task, read the text, then answer the questions. Tap any word to see its
+  meaning; words outside the unit's lists are also explained below each text.</p>
+
+{% for text in texts %}
+{% set trad = text.script == "trad" %}
+<section class="unit-section{% if trad %} as-trad{% endif %}" id="{{ text.id }}" aria-labelledby="{{ text.id }}-title">
+  <h2 id="{{ text.id }}-title"><span lang="zh-Hans">{{ text.title.zh | script(trad) }}</span> · {{ text.title.en }}</h2>
+  {% if text.genre %}<p class="text-genre small">{{ text.genre }}</p>{% endif %}
+  {% if text.before %}
+  <div class="card before-reading">
+    <h3>Before reading</h3>
+    <div class="prose">{{ text.before | rich }}</div>
+  </div>
+  {% endif %}
+  {% for ex in text.pre_exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+  {{ script_note(text) }}
+  <article class="card text-card text-card--{{ text.kind }}">
+    {{ text_lines(text, url_for('main.gloss', n=n)) }}
+    {{ glossary(text.glosses, trad=trad) }}
+  </article>
+  <h3>Questions</h3>
+  {% for ex in text.exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+</section>
+{% endfor %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

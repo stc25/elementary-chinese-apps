@@ -1,0 +1,126 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 论文摘要, en: "Abstract of a research article"}
+    lines:
+      - zh: 老旧小区改造中的居民参与：基于杭州三个小区的案例研究
+      - zh: 【摘要】居民是老旧小区改造的主体之一，居民参与的程度直接影响改造的成效。本文选了杭州的三个老旧小区做案例研究，通过问卷调查（共四百一十二份）和深入访谈（共二十五人），对居民参与的现状和原因进行了分析。
+      - zh: 研究发现：第一，七成以上的居民表示愿意参与改造，但是真正参加过议事会的居民只有百分之二十左右，愿意参与和实际参与之间存在明显的差距。第二，不同群体的参与程度差别很大：六十岁以上的老人参与比例最高，租房居民的参与比例最低。第三，居民不参与的主要原因在于信息不够公开、时间不合适，以及觉得自己的意见不受重视。
+      - zh: 本文认为，即使居民的参与意识增强了，如果没有合适的参与机制，参与的比例也很难上升。文章最后提出了几点建议：利用微信群等方式公开信息，把议事会安排在晚上或周末，并且把租房居民也列入协商的范围。
+      - zh: 【关键词】老旧小区改造；居民参与；协商机制；案例研究
+    glosses:
+      - [论文, lùnwén, (research) paper]
+      - [摘要, zhāiyào, abstract]
+      - [基于, jīyú, based on]
+      - [程度, chéngdù, degree; level]
+      - [直接, zhíjiē, directly]
+      - [影响, yǐngxiǎng, to affect]
+      - [本文, běnwén, this paper]
+      - [通过, tōngguò, by means of]
+      - [深入, shēnrù, in-depth]
+      - [现状, xiànzhuàng, current situation]
+      - [表示, biǎoshì, to state]
+      - [实际, shíjì, actual]
+      - [存在, cúnzài, to exist]
+      - [明显, míngxiǎn, obvious; clear]
+      - [公开, gōngkāi, open; public]
+      - [以及, yǐjí, as well as]
+      - [受重视, shòu zhòngshì, to be taken seriously]
+      - [利用, lìyòng, to make use of]
+      - [方式, fāngshì, means; way]
+      - [范围, fànwéi, scope]
+      - [关键词, guānjiàncí, key words]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What methods did the study use?"}
+        options: [问卷调查和深入访谈, 只有问卷调查, 参加议事会]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "What gap does the study find?"}
+        options: [愿意参与和实际参与之间的差距, 老人和年轻人收入的差距, 三个小区费用的差距]
+        answer: 0
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 租房居民的参与比例最高。}
+        answer: false
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "Which is NOT given as a reason residents don't take part?"}
+        options: [改造的费用太高, 信息不够公开, 觉得自己的意见不受重视]
+        answer: 0
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "Which recommendation does the article make?"}
+        options: [把议事会安排在晚上或周末, 只让业主参加议事会, 取消议事会]
+        answer: 0
+
+  - id: r2
+    kind: notice
+    title: {zh: 汇报幻灯片, en: "The presentation slides"}
+    lines:
+      - zh: 【1】运北小区改造中的居民参与：中期汇报　运河大学“老旧小区改造中的居民参与”课题组　莫安　2027年1月8日
+      - zh: 【2】研究背景：运北小区建于1986年，共12栋楼，约1,100户。六十岁以上的居民占总人口的38%，老龄化特征明显。2027年，小区将列入区里的改造计划。
+      - zh: 【3】研究方法：问卷调查：326份（2026年10—11月）；深入访谈：18位居民；参加居民议事会：2次。
+      - zh: 【4】主要发现一：居民愿意参与，但参与机会不多。愿意参与改造：71%；参加过议事会：22%；租房居民参加过议事会：6%。
+      - zh: 【5】主要发现二：居民最关心的问题。加装电梯：72%；房屋漏水：48%；停车：41%；公共空间：35%。
+      - zh: 【6】主要发现三：信息从哪里来？微信群：61%；小区公告栏：30%；邻居：28%。与2020年的调查对比，通过微信群了解信息的比例上升了约25个百分点。
+      - zh: 【7】初步建议：一、利用微信群及时公开改造信息；二、议事会安排在晚上或周末；三、邀请租房居民参加协商；四、对加装电梯等有争议的问题，先小范围协商，再开大会。
+      - zh: 【8】谢谢！请各位领导批评指正。
+    glosses:
+      - [中期, zhōngqī, interim]
+      - [汇报, huìbào, report]
+      - [背景, bèijǐng, background]
+      - [建于, jiànyú, built in]
+      - [栋, dòng, (measure word for buildings)]
+      - [约, yuē, about]
+      - [户, hù, household]
+      - [占, zhàn, to make up]
+      - [总人口, zǒng rénkǒu, total population]
+      - [明显, míngxiǎn, obvious]
+      - [将, jiāng, will]
+      - [方法, fāngfǎ, method]
+      - [深入, shēnrù, in-depth]
+      - [房屋, fángwū, building; housing]
+      - [漏水, lòushuǐ, to leak]
+      - [停车, tíngchē, parking]
+      - [公共空间, gōnggòng kōngjiān, public space]
+      - [公告栏, gōnggàolán, notice board]
+      - [与, yǔ, with]
+      - [通过, tōngguò, through]
+      - [百分点, bǎifēndiǎn, percentage point]
+      - [了解, liǎojiě, to find out about]
+      - [利用, lìyòng, to make use of]
+      - [及时, jíshí, promptly]
+      - [公开, gōngkāi, to make public]
+      - [邀请, yāoqǐng, to invite]
+      - [小范围, xiǎo fànwéi, small-scale]
+      - [大会, dàhuì, general meeting]
+      - [领导, lǐngdǎo, leader; official]
+      - [批评指正, pīpíng zhǐzhèng, to criticise and correct (polite formula)]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What proportion of residents are over 60?"}
+        options: [38%, 22%, 71%]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 只有百分之六的租房居民参加过议事会。}
+        answer: true
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "What do residents care about most?"}
+        options: [加装电梯, 停车, 公共空间]
+        answer: 0
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "What has changed since 2020?"}
+        options: [通过微信群得到信息的比例上升了, 参加议事会的居民减少了, 老人的比例下降了]
+        answer: 0
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What does Alex recommend for controversial issues such as lifts?"}
+        options: [先小范围协商，再开大会, 马上投票, 由区里决定]
+        answer: 0

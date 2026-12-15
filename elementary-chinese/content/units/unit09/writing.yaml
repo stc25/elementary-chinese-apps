@@ -1,0 +1,24 @@
+tasks:
+  - id: w1
+    title: {en: "Email to Prof. Chen about a delay"}
+    situation: {en: "You are at home on three days' sick leave (story and Listening 1). Your interview transcripts were due to Prof. Chen this Friday, and the survey data problem (Listening 2) means the analysis will start late too."}
+    task:
+      en: >-
+        Write an email to Prof. Chen. Apologise, explain what happened and why (your illness and the data
+        problem), say what has already been done, and propose a revised plan with new dates. Mention what
+        the team will do to stop the problem happening again. Keep the tone formal and polite.
+      zh: 给陈教授写一封邮件：先道歉，说明发生了什么事和原因（你生病了，数据也出了问题），说说已经做了什么，再提出一个新的计划和新的时间。最后说说以后怎么防止这样的问题。语气要正式、有礼貌。
+    length: {min: 100, max: 180}
+    rubric: email
+    target_language: [由于……因此……, 于是, 万一……就……, 抱歉, 补救, 推迟 / 延长]
+    model_answer:
+      zh: |-
+        尊敬的陈教授：
+        您好！非常抱歉，访谈录音的整理恐怕要推迟几天了。
+        由于病毒性感冒，我这两天一直发烧，医生让我在家休息三天。另外，小张的电脑上周中了病毒，最近两个星期的问卷数据文件损坏了。信息技术中心正在修复，但是不能保证都能修好。
+        我们已经想好了补救的办法：万一文件修不好，林晓和小张就按照纸质问卷重新输入，下周三以前可以完成。我身体恢复以后，会在下周五以前把访谈整理好发给您。因此，我建议把数据分析的时间延长一个星期。
+        以后我们所有的数据每天都备份，保存在两个地方。
+        给您添麻烦了，再次表示抱歉。
+        此致
+        敬礼
+        莫安

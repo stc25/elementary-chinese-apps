@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, exercise %}
+{% block title %}Unit {{ n }} vocabulary{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/exercises.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Vocabulary</span> New words in this unit</h1>
+<p class="lead">First the words to learn and use: listen to each word and its example, then practise with the
+  exercises after each set.
+  The words also join your <a href="{{ url_for('main.review') }}">vocabulary review</a>, which brings each word
+  back just before you would forget it.</p>
+<p><a class="button button--secondary" href="{{ url_for('main.review', unit=n) }}">Review this unit's words</a></p>
+
+<nav class="toc" aria-label="Word sets">
+  <ol>
+    {% for set in sets %}<li><a href="#{{ set.id }}"><span lang="zh-Hans">{{ set.title.zh | script }}</span> · {{ set.title.en }}</a></li>{% endfor %}
+  </ol>
+</nav>
+
+{% for set in sets %}
+<section class="unit-section" id="{{ set.id }}" aria-labelledby="{{ set.id }}-title">
+  <h2 id="{{ set.id }}-title"><span lang="zh-Hans">{{ set.title.zh | script }}</span> · {{ set.title.en }}</h2>
+  <ul class="word-list">
+    {% for w in set.words %}
+    <li class="word">
+      <div class="word__head">
+        <button type="button" class="play" data-play="{{ url_for('main.audio', n=n, filename='vocab/' ~ w.word ~ '.mp3') }}">
+          <span class="visually-hidden">Play {{ w.word }}</span><span aria-hidden="true">▶</span>
+        </button>
+        <span class="word__zh" lang="zh-Hans">{{ w.word | script }}</span>
+        <span class="word__pinyin pinyin">{{ w.pinyin }}</span>
+      </div>
+      <p class="word__meaning"><span class="word__pos">{{ w.pos }}</span> {{ w.en }}</p>
+      {% if w.example %}
+      <div class="word__example">
+        <button type="button" class="play play--small" data-play="{{ url_for('main.audio', n=n, filename='vocab/' ~ w.word ~ '_ex.mp3') }}">
+          <span class="visually-hidden">Play the example</span><span aria-hidden="true">▶</span>
+        </button>
+        <div>
+          <p class="word__example-zh">{{ w.example.zh | zh }}</p>
+          <p class="word__example-en small">{{ w.example.en }}</p>
+        </div>
+      </div>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% if set.exercises %}
+  <h3>Practice</h3>
+  {% for ex in set.exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+  {% endif %}
+</section>
+{% endfor %}
+
+{% if recognition %}
+<section class="unit-section" id="recognition" aria-labelledby="recognition-title">
+  <h2 id="recognition-title">Words to recognise</h2>
+  <p>You will meet these words in the unit's texts. Learn to recognise them when you read or hear them;
+    you don't need to use them yourself, and they are not part of your review.</p>
+  <div class="table-wrap">
+    <table class="word-table">
+      <thead><tr><th scope="col">Word</th><th scope="col">Pinyin</th><th scope="col">Meaning</th><th scope="col">Where</th></tr></thead>
+      <tbody>
+        {% for w in recognition %}
+        <tr><td lang="zh-Hans" class="word-table__zh">{{ w.word | script }}</td><td class="pinyin">{{ w.pinyin }}</td>
+          <td>{{ w.en }}</td><td>{{ text_titles.get(w.text, "") }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endif %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

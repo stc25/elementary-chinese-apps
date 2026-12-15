@@ -1,0 +1,41 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "收到邀请函以后，请{1}申请签证。"
+    answers: {1: [尽快]}
+    word_bank: [尽快, 按时, 即将]
+  - id: s-q2
+    type: gap_fill
+    text: "飞机两点起飞，现在才十点，还{1}。"
+    answers: {1: [来得及]}
+  - id: s-q3
+    type: word_order
+    tokens: [请, 把, 航班号, 告诉我, 好, 安排人, 去, 机场, 接您]
+    translation: {en: "Please tell me your flight number, so that someone can be arranged to meet you at the airport."}
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "Which sentence is a correct question?"}
+    options: [你坐地铁还是打车？, 你坐地铁或者打车？, 或者坐地铁，或者打车？]
+    answer: 0
+  - id: s-q5
+    type: gap_fill
+    text: "{1}航班晚点，你{2}给林晓发个微信。"
+    answers: {1: [假如, 如果], 2: [就]}
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [签证, "visa"]
+      - [转机, "to change planes"]
+      - [时差, "jet lag; time difference"]
+      - [汇率, "exchange rate"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "A senior colleague posts a meeting notice in the project's WeChat group. What is a good reply?"}
+    options: [收到，谢谢！, 你是谁？, 不回复]
+    answer: 0
+  - id: s-q8
+    type: sentence_order
+    prompt: {en: "Put Alex's plan in order."}
+    sentences: [首先去医院体检, 然后申请签证, 签证办好以后订机票, 最后收拾行李]

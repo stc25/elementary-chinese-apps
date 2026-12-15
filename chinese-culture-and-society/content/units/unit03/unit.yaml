@@ -1,0 +1,31 @@
+unit: 3
+title: {zh: 教育, en: Education}
+hero: {image: unit03.jpg, alt: "An imperial examination hall with a candidate writing by candlelight, joined by a long line of desks to a modern exam room where students sit the gaokao; a lecturer stands between the two."}
+
+can_do:
+  - {id: cd1, en: "I can understand texts about schools, exams and studying abroad."}
+  - {id: cd2, en: "I can follow an interview with a student and a short lecture on the imperial examinations."}
+  - {id: cd3, en: "I can express purpose and result, and correct a misunderstanding (不是⋯⋯，而是⋯⋯)."}
+  - {id: cd4, en: "I can give an opinion on education and compare it with my own experience."}
+
+intro:
+  id: in
+  overview: |
+    For more than thirteen hundred years, China chose its officials through written examinations, the
+    imperial examinations (「科举」). A poor scholar who passed could rise to the highest offices; one who
+    failed might spend his whole life trying again. Today about thirteen million young people sit the
+    national university entrance exam (「高考」) every June, and for many families it is the most
+    important event of their children's lives.
+
+    In this unit you read about the history of examinations in China, a student's diary in the last
+    month before the gaokao, and a news article on studying abroad. You hear a school leaver talk about
+    her gaokao year and Dr Fang's short lecture on the imperial examinations. The extensive reading is an
+    adapted chapter from the eighteenth-century satirical novel *The Scholars* (《儒林外史》): the story of
+    Fan Jin, who goes mad with joy when he finally passes.
+
+    The grammar helps you express purpose (「以便」「为的是」) and result (「以致」), correct a misunderstanding
+    (「不是⋯⋯，而是⋯⋯」) and introduce a topic in formal Chinese (「对于」).
+  questions:
+    - {en: "Why have examinations been so important in Chinese society, past and present?"}
+    - {en: "What are the main criticisms of exam-oriented education, and what has been done about them?"}
+    - {en: "Why do so many Chinese students study abroad, and why do more of them now return?"}

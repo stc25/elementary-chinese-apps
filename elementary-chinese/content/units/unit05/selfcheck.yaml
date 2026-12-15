@@ -1,0 +1,43 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "我们课题组{1}五个人{2}。"
+    answers: {1: [由], 2: [组成]}
+    word_bank: [由, 组成, 被, 分为]
+  - id: s-q2
+    type: gap_fill
+    text: "我{1}反对这个方案，{2}觉得可以先采访居民。"
+    answers: {1: [不是], 2: [而是]}
+    word_bank: [不是, 而是, 虽然, 但是]
+  - id: s-q3
+    type: word_order
+    tokens: [这个, 方案, 既, 节约时间, 又, 很, 有效]
+    translation: {en: "This plan both saves time and is very effective."}
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "Which sentence is correct?"}
+    options: [会议讨论并通过了调研方案。, 会议讨论以及通过了调研方案。, 会议讨论和通过了调研方案。]
+    answer: 0
+  - id: s-q5
+    type: word_order
+    tokens: [数据统计, 由, 小张, 负责]
+    translation: {en: "Xiao Zhang is responsible for the statistics."}
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [问卷, "questionnaire"]
+      - [截止日期, "deadline"]
+      - [分工, "division of labour"]
+      - [会议纪要, "minutes"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "Lin Xiao offers to take something off your hands. Which reply fits 你别担心，我来写就是了？"}
+    options: [太好了，谢谢你！, 我不是不想写。, 由你负责吗？]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "In a Chinese research group, what do students usually do if they disagree with their supervisor?"}
+    options: ["raise it afterwards, one-to-one", "argue in the group meeting", "email the head of department"]
+    answer: 0

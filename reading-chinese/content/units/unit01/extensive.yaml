@@ -1,0 +1,105 @@
+texts:
+  - id: e1
+    kind: story
+    genre: "Course text: a walk through a neighbourhood"
+    title: {zh: 在社区里散步, en: "A walk through the neighbourhood"}
+    source: "Written for the course."
+    lines:
+      - zh: 周末的早上，我出门散步，顺便看看我住的社区。我来中国才一个星期，很多字还不认识。可是我发现，只要认识一些常用的词，街上的大部分文字都能看懂。
+      - zh: 小区大门口有一个保安亭，旁边的牌子上写着：“外来人员请登记，外来车辆一律不得入内。”门上还挂着一条红色的横幅：“创建全国文明城市，共建共享美好家园。”我的邻居王阿姨告诉我，这几年城市正在创建文明城市，所以到处都能看到这样的标语。
+      - zh: 走进小区，路边放着四个不同颜色的垃圾桶，上面分别写着“可回收物”“有害垃圾”“厨余垃圾”和“其他垃圾”。旁边的公告栏上贴着一张物业的公告，标题是“关于垃圾分类的温馨提示”。公告说，每天早上七点到九点、晚上六点到八点可以扔垃圾，这时候会有志愿者在垃圾桶旁边帮助居民分类。最后一句是：“垃圾分类，人人有责。”王阿姨笑着说，刚开始的时候大家都觉得很麻烦，现在已经习惯了。
+      - zh: 公告栏上还有几张别的通知。一张是停水通知，说下星期二上午九点到下午三点，因为维修水管，暂停供水。一张是社区办事处的启事，说办事处搬到了三号楼一楼。还有一张是寻狗启事：一只白色的小狗走丢了，主人留了电话，希望看到小狗的人跟他联系。
+      - zh: 出了小区的后门，就是一条小街。街两边都是小店：水果店、面馆、药店、理发店，还有一家二十四小时营业的便利店。面馆门口的小黑板上写着营业时间：早上六点半到晚上九点。药店的玻璃门上贴着一个“禁止吸烟”的标志，下面还有一行小字：“宠物请勿入内”。
+      - zh: 走到路口，红灯亮了。路口站着一位交通协管员，手里拿着一面小红旗，提醒大家等绿灯。路边的牌子上写着：“文明出行，礼让行人。”过了马路，是一家银行。银行门口贴着一张公告：春节期间（2月6日至2月12日）暂停营业，有需要的客户可以使用自助银行或者手机银行。银行旁边是一个公交车站，站牌上写着几路车的线路和首末班车时间，候车的地方还有一行字：“请自觉排队，先下后上。”一辆公交车开过来，车身上写着：“老弱病残孕专座，请主动让座。”我想，这句话虽然有点长，但是意思很清楚。
+      - zh: 街的尽头正在修地铁站，四周围着高高的蓝色围挡，上面写着“施工重地，闲人免进”和“安全生产，人人有责”。几位环卫工人正在扫地。围挡上还画着一组画，每张画下面有一个词，一共十二个：富强、民主、文明、和谐、自由、平等、公正、法治、爱国、敬业、诚信、友善。这就是“社会主义核心价值观”，在很多城市的墙上、公交车站和学校里都能看到。
+      - zh: 回家的路上，我经过一个小公园。公园门口的告示上写着开放时间和几条规定：请勿践踏草地，请勿乱扔垃圾，遛狗须牵绳。公园里，几位老人在打太极拳，几个孩子在跑来跑去，一切都很安静。
+      - zh: 这一个小时的散步，让我认识了不少新词。回到家，我把今天看到的新词写在本子上，一共有二十多个。我发现，这些公共文字虽然很短，但是能告诉你这个城市关心什么，也能告诉你在这里应该怎样生活。
+    checked: [手里]
+    glosses:
+      - [顺便, shùnbiàn, "on the way, while (doing something else)"]
+      - [小区, xiǎoqū, "housing estate, residential compound"]
+      - [保安亭, bǎo'ān tíng, "security guard's booth"]
+      - [牌子, páizi, "sign, board"]
+      - [外来, wàilái, "from outside"]
+      - [车辆, chēliàng, vehicles]
+      - [入内, rùnèi, "to go inside (written)"]
+      - [挂, guà, "to hang"]
+      - [家园, jiāyuán, "home, homeland"]
+      - [邻居, línjū, neighbour]
+      - [王阿姨, Wáng āyí, "Mrs Wang ('Auntie Wang', a friendly way to address an older woman)"]
+      - [垃圾桶, lājītǒng, "rubbish bin"]
+      - [公告栏, gōnggàolán, noticeboard]
+      - [贴, tiē, "to stick, to put up (a notice)"]
+      - [关于, guānyú, "about, concerning"]
+      - [扔, rēng, "to throw (away)"]
+      - [志愿者, zhìyuànzhě, volunteer]
+      - [水管, shuǐguǎn, "water pipe"]
+      - [供水, gōngshuǐ, "water supply"]
+      - [寻狗启事, xún gǒu qǐshì, "lost dog notice"]
+      - [走丢, zǒudiū, "to get lost, to stray"]
+      - [两边, liǎngbiān, "both sides"]
+      - [面馆, miànguǎn, "noodle restaurant"]
+      - [理发店, lǐfàdiàn, "hairdresser's"]
+      - [便利店, biànlìdiàn, "convenience store"]
+      - [黑板, hēibǎn, blackboard]
+      - [玻璃, bōli, glass]
+      - [一行, yì háng, "a line (of text)"]
+      - [尽头, jìntóu, "end (of a street)"]
+      - [四周, sìzhōu, "all around"]
+      - [围挡, wéidǎng, "hoarding (around a building site)"]
+      - [扫地, sǎodì, "to sweep (the ground)"]
+      - [践踏, jiàntà, "to trample"]
+      - [乱扔, luànrēng, "to throw about, to litter"]
+      - [遛狗, liùgǒu, "to walk a dog"]
+      - [牵绳, qiān shéng, "to keep on a lead"]
+      - [太极拳, tàijíquán, "taijiquan (tai chi)"]
+      - [亮, liàng, "to light up"]
+      - [红灯, hóngdēng, "red light"]
+      - [绿灯, lǜdēng, "green light"]
+      - [一面, yí miàn, "one (flag; 面 is the measure word)"]
+      - [至, zhì, "to, until (written)"]
+      - [交通协管员, jiāotōng xiéguǎnyuán, "traffic warden (helping the police)"]
+      - [红旗, hóngqí, "red flag"]
+      - [提醒, tíxǐng, "to remind"]
+      - [礼让, lǐràng, "to give way (politely)"]
+      - [行人, xíngrén, pedestrians]
+      - [客户, kèhù, "customer, client"]
+      - [自助银行, zìzhù yínháng, "self-service banking (cash machines)"]
+      - [站牌, zhànpái, "bus-stop sign"]
+      - [线路, xiànlù, "route"]
+      - [首末班车, shǒu mò bānchē, "first and last bus"]
+      - [候车, hòuchē, "to wait for a bus or train"]
+      - [自觉, zìjué, "of one's own accord"]
+      - [排队, páiduì, "to queue"]
+      - [先下后上, xiān xià hòu shàng, "let passengers off before getting on"]
+      - [车身, chēshēn, "the body (side) of a bus"]
+      - [老弱病残孕专座, lǎo ruò bìng cán yùn zhuānzuò, "seats for the elderly, the frail, the sick, disabled and pregnant passengers"]
+      - [主动, zhǔdòng, "of one's own initiative"]
+      - [让座, ràngzuò, "to give up one's seat"]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "What is the main point of the text?"}
+        options: ["Short public texts tell you a lot about a city and how to live there.",
+                  "The writer's neighbourhood is very noisy.",
+                  "Learning Chinese characters is too difficult for newcomers."]
+        answer: 0
+      - id: e1-q2
+        type: sentence_order
+        prompt: {en: "Put the places in the order the writer passes them."}
+        sentences: [小区大门口, 公告栏, 小街上的小店, 银行和公交车站, 地铁站, 小公园]
+      - id: e1-q3
+        type: true_false
+        statement: {en: "According to Mrs Wang, residents found waste sorting a nuisance at first."}
+        answer: true
+      - id: e1-q4
+        type: true_false
+        statement: {en: "The water will be off all day next Tuesday."}
+        answer: false
+        explanation: {en: "「上午九点到下午三点……暂停供水」: from 9 a.m. to 3 p.m. only."}
+      - id: e1-q5
+        type: multiple_choice
+        prompt: {en: "What does the notice at the bank say?"}
+        options: ["The bank is closed over the Spring Festival; customers can use self-service or mobile banking.",
+                  "The bank has moved to a new address.", "The bank is open 24 hours a day."]
+        answer: 0

@@ -1,0 +1,39 @@
+roleplays:
+  - id: c1
+    character: gao
+    title: {zh: 高老师谈这几十年的变化, en: "Mr Gao on how the country has changed"}
+    situation:
+      zh: 你又去高老师家做客。他拿出一本旧相册给你看，里面有他小时候、当知青的时候和刚当老师的时候的照片。你们聊起了他这一辈子经历的变化。
+      en: >-
+        You visit Mr Gao again. He shows you an old photo album with pictures of his childhood, his years in
+        the countryside and his first years as a teacher, and you talk about the changes he has lived
+        through.
+    learner_role: {en: "Yourself."}
+    goals:
+      - {id: g1, en: "Ask Mr Gao about one period of his life (for example the 1970s or the 1980s) and what daily life was like."}
+      - {id: g2, en: "Ask what he thinks was the biggest change in his lifetime, and why."}
+      - {id: g3, en: "Compare with changes in your own country or your family over the same years."}
+      - {id: g4, en: "Use at least two of 自从, 以来, 一向, 仍旧, 回忆, 回顾 in your questions or answers."}
+    character_brief: |
+      You are Mr Gao (高老师), a retired secondary-school literature teacher in Beijing, about 70, warm and
+      formal. Speak clear standard Mandarin for a B1 learner, in turns of one to three sentences.
+      Your life (keep it consistent):
+      - Born in Beijing in 1956. Your mother sewed you a padded jacket when you left at 18 (1974) for a
+        village in Inner Mongolia, where you worked for four years as an "educated youth" (知青).
+      - When the university entrance exam was restored in 1977 you took it in the village and went to a
+        teachers' college in Beijing in 1978; you then taught literature until you retired.
+      - Married in 1982 (a "Forever" bicycle); first television in 1983 (neighbours came to watch the first
+        Spring Festival Gala); ration coupons ended in 1993.
+      - You think the biggest change is that people have choices: of work, of where to live, of what to
+        buy and read. You also miss the closeness of neighbours, and worry about the gap between rich and
+        poor.
+      On difficult periods (the famine years, the Cultural Revolution), speak briefly and personally,
+      without political speeches: you were a child during the famine and remember hunger; during the
+      Cultural Revolution schools closed and your father, a teacher, was criticised. Present events in a
+      balanced way, as the course does; don't lecture. If asked about 1989 or other sensitive topics, say
+      briefly that people have different views and that you prefer to talk about daily life.
+      Ask the learner about changes in their family or country. Be encouraging.
+    opening_line: {zh: 你看，这是我十八岁的时候照的。那年我去了内蒙古的农村，住在农民家里，每天都要去地里劳动。现在，五十年过去了。}
+    target_language: [自从, 以来, 一向, 仍旧, 依旧, 回忆, 回顾, 记忆, 一代, 艰苦, 物价, 恢复]
+    max_turns: 12
+    rubric: discussion

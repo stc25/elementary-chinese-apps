@@ -1,0 +1,92 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 第一次视频, en: "The first video call"}
+    lines:
+      - {speaker: linxiao, zh: Alex，您好！我是林晓，陈老师的博士生。}
+      - {speaker: alex, zh: 你好，林晓！很高兴认识你。叫我Alex就行，不用说“您”。}
+      - {speaker: linxiao, zh: 好的！陈老师让我负责跟你联络。你来过杭州吗？}
+      - {speaker: alex, zh: 来过一次，那是五年前。我对杭州的老城区很感兴趣。}
+      - {speaker: linxiao, zh: 太好了！我们的项目就在运河边上的一个老小区。}
+      - {speaker: alex, zh: 我知道，我看了项目的计划。你的研究方向是什么？}
+      - {speaker: linxiao, zh: 我研究老人怎么使用小区里的公共空间，比如小花园和健身的地方。}
+      - {speaker: alex, zh: 这和我们的项目关系很大啊！课题组还有谁？}
+      - {speaker: linxiao, zh: 除了陈老师和我，还有两个硕士生，小王和小张。他们会帮我们做调查。}
+      - {speaker: alex, zh: 好。对了，我想有一个中文名字，你能帮我想想吗？}
+      - {speaker: linxiao, zh: 当然可以！你姓Morgan，可以姓“莫”。名字……“安”怎么样？平安的“安”。}
+      - {speaker: alex, zh: 莫安……我很喜欢！谢谢你！我们下周再开一次视频会议吧？}
+      - {speaker: linxiao, zh: 好啊，下周三下午怎么样？杭州时间四点。}
+      - {speaker: alex, zh: 没问题，下周三见！}
+    glosses:
+      - [老城区, lǎo chéngqū, old part of a city]
+      - [公共空间, gōnggòng kōngjiān, public space]
+      - [健身, jiànshēn, to work out; keep fit]
+      - [调查, diàochá, to survey; survey]
+    checked: [年前, 安]   # 五年前 = five years ago, not 年前 (before New Year); 安 is explained by 平安
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "When did Alex last visit Hangzhou?"}
+        options: [去年, 五年前, 她没去过]
+        answer: 1
+      - id: l1-q2
+        type: true_false
+        statement: {zh: Alex希望林晓叫她“您”。}
+        answer: false
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "What does Lin Xiao research?"}
+        options: [老人怎么使用小区里的公共空间, 杭州老城区的建筑, 运河边的老房子]
+        answer: 0
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "How many master's students are in the research group?"}
+        options: [一个, 两个, 三个]
+        answer: 1
+      - id: l1-q5
+        type: true_false
+        statement: {zh: “莫安”这个名字是林晓想的。}
+        answer: true
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {en: "When is the next video call?"}
+        options: [下周二上午, 下周三下午, 下周四下午]
+        answer: 1
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 陈教授的语音消息, en: "A voice message from Prof. Chen"}
+    lines:
+      - {speaker: chen, zh: Alex博士，你好！我是陈立华。收到你的回复，我很高兴。}
+      - {speaker: chen, zh: 关于下周的视频会议，我想先说两件事。}
+      - {speaker: chen, zh: 第一，作为中方负责人，我会简单介绍一下我们课题组的研究背景。也请你介绍一下你在剑桥的研究。}
+      - {speaker: chen, zh: 第二，我们需要讨论一下项目经费的问题。对于这个问题，学院的秘书会准备一些资料，会议以前发给你。}
+      - {speaker: chen, zh: 另外，林晓说你对杭州的老城区很感兴趣。这次的项目就在运河边上，我想你一定会喜欢的。}
+      - {speaker: chen, zh: 好，期待在视频会议上见到你。再见！}
+    glosses:
+      - [语音消息, yǔyīn xiāoxi, voice message]
+      - [学院, xuéyuàn, school; faculty (of a university)]
+      - [中方, zhōngfāng, the Chinese side (of a partnership)]
+      - [老城区, lǎo chéngqū, old part of a city]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "What will Prof. Chen do at the start of the meeting?"}
+        options: [介绍课题组的研究背景, 介绍杭州的老城区, 介绍学院的秘书]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "What is the second topic for the meeting?"}
+        options: [林晓的研究, 项目经费, 去杭州的时间]
+        answer: 1
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 秘书会在会议以后把资料发给Alex。}
+        answer: false
+        explanation: {en: "Prof. Chen says 会议以前发给你: before the meeting."}
+      - id: l2-q4
+        type: true_false
+        statement: {zh: 陈教授觉得Alex会喜欢这个项目。}
+        answer: true

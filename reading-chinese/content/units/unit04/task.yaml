@@ -1,0 +1,38 @@
+tasks:
+  - id: t1
+    title: {en: "Explaining PM2.5 to a non-specialist"}
+    text: r2
+    task:
+      en: |
+        A colleague in your department is about to spend a winter at a Chinese partner university. They have
+        heard about smog and ask you what "PM2.5" means and whether they should worry. Using Text 2, write
+        them a short email in **plain English** (no jargon):
+
+        - what PM2.5 is and where it comes from;
+        - why it is harmful;
+        - what has changed in recent years;
+        - what they can do on bad days.
+    length: {min: 70, max: 180}
+    rubric: summary
+    key_points:
+      - {id: k1, en: "PM2.5 means very fine particles in the air (2.5 micrometres or smaller, about a twentieth of a hair's width), mainly from car exhaust, factories and burning coal."}
+      - {id: k2, en: "They are so small that they go deep into the lungs and some reach the blood."}
+      - {id: k3, en: "Long-term exposure raises the risk of heart and lung disease and weakens the immune system, so infections are more likely."}
+      - {id: k4, en: "Air quality in many Chinese cities has improved markedly since 2013 (less coal, cleaner energy, stricter limits), but is often still above the WHO guideline."}
+      - {id: k5, en: "On badly polluted days: exercise less outdoors and wear a mask outside."}
+    model_answer:
+      en: |
+        Hi Sam,
+
+        PM2.5 is the name for tiny bits of dust and soot in the air: they are 2.5 micrometres across or
+        less, about a twentieth of the width of a hair. Most of it comes from traffic, factories and burning
+        coal, and in winter it builds up as smog.
+
+        Because the particles are so small, you breathe them deep into your lungs, and some even get into
+        your blood. Breathing a lot of it over years raises the risk of heart and lung disease, and it can
+        make you more likely to catch infections.
+
+        The good news is that the air in many Chinese cities is much cleaner than ten years ago, because
+        they have cut coal use and tightened limits on cars and factories. It is still often above the
+        WHO's recommended level, though. On bad days, keep outdoor exercise to a minimum and wear a proper
+        mask when you go out.

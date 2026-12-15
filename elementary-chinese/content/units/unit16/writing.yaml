@@ -1,0 +1,44 @@
+tasks:
+  - id: w1
+    title: {en: "Email to Director He: arranging the follow-up survey"}
+    situation: {en: "You are Alex, in Hangzhou from 10 to 24 April 2028. You want to interview residents of Buildings 3, 4 and 5 about the pilot and the lift (see Reading 2). Director He of the residents' committee can help you find people."}
+    task:
+      en: >-
+        Write a formal email to Director He (何主任), about 250 characters. Greet her and say why you are
+        writing. Explain what you would like to do (interview about ten residents, including tenants and older
+        residents), when you are free, and what help you need from her (e.g. a room, contacting residents,
+        a notice in the WeChat group). Mention the residents' meeting on 20 April. Thank her and close politely.
+      zh: 给何主任写一封正式的邮件（二百五十字左右）：问候，说明写信的原因；说明你想做什么（访谈十位左右的居民，包括租户和老人）、你什么时候有空、需要她帮什么忙（比如借一个房间、联系居民、在微信群里发通知）。提一下4月20日的居民议事会。最后表示感谢，礼貌地结束。
+    length: {min: 200, max: 330}
+    rubric: email
+    target_language: [关于, 作为, 尽快, 以便, 不管……都……, 麻烦您, 此外]
+    model_answer:
+      zh: |-
+        何主任：
+        您好！我已经到杭州了，这次在运河大学访问两个星期，4月24日回英国。给您写信，是想请您帮一个忙。
+        作为回访的一部分，我想访问十位左右的居民，主要了解大家对试点和3号楼电梯的看法。不管是业主还是租户，不管是老人还是年轻人，我都希望能听听他们的意见。每次访谈大概四十分钟。
+        我4月14日到19日都有空，白天晚上都可以。能不能麻烦您帮我联系一下3号楼、4号楼和5号楼的居民？此外，如果居委会有空的房间，我想借来做访谈。您看可以在微信群里发一个通知吗？
+        另外，我知道4月20日晚上有居民议事会，我也很想参加，以便更好地了解大家对4号楼和5号楼加装电梯的想法。
+        给您添麻烦了，非常感谢！
+        莫安
+        2028年4月11日
+
+  - id: w2
+    title: {en: "Short report: one year of the Yunbei pilot"}
+    situation: {en: "Prof. Chen asks you to write a short report in Chinese for the team and the district, summarising the pilot's results. Use the figures in Reading 3, what Mr Zhou said (Listening 2) and the discussion at the Housing Bureau (Listening 3)."}
+    task:
+      en: >-
+        Write a short report of about 350 characters with a clear structure: background, two or three main
+        findings (with figures), the residents' views (without names), and a recommendation for the two new
+        estates with reasons. Use a formal, objective style.
+      zh: 写一份三百五十字左右的短报告，结构要清楚：背景；两三个主要发现（要有数据）；居民的看法（不写名字）；对另外两个小区的建议和理由。要用正式、客观的语言。
+    length: {min: 280, max: 450}
+    rubric: report
+    target_language: [自……以来, 随着, 依据, 首先……其次……, 可见, 尽管……但是……, 未必, 除非……否则……]
+    model_answer:
+      zh: |-
+        运北小区社区更新试点一年情况报告
+        一、背景：2027年初，运河区在运北小区开始了社区更新试点，目的是让更多居民参与小区改造。
+        二、主要发现：首先，参加议事会的居民从22%增加到了41%；其次，租房居民的参与明显提高，从6%增加到了19%。随着会议时间更灵活、信息更公开，居民对改造的满意度也提高了。
+        三、居民的看法：依据我们的访谈，大部分居民认为议事会让大家“能说上话”了。一位老居民说，有了电梯以后，他和老伴儿的生活方便多了。尽管电梯的费用刚开始有不同的意见，但是经过几次讨论，问题总算解决了。可见，居民的参与对改造的效果非常重要。
+        四、建议：另外两个小区的租户比较多，运北的经验未必都适合。我们建议先做三个月的调查，了解居民的需要。除非先了解情况，否则很难选择有效的做法。

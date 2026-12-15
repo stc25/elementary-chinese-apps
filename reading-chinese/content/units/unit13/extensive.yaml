@@ -1,0 +1,532 @@
+texts:
+  - id: e1
+    kind: article
+    genre: "A short history (course-written)"
+    title: {zh: 从“救国”到“启蒙”, en: "From 'saving the nation' to 'enlightenment': China 1900–1949"}
+    source: "Written for the course."
+    before: |
+      A short overview of the period of this unit's texts, in modern Chinese. Read it for gist: put the
+      main events in order and note where 梁启超, 蔡元培, 胡适 and 鲁迅 fit in.
+    lines:
+      - {zh: 从“救国”到“启蒙”——1900—1949年的中国思想与文字, heading: true}
+      - zh: "二十世纪上半叶是中国历史上变动最大的时期之一。1900年前后，清朝面临严重的危机：对外战争接连失败，列强在中国划分势力范围，争夺各种利益。许多知识分子认为，中国正处在亡国的危险之中，“救国”成了那个时代最重要的话题。"
+      - zh: "一些人主张在清朝的制度下进行改革。1898年的“戊戌变法”失败以后，梁启超逃往日本，在那里办报写文章，宣传新思想。他的文章半文半白，感情强烈，读起来很有气势，在当时的青年中影响很大。另一些人则认为，只有推翻清朝才能救国。1911年，辛亥革命爆发，第二年中华民国成立，两千多年的帝制从此结束。"
+      - zh: "然而，民国成立以后，局面并没有好转。1916年袁世凯去世后，各地军阀争夺政权，战争不断，国会也几次被解散。许多知识分子开始思考：为什么推翻了帝制，中国还是这样落后？他们的回答是：问题不只在政治制度，更在人们的思想。要救国，先要改变国民的思想，这就是所谓的“启蒙”。"
+      - zh: "1915年，陈独秀在上海创办《青年杂志》，第二年改名为《新青年》。杂志提倡民主与科学，即所谓的“德先生”和“赛先生”，批判旧道德和旧礼教。这就是“新文化运动”。1917年，蔡元培出任北京大学校长，主张“思想自由”“兼容并包”，聘请了陈独秀、胡适等一批新派学者，同时也保留了一些有学问的旧派学者。北京大学因此成为新文化运动的中心。"
+      - zh: "新文化运动最重要的成果之一是白话文的推广。1917年，胡适在《新青年》上发表《文学改良刍议》，主张用白话写文章；陈独秀随后发表《文学革命论》，表示支持。1918年，鲁迅在《新青年》上发表了《狂人日记》，这是中国第一篇有影响的现代白话小说。白话文先在新文学中流行，后来逐步进入报纸、教科书和政府文件。1920年，北京政府的教育部规定，小学一、二年级的“国文”改为“国语”，也就是用白话教学。"
+      - zh: "鲁迅当时还用“唐俟”等笔名在《新青年》上发表了许多短评，后来收入《热风》一书。在1919年的一篇短评中，他这样鼓励青年：“愿中国青年都摆脱冷气，只是向上走，不必听自暴自弃者流的话。能做事的做事，能发声的发声。有一分热，发一分光，就令萤火一般，也可以在黑暗里发一点光，不必等候炬火。”"
+      - zh: "1919年，第一次世界大战结束后的巴黎和会决定，把德国在山东的权益交给日本。消息传到国内，引起了强烈的愤怒。5月4日，北京的学生举行游行，抗议政府的外交政策；随后，上海等地的工人罢工、商人罢市，支持学生。这就是“五四运动”。后来人们常把新文化运动和五四运动合称为“五四”，把它看作中国现代历史的开端之一。"
+      - zh: "二十年代到四十年代，中国先后经历了北伐、内战和抗日战争（1937—1945）。在战争和动荡之中，白话文学继续发展：鲁迅的杂文，巴金、老舍的小说，曹禺的话剧，都是在这一时期出版或上演的。对于中国的前途，不同的知识分子有不同的设想：有人主张通过教育和科学救国，有人主张通过革命改变社会，也有人主张在继承传统文化的基础上吸收西方的长处。1949年，中华人民共和国成立，中华民国政府迁往台湾。"
+      - zh: "对今天的读者来说，读这一时期的文献会遇到一些特别的困难：文章常常文白夹杂，用词和标点与今天不完全相同，有的书还是竖排的。但这些文献记录了中国人在危机之中寻找出路的过程，是了解现代中国的重要材料。本单元所选的梁启超、蔡元培和鲁迅的文章，就是这一过程的几个重要见证。"
+    glosses:
+      - [叶, "yè", "(上半叶) first half (of a century)"]
+      - [历史, "lìshǐ", "history"]
+      - [之一, "zhī yī", "one of"]
+      - [年前, "nián qián", "(1900年前后) around 1900"]
+      - [严重, "yánzhòng", "serious"]
+      - [对外, "duìwài", "foreign, external"]
+      - [接连, "jiēlián", "one after another"]
+      - [失败, "shībài", "to fail, defeat"]
+      - [划分, "huàfēn", "to divide up"]
+      - [势力, "shìlì", "influence (势力范围: sphere of influence)"]
+      - [争夺, "zhēngduó", "to fight over"]
+      - [利益, "lìyì", "interests"]
+      - [处在, "chǔzài", "to be in"]
+      - [亡, "wáng", "to perish (亡国: loss of the nation)"]
+      - [之中, "zhī zhōng", "in, amid"]
+      - [戊戌, "Wùxū", "(戊戌变法) the Hundred Days' Reform (1898)"]
+      - [法, "fǎ", "(变法) political reform"]
+      - [梁启, "Liáng Qǐ", "(梁启超) Liang Qichao"]
+      - [超, "chāo", "(梁启超) Liang Qichao"]
+      - [逃, "táo", "to flee"]
+      - [往日, "wǎng Rì", "(逃往日本) fled to Japan"]
+      - [文, "wén", "writing"]
+      - [气势, "qìshì", "force, momentum"]
+      - [另, "lìng", "other"]
+      - [爆发, "bàofā", "to break out"]
+      - [多年, "duō nián", "many years"]
+      - [帝, "dì", "emperor (帝制: monarchy)"]
+      - [制, "zhì", "system"]
+      - [从此, "cóngcǐ", "from then on"]
+      - [好转, "hǎozhuǎn", "to improve"]
+      - [袁世凯, "Yuán Shìkǎi", "Yuan Shikai (1859–1916), president of the Republic"]
+      - [解散, "jiěsàn", "to dissolve"]
+      - [思考, "sīkǎo", "to think about"]
+      - [政治, "zhèngzhì", "politics"]
+      - [陈, "Chén", "(陈独秀) Chen Duxiu (1879–1942)"]
+      - [独, "dú", "(陈独秀) Chen Duxiu"]
+      - [秀, "xiù", "(陈独秀) Chen Duxiu"]
+      - [改名, "gǎimíng", "to change name"]
+      - [道德, "dàodé", "morality"]
+      - [礼, "lǐ", "(礼教) Confucian moral code"]
+      - [蔡, "Cài", "(蔡元培) Cai Yuanpei"]
+      - [培, "péi", "(蔡元培) Cai Yuanpei"]
+      - [出任, "chūrèn", "to take up (a post)"]
+      - [兼容, "jiānróng", "to include (兼容并包: to embrace all)"]
+      - [聘请, "pìnqǐng", "to employ"]
+      - [胡适, "Hú Shì", "Hu Shi"]
+      - [批, "pī", "group"]
+      - [改良, "gǎiliáng", "to improve"]
+      - [刍, "chú", "(刍议) humble proposal"]
+      - [议, "yì", "proposal"]
+      - [论, "lùn", "essay, discussion"]
+      - [鲁迅, "Lǔ Xùn", "Lu Xun"]
+      - [狂, "kuáng", "mad (狂人日记: Diary of a Madman)"]
+      - [日记, "rìjì", "diary"]
+      - [教科书, "jiàokēshū", "textbook"]
+      - [改为, "gǎiwéi", "to change into"]
+      - [唐俟, "Táng Sì", "Tang Si, a pen name of Lu Xun"]
+      - [评, "píng", "(短评) short commentary"]
+      - [鼓励, "gǔlì", "to encourage"]
+      - [愿, "yuàn", "may (I wish that)"]
+      - [冷气, "lěngqì", "chill, cynicism"]
+      - [向上, "xiàngshàng", "upward"]
+      - [自, "zì", "(自暴自弃) to give up on oneself"]
+      - [暴, "bào", "(自暴自弃) to give up on oneself"]
+      - [弃, "qì", "(自暴自弃) to give up on oneself"]
+      - [声, "shēng", "voice (发声: to speak out)"]
+      - [令, "lìng", "(就令) even if"]
+      - [萤, "yíng", "firefly"]
+      - [黑暗, "hēi'àn", "darkness"]
+      - [等候, "děnghòu", "to wait for"]
+      - [炬, "jù", "torch"]
+      - [战, "zhàn", "war (大战: world war)"]
+      - [巴黎, "Bālí", "Paris"]
+      - [德, "Dé", "(德国) Germany"]
+      - [权益, "quányì", "rights and interests"]
+      - [罢, "bà", "(罢市) to shut shops in protest"]
+      - [看作, "kànzuò", "to regard as"]
+      - [端, "duān", "(开端) beginning"]
+      - [伐, "fá", "(北伐) the Northern Expedition (1926–28)"]
+      - [动荡, "dòngdàng", "turmoil"]
+      - [杂, "zá", "(杂文) short essay"]
+      - [巴, "Bā", "(巴金) Ba Jin (1904–2005), novelist"]
+      - [舍, "shě", "(老舍) Lao She (1899–1966), novelist"]
+      - [曹禺, "Cáo Yú", "Cao Yu (1910–96), playwright"]
+      - [剧, "jù", "(话剧) spoken drama"]
+      - [一时, "yìshí", "(这一时期) this period"]
+      - [上演, "shàngyǎn", "to be staged"]
+      - [对于, "duìyú", "as for"]
+      - [前途, "qiántú", "future"]
+      - [迁, "qiān", "to move"]
+      - [遇到, "yùdào", "to meet with"]
+      - [寻找, "xúnzhǎo", "to look for"]
+      - [出路, "chūlù", "way out"]
+      - [了解, "liǎojiě", "to understand"]
+      - [材料, "cáiliào", "material"]
+      - [见证, "jiànzhèng", "witness, testimony"]
+    exercises:
+      - id: e1-q1
+        type: sentence_order
+        prompt: {en: "Put the events in order."}
+        sentences: [戊戌变法失败, 辛亥革命, 《新青年》提倡民主与科学, 五四运动, 抗日战争]
+        checked: [戊戌变法, 新青年, 提倡, 民主, 科学]
+      - id: e1-q2
+        type: multiple_choice
+        prompt: {en: "Why, according to the text, did intellectuals turn to 'enlightenment' after 1911?"}
+        options: ["Overthrowing the empire had not made China less backward, so they decided people's ideas had to change.", "The Qing dynasty asked them to.", "The war against Japan had ended."]
+        answer: 0
+      - id: e1-q3
+        type: matching
+        prompt: {en: "Match the people with what the text says about them."}
+        pairs:
+          - [梁启超, "fled to Japan in 1898 and wrote in a half-classical style"]
+          - [陈独秀, "founded the magazine 《新青年》"]
+          - [蔡元培, "made Peking University open to all schools of thought"]
+          - [鲁迅, "published the first influential modern vernacular story"]
+        checked: [梁启超, 陈独秀, 蔡元培, 鲁迅, 新青年]
+      - id: e1-q4
+        type: multiple_choice
+        prompt: {en: "What sparked the demonstrations of 4 May 1919?"}
+        options: ["the Paris Peace Conference's decision to give Germany's rights in Shandong to Japan", "the death of Yuan Shikai", "the founding of the Republic"]
+        answer: 0
+
+  - id: e2
+    kind: story
+    genre: "A short story (1921), abridged"
+    title: {zh: 故乡, en: "My Old Home (Lu Xun, 1921), abridged"}
+    source: "鲁迅《故乡》, first published in 《新青年》 vol. 9 no. 1, May 1921, collected in 《呐喊》; public domain. Text from Chinese Wikisource (1948 《鲁迅全集》 edition), converted to simplified characters with variant forms normalised; abridged by the course, without changes to the wording of the passages kept."
+    before: |
+      鲁迅's story of a man who returns to his home town to sell the family house and meets Runtu (闰土), the
+      friend of his childhood. It is one of the best-known stories in modern Chinese and is read in Chinese
+      schools. This version leaves out about half of the story, including the scenes with the neighbour 杨二嫂.
+
+      The language is 1920s 白话: 「他」 is used for things (the home town) as well as people, 「的」 often
+      stands where modern Chinese has 「地」 (远远的, 默默的), and 「罢」 is 「吧」. Read for the story: what has
+      changed, and what does the narrator hope for at the end?
+    lines:
+      - {zh: 故乡（节选）, heading: true}
+      - zh: 鲁迅
+      - zh: "我冒了严寒，回到相隔二千余里，别了二十余年的故乡去。"
+      - zh: "时候既然是深冬；渐近故乡时，天气又阴晦了，冷风吹进船舱中，呜呜的响，从篷隙向外一望，苍黄的天底下，远近横着几个萧索的荒村，没有一些活气。我的心禁不住悲凉起来了。"
+      - zh: "阿！这不是我二十年来时时记得的故乡？"
+      - zh: "我所记得的故乡全不如此。我的故乡好得多了。但要我记起他的美丽，说出他的佳处来，却又没有影像，没有言辞了。仿佛也就如此。于是我自己解释说：故乡本也如此，——虽然没有进步，也未必有如我所感的悲凉，这只是我自己心情的改变罢了，因为我这次回乡，本没有什么好心绪。"
+      - zh: "我这次是专为了别他而来的。我们多年聚族而居的老屋，已经公同卖给别姓了，交屋的期限，只在本年，所以必须赶在正月初一以前，永别了熟识的老屋，而且远离了熟识的故乡，搬家到我在谋食的异地去。"
+      - zh: "第二日清早晨我到了我家的门口了。瓦楞上许多枯草的断茎当风抖着，正在说明这老屋难免易主的原因。几房的本家大约已经搬走了，所以很寂静。我到了自家的房外，我的母亲早已迎着出来了，接着便飞出了八岁的侄儿宏儿。"
+      - zh: "我的母亲很高兴，但也藏着许多凄凉的神情，教我坐下，歇息，喝茶，且不谈搬家的事。宏儿没有见过我，远远的对面站着只是看。"
+      - zh: "“还有闰土，他每到我家来时，总问起你，很想见你一回面。我已经将你到家的大约日期通知他，他也许就要来了。”"
+      - zh: "这时候，我的脑里忽然闪出一幅神异的图画来：深蓝的天空中挂着一轮金黄的圆月，下面是海边的沙地，都种着一望无际的碧绿的西瓜，其间有一个十一二岁的少年，项带银圈，手捏一柄钢叉，向一匹猹尽力的刺去，那猹却将身一扭，反从他的胯下逃走了。"
+      - zh: "这少年便是闰土。我认识他时，也不过十多岁，离现在将有三十年了；那时我的父亲还在世，家景也好，我正是一个少爷。那一年，我家是一件大祭祀的值年。这祭祀，说是三十多年才能轮到一回，所以很郑重；正月里供祖像，供品很多，祭器很讲究，拜的人也很多，祭器也很要防偷去。我家只有一个忙月（我们这里给人做工的分三种：整年给一定人家做工的叫长年；按日给人做工的叫短工；自己也种地，只在过年过节以及收租时候来给一定的人家做工的称忙月），忙不过来，他便对父亲说，可以叫他的儿子闰土来管祭器的。"
+      - zh: "“不是。走路的人口渴了摘一个瓜吃，我们这里是不算偷的。要管的是獾猪、刺猬、猹。月亮地下，你听，啦啦的响了，猹在咬瓜了。你便捏了胡叉，轻轻地走去……”"
+      - zh: "我素不知道天下有这许多新鲜事：海边有如许五色的贝壳；西瓜有这样危险的经历，我先前单知道他在水果店里出卖罢了。"
+      - zh: "阿！闰土的心里有无穷无尽的希奇的事，都是我往常的朋友所不知道的。他们不知道一些事，闰土在海边时，他们都和我一样只看见院子里高墙上的四角的天空。"
+      - zh: "可惜正月过去了，闰土须回家里去，我急得大哭，他也躲到厨房里，哭着不肯出门，但终于被他父亲带走了。他后来还托他的父亲带给我一包贝壳和几枝很好看的鸟毛，我也曾送他一两次东西，但从此没有再见面。"
+      - zh: "一日是天气很冷的午后，我吃过午饭，坐着喝茶，觉得外面有人进来了，便回头去看。我看时，不由的非常出惊，慌忙站起身，迎着走去。"
+      - zh: "这来的便是闰土。虽然我一见便知道是闰土，但又不是我这记忆上的闰土了。他身材增加了一倍；先前的紫色的圆脸，已经变作灰黄，而且加上了很深的皱纹；眼睛也像他父亲一样，周围都肿得通红，这我知道，在海边种地的人，终日吹着海风，大抵是这样的。他头上是一顶破毡帽，身上只一件极薄的棉衣，浑身瑟索着；手里提着一个纸包和一枝长烟管，那手也不是我所记得的红活圆实的手，却又粗又笨而且开裂，像是松树皮了。"
+      - zh: "我这时很兴奋，但不知道怎么说才好，只是说："
+      - zh: "“阿！闰土哥，——你来了？……”"
+      - zh: "我接着便有许多话，想要连珠一般涌出：角鸡、跳鱼儿、贝壳、猹，……但又总觉得被什么挡着似的。单在脑里面回旋，吐不出口外去。"
+      - zh: "他站住了，脸上现出欢喜和凄凉的神情；动着嘴唇，却没有作声。他的态度终于恭敬起来了，分明的叫道："
+      - zh: "“老爷！……”"
+      - zh: "我似乎打了一个寒噤；我就知道，我们之间已经隔了一层可悲的厚障壁了。我也说不出话。"
+      - zh: "他回过头去说：“水生，给老爷磕头。”便拖出躲在背后的孩子来，这正是一个二十年前的闰土，只是黄瘦些，颈子上没有银圈罢了。“这是第五个孩子，没有见过世面，躲躲闪闪。……”"
+      - zh: "我问问他的景况。他只是摇头。"
+      - zh: "“非常难。第六个孩子也会帮忙了，却总是吃不够……又不太平……什么地方都要钱，没有定规……收成又坏。种出东西来，挑去卖，总要捐几回钱，折了本；不去卖，又只能烂掉。……”"
+      - zh: "他只是摇头；脸上虽然刻着许多皱纹，却全然不动，仿佛石像一般。他大约只是觉得苦，却又形容不出，沉默了片时，便拿起烟管来默默的吸烟了。"
+      - zh: "母亲问他，知道他的家里事务忙，明天便得回去；又没有吃过午饭，便叫他自己到厨下炒饭吃去。"
+      - zh: "他出去了；母亲和我都叹息他的景况：多子、饥荒、苛税、兵、匪、官、绅，都苦得他像一个木偶人了。母亲对我说，凡是不必搬走的东西，尽可以送他，可以听他自己去拣择。"
+      - zh: "又过了九日，是我们启程的日期。闰土早晨便到了，水生没有同来，却只带着一个五岁的女儿管船只。我们终日很忙碌，再没有谈天的工夫。来客也不少，有送行的，有拿东西的，有送行兼拿东西的。待到傍晚我们上船的时候，这老屋里的所有破旧大小粗细东西，已经一扫而空了。"
+      - zh: "我们的船向前走，两岸的青山在黄昏中，都装成了深黛颜色，连着退向船后梢去。"
+      - zh: "宏儿和我靠着船窗，同看外面模糊的风景，他忽然问道："
+      - zh: "“大伯！我们甚么时候回来？”"
+      - zh: "“回来？你怎么还没有走就想回来了。”"
+      - zh: "“可是，水生约我到他家玩去咧……”他睁着大的黑眼睛，痴痴的想。"
+      - zh: "老屋离我愈远了；故乡的山水也都渐渐远离了我，但我却并不感到怎样的留恋。我只觉得我四面有看不见的高墙，将我隔成孤身，使我非常气闷；那西瓜地上的银项圈的小英雄的影象，我本来十分清楚，现在却忽地模糊了，又使我非常的悲哀。"
+      - zh: "母亲和宏儿都睡着了。"
+      - zh: "我躺着，听船底潺潺的水声，知道我在走我的路，我想：我竟与闰土隔绝到这地步了，但我们的后辈还是一气，宏儿不是正在想念水生么。我希望他们不再像我，又大家隔膜起来……然而我又不愿意他们因为要一气，都如我的辛苦展转而生活，也不愿意他们都如闰土的辛苦麻木而生活，也不愿意都如别人的辛苦恣睢而生活。他们应该有新的生活，为我们所未经生活过的。"
+      - zh: "我想到希望，忽然害怕起来了。闰土要香炉和烛台的时候，我还暗地里笑他，以为他总是崇拜偶像，什么时候都不忘却。现在我所谓希望，不也是我自己手制的偶像么？只是他的愿望切近，我的愿望茫远罢了。"
+      - zh: "我在朦胧中，眼前展开一片海边碧绿的沙地来，上面深蓝的天空中挂着一轮金黄的圆月。我想：希望是本无所谓有，无所谓无的。这正如地上的路，其实地上本没有路；走的人多了，也便成了路。"
+      - zh: "（一九二一年一月。）"
+    pinyin_overrides: {种着: zhòng zhe, 种出: zhòng chū, 为我们所: wéi wǒ men suǒ, 长烟管: cháng yān guǎn}
+    glosses:
+      - [鲁迅, "Lǔ Xùn", "Lu Xun"]
+      - [冒, "mào", "to brave"]
+      - [严, "yán", "severe (严寒: bitter cold)"]
+      - [寒, "hán", "cold"]
+      - [相, "xiāng", "(相隔) to be apart"]
+      - [隔, "gé", "to separate"]
+      - [余, "yú", "more than"]
+      - [既然, "jìrán", "since"]
+      - [冬, "dōng", "winter"]
+      - [渐, "jiàn", "gradually"]
+      - [晦, "huì", "dark"]
+      - [舱, "cāng", "cabin (of a boat)"]
+      - [呜呜, "wūwū", "(sound of wind)"]
+      - [篷隙, "péng xì", "a gap in the boat's awning"]
+      - [望, "wàng", "to look"]
+      - [苍, "cāng", "grey"]
+      - [横, "héng", "to lie across"]
+      - [萧索, "xiāosuǒ", "desolate"]
+      - [荒, "huāng", "desolate (荒村: a desolate village)"]
+      - [禁不住, "jīnbuzhù", "cannot help"]
+      - [悲, "bēi", "sad (悲凉: sad and desolate)"]
+      - [阿, "ā", "ah!"]
+      - [时时, "shíshí", "always"]
+      - [此, "cǐ", "this"]
+      - [佳, "jiā", "good"]
+      - [处, "chù", "point, place"]
+      - [却, "què", "but"]
+      - [影像, "yǐngxiàng", "image"]
+      - [言辞, "yáncí", "words"]
+      - [仿佛, "fǎngfú", "as if"]
+      - [如此, "rúcǐ", "like this"]
+      - [于是, "yúshì", "so"]
+      - [解释, "jiěshì", "to explain"]
+      - [如, "rú", "like"]
+      - [感, "gǎn", "to feel"]
+      - [罢了, "bàle", "that's all"]
+      - [好心, "hǎo xīn", "(好心绪) good mood"]
+      - [绪, "xù", "(心绪) mood"]
+      - [专, "zhuān", "specially"]
+      - [多年, "duō nián", "many years"]
+      - [聚, "jù", "to gather"]
+      - [族, "zú", "clan (聚族而居: the clan living together)"]
+      - [居, "jū", "to live"]
+      - [屋, "wū", "house"]
+      - [公, "gōng", "(公同) jointly"]
+      - [同, "tóng", "together"]
+      - [月初, "yuè chū", "(正月初一) the first day of the New Year"]
+      - [永, "yǒng", "forever"]
+      - [识, "shí", "(熟识) familiar"]
+      - [远离, "yuǎnlí", "to leave far behind"]
+      - [谋食, "móu shí", "to earn a living"]
+      - [异, "yì", "other, strange (异地: another place)"]
+      - [清, "qīng", "(清早) early morning"]
+      - [瓦, "wǎ", "tile"]
+      - [楞, "léng", "(瓦楞) ridge of roof tiles"]
+      - [枯, "kū", "dry, withered"]
+      - [茎, "jīng", "stalk"]
+      - [抖, "dǒu", "to tremble"]
+      - [易, "yì", "to change (易主: to change owner)"]
+      - [主, "zhǔ", "owner"]
+      - [房, "fáng", "(几房) branches (of a family)"]
+      - [寂静, "jìjìng", "quiet"]
+      - [自, "zì", "own (自家: one's own family)"]
+      - [迎, "yíng", "to come out to meet"]
+      - [便, "biàn", "then (= 就)"]
+      - [侄儿宏儿, "zhír Hóng'ér", "nephew Hong'er"]
+      - [藏, "cáng", "to hide"]
+      - [凄凉, "qīliáng", "sad"]
+      - [神情, "shénqíng", "expression"]
+      - [歇, "xiē", "to rest"]
+      - [息, "xī", "to rest"]
+      - [且, "qiě", "for now"]
+      - [宏儿, "Hóng'ér", "Hong'er, the narrator's nephew"]
+      - [远远, "yuǎnyuǎn", "from a distance"]
+      - [闰, "Rùn", "(闰土) Runtu, a name"]
+      - [面, "miàn", "(见一回面) to see once"]
+      - [脑, "nǎo", "mind"]
+      - [闪, "shǎn", "to flash"]
+      - [幅, "fú", "(measure word for pictures)"]
+      - [神, "shén", "(神异) magical"]
+      - [轮, "lún", "(measure word for the moon)"]
+      - [圆, "yuán", "round"]
+      - [沙, "shā", "sand"]
+      - [无, "wú", "no (一望无际: stretching as far as the eye can see)"]
+      - [际, "jì", "edge"]
+      - [碧绿, "bìlǜ", "emerald green"]
+      - [西瓜, "xīguā", "watermelon"]
+      - [其间, "qíjiān", "among them"]
+      - [项, "xiàng", "neck"]
+      - [圈, "quān", "ring"]
+      - [捏, "niē", "to hold"]
+      - [柄, "bǐng", "(measure word for tools)"]
+      - [钢, "gāng", "steel"]
+      - [叉, "chā", "fork, pitchfork"]
+      - [匹, "pǐ", "(measure word for animals)"]
+      - [猹, "chá", "a badger-like animal (Lu Xun's word)"]
+      - [尽力, "jìnlì", "with all one's strength"]
+      - [刺, "cì", "to stab"]
+      - [身, "shēn", "body"]
+      - [扭, "niǔ", "to twist"]
+      - [反, "fǎn", "instead"]
+      - [胯, "kuà", "crotch, between the legs"]
+      - [逃走, "táozǒu", "to escape"]
+      - [便是, "biàn shì", "was (= 就是)"]
+      - [世, "shì", "(在世) to be alive"]
+      - [景, "jǐng", "(家景) family situation"]
+      - [也好, "yě hǎo", "also good"]
+      - [爷, "yé", "(少爷) young master"]
+      - [祭祀, "jìsì", "sacrifice, ancestral rite"]
+      - [郑重, "zhèngzhòng", "serious, solemn"]
+      - [供, "gòng", "to offer"]
+      - [祖, "zǔ", "ancestor"]
+      - [品, "pǐn", "(供品) offerings"]
+      - [祭, "jì", "(祭器) ritual vessels"]
+      - [器, "qì", "vessel"]
+      - [讲究, "jiǎngjiu", "elaborate"]
+      - [拜, "bài", "to worship"]
+      - [偷, "tōu", "to steal"]
+      - [工, "gōng", "(忙月) hired hand"]
+      - [人家, "rénjiā", "household"]
+      - [过节, "guòjié", "to celebrate a festival"]
+      - [摘, "zhāi", "to pick"]
+      - [瓜, "guā", "melon"]
+      - [不算, "bú suàn", "not count as"]
+      - [獾, "huān", "badger"]
+      - [猬, "wèi", "hedgehog (刺猬)"]
+      - [地下, "dìxia", "(月亮地下) in the moonlight"]
+      - [啦, "lā", "(啦啦) crunching sound"]
+      - [咬, "yǎo", "to bite"]
+      - [胡, "hú", "(胡叉) pitchfork"]
+      - [素, "sù", "always"]
+      - [不知, "bù zhī", "not know"]
+      - [天下, "tiānxià", "the world"]
+      - [新鲜, "xīnxiān", "new, fresh"]
+      - [许, "xǔ", "so many (如许: so many)"]
+      - [色, "sè", "colour"]
+      - [贝壳, "bèiké", "shell"]
+      - [先前, "xiānqián", "before"]
+      - [单, "dān", "only"]
+      - [出卖, "chūmài", "to be sold"]
+      - [无穷, "wúqióng", "endless"]
+      - [尽, "jìn", "end"]
+      - [希奇, "xīqí", "strange, wonderful"]
+      - [往常, "wǎngcháng", "usual"]
+      - [可惜, "kěxī", "unfortunately"]
+      - [躲, "duǒ", "to hide"]
+      - [厨房, "chúfáng", "kitchen"]
+      - [不肯, "bù kěn", "unwilling"]
+      - [托, "tuō", "to ask (someone to do something)"]
+      - [枝, "zhī", "(measure word)"]
+      - [曾, "céng", "once"]
+      - [从此, "cóngcǐ", "from then on"]
+      - [午, "wǔ", "noon"]
+      - [回头, "huítóu", "to turn round"]
+      - [惊, "jīng", "startled"]
+      - [慌忙, "huāngmáng", "hurriedly"]
+      - [记忆, "jìyì", "memory"]
+      - [身材, "shēncái", "stature"]
+      - [紫, "zǐ", "purple"]
+      - [作, "zuò", "to become"]
+      - [灰, "huī", "grey"]
+      - [加上, "jiāshàng", "in addition"]
+      - [皱, "zhòu", "wrinkle"]
+      - [纹, "wén", "line"]
+      - [肿, "zhǒng", "swollen"]
+      - [通红, "tōnghóng", "very red"]
+      - [终, "zhōng", "(终日) all day"]
+      - [抵, "dǐ", "(大抵) mostly"]
+      - [顶, "dǐng", "(measure word for hats)"]
+      - [毡帽, "zhānmào", "felt hat"]
+      - [极, "jí", "extremely"]
+      - [薄, "báo", "thin"]
+      - [棉, "mián", "cotton"]
+      - [衣, "yī", "coat"]
+      - [浑身, "húnshēn", "all over"]
+      - [瑟索, "sèsuǒ", "shivering"]
+      - [手里, "shǒu li", "in his hand"]
+      - [实, "shí", "solid"]
+      - [粗, "cū", "rough"]
+      - [笨, "bèn", "clumsy"]
+      - [裂, "liè", "cracked"]
+      - [松树, "sōngshù", "pine tree"]
+      - [兴奋, "xīngfèn", "excited"]
+      - [哥, "gē", "(闰土哥) brother Runtu"]
+      - [珠, "zhū", "pearl (连珠: a string of pearls)"]
+      - [涌, "yǒng", "to pour out"]
+      - [儿, "r", "(跳鱼儿) jumping fish"]
+      - [挡, "dǎng", "to block"]
+      - [似的, "shìde", "as if"]
+      - [旋, "xuán", "to turn round"]
+      - [吐, "tǔ", "to spit out"]
+      - [现, "xiàn", "to show"]
+      - [欢喜, "huānxǐ", "joy"]
+      - [嘴唇, "zuǐchún", "lips"]
+      - [声, "shēng", "sound (作声: to make a sound)"]
+      - [恭, "gōng", "respectful"]
+      - [敬, "jìng", "respectful"]
+      - [分明, "fēnmíng", "clearly"]
+      - [似乎, "sìhū", "as if"]
+      - [寒噤, "hánjìn", "shiver"]
+      - [之间, "zhījiān", "between"]
+      - [可悲, "kěbēi", "sad"]
+      - [厚, "hòu", "thick"]
+      - [障壁, "zhàngbì", "barrier, wall"]
+      - [过头, "guò tóu", "(回过头) to turn his head"]
+      - [磕, "kē", "(磕头) to kowtow"]
+      - [拖, "tuō", "to pull"]
+      - [年前, "nián qián", "years ago"]
+      - [瘦, "shòu", "thin"]
+      - [些, "xiē", "a little"]
+      - [颈, "jǐng", "neck"]
+      - [世面, "shìmiàn", "the world"]
+      - [况, "kuàng", "situation (景况)"]
+      - [摇头, "yáotóu", "to shake one's head"]
+      - [定, "dìng", "fixed (定规: rule)"]
+      - [规, "guī", "rule"]
+      - [挑, "tiāo", "to carry on a pole"]
+      - [捐, "juān", "tax"]
+      - [折, "shé", "to lose (折本: to lose money)"]
+      - [烂, "làn", "to rot"]
+      - [然, "rán", "(全然) completely"]
+      - [石, "shí", "stone"]
+      - [苦, "kǔ", "bitter, hard"]
+      - [形容, "xíngróng", "to describe"]
+      - [沉默, "chénmò", "silent"]
+      - [默默, "mòmò", "silently"]
+      - [事务, "shìwù", "work, affairs"]
+      - [厨, "chú", "kitchen"]
+      - [炒, "chǎo", "to fry"]
+      - [叹息, "tànxī", "to sigh"]
+      - [饥, "jī", "(饥荒) famine"]
+      - [苛, "kē", "harsh (苛税: heavy taxes)"]
+      - [税, "shuì", "tax"]
+      - [兵, "bīng", "soldiers"]
+      - [匪, "fěi", "bandits"]
+      - [官, "guān", "officials"]
+      - [绅, "shēn", "gentry"]
+      - [木偶, "mù'ǒu", "puppet"]
+      - [拣, "jiǎn", "to pick"]
+      - [择, "zé", "to choose"]
+      - [启程, "qǐchéng", "to set out"]
+      - [船只, "chuánzhī", "boats"]
+      - [忙碌, "mánglù", "busy"]
+      - [客, "kè", "guest"]
+      - [送行, "sòngxíng", "to see off"]
+      - [兼, "jiān", "and also"]
+      - [待, "dài", "to wait (待到: when)"]
+      - [傍晚, "bàngwǎn", "evening"]
+      - [破旧, "pòjiù", "old and worn"]
+      - [细, "xì", "fine, small"]
+      - [扫, "sǎo", "to sweep (一扫而空: cleared out)"]
+      - [向前, "xiàng qián", "forward"]
+      - [青, "qīng", "green, blue"]
+      - [黄昏, "huánghūn", "dusk"]
+      - [黛, "dài", "dark blue"]
+      - [梢, "shāo", "end (船后梢: the stern)"]
+      - [窗, "chuāng", "window"]
+      - [模糊, "móhu", "blurred"]
+      - [风景, "fēngjǐng", "scenery"]
+      - [伯, "bó", "(大伯) uncle"]
+      - [甚么, "shénme", "(older form of 什么)"]
+      - [玩, "wán", "to play"]
+      - [咧, "lie", "(sentence particle)"]
+      - [睁, "zhēng", "to open (eyes)"]
+      - [痴痴, "chīchī", "dreamily"]
+      - [愈, "yù", "more and more"]
+      - [渐渐, "jiànjiàn", "gradually"]
+      - [留恋, "liúliàn", "reluctance to leave"]
+      - [不见, "bú jiàn", "unseen"]
+      - [孤身, "gūshēn", "alone"]
+      - [闷, "mèn", "stifled"]
+      - [影象, "yǐngxiàng", "image (= 影像)"]
+      - [忽, "hū", "suddenly"]
+      - [悲哀, "bēi'āi", "sorrow"]
+      - [睡着, "shuìzháo", "to fall asleep"]
+      - [躺, "tǎng", "to lie"]
+      - [底, "dǐ", "bottom"]
+      - [潺潺, "chánchán", "murmuring (of water)"]
+      - [竟, "jìng", "actually, to my surprise"]
+      - [绝, "jué", "(隔绝) cut off"]
+      - [地步, "dìbù", "extent"]
+      - [辈, "bèi", "generation (后辈: the younger generation)"]
+      - [想念, "xiǎngniàn", "to miss"]
+      - [么, "me", "(older form of 吗)"]
+      - [不再, "búzài", "no longer"]
+      - [膜, "mó", "(隔膜) estranged"]
+      - [辛苦, "xīnkǔ", "hardship"]
+      - [展, "zhǎn", "(展转) to drift"]
+      - [麻木, "mámù", "numb"]
+      - [恣睢, "zìsuī", "reckless"]
+      - [未经, "wèi jīng", "never experienced"]
+      - [炉, "lú", "incense burner"]
+      - [烛, "zhú", "candle (烛台: candlestick)"]
+      - [暗地里, "àndìli", "secretly"]
+      - [崇拜, "chóngbài", "to worship"]
+      - [偶像, "ǒuxiàng", "idol"]
+      - [制, "zhì", "to make"]
+      - [切, "qiè", "(切近) close at hand"]
+      - [茫, "máng", "(茫远) distant"]
+      - [朦胧, "ménglóng", "half-asleep, dim"]
+      - [无所谓, "wúsuǒwèi", "cannot be said (无所谓有: cannot be said to exist)"]
+      - [正如, "zhèngrú", "just as"]
+    exercises:
+      - id: e2-q1
+        type: multiple_choice
+        prompt: {en: "Why has the narrator come back to his home town?"}
+        options: ["to say goodbye to the old house, which has been sold, and move his family away", "to find work", "to visit Runtu for the New Year"]
+        answer: 0
+      - id: e2-q2
+        type: multiple_choice
+        prompt: {en: "What does the narrator realise when Runtu calls him 「老爷」?"}
+        options: ["A thick, sad wall has grown up between them.", "Runtu has forgotten him.", "Runtu is now richer than he is."]
+        answer: 0
+        checked: [老爷]
+      - id: e2-q3
+        type: matching
+        prompt: {en: "Match the young Runtu with the adult Runtu."}
+        pairs:
+          - ["a round, purple face", "grey-yellow, deeply lined"]
+          - ["a silver ring round his neck, a pitchfork in his hand", "a torn felt hat, a thin cotton coat"]
+          - ["full of stories of the seashore", "can only shake his head"]
+      - id: e2-q4
+        type: multiple_choice
+        prompt: {en: "What does the narrator hope for at the end?"}
+        options: ["that the next generation will have a new life that his generation has not lived", "that he will come back home one day", "that Runtu will become rich"]
+        answer: 0
+      - id: e2-q5
+        type: multiple_choice
+        prompt: {en: "「其实地上本没有路，走的人多了，也便成了路。」 What does the narrator mean about hope?"}
+        options: ["Hope is like a road: it exists only when many people walk it.", "There is no hope at all.", "Roads in the countryside are bad."]
+        answer: 0

@@ -1,0 +1,155 @@
+points:
+  - code: 五53
+    title: {zh: ⋯⋯，以便⋯⋯, en: "⋯⋯，以便⋯⋯: so that, in order to (make it easier)"}
+    structure: action，以便 + purpose（that the action makes easier）
+    explanation: |
+      「以便」 introduces a purpose in the second half of a sentence: you do something so that something
+      else becomes easier or possible. It is written and formal; in speech people often say 「好」 or
+      「为了」 instead.
+
+      - 「我每天晚上跑半个小时，以便放松一下。」
+
+      Compare 「为了」 (review below), which usually comes **first**: 「为了放松一下，我每天晚上跑步。」
+      「以便」 always comes **second**, after the action.
+    examples:
+      - {zh: 请留下你的电话，以便我们跟你联系。, en: "Please leave your phone number so that we can contact you."}
+      - {zh: 学生考完以后要填报志愿，以便大学按分数录取。, en: "After the exam, students list their choices so that universities can admit them by score."}
+      - {zh: 他每天早上读中文报纸，以便积累新词。, en: "He reads a Chinese newspaper every morning in order to build up new words."}
+    exercises:
+      - id: g-五53-p1
+        type: word_order
+        tokens: [她, 把讲座, 录了下来, 以便, 以后, 再听]
+        translation: {en: "She recorded the lecture so that she could listen to it again later."}
+      - id: g-五53-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [我们早一点出发，以便买到票。, 以便买到票，我们早一点出发。, 我们以便早一点出发，买到票。]
+        answer: 0
+        explanation: {en: "以便 introduces the purpose in the second half of the sentence."}
+
+  - code: 五52
+    title: {zh: ⋯⋯，为的是⋯⋯, en: "⋯⋯，为的是⋯⋯: the reason (purpose) is to …"}
+    structure: action，为的是 + purpose
+    explanation: |
+      「为的是」 also gives the purpose after the action, but it **explains** why someone did something,
+      often something surprising: "… and the point of this was to …". It is common in speech and writing.
+
+      - 「我把准考证放进了书包，为的是明天早上不着急。」
+
+      「以便」 says what the action makes easier; 「为的是」 explains the reason behind it. In many sentences
+      both are possible.
+    examples:
+      - {zh: 老师这节课没讲新内容，为的是让我们多练习。, en: "The teacher didn't cover anything new this lesson: the point was to give us more practice."}
+      - {zh: 他父母买了这里的房子，为的是让他上一所好的中学。, en: "His parents bought a flat here so that he could go to a good secondary school."}
+      - {zh: 她每天晚上去图书馆，为的是能专心学习。, en: "She goes to the library every evening so that she can study without distraction."}
+    exercises:
+      - id: g-五52-p1
+        type: gap_fill
+        text: "他上大学的时候选修了中文课，{1}以后能去中国工作。"
+        answers: {1: [为的是]}
+        word_bank: [为的是, 因为, 所以]
+      - id: g-五52-p2
+        type: word_order
+        tokens: [她, 申请了, 奖学金, 为的是, 不让, 父母负担太重]
+        translation: {en: "She applied for a scholarship so as not to put too heavy a burden on her parents."}
+
+  - code: 四43
+    title: {zh: 不是⋯⋯，而是⋯⋯, en: "不是⋯⋯，而是⋯⋯: not …, but (rather) …"}
+    structure: 不是 A，而是 B
+    explanation: |
+      「不是 A，而是 B」 corrects a possible misunderstanding: the truth is not A but B. It is used for
+      reasons (「我不是不想去，而是没时间。」), people, things and ideas. Both halves should have the same
+      kind of word or phrase.
+
+      「而是」 is the formal partner of 「不是」. Do not use 「但是」 here: ~~我不是不想去，但是没时间。~~
+    examples:
+      - {zh: 第一年最难的不是语言，而是学习方法。, en: "The hardest thing in the first year isn't the language but the way of studying."}
+      - {zh: 班主任没有批评我，而是鼓励我。, en: "The class teacher didn't criticise me: she encouraged me."}
+      - {zh: 我希望学校不是只看分数，而是也培养学生的能力。, en: "I hope schools don't only look at marks, but also develop students' abilities."}
+    exercises:
+      - id: g-四43-p1
+        type: gap_fill
+        text: "他没去讲座，{1}不想去，{2}要准备面试。"
+        answers: {1: [不是], 2: [而是]}
+        word_bank: [不是, 而是, 但是, 所以]
+      - id: g-四43-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [这不是我的论文，而是我同学的。, 这不是我的论文，但是我同学的。, 这是不我的论文，而是我同学的。]
+        answer: 0
+      - id: g-四43-p3
+        type: word_order
+        tokens: [高考, 不是, 只有一条路, 而是, 有很多条路]
+        translation: {en: "The gaokao is not the only path: there are many."}
+
+  - code: 四14
+    title: {zh: 对于, en: "对于: regarding, as for, towards"}
+    structure: 对于 + topic，comment ｜ 对于 + person + 来说，⋯⋯
+    explanation: |
+      「对于」 introduces the topic or the person a comment is about. It often begins the sentence, where it
+      sets the topic: 「对于高考，人们的看法不一样。」 With 「来说」 it means "for (someone)":
+      「对于普通人家的孩子来说，⋯⋯」.
+
+      「对于」 is more formal than 「对」. 「对」 can always replace 「对于」, but not the other way round:
+      「对」 also means "to, towards" with people (「老师对我很好」), where 「对于」 is not used.
+    examples:
+      - {zh: 对于高考，人们的看法不一样。, en: "People have different views on the gaokao."}
+      - {zh: 对于留学生来说，第一年是最难的。, en: "For international students, the first year is the hardest."}
+      - {zh: 对于这个问题，学者们还在讨论。, en: "Scholars are still discussing this question."}
+    exercises:
+      - id: g-四14-p1
+        type: multiple_choice
+        prompt: {en: "Which sentence can NOT use 对于?"}
+        options: [老师____我们很好。, ____这个问题，大家的看法不一样。, ____我来说，数学最难。]
+        answer: 0
+        explanation: {en: "With people, in the sense 'towards', use 对: 老师对我们很好."}
+      - id: g-四14-p2
+        type: word_order
+        tokens: [对于, 很多家庭, 来说, 孩子的教育, 是, 最重要的事]
+        translation: {en: "For many families, their children's education is the most important thing."}
+
+  - beyond: ⋯⋯，以致⋯⋯
+    title: {zh: ⋯⋯，以致⋯⋯, en: "⋯⋯，以致⋯⋯: with the (undesired) result that"}
+    structure: cause，以致 + bad result
+    explanation: |
+      「以致」 (yǐzhì) introduces a result, almost always an undesired one, of what was said before. It is
+      written and formal, and is common in essays, reports and lectures.
+
+      - 「学生只会背书、做题，以致失去了对学习的兴趣。」
+
+      Do not confuse it with 「以便」 (so that), which gives a **purpose** the speaker wants. 「以致」 gives a
+      **result** nobody wanted.
+    examples:
+      - {zh: 他每天只睡四个小时，以致身体越来越差。, en: "He slept only four hours a night, so that his health got worse and worse."}
+      - {zh: 考试的内容太少，以致读书人不太关心实际的问题。, en: "The exam content was too limited, with the result that scholars paid little attention to practical problems."}
+    exercises:
+      - id: g-yz-p1
+        type: multiple_choice
+        prompt: {en: "Which word fits? 他没有认真准备，____面试的时候什么也说不出来。"}
+        options: [以致, 以便, 为的是]
+        answer: 0
+        explanation: {en: "The result is undesired, so 以致. 以便 and 为的是 give a purpose."}
+      - id: g-yz-p2
+        type: multiple_choice
+        prompt: {en: "Which word fits? 请早一点儿到考场，____检查准考证。"}
+        options: [以便, 以致, 而是]
+        answer: 0
+        explanation: {en: "Arriving early has a purpose (to make checking easier), so 以便."}
+
+reviews:
+  - code: 三66
+    note: |
+      「不仅⋯⋯，而且⋯⋯」 means "not only …, but also …". 「还」 or 「也」 can replace 「而且」.
+    examples:
+      - {zh: 考生不仅要背很多书，而且要会写八股文。, en: "Candidates not only had to learn many books by heart but also had to write eight-legged essays."}
+  - code: 三70
+    note: |
+      「只有⋯⋯，才⋯⋯」 states the only condition for a result: "only if …, (then) …".
+    examples:
+      - {zh: 只有心里不紧张，才能考出好成绩。, en: "Only if you aren't nervous can you do well in the exam."}
+  - code: 三72
+    note: |
+      「为了⋯⋯，⋯⋯」 puts the purpose first: 「为了准备考试，孩子们很小就开始背书。」 Compare 「以便」 and
+      「为的是」 above, which come second.
+    examples:
+      - {zh: 为了我的高考，妈妈一个多月没看电视。, en: "For the sake of my gaokao, Mum hasn't watched TV for over a month."}

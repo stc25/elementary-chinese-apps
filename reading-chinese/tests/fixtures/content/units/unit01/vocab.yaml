@@ -1,0 +1,34 @@
+sets:
+  - id: v1
+    title: {zh: 禁止和要求, en: "Prohibitions and requirements"}
+    words:
+      - {word: 禁止, pinyin: jìnzhǐ, pos: v., en: "to prohibit", example: {zh: 图书馆内禁止吸烟。, en: "Smoking is prohibited in the library."}}
+      - {word: 遵守, pinyin: zūnshǒu, pos: v., en: "to observe (rules)", example: {zh: 请遵守图书馆的规定。, en: "Please observe the library rules."}}
+      - {word: 暂停, pinyin: zàntíng, pos: v., en: "to suspend; to pause"}
+      - {word: 维修, pinyin: wéixiū, pos: v., en: "to repair; to maintain"}
+    exercises:
+      - id: v1-q1
+        type: matching
+        pairs:
+          - [禁止, "to prohibit"]
+          - [遵守, "to observe (rules)"]
+          - [暂停, "to suspend"]
+theme:
+  - {word: 标语, pinyin: biāoyǔ, en: slogan, text: r2}
+  - {word: 横幅, pinyin: héngfú, en: "banner", text: r2}
+word_building:
+  intro: "Many words for public life contain 「公」 (public)."
+  morphemes:
+    - morpheme: 公
+      pinyin: gōng
+      meaning: "public; common"
+      explanation: "As in 「公告」 and 「公众」."
+      examples:
+        - [公告, gōnggào, "public notice"]
+        - [公众, gōngzhòng, "the public"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "What does 公共厕所 probably mean?"}
+      options: ["public toilet", "private toilet", "toilet paper"]
+      answer: 0

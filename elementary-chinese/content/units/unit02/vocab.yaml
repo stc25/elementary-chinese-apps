@@ -1,0 +1,421 @@
+# Unit 2 vocabulary: 64 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 签证和手续, en: "Visas and formalities"}
+    words:
+      - word: 签证
+        pinyin: qiānzhèng
+        pos: n.
+        en: visa
+        example: {zh: 我的签证下个星期才能办好。, en: "My visa won't be ready until next week."}
+      - word: 签字
+        pinyin: qiānzì
+        pos: v.
+        en: to sign (one's name)
+        example: {zh: 请您在这儿签字。, en: "Please sign here."}
+      - word: 证书
+        pinyin: zhèngshū
+        pos: n.
+        en: certificate
+        example: {zh: 申请签证需要体检证书。, en: "You need a medical certificate to apply for a visa."}
+      - word: 邀请函
+        pinyin: yāoqǐnghán
+        pos: n.
+        en: letter of invitation
+        example: {zh: 运河大学给她寄来了邀请函。, en: "Grand Canal University sent her a letter of invitation."}
+      - word: 访问学者
+        pinyin: fǎngwèn xuézhě
+        pos: n.
+        en: visiting scholar
+        example: {zh: 她将作为访问学者去杭州工作一年。, en: "She will go to Hangzhou for a year as a visiting scholar."}
+      - word: 入境
+        pinyin: rùjìng
+        pos: v.
+        en: to enter a country
+        example: {zh: 入境的时候需要护照和签证。, en: "You need your passport and visa to enter the country."}
+      - word: 体检
+        pinyin: tǐjiǎn
+        pos: n./v.
+        en: medical check-up; to have a check-up
+        example: {zh: 出发以前，她得先去医院体检。, en: "Before leaving, she has to have a medical check-up at the hospital."}
+      - word: 打针
+        pinyin: dǎzhēn
+        pos: v.
+        en: to have (or give) an injection
+        example: {zh: 医生说，去中国以前不用打针。, en: "The doctor said she doesn't need any injections before going to China."}
+      - word: 临时
+        pinyin: línshí
+        pos: adj.
+        en: temporary
+        example: {zh: 学校给访问学者准备了临时宿舍。, en: "The university has temporary accommodation ready for visiting scholars."}
+      - word: 宿舍
+        pinyin: sùshè
+        pos: n.
+        en: dormitory; university accommodation
+        example: {zh: 我们的宿舍离办公室很近。, en: "Our accommodation is very close to the office."}
+      - word: 期限
+        pinyin: qīxiàn
+        pos: n.
+        en: time limit; deadline
+        example: {zh: 申请的期限是这个月底。, en: "The deadline for applications is the end of this month."}
+      - word: 延期
+        pinyin: yánqī
+        pos: v.
+        en: to extend; to postpone
+        example: {zh: 假如需要多住几个月，可以申请签证延期。, en: "If you need to stay a few more months, you can apply to extend your visa."}
+      - word: 适应
+        pinyin: shìyìng
+        pos: v.
+        en: to adapt (to); to get used to
+        example: {zh: 刚到杭州，她还不太适应那儿的天气。, en: "When she has just arrived in Hangzhou, she isn't used to the weather there yet."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [签证, "visa"]
+          - [证书, "certificate"]
+          - [入境, "to enter a country"]
+          - [临时, "temporary"]
+          - [期限, "deadline"]
+          - [适应, "to get used to"]
+      - id: v1-g1
+        type: gap_fill
+        text: "申请签证以前，要先去医院{1}。收到邀请函以后，请在最后一页{2}。"
+        answers: {1: [体检], 2: [签字]}
+        word_bank: [体检, 签字, 打针, 延期]
+
+  - id: v2
+    title: {zh: 收拾行李, en: "Packing"}
+    words:
+      - word: 箱子
+        pinyin: xiāngzi
+        pos: n.
+        en: suitcase; box
+        example: {zh: 这个箱子太重了。, en: "This suitcase is too heavy."}
+      - word: 背包
+        pinyin: bēibāo
+        pos: n.
+        en: backpack
+        example: {zh: 她把电脑放在背包里。, en: "She put her laptop in her backpack."}
+      - word: 毛衣
+        pinyin: máoyī
+        pos: n.
+        en: sweater; jumper
+        example: {zh: 杭州冬天很冷，要带几件毛衣。, en: "Hangzhou is cold in winter: take a few jumpers."}
+      - word: 外套
+        pinyin: wàitào
+        pos: n.
+        en: coat; jacket
+        example: {zh: 晚上有点儿冷，多穿一件外套吧。, en: "It's a bit cold in the evening: put your jacket on."}
+      - word: 围巾
+        pinyin: wéijīn
+        pos: n.
+        en: scarf
+        example: {zh: 这条围巾是妈妈送给我的。, en: "My mother gave me this scarf."}
+      - word: 手套
+        pinyin: shǒutào
+        pos: n.
+        en: gloves
+        example: {zh: 我的手套找不到了。, en: "I can't find my gloves."}
+      - word: 伞
+        pinyin: sǎn
+        pos: n.
+        en: umbrella
+        example: {zh: 杭州常常下雨，伞是必需的。, en: "It often rains in Hangzhou, so an umbrella is essential."}
+      - word: 充电器
+        pinyin: chōngdiànqì
+        pos: n.
+        en: charger
+        example: {zh: 别忘了带手机充电器！, en: "Don't forget your phone charger!"}
+      - word: 耳机
+        pinyin: ěrjī
+        pos: n.
+        en: earphones; headphones
+        example: {zh: 在飞机上可以用耳机听音乐。, en: "On the plane you can listen to music with headphones."}
+      - word: 打包
+        pinyin: dǎbāo
+        pos: v.
+        en: to pack; to wrap up
+        example: {zh: 她花了一个晚上打包。, en: "She spent a whole evening packing."}
+      - word: 收拾
+        pinyin: shōushi
+        pos: v.
+        en: to tidy up; to get (things) ready
+        example: {zh: 出发前一天，她才开始收拾东西。, en: "She only started getting her things ready the day before leaving."}
+      - word: 必需
+        pinyin: bìxū
+        pos: adj.
+        en: essential; necessary
+        example: {zh: 这些都是必需的东西，一定要带。, en: "These are all essentials: you must take them."}
+      - word: 托运
+        pinyin: tuōyùn
+        pos: v.
+        en: to check in (luggage)
+        example: {zh: 这个大箱子要托运，背包可以带上飞机。, en: "This big suitcase has to be checked in; the backpack can go on the plane with you."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [箱子, "suitcase"]
+          - [背包, "backpack"]
+          - [围巾, "scarf"]
+          - [手套, "gloves"]
+          - [充电器, "charger"]
+          - [耳机, "headphones"]
+      - id: v2-g1
+        type: gap_fill
+        text: "杭州常常下雨，{1}是必需的。冬天很冷，要带几件{2}。"
+        answers: {1: [伞], 2: [毛衣, 外套]}
+        word_bank: [伞, 毛衣, 充电器, 背包]
+
+  - id: v3
+    title: {zh: 旅行安排, en: "Travel arrangements"}
+    words:
+      - word: 航班
+        pinyin: hángbān
+        pos: n.
+        en: flight
+        example: {zh: 我的航班晚上九点降落。, en: "My flight lands at nine in the evening."}
+      - word: 航空
+        pinyin: hángkōng
+        pos: n.
+        en: aviation; air (travel)
+        example: {zh: 这家航空公司的服务很好。, en: "This airline's service is very good."}
+      - word: 预订
+        pinyin: yùdìng
+        pos: v.
+        en: to book; to reserve
+        example: {zh: 我已经预订了宾馆。, en: "I've already booked a hotel."}
+      - word: 转机
+        pinyin: zhuǎnjī
+        pos: v.
+        en: to change planes
+        example: {zh: 从伦敦到杭州，要在北京转机。, en: "From London to Hangzhou you have to change planes in Beijing."}
+      - word: 降落
+        pinyin: jiàngluò
+        pos: v.
+        en: to land
+        example: {zh: 飞机马上就要降落了。, en: "The plane is about to land."}
+      - word: 晚点
+        pinyin: wǎndiǎn
+        pos: v.
+        en: (of a train or plane) to be late
+        example: {zh: 因为天气不好，航班晚点了两个小时。, en: "Because of the bad weather, the flight was two hours late."}
+      - word: 推迟
+        pinyin: tuīchí
+        pos: v.
+        en: to postpone; to put off
+        example: {zh: 会议推迟到下个星期了。, en: "The meeting has been put off until next week."}
+      - word: 宾馆
+        pinyin: bīnguǎn
+        pos: n.
+        en: hotel; guesthouse
+        example: {zh: 学校旁边有一家宾馆。, en: "There is a hotel near the university."}
+      - word: 时差
+        pinyin: shíchā
+        pos: n.
+        en: time difference; jet lag
+        example: {zh: 夏天杭州和伦敦有七个小时的时差。, en: "In summer there is a seven-hour time difference between Hangzhou and London."}
+      - word: 寄
+        pinyin: jì
+        pos: v.
+        en: to post; to send (by mail)
+        example: {zh: 我把邀请函寄给你了。, en: "I've posted the letter of invitation to you."}
+      - word: 快递
+        pinyin: kuàidì
+        pos: n.
+        en: courier delivery; parcel (sent by courier)
+        example: {zh: 你的快递到了！, en: "Your delivery has arrived!"}
+      - word: 包裹
+        pinyin: bāoguǒ
+        pos: n.
+        en: parcel; package
+        example: {zh: 这个包裹是从英国寄来的。, en: "This parcel was sent from Britain."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [航班, "flight"]
+          - [预订, "to book"]
+          - [转机, "to change planes"]
+          - [降落, "to land"]
+          - [宾馆, "hotel"]
+          - [包裹, "parcel"]
+      - id: v3-g1
+        type: gap_fill
+        text: "因为天气不好，我的航班{1}了两个小时。到杭州的时候已经很晚了，还好我事先{2}了宾馆。"
+        answers: {1: [晚点, 推迟], 2: [预订]}
+        word_bank: [晚点, 预订, 降落, 转机]
+
+  - id: v4
+    title: {zh: 时间和安排, en: "Time and deadlines"}
+    words:
+      - word: 即将
+        pinyin: jíjiāng
+        pos: adv.
+        en: be about to; soon
+        example: {zh: 我们的项目即将开始。, en: "Our project is about to begin."}
+      - word: 尽快
+        pinyin: jǐnkuài
+        pos: adv.
+        en: as soon as possible
+        example: {zh: 收到邮件以后，请尽快回复。, en: "Please reply as soon as possible when you get the email."}
+      - word: 来得及
+        pinyin: láidejí
+        pos: v.
+        en: there's still time (to do something)
+        example: {zh: 别担心，现在走还来得及。, en: "Don't worry, there's still time if we leave now."}
+      - word: 来不及
+        pinyin: láibují
+        pos: v.
+        en: there isn't enough time (to do something)
+        example: {zh: 来不及吃早饭了，我们快走吧。, en: "There's no time for breakfast, let's go."}
+      - word: 事先
+        pinyin: shìxiān
+        pos: n.
+        en: beforehand; in advance
+        example: {zh: 你要来的话，最好事先告诉我。, en: "If you're coming, it's best to tell me in advance."}
+      - word: 准时
+        pinyin: zhǔnshí
+        pos: adj.
+        en: punctual; on time
+        example: {zh: 会议九点准时开始。, en: "The meeting starts at nine o'clock sharp."}
+      - word: 按时
+        pinyin: ànshí
+        pos: adv.
+        en: on time; on schedule
+        example: {zh: 请按时把资料发给我。, en: "Please send me the materials on time."}
+      - word: 抓紧
+        pinyin: zhuājǐn
+        pos: v.
+        en: to make the most of (time); to hurry up with
+        example: {zh: 时间不多了，我们得抓紧。, en: "There isn't much time left, we need to get a move on."}
+      - word: 月底
+        pinyin: yuèdǐ
+        pos: n.
+        en: end of the month
+        example: {zh: 这个月底以前要办好签证。, en: "The visa has to be sorted out before the end of this month."}
+      - word: 起码
+        pinyin: qǐmǎ
+        pos: adv.
+        en: at least
+        example: {zh: 从伦敦飞到杭州起码要十二个小时。, en: "Flying from London to Hangzhou takes at least twelve hours."}
+      - word: 提醒
+        pinyin: tíxǐng
+        pos: v.
+        en: to remind
+        example: {zh: 谢谢你提醒我，我都忘了。, en: "Thanks for reminding me, I'd completely forgotten."}
+      - word: 转告
+        pinyin: zhuǎngào
+        pos: v.
+        en: to pass on (a message)
+        example: {zh: 请你转告林晓，我明天给他打电话。, en: "Please tell Lin Xiao I'll phone him tomorrow."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [即将, "be about to"]
+          - [尽快, "as soon as possible"]
+          - [事先, "in advance"]
+          - [起码, "at least"]
+          - [提醒, "to remind"]
+          - [转告, "to pass on (a message)"]
+      - id: v4-g1
+        type: gap_fill
+        text: "飞机十点起飞，现在才七点，还{1}。可是路上车太多，再不走就{2}了！"
+        answers: {1: [来得及], 2: [来不及]}
+        word_bank: [来得及, 来不及, 准时, 按时]
+
+  - id: v5
+    title: {zh: 生活准备, en: "Getting set up"}
+    words:
+      - word: 二维码
+        pinyin: èrwéimǎ
+        pos: n.
+        en: QR code
+        example: {zh: 这是我微信的二维码。, en: "This is my WeChat QR code."}
+      - word: 软件
+        pinyin: ruǎnjiàn
+        pos: n.
+        en: software; app
+        example: {zh: 你手机上有什么有用的软件？, en: "What useful apps do you have on your phone?"}
+      - word: 下载
+        pinyin: xiàzài
+        pos: v.
+        en: to download
+        example: {zh: 出发前，我先下载了一个地图软件。, en: "Before setting off, I downloaded a map app."}
+      - word: 登录
+        pinyin: dēnglù
+        pos: v.
+        en: to log in
+        example: {zh: 登录的时候要用手机号。, en: "You log in with your mobile phone number."}
+      - word: 密码
+        pinyin: mìmǎ
+        pos: n.
+        en: password
+        example: {zh: 我忘了密码，登录不了了。, en: "I've forgotten my password and can't log in."}
+      - word: 视频
+        pinyin: shìpín
+        pos: n.
+        en: video
+        example: {zh: 她给家人发了一个西湖的视频。, en: "She sent her family a video of West Lake."}
+      - word: 汇率
+        pinyin: huìlǜ
+        pos: n.
+        en: exchange rate
+        example: {zh: 今天的汇率怎么样？, en: "What's the exchange rate today?"}
+      - word: 外汇
+        pinyin: wàihuì
+        pos: n.
+        en: foreign currency
+        example: {zh: 在机场可以换外汇，但是汇率不太好。, en: "You can change foreign currency at the airport, but the rate isn't very good."}
+      - word: 便利
+        pinyin: biànlì
+        pos: adj.
+        en: convenient
+        example: {zh: 在中国用手机买东西很便利。, en: "In China it's very convenient to pay for things with your phone."}
+      - word: 考虑
+        pinyin: kǎolǜ
+        pos: v.
+        en: to consider; to think over
+        example: {zh: 我考虑一下再告诉你。, en: "I'll think it over and then let you know."}
+      - word: 犹豫
+        pinyin: yóuyù
+        pos: v.
+        en: to hesitate
+        example: {zh: 别犹豫了，快订机票吧！, en: "Stop hesitating and book the plane ticket!"}
+      - word: 担心
+        pinyin: dānxīn
+        pos: v.
+        en: to worry
+        example: {zh: 别担心，林晓会去机场接你。, en: "Don't worry, Lin Xiao will meet you at the airport."}
+      - word: 放松
+        pinyin: fàngsōng
+        pos: v.
+        en: to relax
+        example: {zh: 工作了一天，晚上要好好放松一下。, en: "After a day's work you should relax properly in the evening."}
+      - word: 假如
+        pinyin: jiǎrú
+        pos: conj.
+        en: if; supposing
+        example: {zh: 假如明天下雨，我们就不去西湖了。, en: "If it rains tomorrow, we won't go to West Lake."}
+    exercises:
+      - id: v5-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [二维码, "QR code"]
+          - [软件, "app; software"]
+          - [登录, "to log in"]
+          - [密码, "password"]
+          - [汇率, "exchange rate"]
+          - [犹豫, "to hesitate"]
+      - id: v5-g1
+        type: gap_fill
+        text: "到中国以前，最好先{1}几个软件。在中国，用手机买东西很{2}。"
+        answers: {1: [下载], 2: [便利, 方便]}
+        word_bank: [下载, 便利, 登录, 放松]

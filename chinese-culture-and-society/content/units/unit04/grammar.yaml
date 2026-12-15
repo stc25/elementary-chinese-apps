@@ -1,0 +1,155 @@
+points:
+  - code: 四62
+    title: {zh: 小数、分数、百分数、倍数, en: "Decimals, fractions, percentages and multiples"}
+    structure: 三点五 ｜ 三分之二 ｜ 百分之六十 ｜ A 是 B 的五倍
+    explanation: |
+      - **Decimals:** read 「点」 for the point, then each digit: 3.25 = 「三点二五」.
+      - **Fractions:** the denominator comes **first**: 「三分之二」 = 2/3 (literally "of three parts, two").
+        「一半」 means a half.
+      - **Percentages** are fractions of a hundred: 「百分之六十」 = 60%. A change of percentage points is
+        「⋯⋯个百分点」.
+      - **Multiples:** 「A 是 B 的五倍」 (A is five times B). To say how much something has grown, use
+        「增长了 / 增加了 ⋯⋯倍」 (see the trend point below).
+
+      Large numbers count in 「万」 (10,000) and 「亿」 (100,000,000): 1,700万 = 17 million; 3亿 = 300 million.
+    examples:
+      - {zh: 中国的高铁占世界高铁的三分之二以上。, en: "China has more than two thirds of the world's high-speed rail."}
+      - {zh: 深圳现在的人口是1980年的五十多倍。, en: "Shenzhen's population is now more than fifty times what it was in 1980."}
+      - {zh: 这个城市百分之七十的居民住在市区。, en: "Seventy per cent of the city's residents live in the urban area."}
+      - {zh: 这个城市的人口每年增加百分之二点五。, en: "The city's population grows by 2.5 per cent a year."}
+    exercises:
+      - id: g-四62-p1
+        type: multiple_choice
+        prompt: {en: "How do you say 3/4 in Chinese?"}
+        options: [四分之三, 三分之四, 三四分]
+        answer: 0
+      - id: g-四62-p2
+        type: multiple_choice
+        prompt: {en: "How do you say 45.5%?"}
+        options: [百分之四十五点五, 四十五点五百分, 百分之四十五五]
+        answer: 0
+      - id: g-四62-p3
+        type: word_order
+        tokens: [市区的, 房价, 是, 郊区的, 两倍]
+        translation: {en: "House prices in the city centre are twice those in the suburbs."}
+
+  - code: 四61
+    title: {zh: 数词 + 来 + 量词, en: "Number + 来 + measure word: about, some"}
+    structure: round number（十、百、千、万）+ 来 + measure word / noun
+    explanation: |
+      「来」 after a round number means "about, a little more or less than": 「十来本书」 (ten or so books),
+      「三十来岁」 (about thirty), 「三十来万人」 (around three hundred thousand people).
+
+      The number must be a round number ending in a zero (十, 二十, 一百, 一千, 三十万⋯⋯), and 「来」 comes
+      **before** the measure word. Compare 「多」 (more than): 「三十多岁」 = over thirty.
+    examples:
+      - {zh: 1980年，深圳的人口只有三十来万。, en: "In 1980 Shenzhen had only about three hundred thousand people."}
+      - {zh: 中国农民工的平均年龄是四十来岁。, en: "The average age of China's migrant workers is about forty."}
+      - {zh: 从上海到杭州，坐高铁四十来分钟就到了。, en: "By high-speed train, Shanghai to Hangzhou takes forty minutes or so."}
+    exercises:
+      - id: g-四61-p1
+        type: multiple_choice
+        prompt: {en: "Which phrase is correct for 'about twenty people'?"}
+        options: [二十来个人, 二十个来人, 来二十个人]
+        answer: 0
+      - id: g-四61-p2
+        type: word_order
+        tokens: [这个村子, 只有, 两百来个, 居民]
+        translation: {en: "This village has only about two hundred residents."}
+
+  - beyond: 增长了 / 下降到 / 翻了一番
+    title: {zh: 增长了／下降到／翻了一番, en: "Describing trends: 'by' (了) and 'to' (到)"}
+    structure: increase / fall + 了 + amount（change by）｜ increase / fall + 到 + amount（change to）
+    explanation: |
+      Reports and statistics use a small set of verbs for change: 「增长」「增加」「提高」 (rise),
+      「下降」「减少」「降低」 (fall). The word after the verb shows what the number means:
+
+      - **了 = by:** 「人口增长了一百万。」 The population grew **by** a million.
+      - **到 = to:** 「人口增长到一千七百万。」 The population grew **to** seventeen million.
+
+      **Multiples** follow the same logic: 「增加了一倍」 means "increased by 100%", i.e. doubled; 「增加到
+      三倍」 means "tripled". 「翻了一番」 also means "doubled", and 「翻了两番」 means "doubled twice" (×4).
+      Note that only increases can be counted in 倍; for decreases use fractions or percentages:
+      「下降了一半」, 「下降了百分之六十」.
+    examples:
+      - {zh: 到2020年为止，深圳的人口已经增长到一千七百多万。, en: "By 2020 Shenzhen's population had grown to more than seventeen million."}
+      - {zh: 北京空气里的PM2.5下降了百分之六十多。, en: "PM2.5 in Beijing's air has fallen by more than sixty per cent."}
+      - {zh: 十年里，这个城市的绿化面积翻了一番。, en: "In ten years the city's green space has doubled."}
+      - {zh: 房租从每个月五千元降到了四千元。, en: "The rent fell from 5,000 to 4,000 yuan a month."}
+    exercises:
+      - id: g-qs-p1
+        type: multiple_choice
+        prompt: {en: "The price rose from 100 to 150 yuan. Which sentence is correct?"}
+        options: [价格增长了百分之五十。, 价格增长到百分之五十。, 价格增长了一倍。]
+        answer: 0
+      - id: g-qs-p2
+        type: multiple_choice
+        prompt: {en: "The number of visitors went from 2 million to 4 million. Which sentence is correct?"}
+        options: [游客的人数翻了一番。, 游客的人数增加到一倍。, 游客的人数翻了两番。]
+        answer: 0
+        explanation: {en: "From 2 to 4 million is doubling: 翻了一番, or 增加了一倍."}
+      - id: g-qs-p3
+        type: gap_fill
+        text: "去年，这家公司的员工从五百人下降{1}了三百人。"
+        answers: {1: [到]}
+        word_bank: [到, 了, 倍]
+
+  - code: 四39
+    title: {zh: 被动句：主语 + 被 + 动词 + 其他成分, en: "The passive with 被 (no agent): subject + 被 + verb + complement"}
+    structure: subject + 被 + verb + 了 / complement（+ by whom is not said）
+    explanation: |
+      In a 「被」 sentence the subject is the thing affected. Often the doer is not mentioned at all, and
+      「被」 goes straight before the verb: 「河水被污染了。」 「很多胡同被拆了。」
+
+      The verb must not stand alone: it needs 「了」, a result or direction complement, or some other
+      element (「被分成四类」「被修了起来」「被叫作⋯⋯」).
+
+      Traditionally 「被」 was used for unpleasant events, and this is still common, but in written Chinese
+      it is now used for neutral events too: 「深圳和北京一起被称为一线城市。」
+    examples:
+      - {zh: 那条路已经被修好了。, en: "That road has been repaired."}
+      - {zh: 村子旁边的河水被污染了。, en: "The river near the village was polluted."}
+      - {zh: 这些孩子被叫作“留守儿童”。, en: "These children are called 'left-behind children'."}
+    exercises:
+      - id: g-四39-p1
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [那家工厂被关了。, 那家工厂被关。, 那家被工厂关了。]
+        answer: 0
+        explanation: {en: "After 被, the verb needs a complement or 了: 被关了."}
+      - id: g-四39-p2
+        type: word_order
+        tokens: [一些老城区, 被, 保护, 了, 下来]
+        translation: {en: "Some old districts were preserved."}
+
+  - code: 五27
+    title: {zh: 到⋯⋯为止, en: "到⋯⋯为止: up to, until"}
+    structure: 到 + time / point + 为止，⋯⋯
+    explanation: |
+      「到⋯⋯为止」 marks the end point of a period: "up to (now), until, by". It is common with figures
+      and in formal speech: 「到2023年底为止，全国的高铁超过了四万五千公里。」
+
+      「到目前为止」 means "so far, up to now". 「到此为止」 means "let's stop here": 「今天的课就到此为止。」
+    examples:
+      - {zh: 到2012年为止，北京的汽车已经超过了五百万辆。, en: "By 2012 Beijing had more than five million cars."}
+      - {zh: 到目前为止，已经有两百多万人报名了。, en: "So far more than two million people have signed up."}
+      - {zh: 今天的讲座就到此为止，谢谢大家！, en: "That's all for today's lecture. Thank you!"}
+    exercises:
+      - id: g-五27-p1
+        type: gap_fill
+        text: "{1}去年年底{2}，这个城市的人口已经超过了一千万。"
+        answers: {1: [到], 2: [为止]}
+        word_bank: [到, 为止, 从, 以后]
+      - id: g-五27-p2
+        type: multiple_choice
+        prompt: {en: "What does 到目前为止 mean?"}
+        options: ["so far; up to now", "from now on", "for the time being"]
+        answer: 0
+
+reviews:
+  - code: 三55
+    note: |
+      With a doer, the pattern is 「subject + 被 / 叫 / 让 + doer + verb + complement」: 「河水被工厂污染了。」
+      「叫」 and 「让」 are colloquial; 「被」 is used in both speech and writing.
+    examples:
+      - {zh: 我的自行车被人骑走了。, en: "My bike has been ridden off by someone."}

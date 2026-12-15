@@ -1,0 +1,210 @@
+points:
+  - code: 四07
+    title: {zh: 按时、即将、尽快, en: "按时, 即将, 尽快: adverbs of time"}
+    structure: subject + 按时 / 即将 / 尽快 + verb phrase
+    explanation: |
+      These three adverbs say *when* or *how soon* something happens. Like other adverbs, they go
+      **before the verb**, after the subject.
+
+      - 「按时」 *on time, as scheduled*: 「请按时交资料。」 It is about keeping to an agreed time.
+      - 「即将」 *be about to, soon*: 「项目即将开始。」 It is formal and common in writing, emails and
+        notices. In speech people often say 「快要……了」 instead.
+      - 「尽快」 *as soon as possible*: 「请尽快回复。」 It is very common in requests.
+
+      Compare 「按时」 with 「准时」 from the vocabulary: 「准时」 is an adjective, so it can also come after
+      the verb or 「很」: 「他很准时」, 「会议准时开始」. 「按时」 only goes before a verb.
+    examples:
+      - {zh: 请您按时把航班信息发给国际处。, en: "Please send your flight details to the international office on time."}
+      - {zh: 我们的合作项目即将开始。, en: "Our joint project is about to begin."}
+      - {zh: 收到邀请函以后，请尽快申请签证。, en: "Please apply for your visa as soon as possible after receiving the letter of invitation."}
+    exercises:
+      - id: g-四07-p1
+        type: gap_fill
+        text: "收到邮件以后，请{1}回复。我们的项目{2}开始，大家都很忙。"
+        answers: {1: [尽快], 2: [即将]}
+        word_bank: [尽快, 即将, 按时]
+      - id: g-四07-p2
+        type: word_order
+        tokens: [请, 按时, 把, 资料, 发给, 我]
+        translation: {en: "Please send me the materials on time."}
+      - id: g-四07-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [他每天都很准时。, 他每天都很按时。, 他每天都准时很。]
+        answer: 0
+        explanation: {en: "准时 is an adjective, so it can follow 很. 按时 is an adverb and must come before a verb."}
+
+  - code: 四26
+    title: {zh: 来得及 / 来不及, en: "来得及 / 来不及: there is / isn't enough time"}
+    structure: 来得及 / 来不及 + verb phrase ｜ (时间) + 还来得及 / 来不及了
+    explanation: |
+      「来得及」 means there is still enough time to do something; 「来不及」 means there isn't. They can
+      stand alone at the end of a sentence or come before the verb phrase they refer to.
+
+      - 「现在走还来得及。」 (If we go now, we'll still make it.)
+      - 「来不及吃早饭了。」 (There's no time to have breakfast.)
+
+      「还」 often goes with 「来得及」 (*still* time), and 「了」 often goes with 「来不及」 (a change: *now*
+      it's too late). To ask, say 「来得及吗？」 or 「来得及来不及？」.
+    examples:
+      - {zh: 别担心，时间还来得及。, en: "Don't worry, there's still time."}
+      - {zh: 航班九点降落，坐地铁可能来不及了。, en: "The flight lands at nine, so there may not be time to take the metro."}
+      - {zh: 现在去申请签证，还来得及吗？, en: "Is there still time to apply for a visa now?"}
+    exercises:
+      - id: g-四26-p1
+        type: gap_fill
+        text: "会议十点开始，现在才九点，还{1}。"
+        answers: {1: [来得及]}
+        word_bank: [来得及, 来不及]
+      - id: g-四26-p2
+        type: multiple_choice
+        prompt: {en: "The train leaves in five minutes and the station is half an hour away. What do you say?"}
+        options: [来不及了，我们坐下一班吧。, 还来得及，我们慢慢走吧。, 我们来得及了。]
+        answer: 0
+      - id: g-四26-p3
+        type: word_order
+        tokens: [现在, 去, 机场, 还, 来得及, 吗]
+        translation: {en: "Is there still time to go to the airport now?"}
+
+  - code: 四58
+    title: {zh: ……，好……, en: "……，好……: so that, in order to"}
+    structure: clause 1，好 + clause 2 (the purpose)
+    explanation: |
+      Here 「好」 is not "good": it introduces the **purpose** of the first clause, like English *so that*
+      or *so as to*. The first clause says what someone does; the second, after 「好」, says what this
+      makes possible.
+
+      - 「请把航班信息告诉我们，好安排人去机场接您。」 (…so that we can arrange for someone to meet you.)
+      - 「出发前先下载软件，好在到了以后马上就能用。」
+
+      「好让……」 is common when the purpose involves another person: 「学校先给她一个临时宿舍，好让她有时间
+      找房子。」 Note that 「好」 comes at the **start of the second clause**, never at the end.
+
+      You already know 「为了」 (see the review below), which puts the purpose *first*. 「好」 puts it
+      *second*, which is natural when explaining a request or an arrangement.
+    examples:
+      - {zh: 请尽快把航班号发给我，好安排人去机场接您。, en: "Please send me your flight number as soon as possible, so that we can arrange to meet you at the airport."}
+      - {zh: 她每天给家人打电话，好让他们放心。, en: "She phones her family every day, so that they don't worry."}
+      - {zh: 我事先预订了宾馆，好不用到了以后再找。, en: "I booked a hotel in advance, so that I wouldn't have to look for one after arriving."}
+    exercises:
+      - id: g-四58-p1
+        type: gap_fill
+        text: "出发前你最好先换一点人民币，{1}到了以后马上就能用。"
+        answers: {1: [好]}
+        word_bank: [好, 为了, 所以]
+      - id: g-四58-p2
+        type: word_order
+        tokens: [学校, 先, 给她, 一个, 临时宿舍, 好, 让她, 慢慢, 找房子]
+        translation: {en: "The university first gives her temporary accommodation, so that she can take her time finding a flat."}
+      - id: g-四58-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence means 'Take an umbrella, so that you can use it if it rains'?"}
+        options: [带一把伞，好在下雨的时候用。, 好带一把伞，在下雨的时候用。, 带一把伞，在下雨的时候用好。]
+        answer: 0
+        explanation: {en: "好 introduces the second clause, the purpose."}
+
+  - code: 四48
+    title: {zh: 或者……，或者……, en: "或者……，或者……: either … or …"}
+    structure: 或者 + A，或者 + B
+    explanation: |
+      You know 「或者」 for *or* in statements (「周二或者周三」). Repeated before each choice,
+      「或者……，或者……」 lists two or more possibilities, like *either … or …*. It is often followed by a
+      comment such as 「都可以」 or 「都行」.
+
+      - 「或者你去，或者我去，都可以。」
+      - 「到了以后，或者坐地铁，或者打车，都很方便。」
+
+      Remember: in **questions** use 「还是」, not 「或者」: 「你坐地铁还是打车？」
+    examples:
+      - {zh: 你可以或者给我发邮件，或者发微信。, en: "You can either email me or send me a WeChat message."}
+      - {zh: 或者周二，或者周三，我都有时间开会。, en: "Either Tuesday or Wednesday: I'm free for a meeting on both."}
+      - {zh: 从机场到学校，或者坐地铁，或者打车，都很方便。, en: "From the airport to the university you can take either the metro or a taxi; both are easy."}
+    exercises:
+      - id: g-四48-p1
+        type: gap_fill
+        text: "{1}你去机场接她，{2}我去，都可以。"
+        answers: {1: [或者], 2: [或者]}
+      - id: g-四48-p2
+        type: multiple_choice
+        prompt: {en: "Which is a correct question?"}
+        options: [你喝茶还是喝咖啡？, 你喝茶或者喝咖啡？, 或者喝茶，或者喝咖啡？]
+        answer: 0
+        explanation: {en: "Questions offering a choice use 还是."}
+
+  - code: 四51
+    title: {zh: 假如……，（就）……, en: "假如……，（就）……: if, supposing"}
+    structure: 假如 + condition，(subject) + 就 + result
+    explanation: |
+      「假如」 introduces a condition, like 「如果」 but a little more formal; it is common in instructions
+      and written advice. The result clause often has 「就」 after the subject.
+
+      - 「假如航班晚点，请及时通知我们。」
+      - 「假如你需要住得久一点，我们就帮你延期。」
+
+      As with 「如果」, the 「假如」 clause comes **first**. 「的话」 can be added at its end:
+      「假如有问题的话，……」.
+    examples:
+      - {zh: 假如有问题，你一定要告诉我。, en: "If there are any problems, you must tell me."}
+      - {zh: 假如来不及去体检，签证就要推迟了。, en: "If there isn't time to have the check-up, the visa will be delayed."}
+      - {zh: 假如明天天气好，我们就去西湖走走。, en: "If the weather is nice tomorrow, we'll go for a walk by West Lake."}
+    exercises:
+      - id: g-四51-p1
+        type: word_order
+        tokens: [假如, 航班, 晚点, 请, 告诉, 林晓]
+        translation: {en: "If the flight is late, please tell Lin Xiao."}
+      - id: g-四51-p2
+        type: gap_fill
+        text: "{1}你需要多住一个月，我们{2}帮你办延期。"
+        answers: {1: [假如, 如果], 2: [就]}
+        word_bank: [假如, 就, 还是, 才]
+
+  - code: 五05
+    title: {zh: 将、将要, en: "将, 将要: will, be going to (formal)"}
+    structure: subject + 将 / 将要 + verb phrase
+    explanation: |
+      「将」 and 「将要」 mark a future action, like *will* or *is going to*. They are formal: you meet them
+      in emails, notices, news and speeches. In everyday speech people use 「要」, 「会」 or 「打算」.
+
+      - 「她将作为访问学者在杭州工作一年。」 (She will spend a year in Hangzhou as a visiting scholar.)
+      - 「会议将在九月二号举行。」 (The meeting will be held on 2 September.)
+
+      「将要」 often suggests something is coming soon, and can end with 「了」: 「新学期将要开始了」.
+      「即将」 (above) is similar but always means *very soon*.
+    examples:
+      - {zh: 我们将在会上讨论调查的计划。, en: "We will discuss the survey plan at the meeting."}
+      - {zh: 明年她将去中国工作。, en: "Next year she will go to work in China."}
+      - {zh: 飞机将要降落了，请回到座位上。, en: "The plane will be landing shortly; please return to your seat."}
+    exercises:
+      - id: g-五05-p1
+        type: gap_fill
+        text: "陈教授{1}在九月访问剑桥大学。"
+        answers: {1: [将, 将要, 即将]}
+        word_bank: [将, 曾经, 正在]
+      - id: g-五05-p2
+        type: multiple_choice
+        prompt: {en: "Where would you most expect to see 将?"}
+        options: [在大学的通知里, 跟好朋友发微信的时候, 跟小孩子说话的时候]
+        answer: 0
+        explanation: {en: "将 is formal and typical of written notices and announcements."}
+
+reviews:
+  - code: 三26
+    note: |
+      「为了」 gives a purpose *before* the main clause: 「为了顺利入境，请准备好这些资料。」 Compare
+      「……，好……」 (四58) above, which gives the purpose *after* it.
+    examples:
+      - {zh: 为了学好中文，她每天都听中文广播。, en: "To learn Chinese well, she listens to Chinese radio every day."}
+      - {zh: 为了不晚点，我们得早一点出发。, en: "So as not to be late, we need to set off a bit earlier."}
+  - code: 三64
+    note: |
+      「首先……，然后……」 puts steps in order: *first … then …*. It is useful for explaining
+      arrangements and procedures.
+    examples:
+      - {zh: 首先去国际处办手续，然后去看办公室。, en: "First go to the international office to do the paperwork, then go and see the office."}
+      - {zh: 我们首先要申请签证，然后再订机票。, en: "First we need to apply for the visa, then book the flight."}
+  - code: 二69
+    note: |
+      「一……就……」 says that one thing happens as soon as another does: *as soon as …*.
+    examples:
+      - {zh: 我一到杭州就给你打电话。, en: "I'll phone you as soon as I get to Hangzhou."}
+      - {zh: 她一收到邀请函就去申请签证了。, en: "She applied for her visa as soon as she received the letter of invitation."}

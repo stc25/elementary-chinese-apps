@@ -1,0 +1,24 @@
+tasks:
+  - id: w1
+    title: {zh: 总结一个历史时期, en: "Summarise a historical period"}
+    situation:
+      zh: 你们的中文班要做一个“二十世纪的中国”时间线，每个同学用中文写一段话，总结一个历史时期，贴在教室的墙上。
+      en: >-
+        Your Chinese class is making a timeline of 20th-century China. Each student writes one paragraph in
+        Chinese summarising a period, to be put up on the classroom wall.
+    task:
+      zh: 选一个时期（比如辛亥革命、五四运动、抗日战争、改革开放），写一段话：这个时期发生了什么，为什么发生，带来了什么变化，人们今天怎么看。如果大家的看法不一样，请说明不同的看法。至少用三个下面的词语或句型：自从、以来、在⋯⋯下、一旦⋯⋯就⋯⋯、一向、仍旧、爆发、推行、恢复、陷入、回顾。
+      en: >-
+        Choose a period (e.g. the 1911 Revolution, the May Fourth Movement, the war against Japan, reform and
+        opening). Say what happened, why, what changed, and how people see it today; if views differ,
+        present them. Use at least three of 自从, 以来, 在⋯⋯下, 一旦⋯⋯就⋯⋯, 一向, 仍旧, 爆发, 推行, 恢复,
+        陷入, 回顾.
+    length: {min: 150, max: 250}
+    rubric: response
+    target_language: [自从, 以来, 在⋯⋯下, 一旦⋯⋯就⋯⋯, 一向, 仍旧, 依旧, 爆发, 推行, 恢复, 陷入, 回顾, 转向]
+    model_answer:
+      zh: |-
+        1978年12月，中共十一届三中全会决定把工作重点转向经济建设，中国开始了改革开放。
+        在这以前，中国实行计划经济，“文革”又让社会陷入了混乱，到七十年代末，很多农民仍旧吃不饱饭。在这样的情况下，安徽小岗村的农民偷偷地把土地分到每一家。这个办法很成功，后来在全国推行。1980年，国家又在深圳等地建立了经济特区。
+        改革开放以来，中国的经济发展得非常快，几亿人走出了贫困。但是，贫富差距和环境污染等问题也越来越严重。
+        回顾这段历史，大部分人认为改革开放非常成功；也有人认为，经济发展得快，社会公平却还做得不够。

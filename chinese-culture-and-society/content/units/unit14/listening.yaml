@@ -1,0 +1,230 @@
+texts:
+  - id: l1
+    kind: news
+    title: {zh: 新闻：全国人大会议开幕（2025年3月）, en: "News: the National People's Congress opens (March 2025)"}
+    audio: l1.mp3
+    lines:
+      - {speaker: zhaoming, zh: 观众朋友们，晚上好。今天是2025年3月5日，星期三。欢迎收看今天的新闻节目。首先为您介绍今天节目的主要内容。}
+      - {speaker: zhaoming, zh: 第十四届全国人民代表大会第三次会议今天上午在北京人民大会堂开幕。党和国家领导人出席了大会。近三千名全国人大代表肩负着人民的重托，出席了这次会议。}
+      - {speaker: zhaoming, zh: 国务院总理李强代表国务院向大会作政府工作报告。报告总结了2024年的工作，指出，过去一年，面对外部压力加大、内部困难增多的复杂严峻形势，我国经济运行总体平稳、稳中有进，国内生产总值增长百分之五，城镇新增就业一千二百五十六万人。}
+      - {speaker: zhaoming, zh: 报告提出了2025年发展的主要预期目标：国内生产总值增长百分之五左右；城镇调查失业率百分之五点五左右，城镇新增就业一千二百万人以上；居民消费价格涨幅百分之二左右；居民收入增长和经济增长同步。报告说，今年要实施更加积极的财政政策，赤字率拟按百分之四左右安排，拟发行超长期特别国债一万三千亿元，安排地方政府专项债券四万四千亿元。}
+      - {speaker: zhaoming, zh: 报告强调，要大力提振消费，全方位扩大国内需求；因地制宜发展新质生产力，加快建设现代化产业体系；深入实施科教兴国战略；持续用力防范化解重点领域风险；进一步保障和改善民生。}
+      - {speaker: zhaoming, zh: 会议还审查了国民经济和社会发展计划报告和计划草案、中央和地方预算报告和预算草案，审议了全国人大常委会关于全国人民代表大会和地方各级人民代表大会代表法修正草案的议案。}
+      - {speaker: zhaoming, zh: 另外，中国人民政治协商会议第十四届全国委员会第三次会议昨天下午在京开幕。来自各个党派、团体和各族各界的两千多名全国政协委员出席会议，委员们将围绕经济社会发展中的重要问题建言献策，并通过提案的方式提出自己的建议。}
+      - {speaker: zhaoming, zh: 下面请看一条地方新闻。为了让老年人上下楼更方便，浙江省各地今年将继续推进老旧小区加装电梯工作。有关部门表示，将依法简化审批程序，加大财政补贴，并鼓励居民通过协商，解决低层住户采光、噪音等实际问题。}
+      - {speaker: zhaoming, zh: 以上是今天的主要新闻。更多新闻，请关注我们的网站和客户端。好，今天的新闻就为您介绍到这里。感谢您的收看，再见。}
+    pinyin_overrides: {肩负着: jiān fù zhe, 重托: zhòng tuō, 作政府: zuò zhèng fǔ, 严峻: yán jùn, 稳中有进: wěn zhōng yǒu jìn, 预期: yù qī, 涨幅: zhǎng fú, 同步: tóng bù, 赤字率: chì zì lǜ, 拟按: nǐ àn, 拟发行: nǐ fā xíng, 超长期: chāo cháng qī, 国债: guó zhài, 专项债券: zhuān xiàng zhài quàn, 提振: tí zhèn, 全方位: quán fāng wèi, 因地制宜: yīn dì zhì yí, 新质生产力: xīn zhì shēng chǎn lì, 科教兴国: kē jiào xīng guó, 防范化解: fáng fàn huà jiě, 风险: fēng xiǎn, 保障: bǎo zhàng, 草案: cǎo àn, 修正: xiū zhèng, 议案: yì àn, 在京: zài Jīng, 建言献策: jiàn yán xiàn cè, 简化: jiǎn huà, 审批: shěn pī, 加大: jiā dà, 李强: Lǐ Qiáng, 收看: shōu kàn}
+    glosses:
+      - [收看, shōukàn, "to watch (a programme)"]
+      - [第十四届, dì shísì jiè, "the 14th"]
+      - [开幕, kāimù, "to open"]
+      - [人民大会堂, Rénmín Dàhuìtáng, "the Great Hall of the People"]
+      - [领导人, lǐngdǎorén, leader]
+      - [出席, chūxí, "to attend"]
+      - [代表, dàibiǎo, "deputy; on behalf of"]
+      - [肩负, jiānfù, "to shoulder"]
+      - [重托, zhòngtuō, "great trust"]
+      - [李强, Lǐ Qiáng, "Li Qiang (premier since 2023)"]
+      - [作报告, zuò bàogào, "to deliver a report"]
+      - [总结, zǒngjié, "to sum up"]
+      - [指出, zhǐchū, "to point out"]
+      - [外部, wàibù, external]
+      - [严峻, yánjùn, severe]
+      - [形势, xíngshì, situation]
+      - [我国, wǒ guó, "our country"]
+      - [运行, yùnxíng, "to run; to operate"]
+      - [平稳, píngwěn, stable]
+      - [稳中有进, wěn zhōng yǒu jìn, "stable with progress"]
+      - [新增就业, xīnzēng jiùyè, "new jobs"]
+      - [预期目标, yùqī mùbiāo, "expected targets"]
+      - [城镇调查失业率, chéngzhèn diàochá shīyèlǜ, "surveyed urban unemployment rate"]
+      - [居民消费价格, jūmín xiāofèi jiàgé, "consumer prices"]
+      - [涨幅, zhǎngfú, "rise"]
+      - [同步, tóngbù, "in step"]
+      - [积极, jījí, "proactive"]
+      - [财政, cáizhèng, "fiscal; public finance"]
+      - [赤字率, chìzìlǜ, "deficit ratio"]
+      - [拟, nǐ, "to plan to (formal)"]
+      - [发行, fāxíng, "to issue"]
+      - [超长期特别国债, chāochángqī tèbié guózhài, "ultra-long special treasury bonds"]
+      - [专项债券, zhuānxiàng zhàiquàn, "special-purpose bonds"]
+      - [强调, qiángdiào, "to stress"]
+      - [大力, dàlì, "vigorously"]
+      - [提振, tízhèn, "to boost"]
+      - [全方位, quánfāngwèi, "in all respects"]
+      - [扩大, kuòdà, "to expand"]
+      - [需求, xūqiú, demand]
+      - [因地制宜, yīn dì zhì yí, "according to local conditions"]
+      - [新质生产力, xīnzhì shēngchǎnlì, "new quality productive forces"]
+      - [现代化产业体系, xiàndàihuà chǎnyè tǐxì, "modern industrial system"]
+      - [深入, shēnrù, "in depth"]
+      - [科教兴国战略, kē jiào xīng guó zhànlüè, "strategy of revitalising the country through science and education"]
+      - [持续用力, chíxù yònglì, "to keep up efforts"]
+      - [防范化解, fángfàn huàjiě, "to prevent and defuse"]
+      - [重点领域, zhòngdiǎn lǐngyù, "key areas"]
+      - [风险, fēngxiǎn, risk]
+      - [保障, bǎozhàng, "to guarantee"]
+      - [改善, gǎishàn, "to improve"]
+      - [民生, mínshēng, "people's livelihood"]
+      - [审查, shěnchá, "to examine"]
+      - [国民经济, guómín jīngjì, "national economy"]
+      - [草案, cǎo'àn, draft]
+      - [预算, yùsuàn, budget]
+      - [审议, shěnyì, "to deliberate"]
+      - [修正, xiūzhèng, amendment]
+      - [议案, yì'àn, motion]
+      - [提案, tí'àn, "proposal"]
+      - [在京, zài Jīng, "in Beijing"]
+      - [党派, dǎngpài, "political parties"]
+      - [团体, tuántǐ, organisations]
+      - [各族各界, gè zú gè jiè, "all ethnic groups and all sectors"]
+      - [委员, wěiyuán, member]
+      - [围绕, wéirào, "around; centring on"]
+      - [建言献策, jiàn yán xiàn cè, "to offer advice and suggestions"]
+      - [推进, tuījìn, "to advance"]
+      - [老旧小区, lǎojiù xiǎoqū, "old housing estates"]
+      - [电梯, diàntī, lift]
+      - [有关部门, yǒuguān bùmén, "the relevant departments"]
+      - [表示, biǎoshì, "to state"]
+      - [简化, jiǎnhuà, "to simplify"]
+      - [审批程序, shěnpī chéngxù, "approval procedures"]
+      - [加大, jiādà, "to increase"]
+      - [补贴, bǔtiē, subsidy]
+      - [鼓励, gǔlì, "to encourage"]
+      - [协商, xiéshāng, consultation]
+      - [低层, dīcéng, "lower floors"]
+      - [采光, cǎiguāng, "natural light"]
+      - [噪音, zàoyīn, noise]
+      - [实际, shíjì, practical]
+    checked: [客户, 客户端, 大会, 大会作, 内部, 增多, 关于, 代表法, 委员会, 各个, 们将, 上下, 今年将, 将依法, 住户, 不再]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: 这条新闻说的是哪个会议？}
+        options: [第十四届全国人大第三次会议, 全国政协第一次会议, 党的全国代表大会]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {zh: 谁向大会作政府工作报告？}
+        options: [国务院总理, 国家主席, 全国政协主席]
+        answer: 0
+      - id: l1-q3
+        type: matching
+        prompt: {zh: 把2025年的预期目标和数字连起来。}
+        pairs: [[国内生产总值增长, 百分之五左右], [城镇调查失业率, 百分之五点五左右], [居民消费价格涨幅, 百分之二左右]]
+      - id: l1-q4
+        type: true_false
+        statement: {zh: 全国政协会议比全国人大会议晚一天开幕。}
+        answer: false
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {zh: “拟发行超长期特别国债一万三千亿元”里的“拟”是什么意思？}
+        options: [打算, 已经, 不再]
+        answer: 0
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {zh: 地方新闻里，有关部门鼓励居民怎样解决低层住户的问题？}
+        options: [通过协商, 通过法院, 让低层住户搬家]
+        answer: 0
+
+  - id: l2
+    kind: lecture
+    title: {zh: 方博士讲座：中国的各级政府, en: "Dr Fang's lecture: the levels of government in China"}
+    audio: l2.mp3
+    lines:
+      - {speaker: fang, zh: 同学们好。上次我们讲了中央的国家机构，今天讲地方。中国这么大，一个北京的中央政府，是怎样管理十四亿人的呢？}
+      - {speaker: fang, zh: 中国的地方政府一般分为四级：省级、地级、县级和乡级。省级行政区一共有三十四个，包括二十三个省份、五个自治区、四个直辖市和两个特别行政区。五个自治区是少数民族比较集中的地方，比如新疆、西藏和内蒙古；四个直辖市是北京、上海、天津和重庆，它们直接由中央管理。香港和澳门是特别行政区，分别在1997年和1999年回归中国，实行“一国两制”，有自己的法律体制和货币。}
+      - {speaker: fang, zh: 省下面是地级市，全国有三百多个，比如杭州就是浙江省的一个地级市。地级下面是县级，包括县、县级市和城市里的区，全国有两千八百多个。县一直是中国最重要的一级地方政府。古人说“郡县治，天下安”，意思是县管好了，国家就安定了。县下面是乡和镇，全国有三万八千多个。乡镇是最低的一级政府。}
+      - {speaker: fang, zh: 那么，乡镇下面呢？在农村，有村民委员会，简称村委会；在城市，有居民委员会，简称居委会。它们在法律上不是政府，而是“基层群众性自治组织”，由村民或者居民直接选举产生，每届任期五年。可是在实际工作中，政府的很多任务，比如人口登记、社会保障、环境卫生，都要通过它们来完成，所以它们的工作非常忙。}
+      - {speaker: fang, zh: 每一级地方都有人民代表大会和人民政府。县级和乡级的人大代表由选民直接选举，县级以上的人大代表由下一级人大选举，叫“间接选举”。同时，每一级也都有共产党的委员会。比如在一个市，有市长，也有市委书记；一般来说，市委书记负责重大决策，市长负责政府的日常工作。}
+      - {speaker: fang, zh: 中央和地方的关系，是中国政治里一个很古老的问题。地方官员一方面要执行中央的政策，另一方面也有自己的利益和考虑。有一句俗话叫“上有政策，下有对策”，说的就是有的地方不认真落实中央的政策。另一方面，很多改革，比如我们讲过的小岗村和经济特区，也是先在地方试点，成功以后才推广到全国的。所以，有学者把中国的这种做法叫作“分级试验”。}
+      - {speaker: fang, zh: 最后，我想给大家留一句话。两千多年前，孟子说过：“民为贵，社稷次之，君为轻。”意思是，人民最重要，国家其次，君主最不重要。今天，中国官方常常说“以人民为中心”；美国总统林肯也说过，政府应该“民有、民治、民享”。大家可以想一想：在不同的制度下，人民的意见是通过什么方式表达出来的？下次课我们来讨论。}
+    pinyin_overrides: {自治区: zì zhì qū, 直辖市: zhí xiá shì, 特别行政区: tè bié xíng zhèng qū, 新疆: Xīn jiāng, 西藏: Xī zàng, 内蒙古: Nèi měng gǔ, 重庆: Chóng qìng, 澳门: Ào mén, 分别: fēn bié, 回归: huí guī, 货币: huò bì, 郡县治: jùn xiàn zhì, 天下安: tiān xià ān, 群众性: qún zhòng xìng, 每届: měi jiè, 任期: rèn qī, 登记: dēng jì, 保障: bǎo zhàng, 卫生: wèi shēng, 选民: xuǎn mín, 间接: jiàn jiē, 市委书记: shì wěi shū ji, 上有政策: shàng yǒu zhèng cè, 下有对策: xià yǒu duì cè, 小岗村: Xiǎo gǎng cūn, 民为贵: mín wéi guì, 社稷次之: shè jì cì zhī, 君为轻: jūn wéi qīng, 其次: qí cì, 君主: jūn zhǔ, 林肯: Lín kěn, 民有: mín yǒu, 民治: mín zhì, 民享: mín xiǎng}
+    glosses:
+      - [地方, dìfāng, "local (as opposed to central)"]
+      - [行政区, xíngzhèngqū, "administrative division"]
+      - [自治区, zìzhìqū, "autonomous region"]
+      - [直辖市, zhíxiáshì, "municipality (under the central government)"]
+      - [特别行政区, tèbié xíngzhèngqū, "special administrative region"]
+      - [少数民族, shǎoshù mínzú, "ethnic minority"]
+      - [集中, jízhōng, "concentrated"]
+      - [新疆, Xīnjiāng, Xinjiang]
+      - [西藏, Xīzàng, Tibet]
+      - [内蒙古, Nèiměnggǔ, "Inner Mongolia"]
+      - [天津, Tiānjīn, Tianjin]
+      - [重庆, Chóngqìng, Chongqing]
+      - [香港, Xiānggǎng, "Hong Kong"]
+      - [澳门, Àomén, Macao]
+      - [分别, fēnbié, respectively]
+      - [回归, huíguī, "to return (to China)"]
+      - [实行, shíxíng, "to implement"]
+      - [货币, huòbì, currency]
+      - [地级市, dìjíshì, "prefecture-level city"]
+      - [县级市, xiànjíshì, "county-level city"]
+      - [郡县治，天下安, "jùn xiàn zhì, tiānxià ān", "when the counties are well governed, the realm is at peace"]
+      - [安定, āndìng, stable]
+      - [镇, zhèn, town]
+      - [村民委员会, cūnmín wěiyuánhuì, "villagers' committee"]
+      - [居民委员会, jūmín wěiyuánhuì, "residents' committee"]
+      - [基层群众性自治组织, jīcéng qúnzhòngxìng zìzhì zǔzhī, "grassroots self-governing mass organisation"]
+      - [届, jiè, "term"]
+      - [任期, rènqī, "term of office"]
+      - [实际, shíjì, practical]
+      - [任务, rènwu, task]
+      - [登记, dēngjì, registration]
+      - [社会保障, shèhuì bǎozhàng, "social security"]
+      - [环境卫生, huánjìng wèishēng, "public sanitation"]
+      - [选民, xuǎnmín, voter]
+      - [间接, jiànjiē, indirect]
+      - [市委书记, shìwěi shūji, "city party secretary"]
+      - [重大, zhòngdà, major]
+      - [日常, rìcháng, "day-to-day"]
+      - [古老, gǔlǎo, "ancient"]
+      - [利益, lìyì, interest]
+      - [俗话, súhuà, saying]
+      - [上有政策，下有对策, "shàng yǒu zhèngcè, xià yǒu duìcè", "the top has its policies, the bottom has its ways round them"]
+      - [改革, gǎigé, reform]
+      - [小岗村, Xiǎogǎng cūn, "Xiaogang village"]
+      - [经济特区, jīngjì tèqū, "special economic zone"]
+      - [试点, shìdiǎn, "to pilot"]
+      - [推广, tuīguǎng, "to extend"]
+      - [分级试验, fēnjí shìyàn, "experimentation at different levels"]
+      - [孟子, Mèngzǐ, "Mencius"]
+      - [民为贵，社稷次之，君为轻, "mín wéi guì, shèjì cì zhī, jūn wéi qīng", "the people matter most, the state comes next, the ruler least"]
+      - [其次, qícì, "next; second"]
+      - [君主, jūnzhǔ, "ruler; monarch"]
+      - [以人民为中心, yǐ rénmín wéi zhōngxīn, "people-centred"]
+      - [林肯, Línkěn, "Abraham Lincoln"]
+      - [民有、民治、民享, "mín yǒu, mín zhì, mín xiǎng", "of the people, by the people, for the people"]
+      - [制度, zhìdù, system]
+      - [表达, biǎodá, "to express"]
+    checked: [郡县治, 分为, 县级, 包括, 是县, 包括县, 县一直, 郡县, 县治, 天下安, 县下面, 村民, 有人民, 大会, 委员会, 一般来说, 考虑, 对策, 一句话, 多年, 民为, 君为, 总统, 民有, 民治, 民享]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: 中国的地方政府一般分为几级？}
+        options: [四级, 两级, 六级]
+        answer: 0
+      - id: l2-q2
+        type: matching
+        prompt: {zh: 把行政区和例子连起来。}
+        pairs: [[直辖市, 重庆], [自治区, 内蒙古], [特别行政区, 澳门], [地级市, 杭州]]
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 村民委员会和居民委员会在法律上是最低一级的政府。}
+        answer: false
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {zh: 哪一级的人大代表由选民直接选举？}
+        options: [县级和乡级, 只有全国人大, 所有各级]
+        answer: 0
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {zh: “上有政策，下有对策”是什么意思？}
+        options: [有的地方不认真落实中央的政策, 地方和中央的政策完全一样, 中央没有政策]
+        answer: 0
+      - id: l2-q6
+        type: multiple_choice
+        prompt: {zh: 孟子认为什么最重要？}
+        options: [人民, 君主, 国家]
+        answer: 0

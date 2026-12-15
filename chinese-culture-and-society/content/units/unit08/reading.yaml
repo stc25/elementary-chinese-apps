@@ -1,0 +1,251 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 从甲骨文到简化字, en: "From oracle bones to simplified characters"}
+    lines:
+      - zh: 1899年，北京的一位官员王懿荣生了病，医生给他开的药里有一种叫“龙骨”的东西。据说，他在这些骨头上发现了一些刻上去的符号，看起来很像古代的文字。后来，人们在河南安阳找到了这些骨头的来源——三千多年前商朝的都城遗址。原来，商朝的王做事以前，喜欢请人占卜，把问题和结果刻在龟甲和牛骨上。这种文字就叫“甲骨文”，是目前发现的最早的成体系的汉字。到现在，学者们已经发现了四千多个不同的甲骨文字，可是能读懂的只有三分之一左右。
+      - zh: 甲骨文里有很多象形字，就是照着东西的样子画出来的，比如“日”像太阳，“月”像月亮，“山”像三座山峰。不过，象形的方法很有限，很多意思是画不出来的。于是，古人想出了别的办法。今天的汉字里，百分之八十以上是形声字：一个偏旁表示意思，另一个偏旁表示读音。比如“河”“湖”“海”都有三点水，跟水有关；“妈”“骂”“码”的右边都是“马”，读音也跟“马”差不多。所以，认识了常用的偏旁和部首，学汉字就容易多了。
+      - zh: 汉字的形态在三千多年里变化很大。商周时期刻在青铜器上的叫金文；秦始皇统一中国以后，把各国不同的写法统一成了小篆，也就是篆书的一种。不过，篆书的笔画弯弯曲曲，写起来很慢，汉朝的官员们在日常工作中便慢慢地改用了方方正正、写得更快的隶书。后来又出现了楷书、行书和草书。楷书一笔一画，清楚工整，从汉末一直用到今天，是我们学写汉字的标准；行书写得比较流畅，日常用得最多；草书最自由，有时候连中国人也很难认出来。古代很多有名的字刻在石碑上，人们用纸和墨把碑上的字拓下来，做成拓片，供后人学习。
+      - zh: 二十世纪初，很多知识分子认为，汉字太难学，是中国落后的原因之一。当时中国人里只有很少的人会读书写字。1935年，民国政府公布过一批简体字，可是第二年就停止推行了。新中国成立以后，政府在1956年公布了《汉字简化方案》，后来又在1964年公布了《简化字总表》，一共简化了两千多个汉字。简化的方法有很多种，比如用笔画少的古字、草书的写法，或者只保留字的一部分。1977年，又公布过“第二次简化方案”，但是因为简化得太多，引起了混乱，1986年被正式废除了。
+      - zh: 今天，中国大陆和新加坡使用简化字，台湾、香港和澳门仍然使用繁体字。关于简化字的好坏，一直有不同的看法。支持的人说，简化字好学好写，帮助很多人学会了读书写字，中国的识字率在几十年里大大提高了。反对的人则认为，有些字简化以后，失去了原来的意思和美感。他们常开的一个玩笑是：繁体的“親”里有“見”，“愛”里有“心”，简化以后，却是“亲不见，爱无心”。也有人指出，识字率的提高主要靠的是普及教育，而不只是简化字。其实，很多人两种字都认识，在电脑和手机上，两种字也可以随时转换。
+    glosses:
+      - [王懿荣, Wáng Yìróng, "Wang Yirong (1845–1900)"]
+      - [龙骨, lónggǔ, "'dragon bones' (a medicine)"]
+      - [骨头, gǔtou, "bone"]
+      - [刻, kè, "to carve"]
+      - [河南安阳, Hénán Ānyáng, "Anyang, Henan"]
+      - [来源, láiyuán, "source; origin"]
+      - [商朝, Shāngcháo, "the Shang dynasty (c. 1600–1046 BC)"]
+      - [遗址, yízhǐ, "ruins; site"]
+      - [占卜, zhānbǔ, "to divine"]
+      - [龟甲, guījiǎ, "tortoise shell"]
+      - [成体系, chéng tǐxì, "forming a full system"]
+      - [有限, yǒuxiàn, "limited"]
+      - [表示, biǎoshì, "to indicate"]
+      - [骂, mà, "to scold"]
+      - [码, mǎ, "number; code"]
+      - [青铜器, qīngtóngqì, "bronze vessel"]
+      - [小篆, xiǎozhuàn, "small seal script"]
+      - [弯弯曲曲, wānwān qūqū, "winding; curved"]
+      - [方方正正, fāngfāng zhèngzhèng, "square and upright"]
+      - [工整, gōngzhěng, "neat; carefully done"]
+      - [标准, biāozhǔn, "standard"]
+      - [流畅, liúchàng, "flowing; fluent"]
+      - [拓, tà, "to take a rubbing"]
+      - [知识分子, zhīshi fènzǐ, "intellectuals"]
+      - [落后, luòhòu, "backward"]
+      - [民国, Mínguó, "the Republic of China (1912–1949)"]
+      - [公布, gōngbù, "to announce; to publish"]
+      - [推行, tuīxíng, "to put into practice"]
+      - [方案, fāng'àn, "scheme; plan"]
+      - [总表, zǒngbiǎo, "complete list"]
+      - [保留, bǎoliú, "to keep"]
+      - [引起, yǐnqǐ, "to cause"]
+      - [混乱, hùnluàn, "confusion"]
+      - [废除, fèichú, "to abolish"]
+      - [大陆, dàlù, "mainland"]
+      - [新加坡, Xīnjiāpō, "Singapore"]
+      - [澳门, Àomén, "Macau"]
+      - [识字率, shízìlǜ, "literacy rate"]
+      - [失去, shīqù, "to lose"]
+      - [美感, měigǎn, "beauty; aesthetic sense"]
+      - [親, qīn, "(traditional form of 亲)"]
+      - [見, jiàn, "(traditional form of 见)"]
+      - [愛, ài, "(traditional form of 爱)"]
+      - [普及, pǔjí, "to make universal"]
+      - [转换, zhuǎnhuàn, "to convert; to switch"]
+    checked: [从汉末, 官员, 多年, 牛骨, 山峰, 古人, 另一, 有关, 妈, 商周, 写法, 从汉, 汉末, 在石, 供后人, 后人, 政府, 简体字, 简化, 多种, 关于, 好坏, 好学, 学会, 人则, 个玩, 繁体的, 却是, 不见, 爱无, 而不, 人为, 排列, 字体]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {zh: 商朝人为什么在龟甲和牛骨上刻字？}
+        options: [他们把占卜的问题和结果记录下来, 他们想做药, 他们在学写字]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 今天的汉字大部分是象形字。}
+        answer: false
+      - id: r1-q3
+        type: sentence_order
+        prompt: {zh: 按照出现的时间排列这些字体。}
+        sentences: [甲骨文, 金文, 小篆, 隶书]
+      - id: r1-q4
+        type: matching
+        prompt: {zh: 把字体和特点连起来。}
+        pairs: [[楷书, "clear and neat; the standard for learners"], [行书, "flowing; used most in daily life"], [草书, "the freest; sometimes hard to read"], [篆书, "curving strokes; slow to write"]]
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "Why was the second simplification scheme abolished?"}
+        options: [简化得太多，引起了混乱, 没有人会写这些字, 台湾和香港反对]
+        answer: 0
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "How does the text present the debate about simplified characters?"}
+        options: [有人说好学好写，也有人说失去了原来的意思, 所有人都支持简化字, 所有人都反对简化字]
+        answer: 0
+
+  - id: r2
+    kind: article
+    title: {zh: 书圣王羲之和《兰亭集序》, en: "Wang Xizhi, the sage of calligraphy, and the Orchid Pavilion Preface"}
+    lines:
+      - zh: 在中国，书法被看作最高的艺术之一。历史上有名的书法家很多，可是被称为“书圣”的，只有东晋的王羲之一个人。王羲之出生于303年，出身于一个大家族。据说他七岁开始练字，十几岁时字就已经写得很好了。他非常刻苦，每天练完字以后，都在家门口的水池里洗毛笔和砚台，时间长了，池水都变成了黑色。今天，浙江绍兴、江西临川等好几个地方都说自己有王羲之的“墨池”。
+      - zh: 还有一个故事：有一次，王羲之在一块木板上写字，后来工人要把字刻下来，发现墨已经渗进木头里三分深了。这就是成语“入木三分”的来历，今天人们用它来形容文章或者看法很深刻。王羲之最擅长的是行书。他的字既有力量，又很自然，好像行云流水一样。后人说他的字“飘若浮云，矫若惊龙”，意思是轻得像飘着的云，又像受惊的龙一样有力。
+      - zh: 王羲之最有名的作品是《兰亭集序》。公元353年农历三月初三，王羲之和四十一位朋友在会稽山阴的兰亭聚会。那天天气晴朗，大家坐在弯弯曲曲的小溪两边，把装满酒的杯子放在水上，让它顺着溪水慢慢地漂。杯子停在谁的面前，谁就要喝酒、作诗。这种游戏叫“曲水流觞”。聚会结束以后，朋友们把写的诗编在一起，请王羲之写一篇序。据说，王羲之当时喝了一些酒，拿起笔来，一口气写了出来。
+      - zh: 这篇序一共二十八行，三百二十四个字。文章先描写了兰亭美丽的风景和朋友们快乐的聚会，然后笔锋一转，开始感叹人生短暂：今天的快乐，很快就会变成过去，就像我们今天看古人一样，后人也会这样看我们。从书法上看，这篇序被称为“天下第一行书”。文章里有二十个“之”字，每一个的写法都不一样。据说王羲之酒醒以后，又写了好几次，却再也写不出那天的感觉了。
+      - zh: 可惜，今天我们已经看不到《兰亭集序》的原作了。唐太宗非常喜欢王羲之的书法，据说他想尽办法得到了《兰亭集序》，每天欣赏。他去世的时候，《兰亭集序》被放进了他的墓里，从此再也没有出现。幸好，唐太宗曾经让书法家们临摹了一些摹本，其中最接近原作的“神龙本”，今天收藏在北京故宫博物院。由于没有王羲之本人的墨迹流传下来，二十世纪六十年代，有学者甚至怀疑《兰亭集序》不是王羲之写的，引起了一场有名的争论。不过，大多数学者仍然认为是王羲之的作品。一千六百多年来，无数学书法的人都在临摹这些摹本，学习王羲之的笔法。
+    pinyin_overrides: {想尽办法: xiǎng jìn bàn fǎ}
+    glosses:
+      - [东晋, Dōng Jìn, "the Eastern Jin dynasty (317–420)"]
+      - [家族, jiāzú, "clan; family"]
+      - [刻苦, kèkǔ, "hard-working"]
+      - [水池, shuǐchí, "pond"]
+      - [浙江绍兴, Zhèjiāng Shàoxīng, "Shaoxing, Zhejiang"]
+      - [江西临川, Jiāngxī Línchuān, "Linchuan, Jiangxi"]
+      - [墨池, mòchí, "'ink pond'"]
+      - [木板, mùbǎn, "wooden board"]
+      - [刻, kè, "to carve"]
+      - [渗, shèn, "to seep"]
+      - [入木三分, rù mù sān fēn, "penetrating (lit. into the wood three fen)"]
+      - [来历, láilì, "origin"]
+      - [深刻, shēnkè, "profound"]
+      - [擅长, shàncháng, "to be good at"]
+      - [力量, lìliang, "strength"]
+      - [行云流水, xíng yún liú shuǐ, "like floating clouds and flowing water"]
+      - [飘若浮云，矫若惊龙, "piāo ruò fú yún, jiǎo ruò jīng lóng", "light as drifting clouds, vigorous as a startled dragon"]
+      - [飘, piāo, "to float; to drift"]
+      - [兰亭集序, Lántíng Jí Xù, "Preface to the Orchid Pavilion Poems"]
+      - [农历, nónglì, "lunar calendar"]
+      - [会稽山阴, Kuàijī Shānyīn, "Shanyin in Kuaiji (today's Shaoxing)"]
+      - [兰亭, Lántíng, "the Orchid Pavilion"]
+      - [聚会, jùhuì, "gathering"]
+      - [小溪, xiǎoxī, "stream"]
+      - [漂, piāo, "to float"]
+      - [作诗, zuòshī, "to compose a poem"]
+      - [曲水流觞, qū shuǐ liú shāng, "floating wine cups on a winding stream"]
+      - [编, biān, "to compile"]
+      - [序, xù, "preface"]
+      - [一口气, yìkǒuqì, "in one go"]
+      - [笔锋一转, bǐfēng yì zhuǎn, "the writing takes a turn"]
+      - [感叹, gǎntàn, "to sigh over"]
+      - [短暂, duǎnzàn, "brief"]
+      - [原作, yuánzuò, "original work"]
+      - [唐太宗, Táng Tàizōng, "Emperor Taizong of Tang"]
+      - [想尽办法, xiǎngjìn bànfǎ, "to try every means"]
+      - [幸好, xìnghǎo, "fortunately"]
+      - [摹本, móběn, "copy (of a work)"]
+      - [接近, jiējìn, "close to"]
+      - [神龙本, Shénlóng běn, "the Shenlong copy"]
+      - [故宫博物院, Gùgōng Bówùyuàn, "the Palace Museum"]
+      - [怀疑, huáiyí, "to doubt"]
+      - [争论, zhēnglùn, "debate"]
+      - [无数, wúshù, "countless"]
+    checked: [飘若浮, 矫若惊, 看作, 历史, 出身, 大家族, 池水, 成语, 字既, 有力, 有力量, 后人, 飘若, 若浮, 矫若, 若惊, 受惊, 月初, 晴朗, 在弯, 弯曲, 弯曲曲, 两边, 顺着, 顺着溪, 的诗, 风景, 古人, 一行, 写法, 酒醒, 再也, 可惜, 甚至, 引起, 多年来, 很硬, 在绍兴]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {zh: “墨池”的故事说明了什么？}
+        options: [王羲之练字非常刻苦, 王羲之家里的水很脏, 王羲之喜欢画画]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "What does 入木三分 describe today?"}
+        options: [文章或看法很深刻, 木头很硬, 写字很慢]
+        answer: 0
+      - id: r2-q3
+        type: true_false
+        statement: {zh: “曲水流觞”的时候，杯子停在谁面前，谁就要喝酒、作诗。}
+        answer: true
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {zh: 《兰亭集序》的原作现在在哪儿？}
+        options: [据说放进了唐太宗的墓里，现在看不到了, 在北京故宫博物院, 在绍兴的兰亭]
+        answer: 0
+      - id: r2-q5
+        type: true_false
+        statement: {zh: 所有的学者都认为《兰亭集序》不是王羲之写的。}
+        answer: false
+
+  - id: r3
+    kind: article
+    title: {zh: 中国山水画, en: "Chinese landscape painting"}
+    lines:
+      - zh: 走进一家中国的美术馆，你可能会看到很多山水画：高高的山峰，弯弯的小河，山腰上飘着白云，山脚下有一座小房子，有时候还有一个很小的人在走路或者钓鱼。在中国传统绘画，也就是国画里，山水画的地位非常高。它在魏晋南北朝时期开始出现，唐朝时成为一个独立的画种，到了宋朝达到了高峰。宋代画家范宽的《溪山行旅图》，就是一幅典型的北宋山水画：一座大山几乎占满了整个画面，山下一队商人赶着毛驴走过，人在大山面前显得非常小。这幅画今天收藏在台北故宫博物院。
+      - zh: 中国山水画跟欧洲的风景画有什么不同呢？首先，中国山水画一般不是对着真的风景画出来的。画家们常常先去山里旅行，观察山水，回家以后再根据记忆和感受来画。所以，画里的风景往往不是某一个具体的地方，而是画家心中理想的山水。其次，欧洲的风景画常常是从一个固定的角度看的；中国山水画却可以把不同角度看到的风景放在一幅画里。北宋画家郭熙提出了“三远”的说法：从山下往上看山顶，叫“高远”；从山前往山后看，叫“深远”；从近山往远山看，叫“平远”。这样的构图，让人好像在画里慢慢地游览。
+      - zh: 另外，中国山水画大多是用水墨画的，色彩很少。画家用毛笔蘸上墨和水，墨多水少，颜色就深；水多墨少，颜色就浅。只用黑色的墨，也能画出丰富的层次。画家们也非常重视线条，因为书法和绘画用的是一样的笔，所以人们常说“书画同源”。中国画里还有一个重要的手法，叫“留白”，就是故意在画面上留下一些空白的地方，可以是天空，可以是水，也可以是雾。留白给人留下了想象的空间，让画更有意境。
+      - zh: 从宋元时期开始，很多读书人和官员也开始画画，他们画的画被称为“文人画”。文人画不太重视画得像不像，更重视表达画家自己的感情和修养，这种自由的画法叫“写意”；跟它相对的，是画得非常细致的“工笔”画。文人画家还常常在画上题字，写一首诗或者一段话，最后落款，签上自己的名字，再盖上红色的印章。所以，一幅完整的文人画往往包括诗、书、画、印四个部分。宋代的苏轼评价唐代诗人王维的作品时说：“味摩诘之诗，诗中有画；观摩诘之画，画中有诗。”这句话后来成了评价诗和画的最高标准。
+      - zh: 今天，中国的很多年轻画家仍然在画水墨画，但是他们也在尝试新的材料和题材。有的人画城市里的高楼，有的人把水墨和电脑动画结合在一起。传统的山水画会不会过时呢？很多人认为不会，因为在快节奏的现代生活里，人们也许更需要在画里找到一点儿安静的山水。
+    glosses:
+      - [美术馆, měishùguǎn, "art gallery"]
+      - [山腰, shānyāo, "mountainside"]
+      - [飘, piāo, "to float"]
+      - [山脚, shānjiǎo, "foot of a mountain"]
+      - [钓鱼, diàoyú, "to fish"]
+      - [魏晋南北朝, Wèi Jìn Nán-Běi Cháo, "the Wei, Jin and Northern and Southern Dynasties (220–589)"]
+      - [独立, dúlì, "independent"]
+      - [画种, huàzhǒng, "genre of painting"]
+      - [高峰, gāofēng, "peak"]
+      - [范宽, Fàn Kuān, "Fan Kuan (active c. 1000)"]
+      - [溪山行旅图, Xī Shān Xínglǚ Tú, "Travellers among Mountains and Streams"]
+      - [占满, zhànmǎn, "to fill up"]
+      - [画面, huàmiàn, "picture surface"]
+      - [赶, gǎn, "to drive (animals)"]
+      - [毛驴, máolǘ, "donkey"]
+      - [显得, xiǎnde, "to appear; to look"]
+      - [台北故宫博物院, Táiběi Gùgōng Bówùyuàn, "the National Palace Museum, Taipei"]
+      - [风景画, fēngjǐnghuà, "landscape painting (Western)"]
+      - [观察, guānchá, "to observe"]
+      - [记忆, jìyì, "memory"]
+      - [感受, gǎnshòu, "feeling; impression"]
+      - [具体, jùtǐ, "specific"]
+      - [理想, lǐxiǎng, "ideal"]
+      - [固定, gùdìng, "fixed"]
+      - [角度, jiǎodù, "angle"]
+      - [郭熙, Guō Xī, "Guo Xi (c. 1020–1090)"]
+      - [游览, yóulǎn, "to tour; to wander through"]
+      - [蘸, zhàn, "to dip"]
+      - [丰富, fēngfù, "rich"]
+      - [书画同源, shū huà tóng yuán, "calligraphy and painting share a source"]
+      - [故意, gùyì, "on purpose"]
+      - [空白, kòngbái, "blank space"]
+      - [雾, wù, "mist; fog"]
+      - [空间, kōngjiān, "space"]
+      - [表达, biǎodá, "to express"]
+      - [修养, xiūyǎng, "cultivation"]
+      - [签, qiān, "to sign"]
+      - [盖, gài, "to stamp (a seal)"]
+      - [完整, wánzhěng, "complete"]
+      - [王维, Wáng Wéi, "Wang Wei (701–761), poet and painter"]
+      - [味摩诘之诗，诗中有画, "wèi Mójié zhī shī, shī zhōng yǒu huà", "savour Wang Wei's poems: there are paintings in them"]
+      - [观摩诘之画，画中有诗, "guān Mójié zhī huà, huà zhōng yǒu shī", "look at his paintings: there are poems in them"]
+      - [标准, biāozhǔn, "standard"]
+      - [尝试, chángshì, "to try"]
+      - [题材, tícái, "subject matter"]
+      - [动画, dònghuà, "animation"]
+      - [结合, jiéhé, "to combine"]
+      - [过时, guòshí, "outdated"]
+      - [快节奏, kuài jiézòu, "fast-paced"]
+    checked: [山峰, 弯弯, 传统, 北宋, 根据, 风景, 说法, 山顶, 深远, 大多, 就浅, 中国画, 有意, 有意境, 从宋, 官员, 画法, 相对, 一首, 首诗, 包括, 包括诗, 印四, 诗人, 味摩诘之, 之诗, 诗中, 观摩, 观摩诘, 有诗, 评价诗, 多年, 材料, 和解, 和解释, 诗, 印, 砚]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {zh: 范宽的《溪山行旅图》里，人和山相比怎么样？}
+        options: [人在大山面前显得非常小, 人比山还大, 画里没有人]
+        answer: 0
+      - id: r3-q2
+        type: true_false
+        statement: {zh: 中国山水画家一般是对着真的风景画画的。}
+        answer: false
+      - id: r3-q3
+        type: matching
+        prompt: {zh: 把“三远”和解释连起来。}
+        pairs: [[高远, "looking up from the foot to the peak"], [深远, "looking from the front of a mountain to behind it"], [平远, "looking from near hills to distant hills"]]
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "What is the purpose of 留白?"}
+        options: [给人留下想象的空间, 画家没有时间画完, 为了省墨]
+        answer: 0
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "Which four parts does a complete literati painting often include?"}
+        options: [诗、书、画、印, 山、水、云、人, 笔、墨、纸、砚]
+        answer: 0

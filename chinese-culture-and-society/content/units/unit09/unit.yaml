@@ -1,0 +1,32 @@
+unit: 9
+title: {zh: 古典诗词, en: Classical poetry}
+hero: {image: unit09.jpg, alt: "Night by a lake under a full moon: a lone figure in Tang robes in a small open pavilion raises a wine cup to the moon, his shadow on the floor, the moon reflected in still water among willows and plum blossom."}
+
+can_do:
+  - {id: cd1, en: "I can read short classical poems with the help of a modern Chinese version and notes."}
+  - {id: cd2, en: "I can follow a radio programme in which a poem is recited and explained."}
+  - {id: cd3, en: "I can recognise common features of classical lines: omitted subjects, single-character words, 而, 也 and 矣."}
+  - {id: cd4, en: "I can retell a poem in modern Chinese and describe its images and feeling."}
+
+intro:
+  id: in
+  overview: |
+    Poetry has a place in Chinese life that is hard to imagine in many other countries. Children learn
+    dozens of Tang poems by heart before they can read them properly; adults quote them in conversation, in
+    speeches and on greetings cards; a television quiz show about classical poetry has drawn audiences of
+    many millions. The most famous poems are short: four lines of five or seven characters can hold a whole
+    landscape and a whole feeling.
+
+    In this unit you read four of the best-known poems in the language: Li Bai's *Quiet Night Thoughts* and
+    *Drinking Alone under the Moon*, Du Fu's *Spring View*, written in a city occupied by rebels, and Su
+    Shi's Mid-Autumn lyric to the tune *Prelude to the Water Melody*. Each comes with a modern Chinese
+    version and notes, which are as important as the poems: reading the modern Chinese is good practice in
+    itself. You hear a radio programme on a famous parting poem and Mr Gao on a poem about his mother.
+
+    The grammar shows how classical lines work: subjects are left out, one character is often one word,
+    and a few small words (「而」, 「也」, 「矣」) carry a lot of meaning. Recurring images, such as the
+    moon, wine, willows and parting, are explained as they come.
+  questions:
+    - {en: "Why are Li Bai and Du Fu called the 'immortal' and the 'sage' of poetry?"}
+    - {en: "What do the moon, wine and willows mean in Chinese poetry?"}
+    - {en: "Why do Chinese children still learn classical poems by heart, and is it a good idea?"}

@@ -1,0 +1,334 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 秦始皇统一中国, en: "The First Emperor unifies China"}
+    lines:
+      - zh: 春秋战国时期，中国分成了很多国家，它们之间的战争持续了五百多年。到了战国后期，只剩下七个大国，其中最强的是西边的秦国。秦王嬴政十三岁继承王位，三十九岁时，他率领的军队已经征服了另外六个国家。公元前221年，中国第一次成为一个统一的国家。嬴政认为自己的功劳超过了古代所有的王，于是给自己起了一个新的称号——“皇帝”，他是第一个皇帝，所以叫“始皇帝”，就是我们今天说的秦始皇。
+      - zh: 统一以后，秦始皇做了很多重要的事情。当时，各国的文字写法不同，车的宽度、长度和重量的单位也各不一样，钱的样子更是五花八门。秦始皇便下令统一文字、统一度量衡、统一货币。他还修建了从都城咸阳通向全国的道路，把战国时期各国修的长城连接起来，用来保卫北方的边境。他废除了分封制，把全国分成三十六个郡，郡里的官由皇帝直接任命。这种中央集权的制度，此后被历代王朝继承，影响了中国两千多年。为了加强对南方的统治，他还派人在今天的广西修建了灵渠，把长江和珠江两个水系连接了起来，这条运河到今天还在使用。
+      - zh: 不过，秦始皇在历史上也是一个很有争议的人物。为了修长城、修宫殿和他自己的墓，几十万老百姓被迫离开家乡去做苦工，很多人死在了工地上。他的法律非常严厉，老百姓稍有过错就会受到重罚。据《史记》记载，为了控制人们的思想，他下令烧掉了很多书，又活埋了四百多个读书人，这就是有名的“焚书坑儒”。不过，也有历史学家认为，这件事的规模和原因可能被后来的儒家夸大了。
+      - zh: 秦始皇特别害怕死亡。他一生五次巡游全国，在各地的名山上刻石，宣传自己的功劳。他相信东海里有神仙住的山，便派方士徐福带着几千个童男童女出海，寻找长生不老药，结果他们一去不回。有传说说他们到了日本，不过没有可靠的证据。公元前210年，秦始皇在第五次巡游的路上病死，终年四十九岁。
+      - zh: 秦始皇希望自己的帝国能传到“二世、三世，以至万世”。可是，他去世以后不到四年，秦朝就在农民起义中灭亡了。秦朝只存在了十五年，是中国历史上最短的统一王朝之一。不过，它建立的制度被接下来的汉朝所继承，汉朝统治了四百多年，“汉族”“汉字”“汉语”这些名字都来自这个朝代。
+      - zh: 两千多年来，人们对秦始皇的评价一直不同。有人说他是“千古一帝”，因为他结束了战乱，奠定了中国统一的基础；也有人说他是暴君，因为他给老百姓带来了巨大的痛苦。有意思的是，有学者认为，英语里的“China”这个名字，可能就来自“秦”的发音，不过这种说法到现在还没有定论。
+    glosses:
+      - [广西, Guǎngxī, "Guangxi (a region)"]
+      - [灵渠, Líng Qú, "the Lingqu Canal"]
+      - [长江, Cháng Jiāng, "the Yangtze"]
+      - [珠江, Zhū Jiāng, "the Pearl River"]
+      - [水系, shuǐxì, "river system"]
+      - [死亡, sǐwáng, "death"]
+      - [巡游, xúnyóu, "to tour (on inspection)"]
+      - [刻石, kèshí, "to carve inscriptions in stone"]
+      - [宣传, xuānchuán, "to publicise; propaganda"]
+      - [神仙, shénxiān, "immortal"]
+      - [方士, fāngshì, "alchemist; magician"]
+      - [徐福, Xú Fú, "Xu Fu"]
+      - [童男童女, tóngnán tóngnǚ, "boys and girls"]
+      - [长生不老药, chángshēng bùlǎo yào, "elixir of immortality"]
+      - [可靠, kěkào, "reliable"]
+      - [证据, zhèngjù, "evidence"]
+      - [终年, zhōngnián, "age at death"]
+      - [持续, chíxù, "to last; to continue"]
+      - [剩下, shèngxià, "to be left"]
+      - [嬴政, Yíng Zhèng, "Ying Zheng (the First Emperor's name)"]
+      - [王位, wángwèi, "the throne (of a king)"]
+      - [功劳, gōngláo, "achievement; contribution"]
+      - [称号, chēnghào, "title"]
+      - [宽度, kuāndù, "width"]
+      - [单位, dānwèi, "unit (of measurement)"]
+      - [五花八门, wǔ huā bā mén, "of every kind; varied"]
+      - [下令, xiàlìng, "to order"]
+      - [度量衡, dùliànghéng, "weights and measures"]
+      - [货币, huòbì, "currency"]
+      - [咸阳, Xiányáng, "Xianyang (Qin capital, near Xi'an)"]
+      - [连接, liánjiē, "to link"]
+      - [废除, fèichú, "to abolish"]
+      - [分封制, fēnfēngzhì, "enfeoffment (feudal) system"]
+      - [郡, jùn, "commandery (administrative region)"]
+      - [任命, rènmìng, "to appoint"]
+      - [中央集权, zhōngyāng jíquán, "centralised power"]
+      - [历代, lìdài, "successive dynasties"]
+      - [争议, zhēngyì, "controversy"]
+      - [宫殿, gōngdiàn, "palace"]
+      - [被迫, bèipò, "to be forced to"]
+      - [苦工, kǔgōng, "hard labour"]
+      - [工地, gōngdì, "building site"]
+      - [严厉, yánlì, "harsh; severe"]
+      - [过错, guòcuò, "fault; mistake"]
+      - [罚, fá, "to punish"]
+      - [控制, kòngzhì, "to control"]
+      - [活埋, huómái, "to bury alive"]
+      - [焚书坑儒, fén shū kēng rú, "burning the books and burying the scholars"]
+      - [规模, guīmó, "scale"]
+      - [夸大, kuādà, "to exaggerate"]
+      - [以至, yǐzhì, "up to; down to"]
+      - [农民起义, nóngmín qǐyì, "peasant uprising"]
+      - [灭亡, mièwáng, "to fall; to be destroyed"]
+      - [存在, cúnzài, "to exist"]
+      - [建立, jiànlì, "to establish"]
+      - [评价, píngjià, "assessment; to assess"]
+      - [千古一帝, qiāngǔ yī dì, "the greatest emperor of all time"]
+      - [奠定, diàndìng, "to lay (a foundation)"]
+      - [基础, jīchǔ, "foundation"]
+      - [暴君, bàojūn, "tyrant"]
+      - [巨大, jùdà, "huge"]
+      - [痛苦, tòngkǔ, "suffering"]
+      - [定论, dìnglùn, "final conclusion"]
+    checked: [寻找, 二世, 三世, 万世, 之间, 人物, 修长城, 分成, 历史, 后期, 多年, 多年来, 始皇帝, 春秋战国, 汉族, 汉字, 汉语, 更是, 写法, 法律, 用来, 秦, 稍有, 说法, 重量, 长度, 发音, 排列, 顺序, 战国]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {zh: 嬴政为什么给自己起了“皇帝”这个称号？}
+        options: [他认为自己的功劳超过了古代所有的王, 老百姓都这样叫他, 别的国家的王也叫皇帝]
+        answer: 0
+      - id: r1-q2
+        type: matching
+        prompt: {en: "Match each reform with what it means."}
+        pairs: [[统一文字, "one way of writing characters"], [统一度量衡, "the same units of length and weight"], [统一货币, "one kind of money"], [郡, "regions run by officials the emperor appointed"]]
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 所有的历史学家都同意，“焚书坑儒”的记载完全准确。}
+        answer: false
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {zh: 秦朝存在了多长时间？}
+        options: [十五年, 四百多年, 五百多年]
+        answer: 0
+      - id: r1-q5
+        type: sentence_order
+        prompt: {zh: 按照时间顺序排列下面的事情。}
+        sentences: [嬴政十三岁继承王位, 秦国征服了另外六个国家, 秦始皇去世, 秦朝灭亡，汉朝建立]
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "How does the text present the First Emperor?"}
+        options: [有人说他是“千古一帝”，也有人说他是暴君, 所有人都认为他是最好的皇帝, 他没有做过什么重要的事]
+        answer: 0
+
+  - id: r2
+    kind: article
+    title: {zh: 唐朝的长安和丝绸之路, en: "Tang Chang'an and the Silk Road"}
+    lines:
+      - zh: 唐朝（618—907年）是中国历史上最繁荣的朝代之一，它的都城长安也是当时世界上最大的城市。长安城的面积大约有八十多平方公里，比今天西安的老城大好几倍；据估计，城里住着一百万左右的人口。城市的布局像一个巨大的棋盘：南北和东西方向的大街把全城分成一百多个“坊”，坊的四周有墙，晚上关门。城里有东市和西市两个大市场，商店、饭馆、酒楼一家挨着一家，非常热闹。
+      - zh: 长安之所以这么繁荣，跟丝绸之路有很大的关系。丝绸之路从长安出发，向西经过河西走廊、新疆的沙漠和绿洲，穿过中亚，一直通到波斯和地中海。在这条路上，商队赶着骆驼，把中国的丝绸、瓷器和茶叶运到西方，又把西方的金银器、香料、玻璃以及葡萄、核桃等带到中国。沿路有很多驿站，供商人和使节休息。丝绸之路并不是一条路，而是由很多条路组成的交通网络，很少有商人从头走到尾，货物一般是一段一段地转手的。值得一提的是，“丝绸之路”这个名字并不是古人起的，而是十九世纪一位德国地理学家提出来的。
+      - zh: 唐朝对外国人非常开放。在长安，你可以看到来自波斯、阿拉伯、印度、日本、朝鲜半岛等地的商人、留学生和僧人。日本先后十几次派遣“遣唐使”来长安学习，把唐朝的制度、文字、建筑和佛教带回了日本，今天日本京都和奈良的城市布局，就是模仿长安建造的。有的外国人甚至在唐朝当了官。除了佛教以外，景教（基督教的一支）、伊斯兰教等宗教也在长安有自己的寺庙。
+      - zh: 唐朝也是中国诗歌的黄金时代。李白、杜甫、白居易等诗人都在长安生活过，他们的诗今天还被中国的孩子们背诵。唐朝前期，特别是唐太宗和唐玄宗前期，政治比较清明，经济繁荣，历史上称为“贞观之治”和“开元盛世”。
+      - zh: 唐朝的社会风气也比较开放。女子可以骑马、打马球，穿男装出门也不奇怪。中国历史上唯一的女皇帝武则天，就生活在唐朝。她690年正式称帝，改国号为“周”，统治了十五年。对她的评价历来有争议：传统史书批评她手段残酷，也有历史学家认为，她重视人才，推动了科举制度的发展，让更多普通读书人有机会当官。
+      - zh: 然而，盛世并没有一直持续下去。公元755年，将军安禄山发动叛乱，叛军占领了长安，皇帝被迫逃到四川。这场战乱持续了八年，人口大量减少，唐朝从此由盛转衰。唐朝灭亡以后，长安在战火中被毁，此后再也没有成为中国的都城。今天，西安仍然保留着唐朝的大雁塔和小雁塔，在城墙下散步，人们还能想象当年长安的样子。
+    glosses:
+      - [组成, zǔchéng, "to make up"]
+      - [网络, wǎngluò, "network"]
+      - [货物, huòwù, "goods"]
+      - [转手, zhuǎnshǒu, "to change hands"]
+      - [风气, fēngqì, "social atmosphere"]
+      - [马球, mǎqiú, "polo"]
+      - [男装, nánzhuāng, "men's clothing"]
+      - [唯一, wéiyī, "only"]
+      - [武则天, Wǔ Zétiān, "Wu Zetian (r. 690–705)"]
+      - [称帝, chēngdì, "to proclaim oneself emperor"]
+      - [国号, guóhào, "dynastic name"]
+      - [历来, lìlái, "always; throughout history"]
+      - [争议, zhēngyì, "controversy"]
+      - [手段, shǒuduàn, "means; methods"]
+      - [残酷, cánkù, "cruel"]
+      - [人才, réncái, "talented people"]
+      - [推动, tuīdòng, "to promote"]
+      - [科举, kējǔ, "the imperial examinations"]
+      - [面积, miànjī, "area"]
+      - [平方公里, píngfāng gōnglǐ, "square kilometre"]
+      - [估计, gūjì, "to estimate"]
+      - [布局, bùjú, "layout"]
+      - [巨大, jùdà, "huge"]
+      - [棋盘, qípán, "chessboard"]
+      - [坊, fāng, "ward (walled city district)"]
+      - [挨, āi, "to be next to"]
+      - [之所以, zhīsuǒyǐ, "the reason why"]
+      - [河西走廊, Héxī Zǒuláng, "the Hexi Corridor (Gansu)"]
+      - [新疆, Xīnjiāng, "Xinjiang"]
+      - [沙漠, shāmò, "desert"]
+      - [绿洲, lǜzhōu, "oasis"]
+      - [中亚, Zhōngyà, "Central Asia"]
+      - [波斯, Bōsī, "Persia"]
+      - [地中海, Dìzhōnghǎi, "the Mediterranean"]
+      - [赶, gǎn, "to drive (animals)"]
+      - [瓷器, cíqì, "porcelain"]
+      - [香料, xiāngliào, "spices"]
+      - [玻璃, bōli, "glass"]
+      - [葡萄, pútao, "grapes"]
+      - [核桃, hétao, "walnuts"]
+      - [沿路, yánlù, "along the road"]
+      - [供, gōng, "for (the use of)"]
+      - [值得一提, zhíde yì tí, "worth mentioning"]
+      - [德国, Déguó, "Germany"]
+      - [地理学家, dìlǐxuéjiā, "geographer"]
+      - [开放, kāifàng, "open"]
+      - [阿拉伯, Ālābó, "Arabia; Arab"]
+      - [朝鲜半岛, Cháoxiǎn Bàndǎo, "the Korean peninsula"]
+      - [僧人, sēngrén, "monk"]
+      - [派遣, pàiqiǎn, "to send"]
+      - [遣唐使, qiǎntángshǐ, "Japanese envoys to Tang China"]
+      - [建筑, jiànzhù, "architecture"]
+      - [京都, Jīngdū, "Kyoto"]
+      - [奈良, Nàiliáng, "Nara"]
+      - [模仿, mófǎng, "to imitate"]
+      - [景教, Jǐngjiào, "Nestorian Christianity (Church of the East)"]
+      - [伊斯兰教, Yīsīlánjiào, "Islam"]
+      - [诗歌, shīgē, "poetry"]
+      - [黄金时代, huángjīn shídài, "golden age"]
+      - [李白, Lǐ Bái, "Li Bai (701–762), poet"]
+      - [杜甫, Dù Fǔ, "Du Fu (712–770), poet"]
+      - [白居易, Bái Jūyì, "Bai Juyi (772–846), poet"]
+      - [背诵, bèisòng, "to recite from memory"]
+      - [唐太宗, Táng Tàizōng, "Emperor Taizong of Tang (r. 626–649)"]
+      - [唐玄宗, Táng Xuánzōng, "Emperor Xuanzong of Tang (r. 712–756)"]
+      - [清明, qīngmíng, "(of government) clean and wise"]
+      - [贞观之治, Zhēnguān zhī zhì, "the good government of the Zhenguan era"]
+      - [开元盛世, Kāiyuán shèngshì, "the golden age of the Kaiyuan era"]
+      - [持续, chíxù, "to last"]
+      - [安禄山, Ān Lùshān, "An Lushan (rebel general)"]
+      - [发动, fādòng, "to launch"]
+      - [叛乱, pànluàn, "rebellion"]
+      - [叛军, pànjūn, "rebel army"]
+      - [逃, táo, "to flee"]
+      - [由盛转衰, yóu shèng zhuǎn shuāi, "to go from flourishing to decline"]
+      - [灭亡, mièwáng, "to fall"]
+      - [战火, zhànhuǒ, "the flames of war"]
+      - [毁, huǐ, "to destroy"]
+      - [大雁塔, Dàyàn Tǎ, "the Big Wild Goose Pagoda"]
+      - [小雁塔, Xiǎoyàn Tǎ, "the Small Wild Goose Pagoda"]
+      - [城墙, chéngqiáng, "city wall"]
+      - [想象, xiǎngxiàng, "to imagine"]
+    checked: [很少有, 从头走到尾, 传统, 有机会, 丝绸, 先后, 再也, 减少, 分成, 前期, 南北, 历史, 古人, 金银器, 四周, 城里, 大街, 对外, 挨着, 政治, 热闹, 然而, 甚至, 穿过, 被迫, 诗, 诗人, 运到, 酒楼]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {zh: 唐朝长安城的布局像什么？}
+        options: [一个巨大的棋盘, 一条河, 一座山]
+        answer: 0
+      - id: r2-q2
+        type: matching
+        prompt: {zh: 这些东西是从哪儿运到哪儿的？}
+        pairs: [[丝绸, "from China to the West"], [香料, "from the West to China"], [葡萄, "from the West to China (fruit)"], [茶叶, "from China to the West (drink)"]]
+      - id: r2-q3
+        type: true_false
+        statement: {zh: “丝绸之路”这个名字是唐朝人起的。}
+        answer: false
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "What did the Japanese envoys take back from Chang'an?"}
+        options: [唐朝的制度、文字、建筑和佛教, 只有丝绸和茶叶, 景教和伊斯兰教]
+        answer: 0
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "What happened after An Lushan's rebellion?"}
+        options: [唐朝从此由盛转衰, 唐朝更加繁荣了, 长安成了世界上最大的城市]
+        answer: 0
+
+  - id: r3
+    kind: article
+    title: {zh: 宋朝的发明, en: "The inventions of the Song"}
+    lines:
+      - zh: 说到中国古代的科学技术，很多人会马上想到“四大发明”：造纸术、印刷术、火药和指南针。不过，“四大发明”这个说法并不是中国古人提出的，而是近代以后才流行起来的。二十世纪，英国剑桥大学的学者李约瑟写了一部多卷本的巨著《中国的科学与文明》，向西方系统地介绍了中国古代的科学技术，让更多的人了解了这些发明的意义。
+      - zh: 四大发明中最早的是造纸术。早期的中国人把字写在竹简或者丝绸上，竹简太重，丝绸太贵。据《后汉书》记载，东汉时期，一位叫蔡伦的官员改进了造纸的方法，用树皮、破布和旧渔网造出了便宜的纸。后来，造纸术经过阿拉伯传到了欧洲。
+      - zh: 其他三项发明虽然出现得比较早，但都是在宋朝（960—1279年）才得到广泛应用和重大发展的。宋朝以前，人们已经会用雕版印刷，就是把整页的字刻在一块木板上。可是刻一块板要花很长时间，刻错一个字，整块板就没用了。北宋时，一个叫毕昇的平民发明了活字印刷：先用胶泥做成一个一个单独的字，印书的时候把需要的字排在一起，印完以后还可以拆开再用。这个方法是由宋代学者沈括记载在《梦溪笔谈》里的，我们才知道毕昇这个人。
+      - zh: 火药本来是古代炼丹家在寻找长生不老药的时候偶然发现的。到了宋朝，火药被大量用于战争，出现了火箭、火炮等武器。同时，人们也用火药做烟花和爆竹，过年过节的时候放。指南针也是在宋朝开始用于航海的。有了指南针，即使在阴天、看不见太阳和星星的时候，船员也能辨别方向，这使得远距离的海上贸易成为可能。
+      - zh: 这些发明后来陆续传到了欧洲，对世界产生了深远的影响。十七世纪初，英国哲学家培根写道，印刷术、火药和指南针改变了整个世界的面貌：印刷术改变了学术，火药改变了战争，指南针改变了航海。不过，培根当时并不知道，这三项发明都来自中国。也有学者提醒，欧洲的印刷术可能是独立发明的，发明的历史往往比我们想象的更复杂。
+      - zh: 除了四大发明以外，宋朝在很多方面都走在了世界前面。宋朝的城市很繁荣，开封和杭州的人口都超过了一百万。北宋时期，四川的商人开始使用一种叫“交子”的纸币，这是世界上最早的纸币之一。宋朝的瓷器也非常精美，汝窑、官窑等“五大名窑”的作品，今天都是博物馆里最珍贵的文物。沈括在《梦溪笔谈》里还记录了很多科学观察，比如指南针并不完全指向正南，而是稍微偏东，这比欧洲人的同类记录早了几百年。有历史学家认为，宋朝是中国古代经济和科技最发达的时期。不过，宋朝的军事力量比较弱，经常受到北方民族的威胁，最后在1279年被蒙古人建立的元朝所灭。
+    glosses:
+      - [陆续, lùxù, "one after another"]
+      - [深远, shēnyuǎn, "far-reaching"]
+      - [哲学家, zhéxuéjiā, "philosopher"]
+      - [培根, Péigēn, "Francis Bacon (1561–1626)"]
+      - [面貌, miànmào, "appearance; face"]
+      - [学术, xuéshù, "learning; scholarship"]
+      - [独立, dúlì, "independent(ly)"]
+      - [复杂, fùzá, "complicated"]
+      - [瓷器, cíqì, "porcelain"]
+      - [精美, jīngměi, "exquisite"]
+      - [汝窑, Rǔ yáo, "Ru ware"]
+      - [官窑, guān yáo, "Guan (official) ware"]
+      - [名窑, míng yáo, "famous kiln"]
+      - [观察, guānchá, "observation"]
+      - [指向, zhǐxiàng, "to point to"]
+      - [正南, zhèngnán, "due south"]
+      - [偏东, piān dōng, "slightly to the east"]
+      - [同类, tónglèi, "of the same kind"]
+      - [科学技术, kēxué jìshù, "science and technology"]
+      - [剑桥大学, Jiànqiáo Dàxué, "University of Cambridge"]
+      - [多卷本, duōjuànběn, "multi-volume"]
+      - [巨著, jùzhù, "great work"]
+      - [中国的科学与文明, Zhōngguó de Kēxué yǔ Wénmíng, "Science and Civilisation in China"]
+      - [系统, xìtǒng, "systematically"]
+      - [意义, yìyì, "significance"]
+      - [竹简, zhújiǎn, "bamboo slip"]
+      - [丝绸, sīchóu, "silk"]
+      - [后汉书, Hòu Hàn Shū, "History of the Later Han"]
+      - [蔡伦, Cài Lún, "Cai Lun (d. 121)"]
+      - [改进, gǎijìn, "to improve"]
+      - [树皮, shùpí, "bark"]
+      - [破布, pòbù, "rags"]
+      - [渔网, yúwǎng, "fishing net"]
+      - [阿拉伯, Ālābó, "Arabia; Arab"]
+      - [欧洲, Ōuzhōu, "Europe"]
+      - [项, xiàng, "(measure word for items)"]
+      - [广泛, guǎngfàn, "wide; widely"]
+      - [应用, yìngyòng, "use; application"]
+      - [重大, zhòngdà, "major"]
+      - [雕版印刷, diāobǎn yìnshuā, "woodblock printing"]
+      - [刻, kè, "to carve"]
+      - [木板, mùbǎn, "wooden board"]
+      - [北宋, Běi Sòng, "the Northern Song (960–1127)"]
+      - [毕昇, Bì Shēng, "Bi Sheng (d. c. 1051)"]
+      - [平民, píngmín, "commoner"]
+      - [活字印刷, huózì yìnshuā, "movable-type printing"]
+      - [胶泥, jiāoní, "clay"]
+      - [单独, dāndú, "separate; individual"]
+      - [排, pái, "to arrange"]
+      - [拆开, chāikāi, "to take apart"]
+      - [沈括, Shěn Kuò, "Shen Kuo (1031–1095), scholar"]
+      - [梦溪笔谈, Mèngxī Bǐtán, "Dream Pool Essays"]
+      - [炼丹家, liàndānjiā, "alchemist"]
+      - [长生不老药, chángshēng bùlǎo yào, "elixir of immortality"]
+      - [偶然, ǒurán, "by chance"]
+      - [火箭, huǒjiàn, "fire arrow; rocket"]
+      - [火炮, huǒpào, "cannon"]
+      - [武器, wǔqì, "weapon"]
+      - [烟花, yānhuā, "fireworks"]
+      - [爆竹, bàozhú, "firecrackers"]
+      - [阴天, yīntiān, "overcast"]
+      - [船员, chuányuán, "sailor; crew"]
+      - [辨别, biànbié, "to distinguish; to tell"]
+      - [使得, shǐde, "to make; to cause"]
+      - [远距离, yuǎn jùlí, "long-distance"]
+      - [开封, Kāifēng, "Kaifeng (Northern Song capital)"]
+      - [交子, jiāozǐ, "jiaozi (early paper money)"]
+      - [纸币, zhǐbì, "paper money"]
+      - [科技, kējì, "science and technology"]
+      - [军事, jūnshì, "military"]
+      - [民族, mínzú, "people; ethnic group"]
+      - [威胁, wēixié, "threat"]
+      - [蒙古人, Měnggǔrén, "the Mongols"]
+      - [元朝, Yuáncháo, "the Yuan dynasty (1271–1368)"]
+      - [灭, miè, "to destroy; to wipe out"]
+    checked: [并不知道, 提醒, 想象, 稍微, 印出来, 看不见, 了解, 印书, 印完, 即使, 历史, 古人, 多方面, 官员, 寻找, 弱, 用于, 说法, 过节]
+    exercises:
+      - id: r3-q1
+        type: true_false
+        statement: {zh: “四大发明”这个说法是中国古人提出来的。}
+        answer: false
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "What was the problem with woodblock printing?"}
+        options: [刻一块板要很长时间，刻错一个字整块板就没用了, 印出来的字太小, 木板太贵，买不到]
+        answer: 0
+      - id: r3-q3
+        type: matching
+        prompt: {zh: 把发明和相关的内容连起来。}
+        pairs: [[造纸术, 蔡伦], [活字印刷, 毕昇], [火药, "found by alchemists seeking immortality"], [指南针, "sailing under cloudy skies"]]
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {zh: “交子”是什么？}
+        options: [世界上最早的纸币之一, 一种武器, 一本书]
+        answer: 0
+      - id: r3-q5
+        type: true_false
+        statement: {zh: 宋朝的经济很发达，军事力量也非常强大。}
+        answer: false

@@ -1,0 +1,32 @@
+unit: 4
+title: {zh: 安个家, en: "Making a home"}
+hero: {image: unit04.jpg, alt: "In Alex's half-unpacked flat, the landlord points out the water heater while a smiling neighbour arrives with a bag of oranges."}
+
+can_do:
+  - {id: cd1, en: "I can describe a flat and compare different places."}
+  - {id: cd2, en: "I can negotiate rent and other terms."}
+  - {id: cd3, en: "I can report a problem and make a polite complaint."}
+  - {id: cd4, en: "I can understand flat listings and the main points of a simple rental contract."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 找房子, en: "Finding a flat"}
+  lines:
+    - {speaker: narrator, zh: 九月初，Alex开始找房子。学校的临时宿舍只能住一个月，她想在学校附近租一套两室一厅，一间做卧室，一间做书房。}
+    - {speaker: narrator, zh: 林晓帮她在网上找了几套，又联系了一个中介。一个星期里，他们看了五套房子，可是一套比一套贵。}
+    - {speaker: narrator, zh: 最后，他们看中了孙先生的房子。房子在一个安静的小区里，面积七十平方，朝南，光线格外好。跟以前看的几套相比，这套虽然旧一点，但是装修得很干净，家具也都是新的。}
+    - {speaker: narrator, zh: 孙先生开始说房租每个月四千五。林晓帮她跟孙先生商量：要是签一年的合同，能不能便宜一点？最后孙先生同意每个月四千二，水电费自己付。}
+    - {speaker: narrator, zh: 九月十五号，Alex搬家了。她买了窗帘、毛巾和一个电饭锅，还在网上买了一张二手书桌，把新家布置得很舒适。}
+    - {speaker: narrator, zh: 搬家那天晚上，对门走过来一位阿姨，拿着一碗汤。她说：“我是王阿姨，就住你对门。有什么事，就来找我！”}
+    - {speaker: narrator, zh: 可是住了还不到一个星期，问题就来了：一天早上洗澡的时候，热水器坏了，一点热水也没有。厨房的水管也开始漏水。}
+    - {speaker: narrator, zh: Alex只好给孙先生打电话……}
+  glosses:
+    - [书房, shūfáng, study (room)]
+    - [看中, kànzhòng, to take a liking to; settle on]
+    - [小区, xiǎoqū, residential compound]
+    - [阿姨, āyí, auntie (polite term for an older woman)]
+    - [对门, duìmén, (the flat) opposite]
+    - [水管, shuǐguǎn, water pipe]
+  pinyin_overrides: {看中: kànzhòng}
+  audio: ep.mp3

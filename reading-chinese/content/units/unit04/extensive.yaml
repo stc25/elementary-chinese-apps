@@ -1,0 +1,150 @@
+texts:
+  - id: e1
+    kind: essay
+    genre: "Course text: a popular-science essay"
+    title: {zh: 我们为什么要睡觉？, en: "Why do we sleep?"}
+    source: "Written for the course from published research, simplified for learners; the studies are described, not quoted."
+    checked: [之一, 多年, 入, 觉, 都会, 而是, 儿]    # 三分之一, 很多年, 进入, 睡一觉, 都会受到, 早点儿
+    lines:
+      - {zh: 我们为什么要睡觉？, heading: true}
+      - zh: 人的一生中，大约有三分之一的时间是在睡眠中度过的。如果一个人活到75岁，他就睡了25年左右。睡觉的时候，我们不吃不喝，也不能工作和学习，看起来好像是在“浪费时间”。那么，为什么所有的人，甚至几乎所有的动物，都需要睡觉呢？科学家研究了很多年，现在终于有了一些答案。
+      - {zh: 一、睡眠是怎样进行的？, heading: true}
+      - zh: 睡眠并不是大脑“关机”。研究发现，一夜的睡眠由几个循环组成，每个循环大约90分钟。在一个循环中，人先进入浅睡眠，然后进入深度睡眠，最后是快速眼动睡眠。所谓快速眼动睡眠，是指眼睛在闭着的情况下快速转动的阶段，人做的梦大多发生在这个阶段。一个晚上，这样的循环一般要重复四到六次。
+      - {zh: 二、睡眠的作用, heading: true}
+      - zh: 第一，睡眠能帮助大脑“打扫卫生”。大脑工作的时候，会产生一些废物。2013年，美国科学家在老鼠身上发现，睡觉时，脑细胞之间的空间会变大，脑中的液体流动得更快，从而能更有效地把这些废物带走。其中有一种物质，与老年痴呆症有关。因此有科学家认为，长期睡眠不足可能会增加患这种疾病的风险，但这还需要更多研究来证实。
+      - zh: 第二，睡眠能帮助我们记住学过的东西。白天学习的内容，会在睡眠中得到整理和加强。研究表明，学习新知识以后睡一觉，第二天记得更好；而熬夜复习，效果往往不如好好睡一觉。
+      - zh: 第三，睡眠和免疫有密切的关系。人体的免疫系统每天都要对付病毒、细菌等各种微生物。一项研究让一些志愿者接触感冒病毒，结果发现，每晚睡眠不足6小时的人，得感冒的可能性是睡7小时以上的人的四倍多。还有研究发现，睡眠不足的人打疫苗以后，产生的抗体也比较少。顺便说一句，感冒是由病毒引起的，抗生素对它没有作用，最好的“药”往往是休息和睡眠。
+      - {zh: 三、生物钟和褪黑素, heading: true}
+      - zh: 我们为什么晚上困、早上醒？这和人体内的“生物钟”有关。生物钟大约以24小时为一个周期，控制着睡眠、体温和很多激素的变化。天黑以后，大脑会分泌一种叫作褪黑素的激素，让人感到困倦；天亮以后，褪黑素减少，人就醒了。手机和电脑屏幕发出的蓝光会减少褪黑素的分泌，因此睡前长时间看手机，容易导致入睡困难。
+      - zh: 每个人需要的睡眠时间不太一样。一般来说，成年人每天需要睡7到9个小时，青少年需要的更多。也有少数人每天只睡五六个小时就够了，科学家发现，这与他们的基因有关。不过，这样的人非常少，大多数人如果长期只睡五六个小时，身体和大脑都会受到影响。
+      - {zh: 四、怎样才能睡得好？, heading: true}
+      - zh: 现在，失眠和熬夜已经成了很多人的问题。专家建议：每天尽量在同一时间睡觉和起床，周末也不要相差太多；下午以后少喝咖啡和茶；睡前一个小时放下手机；白天多运动，但睡前两三个小时不要做剧烈运动。如果长期失眠，最好去医院看看，而不是自己随便吃药。
+      - zh: 睡觉不是浪费时间，而是对身体和大脑的“投资”。也许，早点儿睡觉，是我们能为自己的健康做的最简单的事情。下次你想熬夜的时候，不妨想一想：今天晚上的睡眠，也许正在帮你保护明天的大脑。
+    glosses:
+      - [一生, yìshēng, "a lifetime"]
+      - [答案, dá'àn, answer]
+      - [脑, nǎo, brain]
+      - [人体, réntǐ, "the human body"]
+      - [同一, tóngyī, "the same"]
+      - [不妨, bùfáng, "might as well"]
+      - [保护, bǎohù, "to protect"]
+      - [度过, dùguò, "to spend (time)"]
+      - [左右, zuǒyòu, about]
+      - [浪费, làngfèi, "to waste"]
+      - [甚至, shènzhì, even]
+      - [几乎, jīhū, almost]
+      - [动物, dòngwù, animal]
+      - [研究, yánjiū, "to research; research"]
+      - [终于, zhōngyú, "at last"]
+      - [进行, jìnxíng, "to take place, to proceed"]
+      - [关机, guānjī, "to switch off"]
+      - [组成, zǔchéng, "to be made up of"]
+      - [进入, jìnrù, "to enter"]
+      - [浅睡眠, qiǎn shuìmián, "light sleep"]
+      - [快速眼动睡眠, kuàisù yǎndòng shuìmián, "REM (rapid eye movement) sleep"]
+      - [闭, bì, "to close"]
+      - [情况, qíngkuàng, situation]
+      - [转动, zhuàndòng, "to move, to turn"]
+      - [阶段, jiēduàn, stage]
+      - [梦, mèng, dream]
+      - [大多, dàduō, mostly]
+      - [发生, fāshēng, "to happen"]
+      - [重复, chóngfù, "to repeat"]
+      - [作用, zuòyòng, "function, role"]
+      - [打扫卫生, dǎsǎo wèishēng, "to clean up"]
+      - [产生, chǎnshēng, "to produce"]
+      - [废物, fèiwù, waste]
+      - [老鼠, lǎoshǔ, "mouse, rat"]
+      - [之间, zhījiān, between]
+      - [空间, kōngjiān, space]
+      - [液体, yètǐ, liquid]
+      - [流动, liúdòng, "to flow"]
+      - [有效, yǒuxiào, effectively]
+      - [带走, dàizǒu, "to carry away"]
+      - [其中, qízhōng, "among them"]
+      - [老年痴呆症, lǎonián chīdāizhèng, "dementia, Alzheimer's disease"]
+      - [长期, chángqī, "long-term"]
+      - [不足, bùzú, "insufficient"]
+      - [患, huàn, "to get (a disease)"]
+      - [风险, fēngxiǎn, risk]
+      - [内容, nèiróng, content]
+      - [整理, zhěnglǐ, "to sort out, to organise"]
+      - [加强, jiāqiáng, "to strengthen"]
+      - [知识, zhīshi, knowledge]
+      - [而, ér, "whereas"]
+      - [复习, fùxí, "to revise"]
+      - [效果, xiàoguǒ, effect]
+      - [往往, wǎngwǎng, "often"]
+      - [不如, bùrú, "not as good as"]
+      - [密切, mìqiè, close]
+      - [系统, xìtǒng, system]
+      - [对付, duìfu, "to deal with, to fight"]
+      - [各种, gè zhǒng, "all kinds of"]
+      - [项, xiàng, "(measure word for studies, items)"]
+      - [志愿者, zhìyuànzhě, volunteer]
+      - [接触, jiēchù, "to be exposed to, to come into contact with"]
+      - [结果, jiéguǒ, "as a result, result"]
+      - [以上, yǐshàng, "or more"]
+      - [打疫苗, dǎ yìmiáo, "to be vaccinated"]
+      - [抗体, kàngtǐ, antibody]
+      - [顺便说一句, shùnbiàn shuō yí jù, "by the way"]
+      - [困, kùn, sleepy]
+      - [醒, xǐng, "to wake up"]
+      - [体内, tǐnèi, "inside the body"]
+      - [以, yǐ, "taking … as"]
+      - [周期, zhōuqī, cycle]
+      - [控制, kòngzhì, "to control"]
+      - [体温, tǐwēn, "body temperature"]
+      - [分泌, fēnmì, "to secrete; secretion"]
+      - [感到, gǎndào, "to feel"]
+      - [困倦, kùnjuàn, sleepy]
+      - [减少, jiǎnshǎo, "to decrease"]
+      - [屏幕, píngmù, screen]
+      - [发出, fāchū, "to give off"]
+      - [蓝光, lánguāng, "blue light"]
+      - [入睡, rùshuì, "to fall asleep"]
+      - [困难, kùnnan, difficulty]
+      - [一般来说, yìbān lái shuō, "generally speaking"]
+      - [成年人, chéngniánrén, adults]
+      - [青少年, qīngshàonián, teenagers]
+      - [少数, shǎoshù, "a minority"]
+      - [受到, shòudào, "to be (affected)"]
+      - [影响, yǐngxiǎng, effect]
+      - [专家, zhuānjiā, expert]
+      - [建议, jiànyì, "to recommend"]
+      - [尽量, jǐnliàng, "as far as possible"]
+      - [相差, xiāngchà, "to differ"]
+      - [咖啡, kāfēi, coffee]
+      - [剧烈, jùliè, "strenuous, vigorous"]
+      - [随便, suíbiàn, "casually, as one likes"]
+      - [投资, tóuzī, investment]
+      - [也许, yěxǔ, perhaps]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "What is the main point of the essay?"}
+        options: ["Sleep is not wasted time: it does important work for the brain and the body.",
+                  "Most people sleep too much.", "Sleep is still a complete mystery to science."]
+        answer: 0
+      - id: e1-q2
+        type: multiple_choice
+        prompt: {en: "When do most dreams happen?"}
+        options: ["in REM sleep", "in light sleep", "in deep sleep"]
+        answer: 0
+      - id: e1-q3
+        type: true_false
+        statement: {en: "The essay says it has been proved that too little sleep causes dementia."}
+        answer: false
+        explanation: {en: "「可能会增加……风险，但这还需要更多研究来证实」: it may, but this needs more research."}
+      - id: e1-q4
+        type: matching
+        prompt: {en: "Match each function of sleep with its evidence in the essay."}
+        pairs:
+          - ["clearing waste", "mice: wider spaces between brain cells"]
+          - ["memory", "sleeping after learning helps you remember"]
+          - ["immunity", "volunteers exposed to a cold virus"]
+      - id: e1-q5
+        type: multiple_choice
+        prompt: {en: "Why does looking at a phone before bed make it harder to fall asleep?"}
+        options: ["Blue light reduces melatonin.", "It makes the room too bright to see.", "Phones raise body temperature."]
+        answer: 0

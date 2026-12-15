@@ -1,0 +1,31 @@
+unit: 5
+title: {zh: 媒体与网络, en: Media and the internet}
+hero: {image: unit05.jpg, alt: "In a bright metro carriage most passengers look at their phones, while Su Wen, holding a strap, watches with amusement as an older man beside her reads a folded newspaper."}
+
+can_do:
+  - {id: cd1, en: "I can understand online posts, comments and articles about the media."}
+  - {id: cd2, en: "I can follow a podcast discussion and a news item about the internet."}
+  - {id: cd3, en: "I can report information with 据 and show attitude with particles such as 嘛, 啦 and 罢了."}
+  - {id: cd4, en: "I can talk about my media habits and comment on an online post."}
+
+intro:
+  id: in
+  overview: |
+    China has more internet users than any other country, over a billion, and most of them go online
+    mainly through their phones. Daily life runs through a handful of "super-apps": people chat, pay,
+    book taxis, read the news and order food in the same app, and scanning a QR code has largely
+    replaced cash. China's internet is also a separate world: many foreign sites are blocked, Chinese
+    platforms dominate, and content is regulated more strictly than in most other countries.
+
+    In this unit you read about how Chinese people use WeChat, Weibo and short-video apps, about the
+    fast-changing slang of the internet (「网络流行语」), and a comment thread under a news post about an
+    online rumour. You hear a podcast on short videos and attention, and a news item about selling
+    goods through live streaming. The extensive reading tells how online fiction became a huge business.
+
+    The grammar helps you report information (「据说」「据⋯⋯报道」), guess (「说不定」), soften or
+    strengthen what you say (「几乎」「似乎」) and use the particles of online and spoken Chinese
+    (「嘛」「啦」「罢了」).
+  questions:
+    - {en: "How do phones and apps shape daily life in China?"}
+    - {en: "Why do rumours spread so quickly online, and how can readers check them?"}
+    - {en: "How is the Chinese internet different from the internet you use?"}

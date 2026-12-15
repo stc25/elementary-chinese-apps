@@ -1,0 +1,38 @@
+unit: 7
+title: {zh: 评论与议论, en: "Opinion and commentary"}
+hero:
+  image: unit07.jpg
+  alt: "Students reading in a university library, with stacks of exam preparation books on the desks."
+
+can_do:
+  - {id: cd1, en: "I can find the thesis of an opinion piece or editorial, its reasons and examples, and how it answers the other side."}
+  - {id: cd2, en: "I can tell fact from opinion, and see whose opinion a sentence reports."}
+  - {id: cd3, en: "I can follow argument connectives (然而, 何况, 与其⋯⋯不如, 不是⋯⋯而是) and recognise hedges and stance (笔者认为, 不可否认, 在一定程度上)."}
+  - {id: cd4, en: "I can write reading notes in English on an argument and say how well it is made."}
+
+intro:
+  id: in
+  genre: "Opinion pieces (评论), editorials (社论), forum threads"
+  theme: "Education and work: exams, study pressure, young people and jobs"
+  skill: "Following an argument; fact and opinion"
+  overview: |
+    Chinese newspapers and websites are full of commentary: signed opinion pieces (评论) by
+    commentators, unsigned editorials (社论) that give the paper's own position, and endless forum
+    threads where readers argue with each other. This unit is about reading them **critically**.
+
+    An argument has a recognisable shape: a **thesis** (论点), **reasons and evidence** (论据), often a
+    **counter-argument** that the writer admits and then answers (「诚然⋯⋯，但⋯⋯」), and a
+    **conclusion** (「综上所述」, 「总之」). The connectives show you the logic: 「然而」 turns, 「何况」
+    adds a stronger reason, 「与其⋯⋯不如⋯⋯」 rejects one option for another.
+
+    You will also learn to separate **facts** (figures, events) from **opinions**, and to notice **whose**
+    opinion a sentence gives: the writer's (「笔者认为」), other people's (「有人认为」, 「在很多人看来」),
+    or a claim made to look like common knowledge (「众所周知」).
+
+    The texts are about questions Chinese students argue about: exams for postgraduate study and the
+    civil service, the 2021 "double reduction" policy, whether to work or study after graduating, and,
+    in the long texts, two opposite views of 「躺平」, "lying flat".
+  questions:
+    - {en: "What is the difference between an opinion piece and an editorial?"}
+    - {en: "How can you tell that a sentence gives someone's opinion and not a fact?"}
+    - {en: "Why do writers often admit a point to the other side before answering it?"}

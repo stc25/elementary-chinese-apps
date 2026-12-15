@@ -1,0 +1,554 @@
+texts:
+  - id: r1
+    kind: essay
+    genre: "A modern essay that quotes the Analects and Mencius"
+    title: {zh: “和而不同”, en: "'Harmony without uniformity': the modern meaning of an old idea"}
+    source: "Written for the course. The quotations are from 《论语》 (子路, 学而, 雍也, 阳货), 《孟子》 (公孙丑下, 尽心下) and 《左传》 (昭公二十年)."
+    before: |
+      An essay in modern Chinese of the kind you find in newspapers' opinion pages and general academic
+      journals. It is built around one quotation from the Analects, 「君子和而不同，小人同而不和」, and quotes
+      several others.
+
+      As you read, mark each quotation: **who** is quoted (孔子, 孟子, 晏子), **where** it comes from (the book
+      and chapter in 《》, e.g. 《论语·子路》), and **what the writer uses it for**: to explain, to support an
+      argument, or to warn.
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Read the title and the first paragraph. What does the writer set out to do?"}
+        options: ["go back to the Analects to find what 和而不同 originally meant, and ask what it means today", "prove that Confucius was wrong", "explain how to use chengyu in letters"]
+        answer: 0
+        checked: [和而不同, 论语]
+    lines:
+      - {zh: “和而不同”：一种古老智慧的现代意义, heading: true}
+      - zh: 在今天的中文里，“和而不同”是一个常用的说法。从国际关系到学术讨论，从企业管理到社区工作，人们都喜欢引用这四个字。然而，很多人引用它的时候，并没有想过它的出处和原来的含义。本文试图回到《论语》，看看这句话原来说的是什么，以及它对今天的我们有什么启发。
+      - zh: 这句话出自《论语·子路》：“君子和而不同，小人同而不和。”在孔子的时代，“君子”和“小人”最初指的是社会地位：君子是贵族，小人是普通百姓。但在《论语》中，这两个词更多指的是道德品质：君子是有修养、讲道义的人，小人则是只看重个人利益的人。那么，“和”与“同”有什么区别呢？
+      - zh: 古人对此有过不少讨论。据《左传》记载，齐国的晏子曾用做汤来比喻“和”：厨师把水、火、盐、梅等不同的东西放在一起，才能做出好汤；如果“以水济水”，只用水去调和水，“谁能食之？”由此可见，“和”是不同东西之间的协调与平衡，而“同”则是简单的一致，没有差别。君子与人相处，能够尊重不同的意见，在差异中寻求和谐；小人则表面上和别人一致，心里却各有打算，结果反而不能真正和谐。
+      - zh: 孔子的这一思想，在孟子那里得到了进一步的发展。孟子说：“天时不如地利，地利不如人和。”在他看来，决定一场战争胜负的，最重要的不是天气，也不是地形，而是人心是否团结。治理国家也是如此。孟子提出“民为贵，社稷次之，君为轻”，认为人民是国家最重要的部分，国君如果不关心人民，就会失去人民的支持，即所谓“得道者多助，失道者寡助”。
+      - zh: 值得注意的是，儒家所说的“和”并不是没有原则的“和稀泥”。孔子说：“乡原，德之贼也。”那种对谁都说好话、不分是非的人，在孔子看来恰恰是道德的敌人。所以，“和而不同”的前提是有自己的立场和原则；在此基础上，再去理解和尊重别人。
+      - zh: 《论语·学而》里还有一句常被引用的话：“礼之用，和为贵。”意思是说，礼的作用，以和谐最为可贵。但紧接着，原文又说：“知和而和，不以礼节之，亦不可行也。”也就是说，只知道为了和谐而和谐，不用礼来加以节制，也是行不通的。很多人只引用前一句，却忽视了后一句，这样就把孔子的意思简单化了。可见，在儒家思想中，“和”始终是有条件的：它离不开“礼”，也就是社会公认的规范和秩序。
+      - zh: 与“和”密切相关的，还有“中庸”的思想。孔子说：“中庸之为德也，其至矣乎！”在今天的口语里，“中庸”有时被理解为不分是非、处处妥协，这其实是一种误解。“中”是恰到好处，“庸”是平常、日常；中庸要求人们在复杂的情况下找到适当的平衡点，既不过分，也不不足，即所谓“过犹不及”。这不是没有原则，而是一种很高的修养和境界。
+      - zh: 那么，这种古老的智慧对今天有什么意义呢？首先，在学术研究中，不同观点之间的讨论是推动学术发展的重要动力。如果学界只有一种声音，看起来很“同”，实际上却失去了活力。其次，在一个多元的社会里，人们的背景、信仰和生活方式各不相同，要求所有人都一样，既不可能，也不应该。“和而不同”提醒我们，差异本身不是问题，问题在于如何在差异中共同生活。
+      - zh: 当然，引用经典也要注意分寸。一些文章随意引用古人的话，把它们当作不需要论证的“真理”，甚至改变了原文的意思。“古为今用”的前提是先弄清楚“古”是什么。只有回到原文，理解它的背景和含义，经典才能真正对今天的我们有所启发。
+    pinyin_overrides: {民为贵: mín wéi guì, 君为轻: jūn wéi qīng, 和为贵: hé wéi guì, 最为: zuì wéi, 之为德: zhī wéi dé, 理解为: lǐ jiě wéi, 乡原: xiāng yuàn}
+    glosses:
+      - [试图, "shìtú", "to try, to attempt"]
+      - [出自, "chūzì", "to come from (a source)"]
+      - [同, "tóng", "sameness, uniformity"]
+      - [孔, "Kǒng", "(孔子) Confucius"]
+      - [最初, "zuìchū", "originally, at first"]
+      - [贵族, "guìzú", "nobility, aristocrat"]
+      - [看重, "kànzhòng", "to value"]
+      - [利益, "lìyì", "interest, benefit"]
+      - [此, "cǐ", "this"]
+      - [晏, "Yàn", "(晏子) Yanzi, a minister of the state of Qi"]
+      - [曾, "céng", "once"]
+      - [厨师, "chúshī", "cook"]
+      - [盐, "yán", "salt"]
+      - [梅, "méi", "plum"]
+      - [济, "jì", "to add to, to help (以水济水: to add water to water)"]
+      - [食, "shí", "to eat (classical)"]
+      - [之间, "zhījiān", "between"]
+      - [相处, "xiāngchǔ", "to get along with"]
+      - [寻求, "xúnqiú", "to seek"]
+      - [表面上, "biǎomiàn shang", "on the surface"]
+      - [却, "què", "but"]
+      - [利, "lì", "advantage (地利: advantage of terrain)"]
+      - [看来, "kànlái", "(在他看来) in his view"]
+      - [胜负, "shèngfù", "victory or defeat"]
+      - [而是, "ér shì", "but rather"]
+      - [是否, "shìfǒu", "whether"]
+      - [如此, "rúcǐ", "so, like this"]
+      - [民, "mín", "the people"]
+      - [社, "shè", "(社稷) the altars of soil and grain: the state"]
+      - [稷, "jì", "(社稷) the state"]
+      - [君, "jūn", "ruler"]
+      - [助, "zhù", "help"]
+      - [失, "shī", "to lose"]
+      - [寡助, "guǎ zhù", "to have few helpers"]
+      - [稀, "xī", "(和稀泥) to paper over differences"]
+      - [泥, "ní", "mud"]
+      - [原, "yuàn", "(乡原) the village worthy who pleases everyone"]
+      - [德, "dé", "virtue"]
+      - [贼, "zéi", "thief, enemy"]
+      - [是非, "shìfēi", "right and wrong"]
+      - [恰恰, "qiàqià", "exactly, precisely"]
+      - [可贵, "kěguì", "valuable"]
+      - [紧接着, "jǐn jiē zhe", "immediately after"]
+      - [知, "zhī", "to know"]
+      - [可行, "kěxíng", "feasible"]
+      - [制, "zhì", "(节制) to regulate"]
+      - [不通, "bùtōng", "(行不通) will not work"]
+      - [忽视, "hūshì", "to ignore"]
+      - [离不开, "lí bu kāi", "cannot do without"]
+      - [密切, "mìqiè", "close"]
+      - [至, "zhì", "utmost"]
+      - [乎, "hū", "(classical particle)"]
+      - [口语, "kǒuyǔ", "spoken language"]
+      - [处处, "chùchù", "everywhere, in everything"]
+      - [妥协, "tuǒxié", "to compromise"]
+      - [恰到好处, "qià dào hǎo chù", "just right"]
+      - [庸, "yōng", "ordinary, everyday"]
+      - [既, "jì", "both … (and)"]
+      - [犹, "yóu", "is like (过犹不及: too much is as bad as too little)"]
+      - [研究, "yánjiū", "research"]
+      - [活力, "huólì", "vitality"]
+      - [多元, "duōyuán", "pluralistic"]
+      - [提醒, "tíxǐng", "to remind"]
+      - [分寸, "fēncun", "sense of proportion"]
+      - [随意, "suíyì", "casually, at will"]
+      - [当作, "dàngzuò", "to treat as"]
+      - [有所, "yǒu suǒ", "(有所启发) to some extent"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What, according to the essay, is the difference between 和 and 同?"}
+        options: ["和 is balance between different things; 同 is sameness without difference.", "和 is for friends; 同 is for strangers.", "There is no difference; they are two words for the same thing."]
+        answer: 0
+      - id: r1-q2
+        type: matching
+        prompt: {en: "Match each quotation with its source and what the writer uses it for."}
+        pairs:
+          - ["君子和而不同，小人同而不和", "《论语·子路》: the idea the essay explains"]
+          - ["以水济水，谁能食之？", "《左传》, Yanzi: soup as a metaphor for harmony"]
+          - ["天时不如地利，地利不如人和", "《孟子》: people's unity matters most"]
+          - ["乡原，德之贼也", "《论语》: harmony is not agreeing with everyone"]
+        checked: [以水济水, 谁, 食, 之, 天时, 地利, 人和, 乡原, 德, 贼, 也]
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "In the Analects, what do 君子 and 小人 mainly refer to?"}
+        options: ["people of good and poor moral character", "nobles and commoners only", "adults and children"]
+        answer: 0
+        explanation: {en: "They first referred to social rank, 「但在《论语》中，这两个词更多指的是道德品质」."}
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "「民为贵，社稷次之，君为轻」 What does Mencius say?"}
+        options: ["The people matter most, the state's altars next, the ruler least.", "The ruler matters most.", "The people, the state and the ruler matter equally."]
+        answer: 0
+        checked: [民为贵, 社稷, 次之, 君为轻]
+      - id: r1-q5
+        type: true_false
+        statement: {en: "The writer thinks 和而不同 means avoiding disagreement by saying something nice to everyone."}
+        answer: false
+        explanation: {en: "「并不是没有原则的“和稀泥”」: it presupposes having your own position and principles."}
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "What does the writer warn against in the last paragraph?"}
+        options: ["quoting the classics carelessly as unquestionable truths, or changing their meaning", "reading the classics at all", "translating the classics into modern Chinese"]
+        answer: 0
+
+  - id: r2
+    kind: list
+    genre: "Classical passages with modern Chinese translations (原文 and 译文)"
+    title: {zh: 《论语》《孟子》选读, en: "Passages from the Analects and Mencius, with translations"}
+    source: "The 原文 are from 《论语》 and 《孟子》 (public domain). The modern Chinese translations (译文) are written for the course."
+    before: |
+      Twelve short passages, each followed by a modern Chinese translation, as in an annotated school edition.
+      Read the **translation first**, then go back to the original and match it phrase by phrase: which
+      classical word corresponds to which modern one? Many of these lines are quoted so often that they have
+      become set phrases.
+
+      In the Analects, 「子」 is "the Master", Confucius; 「子曰」 is "the Master said". 「由」 and 「子贡」 are
+      his students.
+    lines:
+      - zh: 《论语》是孔子的学生和再传学生记录孔子言行的书，共二十篇，每篇用开头的两三个字作篇名，如《学而》《为政》。《孟子》记录了孟子的言论和他与国君、学生的对话，共七篇。下面选的十二段，都是现代文章中经常引用的。每段先列原文，后附现代汉语译文。
+      - {zh: 一、《论语·学而》, heading: true}
+      - {who: 原文, zh: 子曰：“学而时习之，不亦说乎？有朋自远方来，不亦乐乎？人不知而不愠，不亦君子乎？”}
+      - {who: 译文, zh: 孔子说：“学了以后按时去温习和实践，不也很愉快吗？有朋友从远方来，不也很快乐吗？别人不了解我，我却不生气，不也是君子吗？”}
+      - {zh: 二、《论语·为政》, heading: true}
+      - {who: 原文, zh: 子曰：“温故而知新，可以为师矣。”}
+      - {who: 译文, zh: 孔子说：“温习学过的知识，能从中得到新的理解，就可以当老师了。”}
+      - {zh: 三、《论语·为政》, heading: true}
+      - {who: 原文, zh: 子曰：“学而不思则罔，思而不学则殆。”}
+      - {who: 译文, zh: 孔子说：“只学习而不思考，就会迷惑，没有收获；只思考而不学习，就会疑惑不定，甚至走上危险的路。”}
+      - {zh: 四、《论语·为政》, heading: true}
+      - {who: 原文, zh: 子曰：“由，诲女知之乎！知之为知之，不知为不知，是知也。”}
+      - {who: 译文, zh: 孔子说：“仲由，我教给你怎样对待知和不知吧！知道就是知道，不知道就是不知道，这才是真正的智慧。”}
+      - {zh: 五、《论语·子罕》, heading: true}
+      - {who: 原文, zh: 子曰：“岁寒，然后知松柏之后凋也。”}
+      - {who: 译文, zh: 孔子说：“到了一年中最寒冷的时候，才知道松树和柏树是最后凋谢的。”这句话常用来比喻：只有在困难的时候，才能看出一个人的品质。}
+      - {zh: 六、《论语·述而》, heading: true}
+      - {who: 原文, zh: 子曰：“三人行，必有我师焉。择其善者而从之，其不善者而改之。”}
+      - {who: 译文, zh: 孔子说：“几个人一起走路，其中一定有可以做我老师的人。选择他们的长处来学习；看到他们的短处，就反省自己有没有，有就改正。”}
+      - {zh: 七、《论语·卫灵公》, heading: true}
+      - {who: 原文, zh: 子贡问曰：“有一言而可以终身行之者乎？”子曰：“其恕乎！己所不欲，勿施于人。”}
+      - {who: 译文, zh: 子贡问道：“有没有一个字可以一辈子照着去做的？”孔子说：“大概是‘恕’吧！自己不愿意的，不要强加给别人。”}
+      - {zh: 八、《论语·雍也》, heading: true}
+      - {who: 原文, zh: 夫仁者，己欲立而立人，己欲达而达人。}
+      - {who: 译文, zh: 所谓仁，就是自己想要站得住，也帮助别人站得住；自己想要事事行得通，也帮助别人事事行得通。}
+      - {zh: 九、《孟子·梁惠王上》, heading: true}
+      - {who: 原文, zh: 老吾老，以及人之老；幼吾幼，以及人之幼。}
+      - {who: 译文, zh: 尊敬自己的老人，并把这种尊敬推广到别人的老人；爱护自己的孩子，并把这种爱护推广到别人的孩子。}
+      - {zh: 十、《孟子·告子上》, heading: true}
+      - {who: 原文, zh: 恻隐之心，人皆有之；羞恶之心，人皆有之；恭敬之心，人皆有之；是非之心，人皆有之。恻隐之心，仁也；羞恶之心，义也；恭敬之心，礼也；是非之心，智也。}
+      - {who: 译文, zh: 同情心，人人都有；羞耻心，人人都有；恭敬心，人人都有；分辨是非的心，人人都有。同情心属于仁，羞耻心属于义，恭敬心属于礼，分辨是非的心属于智。}
+      - {zh: 十一、《孟子·告子下》, heading: true}
+      - {who: 原文, zh: 然后知生于忧患而死于安乐也。}
+      - {who: 译文, zh: 这样才知道，忧愁和困难使人生存发展，安逸和享乐使人走向灭亡。}
+      - {zh: 十二、《孟子·告子上》, heading: true}
+      - {who: 原文, zh: 鱼，我所欲也；熊掌，亦我所欲也。二者不可得兼，舍鱼而取熊掌者也。生，亦我所欲也；义，亦我所欲也。二者不可得兼，舍生而取义者也。}
+      - {who: 译文, zh: 鱼是我想要的，熊掌也是我想要的；如果两样不能同时得到，我就放弃鱼而选择熊掌。生命是我想要的，正义也是我想要的；如果两样不能同时得到，我就放弃生命而选择正义。}
+    pinyin_overrides: {以为师: yǐ wéi shī, 知为不知: zhī wéi bù zhī, 诲女: huì rǔ, 夫仁: fú rén}
+    glosses:
+      - [孔, "Kǒng", "(孔子) Confucius"]
+      - [言行, "yánxíng", "words and deeds"]
+      - [共, "gòng", "in all"]
+      - [开头, "kāitóu", "beginning"]
+      - [作, "zuò", "as"]
+      - [如, "rú", "for example"]
+      - [政, "zhèng", "government (为政: on governing)"]
+      - [言论, "yánlùn", "sayings, statements"]
+      - [君, "jūn", "ruler"]
+      - [列, "liè", "to list"]
+      - [附, "fù", "to attach"]
+      - [习, "xí", "to practise, to review"]
+      - [乎, "hū", "(question particle, = 吗)"]
+      - [朋, "péng", "friend"]
+      - [自, "zì", "from"]
+      - [远方, "yuǎnfāng", "far away"]
+      - [不亦乐乎, "bú yì lè hū", "is it not a joy?"]
+      - [不知, "bù zhī", "do not know (understand) one"]
+      - [愠, "yùn", "to resent"]
+      - [按时, "ànshí", "at the right time"]
+      - [温习, "wēnxí", "to review"]
+      - [愉快, "yúkuài", "happy"]
+      - [了解, "liǎojiě", "to understand"]
+      - [却, "què", "but"]
+      - [温, "wēn", "to review"]
+      - [知, "zhī", "to know"]
+      - [师, "shī", "teacher"]
+      - [从中, "cóngzhōng", "from it"]
+      - [思, "sī", "to think"]
+      - [罔, "wǎng", "confused, at a loss"]
+      - [殆, "dài", "in danger; in doubt"]
+      - [迷惑, "míhuò", "confused"]
+      - [收获, "shōuhuò", "gain"]
+      - [疑惑, "yíhuò", "doubt"]
+      - [不定, "búdìng", "unsettled"]
+      - [诲, "huì", "to teach"]
+      - [仲, "Zhòng", "(仲由) Zhong You, Confucius's student 由"]
+      - [罕, "hǎn", "(子罕) title of a chapter of the Analects"]
+      - [寒, "hán", "cold (岁寒: the cold of the year)"]
+      - [松, "sōng", "pine"]
+      - [柏, "bǎi", "cypress"]
+      - [之后, "zhī hòu", "(后凋) last to wither"]
+      - [凋, "diāo", "to wither"]
+      - [寒冷, "hánlěng", "cold"]
+      - [松树, "sōngshù", "pine tree"]
+      - [柏树, "bǎishù", "cypress"]
+      - [凋谢, "diāoxiè", "to wither"]
+      - [看出, "kànchū", "to see, to tell"]
+      - [述, "shù", "(述而) title of a chapter of the Analects"]
+      - [必, "bì", "certainly"]
+      - [择, "zé", "to choose"]
+      - [善, "shàn", "good"]
+      - [选择, "xuǎnzé", "to choose"]
+      - [反省, "fǎnxǐng", "to examine oneself"]
+      - [有没有, "yǒu méiyǒu", "whether one has"]
+      - [改正, "gǎizhèng", "to correct"]
+      - [卫, "Wèi", "(卫灵公) title of a chapter of the Analects"]
+      - [灵, "líng", "(卫灵公) Duke Ling of Wei"]
+      - [公, "gōng", "duke"]
+      - [贡, "gòng", "(子贡) Zigong, Confucius's student"]
+      - [言, "yán", "word"]
+      - [终身, "zhōngshēn", "all one's life"]
+      - [恕乎, "shù hū", "reciprocity (恕), surely (乎)"]
+      - [己, "jǐ", "oneself"]
+      - [欲, "yù", "to want"]
+      - [施, "shī", "to do to, impose on"]
+      - [一辈子, "yíbèizi", "all one's life"]
+      - [恕, "shù", "reciprocity, considerateness"]
+      - [强加, "qiángjiā", "to force on"]
+      - [雍, "Yōng", "(雍也) title of a chapter of the Analects"]
+      - [夫, "fú", "(opening particle: now, as for)"]
+      - [己欲, "jǐ yù", "oneself wants"]
+      - [立, "lì", "to stand, establish oneself"]
+      - [梁惠, "Liáng Huì", "(梁惠王) King Hui of Liang"]
+      - [王, "wáng", "king"]
+      - [幼, "yòu", "young; to care for the young"]
+      - [告, "Gào", "(告子) Gaozi, title of a chapter of Mencius"]
+      - [恻隐, "cèyǐn", "compassion"]
+      - [羞, "xiū", "shame"]
+      - [恶, "wù", "to hate (羞恶: shame and dislike of wrong)"]
+      - [恭, "gōng", "respectful"]
+      - [敬, "jìng", "respect"]
+      - [是非, "shìfēi", "right and wrong"]
+      - [智, "zhì", "wisdom"]
+      - [同情, "tóngqíng", "sympathy"]
+      - [羞耻, "xiūchǐ", "shame"]
+      - [分辨, "fēnbiàn", "to distinguish"]
+      - [忧, "yōu", "worry"]
+      - [患, "huàn", "trouble"]
+      - [安, "ān", "ease"]
+      - [忧愁, "yōuchóu", "worry"]
+      - [安逸, "ānyì", "ease, comfort"]
+      - [享, "xiǎng", "(享乐) pleasure"]
+      - [灭亡, "mièwáng", "to perish"]
+      - [熊, "xióng", "bear"]
+      - [掌, "zhǎng", "paw (熊掌: bear's paw, a delicacy)"]
+      - [可, "kě", "can"]
+      - [兼, "jiān", "together, at the same time"]
+      - [舍, "shě", "to give up"]
+      - [样, "yàng", "(两样) two things"]
+      - [放弃, "fàngqì", "to give up"]
+      - [正义, "zhèngyì", "justice, righteousness"]
+    exercises:
+      - id: r2-q1
+        type: matching
+        prompt: {en: "Match the classical words with the modern words the translations use for them."}
+        pairs:
+          - [曰, 说]
+          - [说 (in 不亦说乎), 愉快]
+          - [师, 老师]
+          - [勿, 不要]
+          - [皆, 都]
+        checked: [曰, 不亦说乎, 师, 勿, 皆]
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "Passage 3: 「学而不思则罔」 What does 则 mean here?"}
+        options: ["then (if you learn without thinking, then …)", "but", "rule, law"]
+        answer: 0
+        checked: [学而不思则罔, 则]
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Passage 4: 「知之为知之，不知为不知，是知也。」 What is true wisdom?"}
+        options: ["admitting what you do not know", "knowing everything", "never saying 'I don't know'"]
+        answer: 0
+        checked: [知之为知之]
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "Passage 7: what one word does Confucius say one can follow all one's life?"}
+        options: ["恕: not doing to others what you would not want done to you", "礼: ritual", "学: learning"]
+        answer: 0
+        checked: [恕, 礼]
+      - id: r2-q5
+        type: matching
+        prompt: {en: "Passage 10: match each 'heart' with the virtue Mencius links it to."}
+        pairs:
+          - ["恻隐之心 (compassion)", 仁]
+          - ["羞恶之心 (shame)", 义]
+          - ["恭敬之心 (respect)", 礼]
+          - ["是非之心 (right and wrong)", 智]
+        checked: [恻隐之心, 羞恶之心, 恭敬之心, 是非之心, 仁, 义, 礼, 智]
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {en: "Passage 9: 「老吾老，以及人之老」 The first 老 is a verb. What does it mean?"}
+        options: ["to respect and care for (the old)", "to grow old", "old"]
+        answer: 0
+        explanation: {en: "「老吾老」: 尊敬（老）我的老人（老）. Classical Chinese often uses a noun or adjective as a verb; the translation shows which."}
+        checked: [老吾老, 以及, 人之老]
+
+  - id: r3
+    kind: news
+    genre: "Chengyu in a news report, an academic paragraph and an opinion piece"
+    title: {zh: 新闻和学术文章中的成语, en: "Chengyu in news and academic prose"}
+    source: "Written for the course. The classical sources are from 《韩非子·五蠹》 and 《战国策》 (楚策, 齐策) (public domain); the translations are written for the course."
+    before: |
+      Five short texts. The first four are modern: a local news report, a paragraph from an academic article,
+      part of a book review and part of an opinion piece. Each uses several **chengyu** (four-character set phrases), which are
+      underlined in many Chinese school editions but not in ordinary texts. The fifth gives the classical
+      sources of three chengyu, with modern translations.
+
+      As you read, find the four-character phrases that are not ordinary words, and guess their meaning from
+      their parts and from the context before you check the glosses.
+    lines:
+      - {zh: 一、新闻：临江运河文化节开幕, heading: true}
+      - zh: 本报讯　第五届临江运河文化节昨天在运河公园开幕。运河在临江已有一千多年的历史，可以说源远流长。本届文化节以“运河与城市”为主题，各社区因地制宜，推出了别具一格的活动：老城区的居民表演了家喻户晓的地方戏曲，新区则组织了运河摄影展和夜间骑行。开幕当天，前来参观的市民络绎不绝。主办方表示，今后将精益求精，把文化节办成城市的一张名片。
+      - {zh: 二、学术文章（节选）, heading: true}
+      - zh: 众所周知，城市更新离不开居民的参与。然而，居民参与的方式和程度因地而异，不能一概而论。从本文的案例来看，凡是事先与居民充分协商的项目，往往事半功倍；而急于求成、忽视居民意见的项目，则常常引起不满，最后不得不返工。由此可见，参与的关键在于循序渐进：先从居民最关心的小事做起，逐步建立信任。当然，本文的结论只基于两个社区，其适用范围还有待进一步研究。我们主张实事求是，不宜把个别经验夸大为普遍规律。
+      - {zh: 三、书评（节选）, heading: true}
+      - zh: 这本书的作者在运河边的老街区做了五年田野调查，积累了大量第一手材料。全书条理清楚，深入浅出，即使不是专业读者也能读懂。尤其难能可贵的是，作者没有对居民的意见断章取义，而是把不同的声音原原本本地呈现出来，让读者自己判断。美中不足的是，书中对政府部门的角色讨论得较少，有些地方点到为止。总的来说，这是一本值得一读的好书。
+      - {zh: 四、评论：亡羊补牢，更要未雨绸缪, heading: true}
+      - zh: 今年夏天的暴雨，让一些老旧小区的排水问题暴露无遗。事后，有关部门立即组织修理，可谓亡羊补牢。但我们更应该未雨绸缪：排水系统的改造不能等到出了问题才做。有的地方只是年年等着“问题自己消失”，无异于守株待兔；有的地方则在改造中画蛇添足，花了大量资金做表面工程，却没有解决根本问题。只有对症下药，从最薄弱的地方入手，才能真正防患于未然。
+      - {zh: 五、三个成语的出处, heading: true}
+      - {who: 守株待兔, zh: 宋人有耕者，田中有株，兔走触株，折颈而死，因释其耒而守株，冀复得兔，兔不可复得，而身为宋国笑。（《韩非子·五蠹》）}
+      - {who: 译文, zh: 宋国有一个种田的人，田里有一个树桩。一只兔子跑过来，撞在树桩上，折断脖子死了。这个人于是放下农具，守在树桩旁边，希望再得到兔子。兔子当然不可能再得到，他自己却成了宋国人的笑话。}
+      - {who: 亡羊补牢, zh: 见兔而顾犬，未为晚也；亡羊而补牢，未为迟也。（《战国策·楚策》）}
+      - {who: 译文, zh: 看见了兔子再回头叫猎狗去追，还不算晚；丢了羊以后再去修补羊圈，也还不算迟。}
+      - {who: 画蛇添足, zh: 楚有祠者，赐其舍人卮酒。舍人相谓曰：“数人饮之不足，一人饮之有余。请画地为蛇，先成者饮酒。”一人蛇先成，引酒且饮之，乃左手持卮，右手画蛇，曰：“吾能为之足。”未成，一人之蛇成，夺其卮曰：“蛇固无足，子安能为之足？”遂饮其酒。为蛇足者，终亡其酒。（《战国策·齐策》）}
+      - {who: 译文, zh: 楚国有个人祭祀以后，把一壶酒赏给手下的人。他们商量说：“几个人喝不够，一个人喝还有剩余。我们在地上画蛇，谁先画完谁喝。”一个人先画好了，拿起酒壶准备喝，却左手拿着壶，右手继续画，说：“我还能给它画上脚。”脚还没画完，另一个人的蛇画好了，抢过酒壶说：“蛇本来没有脚，你怎么能给它画脚呢？”说完就把酒喝了。那个给蛇画脚的人，最终失去了那壶酒。}
+    pinyin_overrides: {夸大为: kuā dà wéi, 身为: shēn wéi, 未为: wèi wéi, 地为蛇: dì wéi shé, 为蛇足: wéi shé zú, 舍人: shè rén, 出处: chū chù}
+    glosses:
+      - [开幕, "kāimù", "to open"]
+      - [多年, "duō nián", "many years"]
+      - [源, "yuán", "source"]
+      - [为主, "wéi zhǔ", "mainly"]
+      - [因, "yīn", "according to"]
+      - [制, "zhì", "to make, to plan"]
+      - [宜, "yí", "suitable"]
+      - [具, "jù", "(别具一格) to have"]
+      - [格, "gé", "style (别具一格: in a style of its own)"]
+      - [家喻户晓, "jiā yù hù xiǎo", "known to every household"]
+      - [组织, "zǔzhī", "to organise"]
+      - [摄影, "shèyǐng", "photography"]
+      - [展, "zhǎn", "exhibition"]
+      - [当天, "dàngtiān", "that day"]
+      - [前来, "qiánlái", "to come"]
+      - [络绎不绝, "luò yì bù jué", "in an endless stream"]
+      - [主办, "zhǔbàn", "to host"]
+      - [方, "fāng", "party, side (主办方: organisers)"]
+      - [精益求精, "jīng yì qiú jīng", "to keep improving"]
+      - [名片, "míngpiàn", "calling card"]
+      - [离不开, "lí bu kāi", "cannot do without"]
+      - [异, "yì", "to differ (因地而异: to vary from place to place)"]
+      - [一概而论, "yígài ér lùn", "to treat all cases alike"]
+      - [事先, "shìxiān", "in advance"]
+      - [充分, "chōngfèn", "fully"]
+      - [项目, "xiàngmù", "project"]
+      - [功, "gōng", "result (事半功倍: half the effort, double the result)"]
+      - [急于, "jíyú", "eager to"]
+      - [忽视, "hūshì", "to ignore"]
+      - [返工, "fǎngōng", "to redo the work"]
+      - [循序渐进, "xún xù jiàn jìn", "step by step"]
+      - [基于, "jīyú", "based on"]
+      - [待, "dài", "to wait (有待: remains to be)"]
+      - [研究, "yánjiū", "research"]
+      - [实事求是, "shí shì qiú shì", "to seek truth from facts"]
+      - [不宜, "bùyí", "should not"]
+      - [夸大, "kuādà", "to exaggerate"]
+      - [评, "píng", "(书评) review"]
+      - [积累, "jīlěi", "to accumulate"]
+      - [第一手, "dìyīshǒu", "first-hand"]
+      - [材料, "cáiliào", "material"]
+      - [浅, "qiǎn", "shallow (深入浅出: profound ideas in simple words)"]
+      - [尤其, "yóuqí", "especially"]
+      - [可贵, "kěguì", "valuable (难能可贵: rare and commendable)"]
+      - [章, "zhāng", "(断章取义) chapter: to quote out of context"]
+      - [而是, "ér shì", "but rather"]
+      - [原, "yuán", "(原原本本) from beginning to end, faithfully"]
+      - [原本, "yuánběn", "original"]
+      - [美中不足, "měi zhōng bù zú", "a flaw in something good"]
+      - [角色, "juésè", "role"]
+      - [为止, "wéizhǐ", "(点到为止) to touch on only briefly"]
+      - [总的来说, "zǒng de lái shuō", "on the whole"]
+      - [评论, "pínglùn", "commentary"]
+      - [亡羊补牢, "wáng yáng bǔ láo", "to mend the pen after the sheep is lost"]
+      - [未, "wèi", "before (未雨绸缪: to prepare before it rains)"]
+      - [绸缪, "chóumóu", "to bind up, prepare"]
+      - [暴露, "bàolù", "to expose"]
+      - [无, "wú", "nothing"]
+      - [遗, "yí", "to leave out (暴露无遗: fully exposed)"]
+      - [事后, "shìhòu", "afterwards"]
+      - [立即, "lìjí", "immediately"]
+      - [修理, "xiūlǐ", "to repair"]
+      - [可谓, "kěwèi", "it may be called"]
+      - [守株待兔, "shǒu zhū dài tù", "to wait by the stump for a hare"]
+      - [画蛇添足, "huà shé tiān zú", "to draw a snake and add feet"]
+      - [工程, "gōngchéng", "project, works"]
+      - [却, "què", "but"]
+      - [症, "zhèng", "illness (对症下药: to treat the real cause)"]
+      - [薄弱, "bóruò", "weak"]
+      - [入手, "rùshǒu", "to start with"]
+      - [患, "huàn", "trouble (防患于未然: to prevent trouble in advance)"]
+      - [然, "rán", "so (未然: before it happens)"]
+      - [宋, "Sòng", "the state of Song"]
+      - [耕, "gēng", "to plough (耕者: a farmer)"]
+      - [田, "tián", "field"]
+      - [株, "zhū", "tree stump"]
+      - [兔, "tù", "hare"]
+      - [触, "chù", "to bump into"]
+      - [折, "zhé", "to break"]
+      - [颈, "jǐng", "neck"]
+      - [释, "shì", "to put down"]
+      - [耒, "lěi", "plough"]
+      - [守, "shǒu", "to guard"]
+      - [冀复, "jì fù", "to hope (冀) to again (复)"]
+      - [可, "kě", "can"]
+      - [复, "fù", "again"]
+      - [身, "shēn", "he himself"]
+      - [韩, "Hán", "(韩非子) Han Feizi, Legalist thinker"]
+      - [非, "Fēi", "(韩非子) Han Feizi"]
+      - [蠹, "dù", "(五蠹: The Five Vermin) chapter title"]
+      - [国有, "guó yǒu", "(宋国有) the state of Song had"]
+      - [桩, "zhuāng", "stump"]
+      - [撞, "zhuàng", "to bump into"]
+      - [脖子, "bózi", "neck"]
+      - [于是, "yúshì", "so"]
+      - [农具, "nóngjù", "farm tools"]
+      - [顾, "gù", "to turn round to"]
+      - [犬, "quǎn", "dog"]
+      - [亡, "wáng", "to lose"]
+      - [牢, "láo", "pen"]
+      - [迟, "chí", "late"]
+      - [战, "zhàn", "(战国策) Strategies of the Warring States"]
+      - [策, "cè", "strategy"]
+      - [楚策, "Chǔ cè", "Strategies of Chu (chapter)"]
+      - [回头, "huítóu", "to turn round"]
+      - [猎, "liè", "hunting (猎狗: hunting dog)"]
+      - [不算, "bú suàn", "not count as"]
+      - [丢, "diū", "to lose"]
+      - [修补, "xiūbǔ", "to mend"]
+      - [圈, "juàn", "pen (羊圈: sheepfold)"]
+      - [楚, "Chǔ", "the state of Chu"]
+      - [祠, "cí", "to offer sacrifice"]
+      - [赐, "cì", "to give (to an inferior)"]
+      - [舍, "shè", "(舍人) retainer"]
+      - [卮, "zhī", "wine vessel"]
+      - [相谓, "xiāng wèi", "to say to each other"]
+      - [饮, "yǐn", "to drink"]
+      - [余, "yú", "to have left over"]
+      - [蛇, "shé", "snake"]
+      - [引, "yǐn", "to pick up"]
+      - [且, "qiě", "about to"]
+      - [持, "chí", "to hold"]
+      - [足, "zú", "foot"]
+      - [夺, "duó", "to snatch"]
+      - [固, "gù", "originally"]
+      - [安, "ān", "how"]
+      - [遂饮, "suì yǐn", "then (遂) drank (饮)"]
+      - [终亡, "zhōng wáng", "in the end (终) lost (亡)"]
+      - [祭祀, "jìsì", "to offer sacrifice"]
+      - [壶, "hú", "pot, flask"]
+      - [赏, "shǎng", "to reward"]
+      - [剩余, "shèngyú", "left over"]
+      - [另, "lìng", "another"]
+      - [抢, "qiǎng", "to snatch"]
+      - [最终, "zuìzhōng", "in the end"]
+    exercises:
+      - id: r3-q1
+        type: matching
+        prompt: {en: "Match the chengyu with their meanings."}
+        pairs:
+          - [源远流长, "with a long history (a distant source and a long flow)"]
+          - [因地制宜, "to suit measures to local conditions"]
+          - [家喻户晓, "known to every household"]
+          - [络绎不绝, "in an endless stream"]
+          - [精益求精, "to keep improving what is already good"]
+        checked: [源远流长, 因地制宜, 家喻户晓, 络绎不绝, 精益求精]
+      - id: r3-q2
+        type: matching
+        prompt: {en: "The academic paragraph: match the chengyu with their meanings."}
+        pairs:
+          - [众所周知, "as everyone knows"]
+          - [一概而论, "to treat all cases alike"]
+          - [事半功倍, "half the effort, twice the result"]
+          - [循序渐进, "step by step, in the proper order"]
+          - [实事求是, "to seek truth from facts"]
+        checked: [众所周知, 一概而论, 事半功倍, 循序渐进, 实事求是]
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "In the opinion piece, why does the writer say repairs after the storm were 「亡羊补牢」?"}
+        options: ["They fixed the problem after damage had been done, which is still worth doing.", "They prevented the problem before it happened.", "They wasted money on decoration."]
+        answer: 0
+        checked: [亡羊补牢]
+      - id: r3-q4
+        type: matching
+        prompt: {en: "Opinion piece: match each chengyu with what the writer criticises or recommends."}
+        pairs:
+          - [未雨绸缪, "recommends: prepare before problems arise"]
+          - [守株待兔, "criticises: waiting for problems to go away"]
+          - [画蛇添足, "criticises: spending on show and missing the real problem"]
+          - [对症下药, "recommends: treat the real cause"]
+        checked: [未雨绸缪, 守株待兔, 画蛇添足, 对症下药]
+      - id: r3-q5
+        type: sentence_order
+        prompt: {en: "The story of 守株待兔: put the events in order."}
+        sentences: [兔走触株, 折颈而死, 因释其耒而守株, 兔不可复得, 而身为宋国笑]
+        checked: [兔, 走, 触, 株, 折, 颈, 而, 死, 因, 释, 其, 耒, 守, 复, 得, 身, 为, 宋国, 笑]
+      - id: r3-q6
+        type: multiple_choice
+        prompt: {en: "「亡羊而补牢，未为迟也」 In the original, what does the saying mean?"}
+        options: ["Mending the pen after losing a sheep is not too late.", "It is too late to mend the pen once a sheep is lost.", "Sheep should be kept in pens."]
+        answer: 0
+        explanation: {en: "The original is positive: it is not too late. In modern use 亡羊补牢 can be praise (better late than never) or criticism (only acting after the damage); the context tells you which."}
+        checked: [亡羊, 而, 补牢, 未为, 迟, 也]

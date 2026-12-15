@@ -1,0 +1,314 @@
+# Unit 9 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 政府和机构, en: "Government and institutions"}
+    words:
+      - {word: 政府, pinyin: zhèngfǔ, pos: n., en: "government",
+         example: {zh: 市政府今年要改造一百个老小区。, en: "The city government plans to renovate a hundred old compounds this year."}, checked: [改造, 小区]}
+      - {word: 中央, pinyin: zhōngyāng, pos: n., en: "the central (government, authorities); centre",
+         example: {zh: 这是中央的政策，各地都要执行。, en: "This is a central policy; every region must carry it out."}}
+      - {word: 机关, pinyin: jīguān, pos: n., en: "government office, organ (of state)",
+         example: {zh: 他在一个政府机关工作。, en: "He works in a government office."}}
+      - {word: 上级, pinyin: shàngjí, pos: n., en: "higher authority, superior",
+         example: {zh: 这件事要先向上级报告。, en: "This must first be reported to the higher authorities."}, checked: [向上]}
+      - {word: 职能, pinyin: zhínéng, pos: n., en: "function, role (of an organisation)",
+         example: {zh: 每个部门都有自己的职能。, en: "Every department has its own functions."}, checked: [部门]}
+      - {word: 群众, pinyin: qúnzhòng, pos: n., en: "the public, the masses, ordinary people",
+         example: {zh: 政府要多听群众的意见。, en: "The government should listen more to what ordinary people say."}}
+      - {word: 主体, pinyin: zhǔtǐ, pos: n., en: "main body; main actor, party responsible",
+         example: {zh: 居民是小区改造的主体。, en: "Residents are the main actors in renovating a compound."}, checked: [改造, 小区]}
+      - {word: 基地, pinyin: jīdì, pos: n., en: "base, centre (e.g. for training or production)",
+         example: {zh: 这里是全省最大的蔬菜基地。, en: "This is the largest vegetable-growing centre in the province."}, checked: [蔬菜, 省]}
+      - {word: 体系, pinyin: tǐxì, pos: n., en: "system, framework",
+         example: {zh: 这个城市的公共交通体系很完善。, en: "The city's public transport system is well developed."}, checked: [完善]}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [政府, "government"]
+          - [机关, "government office"]
+          - [上级, "higher authority"]
+          - [群众, "ordinary people"]
+          - [职能, "function"]
+          - [体系, "system"]
+
+  - id: v2
+    title: {zh: 政策和规定, en: "Policies and rules"}
+    words:
+      - {word: 政策, pinyin: zhèngcè, pos: n., en: "policy",
+         example: {zh: 新政策从明年一月开始实行。, en: "The new policy takes effect next January."}, checked: [实行]}
+      - {word: 方针, pinyin: fāngzhēn, pos: n., en: "guiding principle, policy line",
+         example: {zh: 学校的方针是“学生第一”。, en: "The school's guiding principle is 'students first'."}}
+      - {word: 原则, pinyin: yuánzé, pos: n., en: "principle",
+         example: {zh: 原则上，每个人只能报一个项目。, en: "In principle, each person may apply for only one project."}, checked: [项目]}
+      - {word: 方案, pinyin: fāng'àn, pos: n., en: "plan, scheme",
+         example: {zh: 改造方案要先让居民讨论。, en: "The renovation plan must first be discussed by the residents."}, checked: [改造]}
+      - {word: 法规, pinyin: fǎguī, pos: n., en: "laws and regulations",
+         example: {zh: 公司必须遵守有关的法规。, en: "Companies must comply with the relevant laws and regulations."}, checked: [遵守, 有关]}
+      - {word: 指示, pinyin: zhǐshì, pos: "n./v.", en: "instruction; to instruct",
+         example: {zh: 他按照上级的指示安排了工作。, en: "He arranged the work according to his superiors' instructions."}, checked: [按照]}
+      - {word: 依法, pinyin: yīfǎ, pos: adv., en: "according to the law, lawfully",
+         example: {zh: 公民要依法纳税。, en: "Citizens must pay taxes according to the law."}, checked: [公民, 纳税]}
+      - {word: 试点, pinyin: shìdiǎn, pos: "n./v.", en: "pilot (scheme); to pilot",
+         example: {zh: 这个办法先在三个区试点。, en: "The measure is being piloted in three districts first."}, checked: [办法]}
+      - {word: 推行, pinyin: tuīxíng, pos: v., en: "to introduce, to put into practice (widely)",
+         example: {zh: 试点成功以后，再在全市推行。, en: "Once the pilot succeeds, it will be rolled out across the city."}}
+      - {word: 改革, pinyin: gǎigé, pos: "v./n.", en: "to reform; reform",
+         example: {zh: 中国从1978年开始改革开放。, en: "China began reform and opening up in 1978."}, checked: [改革开放]}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [方针, "guiding principle"]
+          - [方案, "plan"]
+          - [法规, "regulations"]
+          - [试点, "pilot scheme"]
+          - [推行, "to roll out"]
+          - [改革, "reform"]
+
+  - id: v3
+    title: {zh: 公文的动词, en: "Verbs of official documents"}
+    words:
+      - {word: 落实, pinyin: luòshí, pos: v., en: "to implement, to put into effect",
+         example: {zh: 各区要认真落实这项政策。, en: "Every district must implement this policy conscientiously."}, checked: [项]}
+      - {word: 推进, pinyin: tuījìn, pos: v., en: "to push forward, to advance",
+         example: {zh: 今年要继续推进老旧小区改造。, en: "This year the renovation of old compounds will continue to be pushed forward."}, checked: [改造]}
+      - {word: 深化, pinyin: shēnhuà, pos: v., en: "to deepen",
+         example: {zh: 我们要深化两校之间的合作。, en: "We should deepen the cooperation between our two universities."}, checked: [校, 之间]}
+      - {word: 强化, pinyin: qiánghuà, pos: v., en: "to strengthen, to reinforce",
+         example: {zh: 学校强化了宿舍的安全管理。, en: "The university has tightened safety management in its halls."}}
+      - {word: 健全, pinyin: jiànquán, pos: "v./adj.", en: "to improve, to make complete; sound, complete",
+         example: {zh: 要健全社区服务体系。, en: "The system of community services must be improved."}}
+      - {word: 巩固, pinyin: gǒnggù, pos: v., en: "to consolidate",
+         example: {zh: 复习能巩固学过的内容。, en: "Revision consolidates what you have learnt."}}
+      - {word: 执行, pinyin: zhíxíng, pos: v., en: "to carry out, to enforce",
+         example: {zh: 新规定从下个月开始执行。, en: "The new rule will be enforced from next month."}, checked: [下个月, 规定]}
+      - {word: 确立, pinyin: quèlì, pos: v., en: "to establish (firmly)",
+         example: {zh: 会议确立了今年工作的目标。, en: "The meeting set this year's goals."}}
+      - {word: 提升, pinyin: tíshēng, pos: v., en: "to raise, to improve",
+         example: {zh: 改造以后，小区的环境明显提升了。, en: "After the renovation, the compound's environment has clearly improved."}, checked: [改造, 小区]}
+      - {word: 引导, pinyin: yǐndǎo, pos: v., en: "to guide, to steer",
+         example: {zh: 社区引导居民参加垃圾分类。, en: "The community encourages residents to take part in waste sorting."}, checked: [垃圾, 分类]}
+      - {word: 协调, pinyin: xiétiáo, pos: v., en: "to coordinate",
+         example: {zh: 这件事需要几个部门一起协调。, en: "Several departments need to coordinate on this."}, checked: [部门]}
+      - {word: 协商, pinyin: xiéshāng, pos: v., en: "to consult, to negotiate",
+         example: {zh: 加装电梯要和楼里的居民协商。, en: "Adding a lift must be agreed in consultation with the building's residents."}, checked: [电梯, 加装]}
+      - {word: 统筹, pinyin: tǒngchóu, pos: v., en: "to plan as a whole, to coordinate overall",
+         example: {zh: 市政府统筹全市的改造工作。, en: "The city government coordinates renovation work across the city."}, checked: [改造]}
+      - {word: 加以, pinyin: jiāyǐ, pos: v., en: "(formal; + verb) to give, to apply (an action)",
+         example: {zh: 对这些问题要及时加以解决。, en: "These problems must be dealt with promptly."}, checked: [及时]}
+      - {word: 给予, pinyin: jǐyǔ, pos: v., en: "(formal) to give, to grant",
+         example: {zh: 学校给予他一笔奖学金。, en: "The university granted him a scholarship."}, checked: [笔, 奖学金]}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the verbs with their meanings."}
+        pairs:
+          - [落实, "to implement"]
+          - [推进, "to push forward"]
+          - [深化, "to deepen"]
+          - [巩固, "to consolidate"]
+          - [协商, "to consult"]
+          - [统筹, "to coordinate overall"]
+      - id: v3-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "各区要认真{1}这个方案，有问题要及时向上级{2}。"
+        answers: {1: [落实], 2: [报告]}
+        word_bank: [落实, 报告, 深化]
+        checked: [向上]
+
+  - id: v4
+    title: {zh: 管理和资金, en: "Management and funding"}
+    words:
+      - {word: 考核, pinyin: kǎohé, pos: "v./n.", en: "to assess (performance); assessment",
+         example: {zh: 每年年底都要对工作进行考核。, en: "Work is assessed at the end of every year."}}
+      - {word: 整治, pinyin: zhěngzhì, pos: v., en: "to clean up, to put in order (an area, a problem)",
+         example: {zh: 这条河经过整治，变得干净了。, en: "After the clean-up, the river has become clean."}}
+      - {word: 整顿, pinyin: zhěngdùn, pos: v., en: "to rectify, to reorganise",
+         example: {zh: 这家餐厅卫生不合格，被要求停业整顿。, en: "The restaurant failed its hygiene inspection and was ordered to close and put things right."}, checked: [餐厅, 卫生, 合格, 停业]}
+      - {word: 治理, pinyin: zhìlǐ, pos: "v./n.", en: "to govern, to manage, to tackle; governance",
+         example: {zh: 治理空气污染需要很长时间。, en: "Tackling air pollution takes a long time."}, checked: [污染]}
+      - {word: 经费, pinyin: jīngfèi, pos: n., en: "funds, budget",
+         example: {zh: 这个项目的经费由市政府提供。, en: "The project is funded by the city government."}, checked: [项目, 提供]}
+      - {word: 投入, pinyin: tóurù, pos: "v./n.", en: "to put in (money, effort); investment",
+         example: {zh: 今年市里投入了五亿元改造老小区。, en: "This year the city put 500 million yuan into renovating old compounds."}, checked: [改造, 小区]}
+      - {word: 补助, pinyin: bǔzhù, pos: "v./n.", en: "to subsidise; subsidy",
+         example: {zh: 加装电梯，政府每台补助二十万元。, en: "The government subsidises each new lift with 200,000 yuan."}, checked: [电梯, 加装]}
+      - {word: 资助, pinyin: zīzhù, pos: v., en: "to fund, to sponsor",
+         example: {zh: 这个研究项目由基金会资助。, en: "This research project is funded by a foundation."}, checked: [研究, 项目, 基金会]}
+      - {word: 援助, pinyin: yuánzhù, pos: "v./n.", en: "to aid; aid",
+         example: {zh: 地震以后，各地都给予了援助。, en: "After the earthquake, aid came from all over the country."}}
+      - {word: 切实, pinyin: qièshí, pos: adv., en: "conscientiously, effectively, in earnest",
+         example: {zh: 要切实解决群众的实际困难。, en: "People's practical difficulties must be effectively solved."}}
+      - {word: 大力, pinyin: dàlì, pos: adv., en: "vigorously, energetically",
+         example: {zh: 政府大力支持新能源汽车。, en: "The government strongly supports new-energy vehicles."}, checked: [能源]}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [考核, "assessment"]
+          - [整治, "to clean up"]
+          - [治理, "to tackle, governance"]
+          - [经费, "funds"]
+          - [补助, "subsidy"]
+          - [大力, "vigorously"]
+
+  - id: v5
+    title: {zh: 城市和乡村, en: "City and countryside"}
+    words:
+      - {word: 城区, pinyin: chéngqū, pos: n., en: "urban area, city district",
+         example: {zh: 老城区的街道很窄。, en: "The streets in the old town are narrow."}, checked: [街道, 窄]}
+      - {word: 县, pinyin: xiàn, pos: n., en: "county",
+         example: {zh: 这个县有三十万人口。, en: "This county has a population of 300,000."}}
+      - {word: 镇, pinyin: zhèn, pos: n., en: "town, township",
+         example: {zh: 他出生在江南的一个小镇。, en: "He was born in a small town south of the Yangtze."}, checked: [出生, 江南]}
+      - {word: 乡, pinyin: xiāng, pos: n., en: "township; countryside, home village",
+         example: {zh: 很多年轻人离开了家乡。, en: "Many young people have left their home villages."}, checked: [多年]}
+      - {word: 村庄, pinyin: cūnzhuāng, pos: n., en: "village",
+         example: {zh: 山下有一个美丽的村庄。, en: "There is a beautiful village at the foot of the mountain."}}
+      - {word: 土地, pinyin: tǔdì, pos: n., en: "land",
+         example: {zh: 这里的土地很适合种茶。, en: "The land here is well suited to growing tea."}}
+      - {word: 种植, pinyin: zhòngzhí, pos: v., en: "to grow, to plant",
+         example: {zh: 村里种植了五百亩茶树。, en: "The village has planted 500 mu of tea bushes."}, checked: [亩, 茶树]}
+      - {word: 粮食, pinyin: liángshi, pos: n., en: "grain, food",
+         example: {zh: 中国很重视粮食安全。, en: "China attaches great importance to food security."}}
+      - {word: 增产, pinyin: zēngchǎn, pos: v., en: "to increase production",
+         example: {zh: 今年的粮食又增产了。, en: "Grain output rose again this year."}}
+      - {word: 贫困, pinyin: pínkùn, pos: adj., en: "poor, impoverished",
+         example: {zh: 这个县过去很贫困。, en: "This county used to be very poor."}}
+      - {word: 绿化, pinyin: lǜhuà, pos: "v./n.", en: "to plant trees and greenery; greening",
+         example: {zh: 小区的绿化做得很好。, en: "The compound is nicely landscaped."}, checked: [小区]}
+    exercises:
+      - id: v5-q1
+        type: sentence_order
+        prompt: {en: "Put the administrative units in order, from the largest to the smallest."}
+        sentences: [省, 县, 乡, 村]
+        checked: [省, 村]
+      - id: v5-q2
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [村庄, "village"]
+          - [土地, "land"]
+          - [种植, "to grow"]
+          - [粮食, "grain"]
+          - [贫困, "poor"]
+          - [绿化, "greening"]
+
+  - id: v6
+    title: {zh: 改造和重建, en: "Renovation and rebuilding"}
+    words:
+      - {word: 拆除, pinyin: chāichú, pos: v., en: "to dismantle, to take down",
+         example: {zh: 楼顶的违法建筑已经拆除了。, en: "The illegal structure on the roof has been taken down."}, checked: [楼顶, 违法, 建筑]}
+      - {word: 修复, pinyin: xiūfù, pos: v., en: "to repair, to restore",
+         example: {zh: 这座老桥已经修复了。, en: "The old bridge has been restored."}}
+      - {word: 重建, pinyin: chóngjiàn, pos: v., en: "to rebuild",
+         example: {zh: 地震以后，学校很快就重建了。, en: "After the earthquake the school was soon rebuilt."}}
+      - {word: 清理, pinyin: qīnglǐ, pos: v., en: "to clear up, to clean out",
+         example: {zh: 居民们一起清理了楼道里的杂物。, en: "The residents cleared the clutter from the stairwells together."}, checked: [楼道, 杂物]}
+      - {word: 安置, pinyin: ānzhì, pos: v., en: "to settle, to find a place for (people)",
+         example: {zh: 施工期间，政府临时安置了这些居民。, en: "During construction the government found temporary housing for the residents."}, checked: [施工, 期间, 临时]}
+    exercises:
+      - id: v6-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [拆除, "to take down"]
+          - [修复, "to restore"]
+          - [重建, "to rebuild"]
+          - [清理, "to clear up"]
+          - [安置, "to rehouse"]
+
+theme:
+  - {word: 贯彻, pinyin: guànchè, en: "to carry out, to implement (a policy, a spirit)"}
+  - {word: 部署, pinyin: bùshǔ, en: "to plan and arrange; arrangements"}
+  - {word: 着力, pinyin: zhuólì, en: "to put effort into, to focus on"}
+  - {word: 基层, pinyin: jīcéng, en: "grassroots, local level"}
+  - {word: 试行, pinyin: shìxíng, en: "to try out; trial (version)"}
+  - {word: 各地, pinyin: gèdì, en: "all regions, everywhere"}
+  - {word: 乡村振兴, pinyin: xiāngcūn zhènxīng, en: "rural revitalisation"}
+  - {word: 三农, pinyin: sānnóng, en: "the 'three rural issues' (agriculture, villages, farmers)"}
+  - {word: 城市更新, pinyin: chéngshì gēngxīn, en: "urban renewal"}
+  - {word: 老旧小区, pinyin: lǎojiù xiǎoqū, en: "old residential compound"}
+  - {word: 基础设施, pinyin: jīchǔ shèshī, en: "infrastructure"}
+  - {word: 生态文明, pinyin: shēngtài wénmíng, en: "ecological civilisation"}
+  - {word: 可持续发展, pinyin: kě chíxù fāzhǎn, en: "sustainable development"}
+  - {word: 民生, pinyin: mínshēng, en: "people's livelihood"}
+  - {word: 扶贫, pinyin: fúpín, en: "poverty alleviation"}
+  - {word: 脱贫, pinyin: tuōpín, en: "to escape poverty"}
+  - {word: 现代化, pinyin: xiàndàihuà, en: "modernisation"}
+  - {word: 各级, pinyin: gè jí, en: "at all levels"}
+  - {word: 十四五, pinyin: shísìwǔ, en: "the 14th Five-Year Plan (2021–25)"}
+  - {word: 十五五, pinyin: shíwǔwǔ, en: "the 15th Five-Year Plan (2026–30)"}
+  - {word: 五年规划, pinyin: wǔnián guīhuà, en: "five-year plan"}
+  - {word: 坚定不移, pinyin: jiāndìng bù yí, en: "firmly, unwaveringly"}
+  - {word: 高质量发展, pinyin: gāo zhìliàng fāzhǎn, en: "high-quality development"}
+  - {word: 一带一路, pinyin: Yí Dài Yí Lù, en: "the Belt and Road Initiative"}
+  - {word: 稳步, pinyin: wěnbù, en: "steadily"}
+  - {word: 政府工作报告, pinyin: zhèngfǔ gōngzuò bàogào, en: "government work report"}
+  - {word: 国务院, pinyin: Guówùyuàn, en: "the State Council"}
+  - {word: 人民代表大会, pinyin: rénmín dàibiǎo dàhuì, en: "People's Congress"}
+  - {word: 印发, pinyin: yìnfā, en: "to issue (a document)"}
+  - {word: 有关部门, pinyin: yǒuguān bùmén, en: "the relevant departments"}
+  - {word: 示范区, pinyin: shìfànqū, en: "pilot zone, demonstration zone"}
+  - {word: 宜居, pinyin: yíjū, en: "liveable"}
+  - {word: 美丽乡村, pinyin: měilì xiāngcūn, en: "'beautiful villages' (programme)"}
+
+word_building:
+  intro: |
+    Three characters run through the language of government: 「制」 (system; to make, to control),
+    「建」 (to build, to set up) and 「治」 (to govern, to treat, to put in order).
+  morphemes:
+    - morpheme: 制
+      pinyin: zhì
+      meaning: "system; to make; to control"
+      explanation: |
+        「制」 is a system or set of rules: 「制度」, 「体制」, 「机制」. As a verb it means to make or draw
+        up (「制定」 a plan) or to restrain (「控制」, 「限制」).
+      examples:
+        - [制度, zhìdù, "system, institution"]
+        - [制定, zhìdìng, "to draw up (a policy, a plan)"]
+        - [机制, jīzhì, "mechanism"]
+        - [控制, kòngzhì, "to control"]
+        - [限制, xiànzhì, "to restrict"]
+    - morpheme: 建
+      pinyin: jiàn
+      meaning: "to build, to set up"
+      explanation: |
+        「建」 is to build, physically or figuratively: 「建设」 (to build up a city or a system),
+        「建立」 (to set up), 「重建」 (to rebuild), 「建议」 (to suggest: to set up an idea).
+      examples:
+        - [建设, jiànshè, "to build, construction"]
+        - [建立, jiànlì, "to establish"]
+        - [重建, chóngjiàn, "to rebuild"]
+        - [新建, xīnjiàn, "to build new"]
+        - [建筑, jiànzhù, "building, architecture"]
+    - morpheme: 治
+      pinyin: zhì
+      meaning: "to govern, to manage; to treat (an illness); to put in order"
+      explanation: |
+        「治」 is to bring something under control: a country (「政治」, 「治理」), a river or a
+        neighbourhood (「整治」), an illness (「治疗」), pollution (「治污」).
+      examples:
+        - [治理, zhìlǐ, "to govern, to tackle"]
+        - [整治, zhěngzhì, "to clean up"]
+        - [政治, zhèngzhì, "politics"]
+        - [治疗, zhìliáo, "to treat (medically)"]
+        - [自治, zìzhì, "self-government, autonomy"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "「这家医院治好了他的病。」 What does 治 mean here?"}
+      options: ["to treat, to cure", "to govern", "to build"]
+      answer: 0
+    - id: wb-q2
+      type: gap_fill
+      prompt: {en: "Fill in the gaps."}
+      text: "政府{1}了新的方案，计划{2}一个新的公园。"
+      answers: {1: [制定], 2: [建设]}
+      word_bank: [制定, 建设, 治理]

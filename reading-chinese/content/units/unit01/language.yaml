@@ -1,0 +1,153 @@
+points:
+  - beyond: "禁止 / 严禁 / 请勿 / 不得 + verb"
+    title: {zh: 禁止和要求, en: "Telling people what (not) to do: 请勿, 禁止, 严禁, 不得, 须"}
+    checked: [楼道, 停放, 违者, 喧哗, 酒后, 实验室]
+    structure: 请勿 / 禁止 / 严禁 / 不得 / 须 + verb
+    explanation: |
+      Public texts use written words, many of them from classical Chinese, to tell people what to do.
+      From polite to strict:
+
+      | Written | Spoken equivalent | Strength |
+      |---|---|---|
+      | 「请勿」 + verb | 请不要 | polite request |
+      | 「勿」 + verb | 不要 | short and formal |
+      | 「不得」 + verb | 不可以 / 不能 | rule: may not |
+      | 「禁止」 + verb | 不准 | prohibition |
+      | 「严禁」 + verb | 绝对不准 | strict prohibition, often with a penalty |
+      | 「须」 / 「必须」 + verb | 一定要 | requirement: must |
+
+      「勿」, 「不得」 and 「须」 belong to the formal written register (书面语). You will meet them again in
+      rules, regulations and laws. 「违者」 (offenders) after a prohibition introduces the penalty:
+      「严禁吸烟，违者罚款」.
+    examples:
+      - {zh: 请勿在楼道内停放自行车。, en: "Please do not leave bicycles in the corridor."}
+      - {zh: 考试期间不得使用手机。, en: "Mobile phones may not be used during the examination."}
+      - {zh: 严禁酒后开车。, en: "Drink-driving is strictly prohibited."}
+      - {zh: 进入实验室须登记。, en: "You must sign in to enter the laboratory."}
+    exercises:
+      - id: l1-q1
+        type: sentence_order
+        prompt: {en: "Put the signs in order, from the most polite to the strictest."}
+        sentences: [请勿吸烟, 不得吸烟, 禁止吸烟, 严禁吸烟　违者罚款]
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "「外来人员须登记。」 What does this mean?"}
+        options: ["Visitors must sign in.", "Visitors may not sign in.", "Visitors need not sign in."]
+        answer: 0
+      - id: l1-q3
+        type: gap_fill
+        prompt: {en: "Choose the word that fits the rule."}
+        text: "考试期间，{1}使用手机。"
+        answers: {1: [不得]}
+        word_bank: [不得, 须, 请]
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "Which sign would you write in spoken Chinese as 请不要大声说话?"}
+        options: [请勿大声喧哗, 严禁大声喧哗, 须大声喧哗]
+        answer: 0
+
+  - code: 六51
+    title: {zh: 凡是⋯⋯，都⋯⋯, en: "凡是……，都……: every …, without exception"}
+    checked: [本校, 免费, 将, 受到, 体育馆, 实验室]
+    structure: 凡是 + description，都 + verb
+    explanation: |
+      「凡是」 at the start of a sentence picks out a whole group: everyone or everything that fits the
+      description. The second half, usually with 「都」, says what applies to all of them. In rules this is
+      how the reader finds out whether the rule applies to them.
+
+      The description is often a long phrase ending in 「的」: 「凡是进入实验室的人员」 (all persons
+      entering the laboratory). When you read, find 「凡是」, then look for 「都」 (or 「一律」, 「均」):
+      everything in between is the group.
+    examples:
+      - {zh: 凡是进入实验室的人员，都要遵守安全规定。, en: "All persons entering the laboratory must observe the safety rules."}
+      - {zh: 凡是本校学生，都可以免费使用体育馆。, en: "All students of the university may use the sports hall free of charge."}
+      - {zh: 凡是违反规定的，都将受到处罚。, en: "Anyone who breaks the rules will be penalised."}
+    exercises:
+      - id: l2-q1
+        type: select_word
+        prompt: {en: "「凡是在图书馆借书的读者，都须遵守借书规定。」 Which word marks the end of the group of people?"}
+        tokens: [凡是, 在图书馆, 借书, 的, 读者，, 都, 须, 遵守, 借书规定]
+        answer: 5
+        explanation: {en: "The group is 「在图书馆借书的读者」 (readers who borrow books from the library); 「都」 begins what applies to them."}
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "「凡是本校学生，都可以免费使用体育馆。」 Who can use the sports hall free of charge?"}
+        options: ["every student of this university", "some students", "only sports students"]
+        answer: 0
+      - id: l2-q3
+        type: gap_fill
+        text: "{1}违反规定的，{2}将受到处罚。"
+        answers: {1: [凡是], 2: [都]}
+        word_bank: [凡是, 都, 但是, 也]
+
+  - beyond: "slogan patterns: parallel four-character phrases; 共建⋯⋯，共享⋯⋯; ⋯⋯从我做起; ⋯⋯，人人有责"
+    title: {zh: 标语的结构, en: "How slogans are built"}
+    checked: [共建, 礼让, 竞争, 平安, 校园, 行人, 节约]
+    explanation: |
+      Most slogans are made of two short phrases that match each other: same length (usually four
+      characters), same structure. The parallel form makes them easy to remember and to read from a
+      distance.
+
+      Common patterns:
+
+      - **Two four-character phrases:** 「文明出行，礼让行人」 or 「诚信考试，公平竞争」.
+      - 「共建……，共享……」: build … together, share … together: 「共建美好家园，共享幸福生活」.
+      - 「……，从我做起」: … starts with me: 「保护环境，从我做起」.
+      - 「……，人人有责」: … is everyone's responsibility: 「安全生产，人人有责」.
+      - 「创建……城市」: work towards (the title of) a … city: 「创建全国文明城市」.
+
+      Slogans leave out subjects and often verbs too. 「安全第一」 is just "safety first". Read each half
+      on its own, then ask what the two halves have in common.
+    examples:
+      - {zh: 保护环境，从我做起。, en: "Protecting the environment starts with me."}
+      - {zh: 共建平安校园，共享和谐生活。, en: "Build a safe campus together; share a harmonious life together."}
+      - {zh: 爱护公共设施，人人有责。, en: "Taking care of public facilities is everyone's responsibility."}
+    exercises:
+      - id: l3-q1
+        type: matching
+        prompt: {en: "Match the first halves of the slogans with the second halves."}
+        pairs:
+          - [保护环境, 从我做起]
+          - [文明出行, 礼让行人]
+          - [诚信考试, 公平竞争]
+          - [共建文明社区, 共享美好生活]
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {en: "「节约用水，人人有责」 What does the slogan say?"}
+        options: ["Saving water is everyone's responsibility.", "Everyone must pay for water.", "Water is free for everyone."]
+        answer: 0
+      - id: l3-q3
+        type: word_order
+        prompt: {en: "Put the slogan in order: \"Waste sorting starts with me.\""}
+        tokens: [垃圾分类，, 从我做起]
+
+  - beyond: "一律 and 凡 in rules"
+    title: {zh: 一律和凡, en: "一律 and 凡: without exception"}
+    checked: [外来, 车辆, 入内, 工地, 戴, 安全帽, 进入, 者, 违规, 本店, 商品, 八折]
+    explanation: |
+      Rules say who they apply to and that there are no exceptions:
+
+      - 「一律」 (all, without exception) comes before the verb: 「外来车辆一律不得入内」 (outside vehicles
+        may not enter, without exception).
+      - 「凡」 is the short written form of 「凡是」: 「凡进入工地者，须戴安全帽」 (anyone entering the site must
+        wear a hard hat). 「者」 (person who …) often ends the group in written Chinese.
+
+      「凡……，一律……」 combines the two: 「凡违规停车的，一律罚款」 (all illegally parked vehicles will be
+      fined, without exception).
+    examples:
+      - {zh: 外来车辆一律不得入内。, en: "Outside vehicles may not enter, without exception."}
+      - {zh: 凡违规停车的，一律罚款二百元。, en: "Anyone parking illegally will be fined 200 yuan, without exception."}
+      - {zh: 凡进入工地者，须戴安全帽。, en: "Anyone entering the site must wear a hard hat."}
+    exercises:
+      - id: l4-q1
+        type: multiple_choice
+        prompt: {en: "「本店商品一律八折。」 What does the shop say?"}
+        options: ["Everything in the shop is 20% off.", "Some goods are 20% off.", "Nothing is reduced."]
+        answer: 0
+        explanation: {en: "「一律」: all, without exception. 「八折」 means you pay 80%."}
+      - id: l4-q2
+        type: select_word
+        prompt: {en: "「凡进入工地者，须戴安全帽。」 Which word ends the description of who the rule is for?"}
+        tokens: [凡, 进入, 工地, 者，, 须, 戴, 安全帽]
+        answer: 3
+        explanation: {en: "「凡……者」: anyone who … 「者」 ends the group: 凡进入工地者 = anyone who enters the site."}

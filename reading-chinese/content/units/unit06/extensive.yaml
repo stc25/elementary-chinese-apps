@@ -1,0 +1,233 @@
+texts:
+  - id: e1
+    kind: report
+    genre: "Feature article"
+    title: {zh: 一片茶叶的“网上之路”, en: "A tea leaf goes online"}
+    source: "Written for the course. The village and the people are fictional, based on reports from tea-growing areas in Zhejiang."
+    before: |
+      A feature (通讯) tells a story through people. Read it for the story: how the village sold its tea
+      before, what changed, and what problems remain. Don't stop to analyse every long sentence.
+    lines:
+      - {zh: 一片茶叶的“网上之路”——云岭村见闻, heading: true}
+      - zh: 清明节前的一个早上，天还没亮，六十二岁的周大伯就背着竹篮上了山。云岭村位于浙江西部的山区，这里的茶园一层一层地沿着山坡排列，一直延伸到云里。“采茶要赶早，太阳一出来，嫩芽就老了。”周大伯一边说，一边用手指飞快地把一个个嫩芽摘下来。
+      - zh: 晚上八点，在村口一间由老房子改造的茶室里，周大伯的女儿周小雨打开手机，开始了每天两个小时的直播。她一边泡茶，一边向屏幕前的几千名观众介绍：今天的茶是几点采的，怎么炒的，为什么明前茶比较贵。不到两个小时，两百多斤新茶就全部卖完了。
+      - {zh: 一、从“等茶商”到“找客户”, heading: true}
+      - zh: 云岭村有三百多户人家，几乎家家都种茶，种茶的历史已经有好几百年了。可是在很长一段时间里，茶农们只能等外地的茶商进村收购。茶叶的价格由茶商决定，好茶常常卖不出好价钱。周大伯回忆说：“那时候一斤一级茶，茶商最多给三百块。我们知道他们拿到城里能卖一千多，可是我们没有别的办法。”
+      - zh: 种茶的收入不高，村里的年轻人大多去了城市打工。十年前，村里留下的主要是老人和孩子，很多茶园没有人管，慢慢荒了。
+      - zh: 2018年，在上海一家电商公司做了五年运营的周小雨辞职回到了村里。她的想法很简单：既然城里人在网上什么都买，为什么不能直接把村里的茶卖给他们？父亲一开始很反对：“你在上海有那么好的工作，回来卖茶能有什么前途？”
+      - zh: 刚开始，事情并不顺利。小雨第一次直播时，观众只有三个人，其中两个是她的大学同学。但她没有放弃，每天坚持直播，把采茶、炒茶的过程一点一点地拍给观众看，还认真回答每一个关于茶的问题。她发现，消费者最关心的不是价格，而是茶是不是真的、是从哪里来的。2020年，网购的人越来越多，她的直播间观众也从几十人增加到了几千人。
+      - zh: 为了让观众相信茶是真的，小雨经常把手机带到茶园里，让观众看着父亲采茶，看着母亲在大锅里用手炒茶。有一次，一位上海的观众在直播间里留言说，这让她想起了小时候外婆家的味道。这样的留言，让小雨觉得自己的选择是对的。
+      - {zh: 二、一个村子的品牌, heading: true}
+      - zh: 小雨很快发现，一个人的力量是有限的。在她的建议和村委会的支持下，村里成立了茶叶合作社，统一采摘和炒制的标准，统一包装，打造了村里自己的品牌“云岭春”。现在，合作社已经有一百二十多户茶农参加，去年网上销售额超过了八百万元。
+      - zh: 合作社还请来了县里的农业专家，教大家科学种茶，少用农药，并对每一批茶都进行检测。消费者用手机扫一下包装上的二维码，就能看到这批茶是哪一户茶农种的、哪一天采的、检测结果怎么样。小雨说：“现在的年轻消费者很聪明，你说什么他们不一定信，但是他们相信看得见的东西。”
+      - zh: 物流条件的改善也起了关键作用。以前，村里的快递要送到二十公里外的镇上才能寄出；现在，两家快递公司在村里设了服务点，新茶上午采摘、下午炒好，第二天就能送到上海和北京的消费者手里。每年“双十一”的时候，合作社的几个年轻人要连续工作好几天，打包发货。
+      - zh: 茶叶的价格也明显提高了。同样一斤一级茶，现在在网上能卖到六百多元。周大伯家的收入比五年前翻了一番，去年他还把家里的老房子重新修了一遍。
+      - zh: 价格提高以后，合作社对质量的要求也更严格了。不符合标准的茶叶不能用“云岭春”的包装，只能便宜卖给茶商。一开始，有些茶农不理解，觉得合作社管得太多；后来他们发现，正是这些标准让“云岭春”在网上有了好口碑，大家才慢慢接受了。
+      - {zh: 三、热闹背后的问题, heading: true}
+      - zh: 不过，网上卖茶并不像很多人想象的那么容易。首先，网上的竞争非常激烈，同样叫“明前龙井”的茶，价格从几十元到几千元都有，一些商家用便宜的外地茶冒充本地茶，影响了消费者的信任。去年，网上就出现过假冒“云岭春”的产品，合作社花了很多时间才处理好。
+      - zh: 其次，平台的服务费和推广费并不低。小雨算了一笔账：每卖出一百元的茶，大约有十五到二十元要用在平台和营销上。“很多人只看到直播间里很热闹，看不到背后的成本。”她说。长时间的直播也让她非常疲劳，有时候一天说话说得嗓子都哑了。
+      - zh: 另外，并不是每一位茶农都能从电商中得到同样的好处。村里的很多老人不会用智能手机，更不会直播，只能把茶卖给合作社。合作社的负责人说，他们正在想办法让这些老人也能分享到品牌带来的收益，比如按照茶叶的质量而不是数量来付钱。
+      - zh: 近年来，各地政府在推进乡村振兴的过程中，都很重视农村电商的发展。云岭村所在的县建立了电商服务中心，免费为农民开设直播和网店培训班，还帮助合作社联系物流企业和销售平台。县里的干部说，培训只是第一步，最重要的是让农民自己学会经营。
+      - zh: 小雨对此看得很清楚：“直播只是一个工具，茶好才是根本。如果为了多卖而夸大宣传，客户买一次就不会再来了。”
+      - {zh: 四、回来的年轻人, heading: true}
+      - zh: 让村里人最高兴的变化，是年轻人开始回来了。这几年，先后有十几个在外地工作的年轻人回到云岭村，有的跟着小雨做直播，有的负责包装和客服，还有的开起了民宿，让城里的游客来村里住几天，体验采茶和炒茶。
+      - zh: 开民宿的小陈原来在杭州做设计。她把家里的老房子改造成了一家有六个房间的民宿，周末常常住满。她发现，客人离开的时候，往往会带走几斤茶，回去以后还会在网上继续购买。“民宿和直播，其实是在讲同一个故事：让更多的人认识云岭村。”她说。
+      - zh: 今年春天，杭州一家初创企业还把一台采茶机器人送到村里试用。机器人工作得很认真，但周大伯看了半天，还是摇了摇头：“机器摘的芽，没有手摘的好看。”不过他也承认，村里能采茶的人越来越少，以后也许真的需要机器来帮忙。
+      - zh: 傍晚，周大伯背着装满嫩芽的竹篮从山上下来，路过村口的茶室，看见女儿又在对着手机介绍他种的茶。他站在门口听了一会儿，笑着说：“以前我不相信手机能卖茶，现在我信了。可是茶还得一片一片地采，这个，手机替不了。”
+    checked: [上下, 不理, 解, 井, 明, 伯, 农, 制, 商, 委, 客, 服, 家用, 家电, 岭, 岭春, 多元, 完了, 年前, 把手, 机, 着手, 算了, 账, 货, 陈, 额, 有限, 此]
+    glosses:
+      - [符合, "fúhé", "to meet (a standard)"]
+      - [而, "ér", "and, but (written)"]
+      - [之, "zhī", "of (written)"]
+      - [见闻, "jiànwén", "what one sees and hears"]
+      - [云岭村, "Yúnlǐng Cūn", "Yunling (a fictional village)"]
+      - [清明节, "Qīngmíng Jié", "the Qingming Festival (early April)"]
+      - [周大伯, "Zhōu dàbó", "Uncle Zhou"]
+      - [背着, "bēizhe", "carrying on one's back"]
+      - [竹篮, "zhúlán", "bamboo basket"]
+      - [茶园, "cháyuán", "tea garden"]
+      - [沿着, "yánzhe", "along"]
+      - [山坡, "shānpō", "hillside"]
+      - [排列, "páiliè", "to be arranged"]
+      - [延伸, "yánshēn", "to stretch"]
+      - [赶早, "gǎnzǎo", "to do something early"]
+      - [嫩芽, "nènyá", "tender bud"]
+      - [手指, "shǒuzhǐ", "finger"]
+      - [摘, "zhāi", "to pick"]
+      - [村口, "cūnkǒu", "the entrance to the village"]
+      - [改造, "gǎizào", "to convert"]
+      - [茶室, "cháshì", "tea room"]
+      - [周小雨, "Zhōu Xiǎoyǔ", "Zhou Xiaoyu"]
+      - [直播, "zhíbō", "live stream"]
+      - [泡茶, "pào chá", "to make tea"]
+      - [屏幕, "píngmù", "screen"]
+      - [观众, "guānzhòng", "audience, viewers"]
+      - [介绍, "jièshào", "to introduce"]
+      - [采, "cǎi", "to pick"]
+      - [炒, "chǎo", "to roast (tea in a wok)"]
+      - [明前茶, "míngqián chá", "tea picked before Qingming"]
+      - [新茶, "xīn chá", "new season's tea"]
+      - [茶商, "cháshāng", "tea trader"]
+      - [人家, "rénjiā", "households"]
+      - [几乎, "jīhū", "almost"]
+      - [历史, "lìshǐ", "history"]
+      - [外地, "wàidì", "from elsewhere"]
+      - [收购, "shōugòu", "to buy up (produce)"]
+      - [回忆, "huíyì", "to recall"]
+      - [一级茶, "yì jí chá", "first-grade tea"]
+      - [城里, "chéng lǐ", "in the city"]
+      - [大多, "dàduō", "mostly"]
+      - [打工, "dǎgōng", "to work (as a migrant worker)"]
+      - [荒, "huāng", "to go to waste, to be overgrown"]
+      - [辞职, "cízhí", "to resign"]
+      - [既然, "jìrán", "since"]
+      - [前途, "qiántú", "future, prospects"]
+      - [并不, "bìng bù", "not at all"]
+      - [顺利, "shùnlì", "smooth"]
+      - [放弃, "fàngqì", "to give up"]
+      - [坚持, "jiānchí", "to keep on"]
+      - [过程, "guòchéng", "process"]
+      - [关于, "guānyú", "about"]
+      - [而是, "ér shì", "but rather"]
+      - [直播间, "zhíbōjiān", "live-stream channel"]
+      - [锅, "guō", "wok"]
+      - [留言, "liúyán", "to leave a comment"]
+      - [外婆, "wàipó", "grandmother (mother's mother)"]
+      - [选择, "xuǎnzé", "choice"]
+      - [有限, "yǒuxiàn", "limited"]
+      - [建议, "jiànyì", "suggestion"]
+      - [村委会, "cūnwěihuì", "village committee"]
+      - [合作社, "hézuòshè", "cooperative"]
+      - [统一, "tǒngyī", "to standardise"]
+      - [炒制, "chǎozhì", "to roast and process"]
+      - [包装, "bāozhuāng", "packaging"]
+      - [云岭春, "Yúnlǐng Chūn", "Yunling Spring (the village's brand)"]
+      - [销售额, "xiāoshòu'é", "sales (in money)"]
+      - [县, "xiàn", "county"]
+      - [农药, "nóngyào", "pesticide"]
+      - [批, "pī", "batch"]
+      - [检测, "jiǎncè", "to test; test"]
+      - [扫, "sǎo", "to scan"]
+      - [二维码, "èrwéimǎ", "QR code"]
+      - [户, "hù", "household"]
+      - [聪明, "cōngming", "clever"]
+      - [看得见, "kàndejiàn", "visible"]
+      - [条件, "tiáojiàn", "conditions"]
+      - [镇, "zhèn", "small town"]
+      - [寄, "jì", "to send (by post)"]
+      - [设, "shè", "to set up"]
+      - [服务点, "fúwù diǎn", "service point"]
+      - [连续, "liánxù", "in a row"]
+      - [打包, "dǎbāo", "to pack"]
+      - [发货, "fāhuò", "to send out orders"]
+      - [翻了一番, "fānle yì fān", "to double"]
+      - [质量, "zhìliàng", "quality"]
+      - [严格, "yángé", "strict"]
+      - [不理解, "bù lǐjiě", "not to understand"]
+      - [口碑, "kǒubēi", "reputation"]
+      - [接受, "jiēshòu", "to accept"]
+      - [热闹, "rènao", "lively, bustling"]
+      - [背后, "bèihòu", "behind"]
+      - [想象, "xiǎngxiàng", "to imagine"]
+      - [首先, "shǒuxiān", "first"]
+      - [激烈, "jīliè", "fierce"]
+      - [明前龙井, "míngqián Lóngjǐng", "Longjing tea picked before Qingming"]
+      - [商家, "shāngjiā", "sellers, merchants"]
+      - [本地, "běndì", "local"]
+      - [冒充, "màochōng", "to pass off as"]
+      - [信任, "xìnrèn", "trust"]
+      - [假冒, "jiǎmào", "fake"]
+      - [处理, "chǔlǐ", "to deal with"]
+      - [其次, "qícì", "second"]
+      - [服务费, "fúwùfèi", "service fee"]
+      - [推广费, "tuīguǎngfèi", "promotion fee"]
+      - [算账, "suàn zhàng", "to do the sums"]
+      - [笔, "bǐ", "(measure word for sums)"]
+      - [疲劳, "píláo", "tired"]
+      - [嗓子, "sǎngzi", "throat, voice"]
+      - [哑, "yǎ", "hoarse"]
+      - [另外, "lìngwài", "in addition"]
+      - [好处, "hǎochù", "benefit"]
+      - [负责人, "fùzérén", "person in charge"]
+      - [分享, "fēnxiǎng", "to share"]
+      - [按照, "ànzhào", "according to"]
+      - [数量, "shùliàng", "quantity"]
+      - [对此, "duì cǐ", "about this"]
+      - [工具, "gōngjù", "tool"]
+      - [根本, "gēnběn", "what really matters"]
+      - [夸大, "kuādà", "to exaggerate"]
+      - [宣传, "xuānchuán", "publicity"]
+      - [近年来, "jìnnián lái", "in recent years"]
+      - [政府, "zhèngfǔ", "government"]
+      - [推进, "tuījìn", "to push forward"]
+      - [乡村振兴, "xiāngcūn zhènxīng", "rural revitalisation"]
+      - [重视, "zhòngshì", "to attach importance to"]
+      - [农村, "nóngcūn", "rural"]
+      - [所在, "suǒzài", "where it is located"]
+      - [免费, "miǎnfèi", "free of charge"]
+      - [开设, "kāishè", "to offer (a course)"]
+      - [网店, "wǎngdiàn", "online shop"]
+      - [培训班, "péixùnbān", "training course"]
+      - [联系, "liánxì", "to put in touch"]
+      - [干部, "gànbù", "official, cadre"]
+      - [培训, "péixùn", "training"]
+      - [学会, "xuéhuì", "to learn (to)"]
+      - [经营, "jīngyíng", "to run a business"]
+      - [客服, "kèfú", "customer service"]
+      - [民宿, "mínsù", "guesthouse, homestay"]
+      - [体验, "tǐyàn", "to experience"]
+      - [小陈, "Xiǎo Chén", "Xiao Chen"]
+      - [设计, "shèjì", "design"]
+      - [往往, "wǎngwǎng", "often"]
+      - [购买, "gòumǎi", "to buy"]
+      - [同一, "tóngyī", "the same"]
+      - [试用, "shìyòng", "to try out"]
+      - [摇头, "yáotóu", "to shake one's head"]
+      - [摇, "yáo", "to shake"]
+      - [手里, "shǒu lǐ", "in one's hands"]
+      - [承认, "chéngrèn", "to admit"]
+      - [也许, "yěxǔ", "perhaps"]
+      - [傍晚, "bàngwǎn", "dusk"]
+      - [装满, "zhuāngmǎn", "full of"]
+      - [路过, "lùguò", "to pass by"]
+      - [替不了, "tì bu liǎo", "can't replace"]
+      - [替, "tì", "to replace"]
+      - [芽, "yá", "bud"]
+      - [茶叶, "cháyè", "tea (leaves)"]
+      - [产品, "chǎnpǐn", "product"]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "How did the villagers sell their tea before?"}
+        options: ["Traders came to the village and set the price.", "They took it to Shanghai themselves.",
+                  "They sold it to a state company at a fixed price."]
+        answer: 0
+      - id: e1-q2
+        type: multiple_choice
+        prompt: {en: "What did Zhou Xiaoyu find consumers care about most?"}
+        options: ["whether the tea is genuine and where it comes from", "the price", "the packaging"]
+        answer: 0
+      - id: e1-q3
+        type: sentence_order
+        prompt: {en: "Put the events in order."}
+        sentences: ["Xiaoyu leaves her job in Shanghai and returns.", "Her first live stream has three viewers.",
+                    "Her audience grows to thousands.", "The village sets up a cooperative and the 云岭春 brand.",
+                    "Young people start coming back to the village."]
+      - id: e1-q4
+        type: matching
+        prompt: {en: "Match each problem with its detail."}
+        pairs:
+          - ["fierce competition", "cheap tea from elsewhere sold as local tea"]
+          - ["costs", "15–20 yuan of every 100 goes on the platform and marketing"]
+          - ["unequal benefits", "older farmers can't use smartphones"]
+      - id: e1-q5
+        type: true_false
+        statement: {en: "Mr Zhou thinks the robot picks tea as well as people do."}
+        answer: false
+        explanation: {en: "「机器摘的芽，没有手摘的好看」, though he admits machines may be needed later."}
+      - id: e1-q6
+        type: multiple_choice
+        prompt: {en: "What is Xiaoyu's view of live-stream selling?"}
+        options: ["It is only a tool; good tea is what matters.", "It is the key to everything.",
+                  "It does more harm than good."]
+        answer: 0

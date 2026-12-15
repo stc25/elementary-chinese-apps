@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, exercise %}
+{% block title %}Unit {{ n }} vocabulary{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/exercises.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Vocabulary</span> New words in this unit</h1>
+<p class="lead">You need to recognise these words when you read them, not to use them yourself. First the core
+  words: read each word and its example, then practise with the exercises after each set. The core words also
+  join your <a href="{{ url_for('main.review') }}">vocabulary review</a>, which brings each word back just
+  before you would forget it.</p>
+<p><a class="button button--secondary" href="{{ url_for('main.review', unit=n) }}">Review this unit's words</a></p>
+
+<nav class="toc" aria-label="Word sets">
+  <ol>
+    {% for set in sets %}<li><a href="#{{ set.id }}"><span lang="zh-Hans">{{ set.title.zh | script }}</span> · {{ set.title.en }}</a></li>{% endfor %}
+    {% if word_building %}<li><a href="#word-building">Word building</a></li>{% endif %}
+    {% if theme %}<li><a href="#theme">Theme words</a></li>{% endif %}
+  </ol>
+</nav>
+
+{% for set in sets %}
+<section class="unit-section" id="{{ set.id }}" aria-labelledby="{{ set.id }}-title">
+  <h2 id="{{ set.id }}-title"><span lang="zh-Hans">{{ set.title.zh | script }}</span> · {{ set.title.en }}</h2>
+  <ul class="word-list">
+    {% for w in set.words %}
+    <li class="word">
+      <div class="word__head">
+        <span class="word__zh" lang="zh-Hans">{{ w.word | script }}</span>
+        <span class="word__pinyin pinyin">{{ w.pinyin }}</span>
+      </div>
+      <p class="word__meaning"><span class="word__pos">{{ w.pos }}</span> {{ w.en }}</p>
+      {% if w.example %}
+      <div class="word__example">
+        <p class="word__example-zh">{{ w.example.zh | zh }}</p>
+        <p class="word__example-en small">{{ w.example.en }}</p>
+      </div>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% if set.exercises %}
+  <h3>Practice</h3>
+  {% for ex in set.exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+  {% endif %}
+</section>
+{% endfor %}
+
+{% if word_building %}
+<section class="unit-section" id="word-building" aria-labelledby="word-building-title">
+  <h2 id="word-building-title">Word building</h2>
+  {% if word_building.intro %}<div class="prose">{{ word_building.intro | rich }}</div>{% endif %}
+  {% for m in word_building.morphemes %}
+  <div class="card morpheme">
+    <h3><span class="morpheme__zh" lang="zh-Hans">{{ m.morpheme | script }}</span>
+      <span class="pinyin">{{ m.pinyin }}</span> {{ m.meaning }}</h3>
+    {% if m.explanation %}<div class="prose">{{ m.explanation | rich }}</div>{% endif %}
+    <dl class="glossary">
+      {% for word, py, en in m.examples %}
+      <div class="glossary__row"><dt lang="zh-Hans">{{ word | script }}</dt><dd><span class="pinyin">{{ py }}</span> {{ en }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+  {% endfor %}
+  {% if word_building.exercises %}
+  <h3>Practice</h3>
+  {% for ex in word_building.exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+  {% endif %}
+</section>
+{% endif %}
+
+{% if theme %}
+<section class="unit-section" id="theme" aria-labelledby="theme-title">
+  <h2 id="theme-title">Theme words</h2>
+  <p>You will meet these words in the unit's texts, and you can tap them there to see their meaning. Get to
+    know them as you read; they are not part of your review.</p>
+  <div class="table-wrap">
+    <table class="word-table">
+      <thead><tr><th scope="col">Word</th><th scope="col">Pinyin</th><th scope="col">Meaning</th><th scope="col">Where</th></tr></thead>
+      <tbody>
+        {% for w in theme %}
+        <tr><td lang="zh-Hans" class="word-table__zh">{{ w.word | script }}</td><td class="pinyin">{{ w.pinyin }}</td>
+          <td>{{ w.en }}</td><td>{{ text_titles.get(w.text, "") }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endif %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

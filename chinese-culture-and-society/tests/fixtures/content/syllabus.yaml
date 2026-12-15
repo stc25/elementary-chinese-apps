@@ -1,0 +1,432 @@
+# Test fixture: the syllabus of Elementary Chinese (the companion course), with recognition words
+# added to Unit 1. Not course content.
+# Vocabulary and grammar by unit. This is the source of truth; docs/syllabus.md is generated from it
+# by `python3 tools/syllabus_report.py`.
+#
+# grammar:      new teaching points. `code` refers to the 2021 HSK grammar lists in HSK/ (e.g. 四18);
+#               `focus` limits a multi-item code to the items taught here. `beyond` is a structure not in
+#               the Level 1–5 lists.
+# review:       lower-level points recycled and extended in the unit (not re-taught from scratch).
+# vocab:        HSK words, separated by spaces. The report looks up band and pinyin.
+# beyond_vocab: [word, pinyin, English] for words outside the HSK lists that the story or learners need.
+# assessment:   true for the formative assessment unit, which teaches no new words or grammar.
+#
+# The course is loosely based on HSK (see HSK/README.md): full coverage is not a goal.
+
+units:
+  - unit: 1
+    title_zh: 好消息
+    title_en: Good news
+    recognition: 学者
+    beyond_recognition: [[中方, zhōngfāng, "the Chinese side (of a partnership)"]]
+    grammar:
+      - {code: 四18}
+      - {code: 四15}
+      - {code: 四14}
+      - {code: 四32}
+      - {code: 四42}
+    review: [三40, 二60]
+    vocab: >-
+      项目 博士 学术 学者 学科 学位 硕士 本科 论文 教授 课题 申请 获得 资助 经费 基金 作为 关于
+      对于 感兴趣 背景 简历 担任 负责人 秘书 机构 规划 建筑 主题 资料 回复 附件 期待 邀请 名片
+      身份 问候 祝福 尊敬 联络 研究 沟通 网址 学问 著作 研究所 优秀 出色 了不起 难得 伙伴 改造
+    beyond_vocab:
+      - [博士后, bóshìhòu, postdoctoral researcher]
+      - [城市规划, chéngshì guīhuà, urban planning]
+      - [老旧小区, lǎojiù xiǎoqū, older residential estate]
+      - [剑桥大学, Jiànqiáo Dàxué, University of Cambridge]
+      - [运河大学, Yùnhé Dàxué, Grand Canal University (fictional)]
+      - [运河, yùnhé, canal; the Grand Canal]
+      - [视频会议, shìpín huìyì, video conference]
+      - [此致, cǐzhì, "(formal letter closing, first line)"]
+      - [敬礼, jìnglǐ, "with respect (formal letter closing, second line); salute"]
+      - [研究方向, yánjiū fāngxiàng, research area]
+      - [课题组, kètízǔ, research group]
+
+  - unit: 2
+    title_zh: 出发之前
+    title_en: Before departure
+    grammar:
+      - {code: 四07, focus: 按时、即将、尽快}
+      - {code: 四26}
+      - {code: 四58}
+      - {code: 四48}
+      - {code: 四51}
+      - {code: 五05, focus: 将、将要}
+    review: [三26, 三64, 二69]
+    vocab: >-
+      签证 签字 箱子 背包 毛衣 外套 围巾 手套 伞 充电器 耳机 航班 航空 预订 推迟 延期 即将 尽快
+      来得及 来不及 事先 准时 按时 抓紧 期限 月底 打包 收拾 提醒 考虑 犹豫 担心 放松 便利 必需
+      起码 二维码 软件 下载 登录 密码 视频 汇率 外汇 体检 打针 证书 寄 快递 包裹 宾馆 临时 降落
+      晚点 转告 假如 适应 宿舍
+    beyond_vocab:
+      - [邀请函, yāoqǐnghán, letter of invitation]
+      - [访问学者, fǎngwèn xuézhě, visiting scholar]
+      - [转机, zhuǎnjī, change planes]
+      - [托运, tuōyùn, check in (luggage)]
+      - [时差, shíchā, time difference; jet lag]
+      - [入境, rùjìng, enter a country]
+
+  - unit: 3
+    title_zh: 到了杭州
+    title_en: Arriving in Hangzhou
+    grammar:
+      - {code: 四38}
+      - {code: 四39}
+      - {code: 四01}
+      - {code: 四17}
+      - {code: 四55}
+      - {code: 四06}
+      - {code: 四71}
+    review: [三38, 二67, 三27]
+    vocab: >-
+      登记 填 号码 地址 复制 确认 办事 程序 规则 营业 利息 汇款 网络 系统 注册 查询 用户 充电
+      套餐 提供 许可 押金 食堂 通知书 公告 一律 禁止 遵守 违反 解释 询问 答复 无法 暂时 失误
+      改正 交代 补贴 免费 优惠 实用 数码 智能 位于 附近 市区 郊区 共 共计 总共 以内 既然 根据
+      手续
+    beyond_vocab:
+      - [居留许可, jūliú xǔkě, residence permit]
+      - [复印件, fùyìnjiàn, photocopy]
+      - [账户, zhànghù, (bank) account]
+      - [开户, kāihù, open an account]
+      - [实名认证, shímíng rènzhèng, real-name verification]
+      - [国际处, guójìchù, international office]
+      - [校园卡, xiàoyuánkǎ, campus card]
+      - [支付宝, Zhīfùbǎo, Alipay]
+      - [微信支付, Wēixìn zhīfù, WeChat Pay]
+      - [扫码, sǎomǎ, scan a QR code]
+
+  - unit: 4
+    title_zh: 安个家
+    title_en: Making a home
+    grammar:
+      - {code: 五43, focus: 跟……相比}
+      - {code: 四29}
+      - {code: 四05, focus: 格外、极、极其}
+      - {code: 四03, focus: 打、袋、根、卷、棵、批}
+      - {code: 四04}
+      - {code: 四36}
+      - {code: 四40}
+    review: [二49, 三46, 三69, 三58]
+    vocab: >-
+      中介 合同 装修 设施 暖气 阳台 窗户 窗帘 卧室 客厅 厨房 书桌 柜子 镜子 电梯 楼梯 邻居 隔壁
+      物业 维修 修理 漏 堵 垃圾 打扫 擦 晒 潮湿 宁静 舒适 宽 空间 平方 光线 明亮 电源 冰箱
+      电饭锅 煤气 毛巾 刷子 脸盆 投诉 抱怨 涨价 实惠 二手 塑料袋 袋 卷 格外 极其 居住 屋 布置
+      房租 房东 面积 家具 搬家 保安 签
+    beyond_vocab:
+      - [租房, zūfáng, rent a flat]
+      - [两室一厅, liǎng shì yì tīng, two bedrooms and a living room]
+      - [朝南, cháo nán, south-facing]
+      - [热水器, rèshuǐqì, water heater]
+      - [水电费, shuǐdiànfèi, water and electricity bills]
+
+  - unit: 5
+    title_zh: 第一次组会
+    title_en: The first team meeting
+    grammar:
+      - {code: 四31}
+      - {code: 四43, focus: 不是……，而是……}
+      - {code: 四44, focus: 既……，又/也……}
+      - {code: 四19}
+      - {code: 五11}
+      - {code: 四41}
+      - {code: 四72}
+    review: [三20]
+    vocab: >-
+      召开 出席 汇报 承担 阶段 方案 措施 数据 统计 采访 考察 分析 结论 赞成 一致 争论 议论 征求
+      细节 效率 精力 助理 助手 上级 主管 组织 执行 落实 加班 业余 纪律 表扬 鼓励 分为 分成 由此
+      构成 综合 制订 确立 指标 周期 意味着 关键 环节 优先 主观 片面 充分 相反 以及 居民
+    beyond_vocab:
+      - [组会, zǔhuì, (research) group meeting]
+      - [会议纪要, huìyì jìyào, meeting minutes]
+      - [分工, fēngōng, division of labour]
+      - [问卷, wènjuàn, questionnaire]
+      - [样本, yàngběn, sample]
+      - [调研, diàoyán, research; survey]
+      - [截止日期, jiézhǐ rìqī, deadline]
+      - [导师, dǎoshī, supervisor]
+      - [进度, jìndù, progress; schedule]
+      - [研究方法, yánjiū fāngfǎ, research method]
+
+  - unit: 6
+    title_zh: 在城市里
+    title_en: Getting around the city
+    grammar:
+      - {code: 四37}
+      - {code: 五09}
+      - {code: 四30}
+      - {code: 四13}
+      - {code: 四62, focus: 分之、百分之、倍}
+      - {code: 四61}
+    review: [三48, 三42, 二44, 三70]
+    vocab: >-
+      高铁 列车 长途 大巴 乘坐 乘客 驾驶 电动车 步行 堵车 转弯 距离 两边 一带 四周 街道 胡同儿
+      码头 岸 江 扩大 扩展 规模 大规模 增多 下降 减少 改善 趋势 繁荣 近代 古老 面貌 景象 建造
+      修建 污染 倍 平均 如今 逐渐 渐渐 迅速 显著 分布 区域 地带 公元 流动 连接 随着 自
+    beyond_vocab:
+      - [共享单车, gòngxiǎng dānchē, shared bike]
+      - [网约车, wǎngyuēchē, ride-hailing car]
+      - [导航, dǎoháng, navigation (app)]
+      - [换乘, huànchéng, change lines]
+      - [京杭大运河, Jīng-Háng Dàyùnhé, Beijing–Hangzhou Grand Canal]
+      - [城市化, chéngshìhuà, urbanisation]
+      - [基础设施, jīchǔ shèshī, infrastructure]
+      - [西湖, Xī Hú, West Lake]
+
+  - unit: 7
+    title_zh: 走进运北小区
+    title_en: Into the estate
+    grammar:
+      - {code: 五34}
+      - {code: 五05, focus: 一向、依旧、仍旧、时常、不时}
+      - {code: 四08}
+      - {code: 五26}
+      - {code: 四12, focus: 的确、究竟}
+    review: [三14, 三21, 二71]
+    vocab: >-
+      社区 大爷 大妈 阿姨 叔叔 老家 童年 青春 岁月 时光 当年 以往 原先 先前 早期 最初 回忆
+      怀念 记忆 艰苦 长寿 孙子 孙女 儿女 辈 一辈子 陪 看望 拜访 慰问 关怀 尊重 礼貌 记载 描述
+      打扰 耐心 热心 善良 亲密 深厚 依旧 仍旧 一向 时常 不时 偶然 胡子 脾气 幽默 一再 再三 的确
+      究竟 录音 退休
+    beyond_vocab:
+      - [居委会, jūwěihuì, residents' committee]
+      - [访谈, fǎngtán, (research) interview]
+      - [访谈提纲, fǎngtán tígāng, interview guide]
+      - [养老, yǎnglǎo, care for the elderly]
+      - [老街坊, lǎo jiēfang, old neighbours]
+      - [实地调研, shídì diàoyán, fieldwork]
+      - [知情同意, zhīqíng tóngyì, informed consent]
+      - [匿名, nìmíng, anonymous]
+
+  - unit: 8
+    title_zh: 请客吃饭
+    title_en: Dinner invitations
+    grammar:
+      - {code: 四66}
+      - {code: 四53}
+      - {code: 四54}
+      - {code: 四63}
+      - {code: 四64, focus: 没有……不……、不能不、不会不、不得不}
+      - {code: 五23}
+      - {code: 四67}
+      - {code: 四02}
+    review: [三18, 三19]
+    vocab: >-
+      餐厅 餐馆 白酒 葡萄酒 海鲜 豆腐 烤鸭 小吃 饮料 饮食 辣 咸 酸 淡 浓 新鲜 尝 味儿 月饼
+      中秋节 传统 风俗 讲究 客气 不敢当 面子 热闹 聚会 招呼 拒绝 劝 醉 享受 称赞 赞赏 舍得 大方
+      光临 祝贺 赠送 盘子 叉子 酒吧 不在乎 无所谓 痛快 随意 人家 不管 无论
+    beyond_vocab:
+      - [敬酒, jìngjiǔ, propose a toast]
+      - [团圆, tuányuán, (family) reunion]
+      - [宴请, yànqǐng, host a banquet]
+      - [主宾, zhǔbīn, guest of honour]
+      - [买单, mǎidān, pay the bill]
+      - [AA制, AA zhì, go Dutch]
+      - [素菜, sùcài, vegetarian dish]
+      - [东坡肉, Dōngpōròu, Dongpo pork]
+      - [龙井茶, Lóngjǐng chá, Longjing tea]
+      - [谦虚, qiānxū, modest]
+      - [推辞, tuīcí, decline (politely)]
+
+  - unit: 9
+    title_zh: 出了问题
+    title_en: Things go wrong
+    grammar:
+      - {code: 四46}
+      - {code: 四52}
+      - {code: 四12, focus: 竟然、反而}
+      - {code: 五08, focus: 居然、差（一）点儿、干脆、总算}
+      - {code: 五40}
+      - {code: 四65}
+      - {code: 四69}
+    review: [三25, 三71, 三14]
+    vocab: >-
+      发烧 咳 肚子 恶心 过敏 胃 呼吸 病毒 门诊 内科 护士 治疗 诊断 手术 药物 中药 注射 恢复 严重
+      受不了 忍受 丢 漏洞 损失 中断 修复 杀毒 键盘 鼠标 硬件 电池 误会 误解 补偿 后悔 慌 慌忙
+      着急 糟糕 万一 竟然 居然 差点儿 干脆 总算 于是 导致 引起 延长 不幸 反而
+    beyond_vocab:
+      - [挂号, guàhào, register (at a hospital)]
+      - [急诊, jízhěn, emergency (department)]
+      - [医保, yībǎo, health insurance]
+      - [嗓子, sǎngzi, throat]
+      - [备份, bèifèn, back up; backup]
+      - [数据丢失, shùjù diūshī, data loss]
+      - [损坏, sǔnhuài, damage; corrupt]
+      - [抱歉, bàoqiàn, sorry; apologetic]
+      - [补救, bǔjiù, remedy]
+      - [病假, bìngjià, sick leave]
+
+  - unit: 10
+    title_zh: 居民议事会
+    title_en: The residents' meeting
+    grammar:
+      - {code: 四25}
+      - {code: 四28}
+      - {code: 五31}
+      - {code: 五29}
+      - {code: 四47}
+      - {code: 五45}
+      - {code: 四09}
+      - {code: 四70}
+    review: [三62]
+    vocab: >-
+      争议 冲突 矛盾 立场 利益 代价 成本 负担 公正 协议 达成 群众 群体 设置 支出 共享 权利 义务
+      符合 原则 说服 同情 为难 无奈 意识 心态 消极 看待 指责 反映 彼此 看来 一般来说 甚至 尽管
+      难免 估计 猜测 认定 视为 说法 正如 无疑 却 赞助 维护 统一 分享 可怜 费用
+    beyond_vocab:
+      - [加装电梯, jiāzhuāng diàntī, retrofit a lift]
+      - [议事会, yìshìhuì, (residents') council meeting]
+      - [业主, yèzhǔ, homeowner]
+      - [楼层, lóucéng, floor (of a building)]
+      - [投票, tóupiào, vote]
+      - [协商, xiéshāng, consult; negotiate]
+      - [妥协, tuǒxié, compromise]
+      - [分摊, fēntān, share (costs)]
+      - [顾虑, gùlǜ, misgivings; concerns]
+      - [老龄化, lǎolínghuà, ageing (of a population)]
+
+  - unit: 11
+    title_zh: 周末去乌镇
+    title_en: A weekend in Wuzhen
+    grammar:
+      - {code: 四21}
+      - {code: 五18}
+      - {code: 五17}
+      - {code: 四23}
+      - {code: 五36, focus: 要命、不得了}
+      - {code: 四73}
+      - {code: 四74}
+    review: [三19, 二70, 三47]
+    vocab: >-
+      导游 风景 风光 迷人 优美 遗产 拍照 摄影 欣赏 轮船 园林 竹子 桃花 树林 雄伟 鲜艳 五颜六色
+      色彩 神奇 神话 感想 失望 挤 热门 出汗 情景 场面 象征 特有 独特 风格 吸引 消费者 物价 流传
+      泉 宽广 无限 闲 休闲 一路 只见 先后 随后 似的 摄影师 宝贵 怪 弯
+    beyond_vocab:
+      - [水乡, shuǐxiāng, water town; region of rivers and lakes]
+      - [古镇, gǔzhèn, ancient town]
+      - [乌镇, Wūzhèn, Wuzhen]
+      - [商业化, shāngyèhuà, commercialisation]
+      - [纪念品, jìniànpǐn, souvenir]
+      - [文物, wénwù, cultural relic]
+      - [民宿, mínsù, guesthouse; B&B]
+      - [人山人海, rén shān rén hǎi, huge crowds]
+      - [古色古香, gǔ sè gǔ xiāng, classical in style; full of old charm]
+
+  - unit: 12
+    title_zh: 准备报告
+    title_en: Preparing a talk
+    grammar:
+      - {code: 四45}
+      - {code: 四20, focus: 此外、总之}
+      - {code: 四56}
+      - {code: 五51}
+      - {code: 五52}
+      - {code: 四33}
+      - {beyond: 之所以……是因为……, focus: 之所以, note: Not in the Level 1–5 lists; frequent in academic speech}
+      - {beyond: 进行 / 加以 + disyllabic verb, focus: 进行, note: "Formal verb frames (进行调查, 加以分析)"}
+    review: [三64, 三30]
+    vocab: >-
+      演讲 讲座 大纲 结构 逻辑 概括 比重 上涨 增强 减轻 幅度 对比 差距 差别 相等 示范 展示 展现
+      证实 参考 来源 原理 模式 机制 成效 启发 详细 仔细 思维 思考 材料 系列 类型 特征 性质 在于
+      之一 之间 主体 总体 层次 加以 列入 形容 此外 总之 可见 即使 题材 初步 上升 比例 参与
+    beyond_vocab:
+      - [幻灯片, huàndēngpiàn, slides]
+      - [文献, wénxiàn, (academic) literature]
+      - [图表, túbiǎo, chart; graph]
+      - [反馈, fǎnkuì, feedback]
+      - [案例研究, ànlì yánjiū, case study]
+      - [论点, lùndiǎn, argument; thesis]
+      - [呈现, chéngxiàn, present; show]
+
+  - unit: 13
+    title_zh: 向区里汇报
+    title_en: Presenting to the district
+    grammar:
+      - {code: 四11}
+      - {code: 四10}
+      - {code: 四27}
+      - {code: 四49}
+      - {code: 四57}
+      - {code: 五13}
+      - {code: 五08, focus: 毕竟}
+      - {beyond: 至于……, focus: 至于, note: Not in the Level 1–5 lists; topic shift in discussion}
+    review: [四17]
+    vocab: >-
+      政府 官方 局长 方针 法规 治理 改革 推行 实施 促进 倡导 提倡 号召 前景 前提 预期 期望 评估
+      考核 投资 投入 资源 收益 挑战 机遇 面临 针对 回避 敏感 交际 维持 主办 承办 会谈 职务 职位
+      职能 顾问 委托 突破 未必 说不定 似乎 几乎 然而 哪怕 毕竟 依据 引导 领导 部门 推广
+    beyond_vocab:
+      - [区政府, qū zhèngfǔ, district government]
+      - [住建局, zhùjiànjú, housing and construction bureau]
+      - [政策, zhèngcè, policy]
+      - [可行性, kěxíngxìng, feasibility]
+      - [建议书, jiànyìshū, written recommendations]
+      - [试点, shìdiǎn, pilot (scheme)]
+      - [保留意见, bǎoliú yìjiàn, have reservations]
+
+  - unit: 14
+    title_zh: 合写论文
+    title_en: Writing it up
+    grammar:
+      - {code: 五49, focus: 不然}
+      - {code: 五48}
+      - {code: 五53}
+      - {code: 五50}
+      - {code: 五15, focus: 从而、加上、一旦}
+      - {code: 五46}
+      - {code: 四50}
+      - {code: 四35}
+      - {code: 五33}
+      - {beyond: 宁可……也不……, focus: 宁可, note: Not in the Level 1–5 lists}
+      - {beyond: 非……不可, focus: 非、不可, note: Not in the Level 1–5 lists}
+      - {beyond: ……，以免……, focus: 以免, note: Pairs with 以便 (五53)}
+    review: []
+    vocab: >-
+      出版 发布 编辑 版 专利 抄 违规 道德 诚信 诚实 公认 间接 冲动 冷静 付出 承认 奋斗 坚定 意志
+      真诚 虚心 勤奋 尝试 试图 掌握 获取 收获 回报 报答 一旦 除非 以便 因而 从而 加上 否则 更新
+      更换 编 列 资本 主导 分离 修养 签订 对应
+    beyond_vocab:
+      - [期刊, qīkān, (academic) journal]
+      - [审稿, shěngǎo, peer review]
+      - [审稿人, shěngǎorén, reviewer]
+      - [摘要, zhāiyào, abstract]
+      - [署名, shǔmíng, authorship; sign one's name]
+      - [第一作者, dì-yī zuòzhě, first author]
+      - [通讯作者, tōngxùn zuòzhě, corresponding author]
+      - [投稿, tóugǎo, submit (a manuscript)]
+      - [引用, yǐnyòng, cite; quote]
+      - [参考文献, cānkǎo wénxiàn, references; bibliography]
+      - [分歧, fēnqí, disagreement]
+      - [贡献, gòngxiàn, contribution]
+
+  - unit: 15
+    title_zh: 后会有期
+    title_en: Until we meet again
+    grammar:
+      - {code: 五57}
+      - {code: 五06}
+      - {code: 五55}
+      - {code: 五54}
+      - {code: 四16}
+      - {code: 四24, focus: 一草一木 一点一滴 一问一答}
+      - {code: 五16}
+    review: [四30, 三19]
+    vocab: >-
+      舍不得 珍惜 想念 回顾 友谊 拥抱 前途 未来 梦想 渴望 悲伤 眼泪 泪水 激动 兴奋 自豪 光荣 珍贵
+      再次 偶尔 依然 默默 微笑 温和 真理 信念 心理 发挥 积累 熟练 尽力 好运 再也 此后 从此 离不开
+      替 也好 时机 难以 心疼 深处 告别 体会
+    beyond_vocab:
+      - [后会有期, hòu huì yǒu qī, until we meet again]
+      - [保重, bǎozhòng, take care (of yourself)]
+      - [欢送会, huānsònghuì, farewell party]
+      - [感激, gǎnjī, grateful]
+      - [难忘, nánwàng, unforgettable]
+      - [回访, huífǎng, return visit]
+      - [保持联系, bǎochí liánxì, keep in touch]
+
+  - unit: 16
+    title_zh: 回访
+    title_en: Return visit (formative assessment)
+    assessment: true
+    grammar: []
+    vocab: ""

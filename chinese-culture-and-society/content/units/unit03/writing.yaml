@@ -1,0 +1,18 @@
+tasks:
+  - id: w1
+    title: {en: "Reading notes: main points and your view"}
+    situation:
+      en: >-
+        You are keeping reading notes in Chinese for your Chinese class. This week you write notes on one
+        of the unit's texts: 「从科举到高考」, 「高考前的日记」 or 「留学：越来越多的人回国了」.
+    task:
+      en: >-
+        Choose one text. Write its main points in two or three sentences, then give your own view on one
+        question it raises, with a reason or an example from your own experience.
+      zh: 选一篇课文，用两三句话写出课文的主要内容，再谈谈你对其中一个问题的看法，说明理由，或者举一个你自己经历的例子。
+    length: {min: 80, max: 120}
+    rubric: summary
+    target_language: [对于⋯⋯来说, 不是⋯⋯而是⋯⋯, 以便, 以致, 为的是, 竞争, 培养, 素质]
+    model_answer:
+      zh: |-
+        《从科举到高考》介绍了中国考试的历史。今天的高考很重要，可是有人认为它是应试教育，以致学生失去了学习的兴趣。对于这个问题，我觉得问题不是考试本身，而是怎么考。在英国，老师鼓励我们自己找资料、写论文，为的是培养独立思考的能力。我希望高考也能这样改革。

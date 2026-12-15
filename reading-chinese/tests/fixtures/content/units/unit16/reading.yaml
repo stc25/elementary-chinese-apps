@@ -1,0 +1,21 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 通知, en: "A notice"}
+    lines:
+      - zh: 凡是进入实验室的人员，都须遵守安全规定。
+    exercises:
+      - id: r1-q1
+        type: true_false
+        statement: {en: "The rule applies to everyone who enters the laboratory."}
+        answer: true
+        focus: [gist]
+        units: [1]
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "What does 凡是 mean here?"}
+        options: ["only", "all, without exception", "sometimes"]
+        answer: 1
+        focus: [written, detail]
+        units: [1]
+        structures: [六51]

@@ -1,0 +1,50 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: multiple_choice
+    prompt: {en: "「西湖位于杭州市西部。」 What does the sentence tell you?"}
+    options: ["where West Lake is", "when West Lake was made", "what West Lake is known for"]
+    answer: 0
+    checked: [杭州市]
+  - id: s-q2
+    type: multiple_choice
+    prompt: {en: "「苏州以园林著称。」 What is Suzhou known for?"}
+    options: ["its gardens", "its canals", "its universities"]
+    answer: 0
+    checked: [园林, 著称, 以]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「这座寺始建于唐朝。」 What does 始建于 tell you?"}
+    options: ["when it was first built", "who built it", "where it was built"]
+    answer: 0
+    checked: [寺]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "「东部为平原」 How is 为 read here?"}
+    options: ["wéi, 'is'", "wèi, 'for'"]
+    answer: 0
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Which of these is a transliterated foreign name?"}
+    options: [达尔文, 学者, 景点]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [贡献, "contribution"]
+      - [遗产, "heritage"]
+      - [担任, "to serve as"]
+      - [皇帝, "emperor"]
+      - [沿海, "coastal"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "You can't pronounce a character in a printed book. Which is NOT a way to look it up?"}
+    options: ["typing its pinyin", "drawing it by hand in the app", "finding its radical"]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "「这个学院由一位国王创立。」 Who founded the college?"}
+    options: ["a king", "a scholar", "the university"]
+    answer: 0
+    checked: [学院, 国王]

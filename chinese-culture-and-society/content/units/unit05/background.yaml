@@ -1,0 +1,38 @@
+id: bg
+title: {zh: 中国的互联网, en: "The Chinese internet"}
+body: |
+  **A separate ecosystem.** By the mid-2020s China had over a billion internet users, almost all of them
+  online by phone. Most use Chinese platforms: WeChat (微信) for messaging, payment and much more; Alipay
+  (支付宝) and WeChat Pay for almost every purchase; Weibo for public posts and trending topics; Douyin
+  (抖音, the Chinese counterpart of TikTok, owned by the same company) and Kuaishou for short video;
+  Bilibili for long videos with bullet comments; Taobao, JD and Pinduoduo for shopping; Meituan for food
+  delivery; Baidu for search. "Super-apps" combine many services, and mobile payment by QR code spread
+  faster in China than almost anywhere else.
+
+  **Regulation and censorship.** Since the early 2000s many foreign websites and services, including
+  Google, Facebook, YouTube, X (Twitter) and many foreign news sites, have been blocked by what is often
+  called the "Great Firewall". The government presents internet control as a matter of national security,
+  social stability and "cyber sovereignty", and says it protects users from harmful content and fraud.
+  Critics, including human-rights organisations and many foreign governments, see it as censorship that
+  restricts freedom of expression and access to information. Platforms are legally responsible for what
+  their users post, so they remove content and close accounts themselves; topics considered politically
+  sensitive are filtered, and what counts as sensitive can change. Some people use VPNs to reach blocked
+  sites, which is restricted by law. At the same time, Chinese social media is lively: users debate food
+  safety, consumer rights, celebrity scandals and local abuses, and online outcry sometimes leads
+  authorities to act.
+
+  **New rules.** Recent laws on cybersecurity (2017), data security (2021) and personal information
+  protection (2021) set rules for how companies collect and use data. Regulators have also tightened rules
+  on live-stream selling, on minors' gaming time and on the algorithms that recommend content.
+key_terms:
+  - [网民, wǎngmín, "internet user; netizen"]
+  - [微信, Wēixìn, "WeChat"]
+  - [短视频, duǎn shìpín, "short video"]
+  - [防火墙, fánghuǒqiáng, "firewall ('Great Firewall')"]
+  - [直播带货, zhíbō dàihuò, "live-stream selling"]
+further_reading:
+  - "Margaret E. Roberts, *Censored: Distraction and Diversion inside China's Great Firewall* (Princeton University Press, 2018): how censorship works in practice."
+  - "Guobin Yang, *The Power of the Internet in China: Citizen Activism Online* (Columbia University Press, 2009)."
+  - "Rebecca Fannin, *Tech Titans of China* (Nicholas Brealey, 2019): an account of China's internet companies."
+  - "Michel Hockx, *Internet Literature in China* (Columbia University Press, 2015): the history and culture of online fiction."
+reflection: {en: "Which apps do you use every day, and who decides what you see on them? How would your life change if half of them were not available?"}

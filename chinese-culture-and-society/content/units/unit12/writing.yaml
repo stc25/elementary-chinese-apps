@@ -1,0 +1,25 @@
+tasks:
+  - id: w1
+    title: {zh: 写一篇短影评, en: "Write a short film review"}
+    situation:
+      zh: 你们学校的中文报纸有一个“周末看什么”栏目，请同学们用中文推荐或者批评一部电影。
+      en: >-
+        Your university's Chinese-language newsletter has a column called "What to watch this weekend", and
+        invites students to recommend or criticise a film in Chinese.
+    task:
+      zh: 选一部你看过的电影（中国的、外国的都可以），写一篇短影评：简单介绍电影的内容（不要说出结局），说说它的优点和缺点（比如剧情、演技、画面、配乐），最后说你是否推荐，推荐给什么人。至少用三个下面的词语或句型：在⋯⋯看来、与其⋯⋯不如⋯⋯、不但不⋯⋯反而⋯⋯、的确、究竟、难免、画面、镜头、场面、值得。
+      en: >-
+        Choose a film you have seen (Chinese or not). Write a short review: introduce what it is about
+        (without giving away the ending), discuss its strengths and weaknesses (plot, acting, images,
+        music), and say whether and to whom you recommend it. Use at least three of 在⋯⋯看来, 与其⋯⋯不如⋯⋯,
+        不但不⋯⋯反而⋯⋯, 的确, 究竟, 难免, 画面, 镜头, 场面, 值得.
+    length: {min: 150, max: 250}
+    rubric: response
+    target_language: [在⋯⋯看来, 与其⋯⋯不如⋯⋯, 不但不⋯⋯反而⋯⋯, 的确, 究竟, 难免, 画面, 镜头, 场面, 值得, 演技, 剧情]
+    model_answer:
+      zh: |-
+        这个周末，我推荐大家看《流浪地球》。
+        电影讲的是太阳快要把地球吞没了，人类在地球上建了一万座发动机，推着地球离开太阳系。年轻的刘启和家人、朋友一起，要在最危险的时候救地球。
+        在我看来，这部电影最大的优点是画面。很多镜头都非常壮观，比如被冰雪埋住的上海，一定要在大银幕上看。电影里一家三代人的感情也很感人。
+        当然，它也有缺点：人物写得比较简单，有的对白像口号。不过，第一次拍这样的科幻大片，有一些问题是难免的。
+        与其说它是一部完美的电影，不如说它是一次勇敢的尝试。如果你喜欢科幻片，这部电影的确值得一看。

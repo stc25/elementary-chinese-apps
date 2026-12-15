@@ -1,0 +1,41 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[利润, profit], [贷款, loan], [汇率, "exchange rate"], [招聘, "to recruit"]]
+  - id: s-q2
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[上涨, "to rise"], [跌, "to fall"], [差距, gap], [前景, prospects]]
+  - id: s-q3
+    type: gap_fill
+    prompt: {zh: 用下面的词完成句子。}
+    text: "深圳离香港很近，{1}吸引了很多外资，{2}发展得非常快。"
+    answers: {1: [加上, 再加上], 2: [因而]}
+    word_bank: [加上, 因而, 从而]
+  - id: s-q4
+    type: gap_fill
+    prompt: {zh: 用下面的词完成句子。}
+    text: "网购的人一年{1}一年多。"
+    answers: {1: [比]}
+    word_bank: [比, 跟, 和]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {zh: “老龄化”里的“化”是什么意思？}
+    options: [变成某种样子, 一种方式, 一种特点]
+    answer: 0
+  - id: s-q6
+    type: true_false
+    statement: {zh: 深圳是1980年设立的经济特区之一。}
+    answer: true
+  - id: s-q7
+    type: multiple_choice
+    prompt: {zh: “躺平”指的是什么？}
+    options: [只做最少的工作，过简单的生活, 每天工作到很晚, 去国外工作]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {zh: 中国的经济改革是从哪里开始的？}
+    options: [农村, 国有企业, 大城市的银行]
+    answer: 0

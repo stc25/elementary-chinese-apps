@@ -1,0 +1,40 @@
+tasks:
+  - id: t1
+    title: {en: "A summary in English of the timed text"}
+    text: e1
+    task:
+      en: |
+        Write a summary in English of 「运河：流动的遗产」 for a colleague who reads no Chinese. Cover:
+
+        1. why the Grand Canal is called a "living" heritage;
+        2. its history, in two or three sentences;
+        3. the debate between protection and use, and how Linjiang tried to balance them;
+        4. the writer's conclusion.
+
+        Write in your own words. You may reread the text, but do not use a machine translation for this
+        task: the feedback is about your own reading.
+    length: {min: 120, max: 220}
+    rubric: summary
+    key_points:
+      - {id: k1, en: "Like the Great Wall it is one of the greatest ancient works, but unlike the Wall it is still used (ships, water supply and drainage, tourism), hence a 'living' or 'flowing' heritage."}
+      - {id: k2, en: "History: not built at once; begun in the 5th century BC (state of Wu), linked into a network by the Sui in the 7th century, straightened after the Yuan made Beijing the capital (about 1,800 km); for over a thousand years it carried grain, silk and tea north and fostered trading cities; World Heritage list in 2014."}
+      - {id: k3, en: "Debate: some experts want to keep it as it was and strictly limit building; others say it was built to be used and the question is how to use it sensibly."}
+      - {id: k4, en: "Linjiang: assessed each building with experts and discussed plans with residents; restored valuable houses, kept façades and improved interiors of others; kept most old shops and added bookshops and small museums. Residents are divided: more comfortable, but worries about tourists, rents and chain stores."}
+      - {id: k5, en: "Conclusion: the canal's value includes the residents' way of life; protecting it is everyone's business, and it should go on 'flowing', not be frozen in the past."}
+    model_answer:
+      en: |
+        The Grand Canal is often ranked with the Great Wall as one of China's greatest ancient works, but
+        unlike the Wall it is still in use: boats carry goods on it and the cities along it depend on it for
+        water, drainage and tourism. Scholars therefore call it a "living" heritage.
+
+        It was built in stages: a first section in the fifth century BC, a network linked up by the Sui
+        dynasty in the seventh century, and a straighter route to Beijing under the Yuan, about 1,800 km
+        long. For centuries it carried grain, silk and tea north, and trading cities grew up along it. It
+        became a World Heritage Site in 2014.
+
+        Since then there has been a debate between those who want to preserve it strictly and those who
+        argue it was made to be used, sensibly. Linjiang tried to balance the two: experts assessed every
+        old building, plans were discussed with residents, valuable houses were restored and old shops
+        kept. Residents are pleased with the improvements but worry about tourists, rising rents and chain
+        stores. The writer concludes that the canal's value includes the way of life of the people along
+        it, so protecting it is everyone's concern, and it should keep "flowing" rather than be frozen.

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Flask / app data
+instance/
+*.db
+*.sqlite3
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# ZH_reader is a separate TTS utility with its own git history; keep it out of this repo
+ZH_reader/
+
+# Prompts for the hero images (kept locally, not part of the repo)
+images_prompts/
+
+# Full-size PNG originals of the hero images (web JPEGs are in app/static/img/hero/)
+branding/hero-originals/

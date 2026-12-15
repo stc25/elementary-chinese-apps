@@ -1,0 +1,317 @@
+# Unit 2 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 新闻用语, en: "The language of news reports"}
+    words:
+      - {word: 据, pinyin: jù, pos: prep., en: "according to (a source)",
+         example: {zh: 据报道，这条高铁明年开通。, en: "According to reports, this high-speed line opens next year."}}
+      - {word: 称, pinyin: chēng, pos: v., en: "to state, to say (in news reports)",
+         example: {zh: 发言人称，此次事故没有人员伤亡。, en: "The spokesperson said there were no casualties in the accident."}}
+      - {word: 透露, pinyin: tòulù, pos: v., en: "to reveal, to disclose",
+         example: {zh: 他透露，公司将推出新的服务。, en: "He revealed that the company will launch a new service."}}
+      - {word: 发布, pinyin: fābù, pos: v., en: "to issue, to publish (news, a warning, rules)",
+         example: {zh: 气象台发布了暴雨预警。, en: "The weather station issued a rainstorm warning."}}
+      - {word: 有关, pinyin: yǒuguān, pos: "adj./v.", en: "relevant, concerned; to be related to",
+         example: {zh: 有关部门正在调查这次事故。, en: "The relevant authorities are investigating the accident."}}
+      - {word: 近日, pinyin: jìnrì, pos: n., en: "recently, in the past few days",
+         example: {zh: 近日，本市推出了新的住宅补贴。, en: "Recently the city introduced a new rent subsidy."}}
+      - {word: 此前, pinyin: cǐqián, pos: n., en: "before this, previously",
+         example: {zh: 此前，这条线路每天只有两次列车。, en: "Before this, there were only two trains a day on this line."}}
+      - {word: 截至, pinyin: jiézhì, pos: v., en: "up to, as of (a point in time)",
+         example: {zh: 截至昨天下午，共有三百人报名。, en: "As of yesterday afternoon, 300 people had signed up."}}
+      - {word: 预计, pinyin: yùjì, pos: v., en: "to estimate, to expect",
+         example: {zh: 预计明天会下大雨。, en: "Heavy rain is expected tomorrow."}}
+      - {word: 同期, pinyin: tóngqī, pos: n., en: "the same period (e.g. of last year)",
+         example: {zh: 今年一月的乘客比去年同期多了两成。, en: "Passengers in January were 20% up on the same period last year."}}
+      - {word: 首次, pinyin: shǒucì, pos: n., en: "the first time",
+         example: {zh: 这是她首次参加国际会议。, en: "This is the first time she has attended an international conference."}}
+      - {word: 此次, pinyin: cǐ cì, pos: n., en: "this time, this (event)",
+         example: {zh: 此次会议共有五百人出席。, en: "Five hundred people attended this meeting."}}
+      - {word: 将, pinyin: jiāng, pos: adv., en: "will, shall (written)",
+         example: {zh: 新的图书馆将在明年开放。, en: "The new library will open next year."}}
+      - {word: 与, pinyin: yǔ, pos: "conj./prep.", en: "and; with (written)",
+         example: {zh: 中国与英国的老师一起完成了这本书。, en: "Chinese and British teachers wrote this book together."}}
+      - {word: 及, pinyin: jí, pos: conj., en: "and (written; links nouns)",
+         example: {zh: 学生及老师都可以参加。, en: "Students and teachers can all take part."}}
+      - {word: 并, pinyin: bìng, pos: conj., en: "and (also) (links verbs, written)",
+         example: {zh: 会议讨论并通过了新的计划。, en: "The meeting discussed and approved the new plan."}}
+      - {word: 均, pinyin: jūn, pos: adv., en: "all, equally (written for 都)",
+         example: {zh: 三名乘客均没有受伤。, en: "None of the three passengers was injured."}}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the written words with their everyday equivalents."}
+        pairs:
+          - [将, 会 / 要]
+          - [均, 都]
+          - [与, 和]
+          - [此次, 这次]
+          - [首次, 第一次]
+      - id: v1-q2
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [据, "according to"]
+          - [发布, "to issue (news, a warning)"]
+          - [截至, "as of (a date)"]
+          - [预计, "to expect, to estimate"]
+          - [同期, "the same period"]
+          - [透露, "to reveal"]
+
+  - id: v2
+    title: {zh: 政策和会议, en: "Policies and meetings"}
+    words:
+      - {word: 召开, pinyin: zhàokāi, pos: v., en: "to convene, to hold (a meeting)",
+         example: {zh: 学校下周召开全体会议。, en: "The university will hold a general meeting next week."}}
+      - {word: 届, pinyin: jiè, pos: m., en: "(measure word for regular events, sessions, graduating classes)",
+         example: {zh: 这是第十届国际城市会议。, en: "This is the tenth international conference on cities."}}
+      - {word: 出席, pinyin: chūxí, pos: v., en: "to attend (a meeting, a ceremony)",
+         example: {zh: 很多老师出席了此次会议。, en: "Many scholars attended this meeting."}}
+      - {word: 会见, pinyin: huìjiàn, pos: v., en: "to meet (officially)",
+         example: {zh: 校长会见了几位英国客人。, en: "The president met several British guests."}}
+      - {word: 宣布, pinyin: xuānbù, pos: v., en: "to announce",
+         example: {zh: 公司宣布明年将推出新的手机。, en: "The company announced it will launch a new phone next year."}}
+      - {word: 出台, pinyin: chūtái, pos: v., en: "to introduce, to issue (a policy, rules)",
+         example: {zh: 本市出台了新的住宅规定。, en: "The city has issued new rules on housing."}}
+      - {word: 推出, pinyin: tuīchū, pos: v., en: "to launch, to bring out (a product, service)",
+         example: {zh: 银行推出了新的服务。, en: "The bank has launched a new service."}}
+      - {word: 启动, pinyin: qǐdòng, pos: v., en: "to start, to launch (a project, a plan)",
+         example: {zh: 这个计划已经正式启动。, en: "The plan has officially started."}}
+      - {word: 实施, pinyin: shíshī, pos: v., en: "to implement, to put into effect",
+         example: {zh: 新规定将在下月实施。, en: "The new rules will come into effect next month."}}
+      - {word: 措施, pinyin: cuòshī, pos: n., en: "measure, step (taken to deal with something)",
+         example: {zh: 市里采取了一些新措施。, en: "The city has taken some new measures."}}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the verbs with what they usually go with."}
+        pairs:
+          - [召开, "a meeting"]
+          - [出台, "a policy"]
+          - [推出, "a new product or service"]
+          - [实施, "new rules (come into effect)"]
+          - [出席, "a ceremony (as a guest)"]
+      - id: v2-q2
+        type: gap_fill
+        prompt: {en: "Choose the word that fits."}
+        text: "新规定将在下月{1}。"
+        answers: {1: [实施]}
+        word_bank: [实施, 出席, 召开]
+
+  - id: v3
+    title: {zh: 交通, en: "Transport"}
+    words:
+      - {word: 高铁, pinyin: gāotiě, pos: n., en: "high-speed rail (short for 高速铁路)",
+         example: {zh: 坐高铁从杭州到上海只要一个小时。, en: "By high-speed train it takes only an hour from Hangzhou to Shanghai."}}
+      - {word: 列车, pinyin: lièchē, pos: n., en: "train (written)",
+         example: {zh: 这次列车晚了二十分钟。, en: "This train was twenty minutes late."}}
+      - {word: 线路, pinyin: xiànlù, pos: n., en: "route, line (bus, train)",
+         example: {zh: 这条地铁线路经过大学。, en: "This underground line passes the university."}}
+      - {word: 开通, pinyin: kāitōng, pos: v., en: "to open (a line, a service) to traffic or use",
+         example: {zh: 新的地铁线路明年开通。, en: "The new underground line opens next year."}}
+      - {word: 乘客, pinyin: chéngkè, pos: n., en: "passenger",
+         example: {zh: 请乘客先下后上。, en: "Passengers please let others get off first."}}
+      - {word: 出行, pinyin: chūxíng, pos: v., en: "to go out, to travel (written)",
+         example: {zh: 下雨天出行要注意安全。, en: "Take care when you go out in the rain."}}
+    exercises:
+      - id: v3-q1
+        type: multiple_choice
+        prompt: {en: "A headline says 地铁5号线今日开通. What has happened?"}
+        options: ["Underground Line 5 opens today.", "Underground Line 5 is closed today.", "Underground Line 5 is being repaired."]
+        answer: 0
+
+  - id: v4
+    title: {zh: 住房和养老, en: "Housing and old age"}
+    words:
+      - {word: 房价, pinyin: fángjià, pos: n., en: "house prices",
+         example: {zh: 这几年大城市的房价很高。, en: "House prices in big cities have been high these last few years."}}
+      - {word: 租金, pinyin: zūjīn, pos: n., en: "rent",
+         example: {zh: 学校旁边的租金比较贵。, en: "Rents next to the university are rather expensive."}}
+      - {word: 住宅, pinyin: zhùzhái, pos: n., en: "residence, housing (written)",
+         example: {zh: 这里以前是工厂，现在是住宅。, en: "This used to be a factory; now it's housing."}}
+      - {word: 贷款, pinyin: dàikuǎn, pos: "n./v.", en: "loan; to take out a loan",
+         example: {zh: 很多年轻人贷款买房子。, en: "Many young people take out loans to buy a flat."}, checked: [多年]}
+      - {word: 养老, pinyin: yǎnglǎo, pos: v., en: "to provide for old age; care of older people",
+         example: {zh: 养老是很多家庭关心的问题。, en: "Care in old age is a question many families care about."}}
+      - {word: 医疗, pinyin: yīliáo, pos: n., en: "medical care, health care",
+         example: {zh: 这个社区的医疗服务很方便。, en: "Medical services in this neighbourhood are very convenient."}}
+      - {word: 补贴, pinyin: bǔtiē, pos: "n./v.", en: "subsidy, allowance; to subsidise",
+         example: {zh: 学校给新老师一些住房补贴。, en: "The university gives new teachers some housing allowance."}}
+      - {word: 福利, pinyin: fúlì, pos: n., en: "welfare, benefits",
+         example: {zh: 这家公司的福利很好。, en: "This company's benefits are very good."}}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [房价, "house prices"]
+          - [租金, "rent"]
+          - [贷款, "loan"]
+          - [补贴, "subsidy"]
+          - [福利, "benefits, welfare"]
+          - [养老, "care in old age"]
+
+  - id: v5
+    title: {zh: 事故和天气, en: "Accidents and weather"}
+    words:
+      - {word: 事故, pinyin: shìgù, pos: n., en: "accident",
+         example: {zh: 昨天这条路上发生了一起交通事故。, en: "There was a traffic accident on this road yesterday."}}
+      - {word: 伤亡, pinyin: shāngwáng, pos: n., en: "casualties (injured and dead)",
+         example: {zh: 这次事故没有造成人员伤亡。, en: "Nobody was hurt or killed in this accident."}}
+      - {word: 死亡, pinyin: sǐwáng, pos: "v./n.", en: "to die; death (written)",
+         example: {zh: 这次事故没有人死亡。, en: "Nobody died in this accident."}}
+      - {word: 公安, pinyin: gōng'ān, pos: n., en: "public security, the police",
+         example: {zh: 公安部门发布了一条消息。, en: "The police have issued a statement."}}
+      - {word: 民警, pinyin: mínjǐng, pos: n., en: "police officer",
+         example: {zh: 民警很快来到了现场。, en: "Police officers were quickly on the scene."}}
+      - {word: 气象, pinyin: qìxiàng, pos: n., en: "weather, meteorology",
+         example: {zh: 气象台说明天有雨。, en: "The weather station says it will rain tomorrow."}}
+      - {word: 降温, pinyin: jiàngwēn, pos: v., en: "(of temperatures) to drop",
+         example: {zh: 这个周末将降温。, en: "Temperatures will drop this weekend."}}
+      - {word: 暴雨, pinyin: bàoyǔ, pos: n., en: "rainstorm, torrential rain",
+         example: {zh: 因为暴雨，很多列车停了。, en: "Many trains stopped because of the rainstorm."}}
+      - {word: 台风, pinyin: táifēng, pos: n., en: "typhoon",
+         example: {zh: 每年夏天都有台风来到这里。, en: "Typhoons come here every summer."}}
+      - {word: 洪水, pinyin: hóngshuǐ, pos: n., en: "flood",
+         example: {zh: 洪水以后，大家一起帮助有困难的人。, en: "After the flood everyone helped those in difficulty."}}
+      - {word: 地震, pinyin: dìzhèn, pos: n., en: "earthquake",
+         example: {zh: 这个地区很少发生地震。, en: "Earthquakes are rare in this region."}}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [事故, "accident"]
+          - [伤亡, "casualties"]
+          - [民警, "police officer"]
+          - [暴雨, "rainstorm"]
+          - [台风, "typhoon"]
+          - [地震, "earthquake"]
+      - id: v5-q2
+        type: multiple_choice
+        prompt: {en: "A report says 事故未造成人员伤亡. What happened to the people involved?"}
+        options: ["Nobody was injured or killed.", "Several people were injured.", "The police arrested the driver."]
+        answer: 0
+        explanation: {en: "「未」 is the written form of 没有: the accident did not cause casualties."}
+
+  - id: v6
+    title: {zh: 媒体, en: "The media"}
+    words:
+      - {word: 传媒, pinyin: chuánméi, pos: n., en: "the media",
+         example: {zh: 他在一家传媒公司工作。, en: "He works for a media company."}}
+      - {word: 报刊, pinyin: bàokān, pos: n., en: "newspapers and magazines",
+         example: {zh: 图书馆里有很多中文报刊。, en: "The library has many Chinese newspapers and magazines."}}
+      - {word: 时事, pinyin: shíshì, pos: n., en: "current affairs",
+         example: {zh: 她每天早上看时事新闻。, en: "She reads the current affairs news every morning."}}
+      - {word: 关注, pinyin: guānzhù, pos: "v./n.", en: "to pay close attention to, to follow; attention",
+         example: {zh: 房价问题受到很多人的关注。, en: "The question of house prices attracts a lot of attention."}}
+      - {word: 发言人, pinyin: fāyánrén, pos: n., en: "spokesperson",
+         example: {zh: 学校发言人回答了记者的问题。, en: "The university spokesperson answered the reporters' questions."}}
+      - {word: 采访, pinyin: cǎifǎng, pos: "v./n.", en: "to interview (of a journalist); interview",
+         example: {zh: 记者采访了几位乘客。, en: "The reporter interviewed several passengers."}}
+    exercises:
+      - id: v6-q1
+        type: multiple_choice
+        prompt: {en: "Who is a 发言人?"}
+        options: ["a person who speaks for an organisation", "a reporter", "a newspaper reader"]
+        answer: 0
+        explanation: {en: "「发言」 (to speak, make a statement) + 「人」 (person)."}
+
+theme:
+  - {word: 京, pinyin: Jīng, en: "Beijing (abbreviation)", text: r1}
+  - {word: 沪, pinyin: Hù, en: "Shanghai (abbreviation)", text: r1}
+  - {word: 粤, pinyin: Yuè, en: "Guangdong (abbreviation)", text: r1}
+  - {word: 浙, pinyin: Zhè, en: "Zhejiang (abbreviation)", text: r1}
+  - {word: 两会, pinyin: liǎnghuì, en: "the 'Two Sessions' (annual meetings of the NPC and CPPCC)", text: r1}
+  - {word: 春运, pinyin: chūnyùn, en: "Spring Festival travel rush", text: r1}
+  - {word: 网约车, pinyin: wǎngyuēchē, en: "ride-hailing car", text: r1}
+  - {word: 热议, pinyin: rèyì, en: "to be hotly debated", text: r1}
+  - {word: 老年大学, pinyin: lǎonián dàxué, en: "university for older people", text: r1}
+  - {word: 预警, pinyin: yùjǐng, en: "(early) warning", text: r1}
+  - {word: 公积金, pinyin: gōngjījīn, en: "housing provident fund", text: r1}
+  - {word: 本报讯, pinyin: běnbào xùn, en: "from our own correspondent (opening of a news item)", text: r2}
+  - {word: 据悉, pinyin: jùxī, en: "it is reported, it is understood that", text: r2}
+  - {word: 日前, pinyin: rìqián, en: "a few days ago, recently", text: r2}
+  - {word: 获悉, pinyin: huòxī, en: "to learn (of news)", text: r2}
+  - {word: 交警, pinyin: jiāojǐng, en: "traffic police", text: r2}
+  - {word: 抢修, pinyin: qiǎngxiū, en: "to carry out emergency repairs", text: r2}
+  - {word: 独居, pinyin: dújū, en: "to live alone", text: r2}
+  - {word: 空巢老人, pinyin: kōngcháo lǎorén, en: "'empty-nest' older person (whose children live elsewhere)", text: r2}
+  - {word: 头条, pinyin: tóutiáo, en: "headline news, top story", text: r3}
+  - {word: 新华社, pinyin: Xīnhuáshè, en: "Xinhua News Agency", text: r3}
+  - {word: 央视, pinyin: Yāngshì, en: "CCTV (China Central Television)", text: r3}
+  - {word: 据报道, pinyin: jù bàodào, en: "according to reports", text: r3}
+  - {word: 事发, pinyin: shìfā, en: "when the incident happened", text: r3}
+  - {word: 伤者, pinyin: shāngzhě, en: "injured person", text: r3}
+  - {word: 嫌疑人, pinyin: xiányírén, en: "suspect", text: r3}
+  - {word: 遇难, pinyin: yùnàn, en: "to be killed (in an accident or disaster)", text: r3}
+  - {word: 舆论, pinyin: yúlùn, en: "public opinion", text: r3}
+  - {word: 限行, pinyin: xiànxíng, en: "traffic restriction (e.g. by number plate)", text: r3}
+  - {word: 共享单车, pinyin: gòngxiǎng dānchē, en: "shared bicycle", text: r3}
+  - {word: 养老金, pinyin: yǎnglǎojīn, en: "pension", text: e1}
+  - {word: 适老化, pinyin: shìlǎohuà, en: "adapting homes and services for older people", text: e1}
+  - {word: 保障房, pinyin: bǎozhàngfáng, en: "affordable (state-subsidised) housing", text: e1}
+
+word_building:
+  intro: |
+    Three characters build many of the words in news reports. 「者」 names people, 「发」 starts many verbs
+    of issuing and happening, and 「会」 names meetings.
+  morphemes:
+    - morpheme: 者
+      pinyin: zhě
+      meaning: "person who …; -er (written)"
+      explanation: |
+        「者」 after a verb or adjective makes a noun for the person who does it or is in that state.
+        It is the written counterpart of 「……的人」: 「伤者」 = 受伤的人.
+      examples:
+        - [记者, jìzhě, "reporter, journalist"]
+        - [读者, dúzhě, "reader"]
+        - [伤者, shāngzhě, "injured person"]
+        - [患者, huànzhě, "patient"]
+        - [消费者, xiāofèizhě, "consumer"]
+        - [学者, xuézhě, "scholar"]
+    - morpheme: 发
+      pinyin: fā
+      meaning: "to send out, to issue; to happen, to start"
+      explanation: |
+        「发」 starts many verbs about sending something out (「发布」, 「发表」) or something starting to
+        happen (「发生」, 「发现」). 「事发」 in news means "when the incident happened".
+      examples:
+        - [发布, fābù, "to issue, to publish"]
+        - [发表, fābiǎo, "to publish (an article); to deliver (a speech)"]
+        - [发生, fāshēng, "to happen"]
+        - [发言, fāyán, "to speak (at a meeting)"]
+        - [事发, shìfā, "(when) the incident happened"]
+    - morpheme: 会
+      pinyin: huì
+      meaning: "meeting, gathering; association"
+      explanation: |
+        As a noun, 「会」 is a meeting or an organisation. It ends the names of many events:
+        「发布会」 (press conference), 「年会」 (annual meeting), 「两会」 (the Two Sessions).
+      examples:
+        - [会议, huìyì, "meeting, conference"]
+        - [发布会, fābùhuì, "press conference, launch event"]
+        - [记者会, jìzhěhuì, "press conference"]
+        - [年会, niánhuì, "annual meeting"]
+        - [两会, liǎnghuì, "the 'Two Sessions'"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "Who is a 死者 in a news report?"}
+      options: ["a person who died", "a reporter", "a witness"]
+      answer: 0
+      checked: [死者]
+    - id: wb-q2
+      type: multiple_choice
+      prompt: {en: "A company holds a 发布会. What is it?"}
+      options: ["a launch event or press conference", "an annual party", "a training course"]
+      answer: 0
+    - id: wb-q3
+      type: matching
+      prompt: {en: "Match the words with their meanings."}
+      pairs:
+        - [读者, "reader"]
+        - [患者, "patient"]
+        - [消费者, "consumer"]
+        - [发表, "to publish"]

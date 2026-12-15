@@ -1,0 +1,104 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 欢送会上的讲话, en: "Speeches at the farewell dinner"}
+    lines:
+      - {speaker: chen, zh: 各位，请安静一下。今天我们在这里为莫老师开欢送会。时间过得真快，莫老师来杭州已经快一年了。}
+      - {speaker: chen, zh: 自从去年九月以来，莫老师跟我们一起做了三百多份问卷、十八次访谈，还在住建局做了汇报。没有她的努力，就没有我们项目今天的成果。来，我们敬莫老师一杯！}
+      - {speaker: linxiao, zh: 我也说两句吧。莫老师刚来的时候，连“电梯”都说不清楚。现在呢，她跟周大爷聊天，比我还熟练！我真替她感到自豪。}
+      - {speaker: he, zh: 我代表运北小区的居民说几句。以前，很多居民觉得改造是政府的事，跟自己没关系。是你们的调查让大家开始说出自己的想法。周大爷让我告诉你，电梯装好以后，你一定要回来坐一坐。}
+      - {speaker: alex, zh: 谢谢陈老师，谢谢大家！我现在很激动，真不知道说什么好。一年以前，我一个人来到杭州，什么都不懂。是你们教我怎么做研究，也教我怎么在这里生活。}
+      - {speaker: alex, zh: 这一年让我体会到，研究再难，只要大家在一起，就一定能做好。我会珍惜我们的友谊。明年春天我会回来回访，林晓一月就要去剑桥了。剑桥也好，杭州也好，我们都是一个课题组！}
+      - {speaker: alex, zh: 最后，我再次感谢大家。祝大家身体健康，工作顺利。后会有期！}
+    glosses:
+      - [各位, gèwèi, everyone (formal address)]
+      - [安静, ānjìng, quiet]
+      - [成果, chéngguǒ, results; achievement]
+      - [敬, jìng, to toast]
+      - [聊天, liáotiān, to chat]
+      - [代表, dàibiǎo, to represent]
+      - [政府, zhèngfǔ, government]
+      - [健康, jiànkāng, health]
+      - [顺利, shùnlì, "smooth, successful"]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "How long has Alex been in Hangzhou?"}
+        options: [快一年了, 两年了, 半年]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Which of these does Prof. Chen NOT mention?"}
+        options: [写了一本书, 做了三百多份问卷, 在住建局做了汇报]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 林晓说莫老师现在跟周大爷聊天比他还熟练。}
+        answer: true
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "According to Director He, how has the residents' attitude changed?"}
+        options: [开始说出自己的想法, 不再关心改造了, 觉得改造是政府的事]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "What has the year taught Alex?"}
+        options: [研究再难，大家在一起就能做好, 研究一个人做比较快, 中文越学越难]
+        answer: 0
+      - id: l1-q6
+        type: true_false
+        statement: {zh: Alex打算明年秋天回杭州。}
+        answer: false
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 剑桥见！, en: "See you in Cambridge!"}
+    lines:
+      - {speaker: linxiao, zh: 喂，莫安！能听见吗？剑桥现在几点？}
+      - {speaker: alex, zh: 能听见。这边是早上九点，你那边是下午五点吧？好久不见，你最近怎么样？}
+      - {speaker: linxiao, zh: 挺好的。我的签证下来了！一月八号的飞机，到伦敦以后坐大巴去剑桥。}
+      - {speaker: alex, zh: 太好了！我去车站接你。房子我也替你看了两个，一个在学校旁边，比较贵；一个离学校远一点儿，但是很安静，骑自行车十五分钟。}
+      - {speaker: linxiao, zh: 远一点儿也好，便宜嘛。而且我早就想在剑桥骑自行车了。对了，一月的剑桥冷不冷？}
+      - {speaker: alex, zh: 不算太冷，不过经常下雨，天也黑得很早，下午四点就黑了。你多带几件厚衣服。}
+      - {speaker: linxiao, zh: 好。还有，陈老师让我问你，下学期能不能一起申请一个新项目？他说现在是好时机。}
+      - {speaker: alex, zh: 当然可以！我也正想跟他商量这件事。等你来了，我们详细地谈谈。}
+      - {speaker: linxiao, zh: 好！那剑桥见！替我向你的同事们问好。}
+      - {speaker: alex, zh: 一定。你也替我向陈老师和小张问好。剑桥见！}
+    glosses:
+      - [喂, wéi, hello (on the phone)]
+      - [签证, qiānzhèng, visa]
+      - [伦敦, Lúndūn, London]
+      - [大巴, dàbā, coach]
+      - [安静, ānjìng, quiet]
+      - [嘛, ma, (particle: it's obvious)]
+      - [骑, qí, to ride]
+      - [厚, hòu, thick]
+      - [申请, shēnqǐng, to apply for]
+      - [详细, xiángxì, detailed]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "What time is it in Hangzhou during the call?"}
+        options: [下午五点, 早上九点, 晚上九点]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "How will Lin Xiao get from London to Cambridge?"}
+        options: [坐大巴, 坐火车, 莫安开车去接他]
+        answer: 0
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "Which flat does Lin Xiao prefer?"}
+        options: [离学校远一点儿、比较便宜的, 在学校旁边、比较贵的, 他还没决定]
+        answer: 0
+      - id: l2-q4
+        type: true_false
+        statement: {zh: Alex说一月的剑桥非常冷，经常下雪。}
+        answer: false
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {en: "What does Prof. Chen want to do?"}
+        options: [一起申请一个新项目, 去剑桥开会, 再写一篇论文]
+        answer: 0

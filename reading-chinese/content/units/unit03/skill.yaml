@@ -1,0 +1,131 @@
+points:
+  - title: {zh: 读数字, en: "Reading numbers"}
+    checked: [亿, 千万, 万亿, 十亿, 百万, 千分之, 分之, 零点, 来, 近, 余, 左右, 约, 超, 千, 百分之]
+    explanation: |
+      Chinese groups large numbers by **four** digits, English by three. The key units are 「万」
+      (10,000) and 「亿」 (100,000,000):
+
+      | Chinese | Number | English |
+      |---|---|---|
+      | 「1万」 | 10,000 | ten thousand |
+      | 「10万」 | 100,000 | a hundred thousand |
+      | 「100万」 | 1,000,000 | a million |
+      | 「1000万」 | 10,000,000 | ten million |
+      | 「1亿」 | 100,000,000 | a hundred million |
+      | 「10亿」 | 1,000,000,000 | a billion |
+      | 「14亿」 | 1,400,000,000 | 1.4 billion |
+
+      **Quick rule:** 1万 = 10 thousand, so 「3.5万」 = 35 thousand; 1亿 = 100 million, so 「1.4亿」 =
+      140 million. Statistics often write 「1036.5万人」: 1,036.5 × 10,000 = 10,365,000 people.
+
+      **Fractions, percentages and multiples:**
+
+      - 「三分之一」 = 1/3 (the denominator comes first: 3 parts, of which 1).
+      - 「百分之二十」 = 20%; 「千分之六」 = 6‰ (per thousand, used for birth and death rates).
+      - 「三成」 = 30% (one 成 is a tenth).
+      - 「零点五」 = 0.5; 「两倍」 = twice as much; 「翻一番」 = to double.
+
+      **Approximate numbers:** 「约」, 「左右」 (about), 「近」 (nearly), 「超」, 「多」 or 「余」 (over),
+      「不足」 (under), 「十来个」 (ten or so).
+    examples:
+      - {zh: 全市常住人口约1036万人。, en: "The city has a resident population of about 10.36 million."}
+      - {zh: 春运期间旅客出行超90亿人次。, en: "Over 9 billion passenger trips during the Spring Festival travel season."}
+      - {zh: 三分之二的居民支持这个计划。, en: "Two thirds of residents support the plan."}
+    exercises:
+      - id: sk-q1
+        type: multiple_choice
+        prompt: {en: "「3.5万人」 How many people is that?"}
+        options: ["35,000", "3,500", "350,000"]
+        answer: 0
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "「1.4亿」 How much is that?"}
+        options: ["140 million", "1.4 million", "14 billion"]
+        answer: 0
+      - id: sk-q3
+        type: matching
+        prompt: {en: "Match the Chinese with the figures."}
+        pairs:
+          - [三分之一, "1/3"]
+          - [百分之二十, "20%"]
+          - [七成, "70%"]
+          - [千分之六, "6‰"]
+          - [零点五, "0.5"]
+      - id: sk-q4
+        type: multiple_choice
+        prompt: {en: "「不足一万人」 How many people?"}
+        options: ["fewer than 10,000", "about 10,000", "more than 10,000"]
+        answer: 0
+
+  - title: {zh: 读图表, en: "Reading a chart and the text about it"}
+    checked: [图例, 资料来源, 注, 横轴, 纵轴, 图, 表, 单位, 可以看出, 呈, 上升, 趋势, 以来]
+    explanation: |
+      Read a chart **before** you read the text that describes it. In this order:
+
+      1. **Title (标题):** 「图1」 (Figure 1), 「表1」 (Table 1), then what and when.
+      2. **Unit (单位):** 「单位：万人」 or 「单位：%」. Many mistakes come from missing the unit.
+      3. **Axes and legend:** 「横轴」 (horizontal axis), 「纵轴」 (vertical axis), 「图例」 (legend).
+      4. **Source and notes:** 「资料来源」 (source), 「注」 (note).
+      5. **Main message:** what goes up, what goes down, what is highest or lowest?
+
+      Then read the text. Descriptions of charts use set phrases:
+
+      - 「从图1可以看出，……」: Figure 1 shows that …
+      - 「呈上升 / 下降趋势」: shows an upward / downward trend
+      - 「……以来」: since …
+      - 「其中，……」: among these / in particular …
+
+      Check that the figures in the text match the chart: a good reader notices when they don't.
+    examples:
+      - {zh: 从图1可以看出，出生人口呈下降趋势。, en: "Figure 1 shows a downward trend in births."}
+    exercises:
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "A table says 「单位：亿元」 and a cell says 3.2. How much is that?"}
+        options: ["320 million yuan", "3.2 million yuan", "32,000 yuan"]
+        answer: 0
+      - id: sk-q6
+        type: matching
+        prompt: {en: "Match the parts of a chart with their names."}
+        pairs:
+          - [横轴, "horizontal axis"]
+          - [纵轴, "vertical axis"]
+          - [图例, "legend"]
+          - [资料来源, "source"]
+
+  - title: {zh: 形近字, en: "Characters that look alike"}
+    checked: [己, 巳, 末, 入, 士, 曰, 夫, 犬, 兔, 卖, 拔, 拨, 未, 已, 土, 日, 天, 太, 免, 买, 自己, 未来, 末日, 进入, 战士, 夫妻, 免费, 兔子, 期末, 已经, 项目, 于]
+    explanation: |
+      Some characters differ by a single stroke, or by its length. In statistics the difference matters:
+      「未」 (not yet) and 「末」 (end) both appear in 「年末」 and 「未完成」.
+
+      | Characters | Difference | Words |
+      |---|---|---|
+      | 「已」 / 「己」 / 「巳」 | the left stroke goes half-way up / not at all / all the way | 「已经」 / 「自己」 / 「巳时」 |
+      | 「未」 / 「末」 | the upper stroke is shorter / longer | 「未来」 (future) / 「年末」 (end of year) |
+      | 「人」 / 「入」 | which stroke is on top | 「人口」 / 「进入」 |
+      | 「土」 / 「士」 | the lower / upper stroke is longer | 「土地」 / 「战士」 |
+      | 「天」 / 「夫」 | the top stroke stops / goes through | 「今天」 / 「夫妻」 |
+      | 「大」 / 「太」 / 「犬」 | no dot / dot below / dot above | 「大小」 / 「太多」 / 「犬」 (dog) |
+      | 「免」 / 「兔」 | 兔 has a dot | 「免费」 / 「兔子」 |
+      | 「买」 / 「卖」 | 卖 has 十 on top | 「买房」 / 「卖房」 |
+
+      When you misread a word, check its characters stroke by stroke against the dictionary.
+    examples:
+      - {zh: 截至年末，项目已完成八成，未完成的部分将于明年完成。, en: "By the end of the year 80% of the project was complete; the unfinished part will be completed next year."}
+    exercises:
+      - id: sk-q7
+        type: multiple_choice
+        prompt: {en: "A table heading reads 「年_人口」 (population at the end of the year). Which character fits?"}
+        options: [末, 未]
+        answer: 0
+      - id: sk-q8
+        type: multiple_choice
+        prompt: {en: "「_经完成」 (already completed). Which character fits?"}
+        options: [已, 己, 巳]
+        answer: 0
+      - id: sk-q9
+        type: multiple_choice
+        prompt: {en: "A sign says 「出口　禁止进_」. Which character fits?"}
+        options: [入, 人]
+        answer: 0

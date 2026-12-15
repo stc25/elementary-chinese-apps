@@ -1,0 +1,41 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[大使, ambassador], [签证, visa], [国籍, nationality], [峰会, summit]]
+  - id: s-q2
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[误解, misunderstanding], [借鉴, "to learn from"], [差异, difference], [融入, "to fit into"]]
+  - id: s-q3
+    type: gap_fill
+    prompt: {zh: 用下面的词完成句子。}
+    text: "剑桥有很多中国学生。{1}，还有不少中国学者。{2}，剑桥跟中国的联系非常多。"
+    answers: {1: [此外], 2: [总之]}
+    word_bank: [此外, 总之, 可是]
+  - id: s-q4
+    type: gap_fill
+    prompt: {zh: 用下面的词完成句子。}
+    text: "中国古代的发明很多。{1}造纸{2}，比欧洲早了大约一千年。"
+    answers: {1: [拿], 2: [来说]}
+    word_bank: [拿, 来说, 对]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {zh: 哪个最适合做一本书的书名？}
+    options: [语言与文化, 语言跟文化, 语言和那个文化]
+    answer: 0
+  - id: s-q6
+    type: true_false
+    statement: {zh: 李约瑟是剑桥大学第一位教中文的人。}
+    answer: false
+  - id: s-q7
+    type: multiple_choice
+    prompt: {zh: “华侨”是什么意思？}
+    options: [住在国外、仍然有中国国籍的人, 已经有外国国籍的华人, 来中国旅游的外国人]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {zh: 《再别康桥》是谁写的？}
+    options: [徐志摩, 李约瑟, 鲁迅]
+    answer: 0

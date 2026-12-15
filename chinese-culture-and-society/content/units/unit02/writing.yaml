@@ -1,0 +1,19 @@
+tasks:
+  - id: w1
+    title: {en: "Family life in China and in my country"}
+    situation:
+      en: >-
+        A Chinese student who is coming to study in your country has asked you on social media what
+        families are like there. She has read that families are getting smaller in China, too.
+    task:
+      en: >-
+        Write a short message comparing family life in China and in your country. Say who usually lives
+        together, how families have changed, and who looks after older people. Give your own opinion on
+        one of these changes.
+      zh: 给一位中国学生写一段话，比较中国和你们国家的家庭生活：一般谁跟谁住在一起，家庭有什么变化，谁照顾老人。也说说你对其中一个变化的看法。
+    length: {min: 80, max: 120}
+    rubric: response
+    target_language: [随着, 越来越, 尽管⋯⋯但是⋯⋯, 跟⋯⋯相比, 逐渐, 养老, 负担, 孝顺]
+    model_answer:
+      zh: |-
+        跟中国相比，英国的家庭一般比较小。年轻人十八岁以后常常离开父母，结婚以后也很少跟父母一起住。随着社会的发展，两个国家的老人都越来越长寿。在英国，很多老人住在养老院里。我觉得，尽管这样对儿女来说负担小一些，但是老人难免会觉得孤独。我很喜欢中国人常常看望父母的习惯。

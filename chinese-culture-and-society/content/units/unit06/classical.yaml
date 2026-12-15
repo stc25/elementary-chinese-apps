@@ -1,0 +1,67 @@
+items:
+  - id: cl1
+    zh: 己所不欲，勿施于人。
+    source: {zh: 《论语·卫灵公》, en: "Analects, 'Duke Ling of Wei'"}
+    modern: {zh: 自己不希望别人对自己做的事，也不要对别人做。, en: "Do not do to others what you would not want done to yourself."}
+    note: |
+      A disciple, Zigong, asked Confucius for one word that could guide a whole life. Confucius answered
+      「恕」 (shù), "consideration for others", and explained it with this sentence. It is often compared to
+      the "Golden Rule" found in many religions and philosophies; Confucius puts it in the negative form.
+
+      Notice 「所」 before the verb (「己所不欲」 "what one does not want"), as in this unit's grammar, and
+      the classical 「勿」 "do not" and 「于」 "to".
+    words:
+      - [己, jǐ, "oneself"]
+      - [所, suǒ, "what (+ verb)"]
+      - [欲, yù, "to want"]
+      - [勿, wù, "do not"]
+      - [施, shī, "to do (to); to impose"]
+      - [于, yú, "to; on"]
+  - id: cl2
+    zh: 道可道，非常道；名可名，非常名。
+    source: {zh: 《道德经》第一章, en: "Daodejing, chapter 1"}
+    modern: {zh: 能用语言说出来的“道”，就不是永远不变的“道”；能叫出来的名字，就不是永远不变的名字。, en: "The Way that can be spoken of is not the eternal Way; the name that can be named is not the eternal name."}
+    note: |
+      The famous opening of the *Daodejing* plays on two meanings of 「道」: the noun "the Way" and the
+      verb "to speak, to say" (as in 「说道」, 「知道」). In the same way 「名」 is both "name" and "to name".
+      「常」 here is classical "eternal, constant", not "often". The line warns that words can only point
+      towards the Way and never capture it, which is why the book has been translated and interpreted in so
+      many different ways.
+    words:
+      - [道, dào, "the Way; to speak of"]
+      - [可, kě, "can"]
+      - [非, fēi, "is not"]
+      - [常, cháng, "eternal; constant"]
+      - [名, míng, "name; to name"]
+  - id: cl3
+    zh: 知之为知之，不知为不知，是知也。
+    source: {zh: 《论语·为政》, en: "Analects, 'On Government'"}
+    modern: {zh: 明白就说明白，不明白就说不明白，这才是真正的智慧。, en: "To know what you know and to admit what you don't know: that is true knowledge."}
+    note: |
+      Confucius said this to his disciple Zilu, who was brave but sometimes too sure of himself. The last
+      「知」 is often read as 「智」 (zhì), "wisdom". Teachers in China still quote it to encourage students to
+      ask questions rather than pretend to understand.
+
+      「之」 here is the object, "it": 「知之」 "to know it". 「为」 (wéi) means "to regard as", and 「是」 at
+      the start of the last phrase is classical "this", not "to be".
+    words:
+      - [知, zhī, "to know"]
+      - [之, zhī, "it (object)"]
+      - [为, wéi, "to regard as; to be"]
+      - [是, shì, "this"]
+      - [也, yě, "(final particle of statement)"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "What does 己所不欲，勿施于人 advise?"}
+    options: [自己不希望别人对自己做的事，也不要对别人做, 自己想要的东西，也要给别人, 不要帮助别人]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {en: "In 道可道，非常道, what does the second 道 mean?"}
+    options: ["to speak of; to say", "road", "the Way"]
+    answer: 0
+  - id: cl-q3
+    type: true_false
+    statement: {zh: 孔子认为，没有弄明白的时候，最好说自己明白了。}
+    answer: false

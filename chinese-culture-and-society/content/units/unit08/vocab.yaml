@@ -1,0 +1,283 @@
+sets:
+  - id: v1
+    title: {zh: 汉字, en: "Characters"}
+    words:
+      - word: 符号
+        pinyin: fúhào
+        pos: n.
+        en: "symbol; sign"
+        example: {zh: 最早的汉字是一些简单的符号。, en: "The earliest characters were simple symbols."}
+      - word: 原始
+        pinyin: yuánshǐ
+        pos: adj.
+        en: "primitive; original"
+        example: {zh: 原始社会的人已经会在石头上画画。, en: "People in prehistoric society could already paint on rock."}
+      - word: 构造
+        pinyin: gòuzào
+        pos: n.
+        en: "structure; construction"
+        example: {zh: 知道汉字的构造，记汉字就容易多了。, en: "Once you understand how characters are built, they are much easier to remember."}
+      - word: 结构
+        pinyin: jiégòu
+        pos: n.
+        en: "structure; composition"
+        example: {zh: “好”字是左右结构，“你”字也是左右结构。, en: "好 has a left–right structure, and so does 你."}
+      - word: 形态
+        pinyin: xíngtài
+        pos: n.
+        en: "form; shape"
+        example: {zh: 三千年来，汉字的形态变化很大。, en: "The form of characters has changed a great deal over three thousand years."}
+      - word: 印刷
+        pinyin: yìnshuā
+        pos: v./n.
+        en: "to print; printing"
+        example: {zh: 这本书是用繁体字印刷的。, en: "This book is printed in traditional characters."}
+      - word: 册
+        pinyin: cè
+        pos: m./n.
+        en: "(measure word for books, volumes); album"
+        example: {zh: 这套书一共有十二册。, en: "This set of books has twelve volumes in all."}
+      - word: 幅
+        pinyin: fú
+        pos: m.
+        en: "(measure word for paintings, pieces of calligraphy)"
+        example: {zh: 墙上挂着一幅山水画。, en: "A landscape painting hangs on the wall."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[符号, symbol], [结构, structure], [形态, form], [印刷, "to print"], [原始, primitive]]
+
+  - id: v2
+    title: {zh: 书法和绘画, en: "Calligraphy and painting"}
+    words:
+      - word: 书法
+        pinyin: shūfǎ
+        pos: n.
+        en: calligraphy
+        example: {zh: 很多中国孩子从小就学书法。, en: "Many Chinese children learn calligraphy from an early age."}
+      - word: 毛笔
+        pinyin: máobǐ
+        pos: n.
+        en: "writing brush"
+        example: {zh: 用毛笔写字的时候，手不要动。, en: "When you write with a brush, keep your hand still."}
+      - word: 墨水
+        pinyin: mòshuǐ
+        pos: n.
+        en: "ink"
+        example: {zh: 小心，别把墨水弄到衣服上。, en: "Careful, don't get ink on your clothes."}
+      - word: 绘画
+        pinyin: huìhuà
+        pos: n.
+        en: "painting; drawing (as an art)"
+        example: {zh: 中国绘画和书法用的是一样的工具。, en: "Chinese painting and calligraphy use the same tools."}
+      - word: 大师
+        pinyin: dàshī
+        pos: n.
+        en: "master; great artist"
+        example: {zh: 他是二十世纪有名的绘画大师。, en: "He was a famous master painter of the twentieth century."}
+      - word: 手法
+        pinyin: shǒufǎ
+        pos: n.
+        en: "technique; method (in art)"
+        example: {zh: 这幅画用了很多古代的手法。, en: "This painting uses many ancient techniques."}
+      - word: 模仿
+        pinyin: mófǎng
+        pos: v.
+        en: "to imitate; to copy"
+        example: {zh: 学书法要先模仿古人的字。, en: "To learn calligraphy you first imitate the writing of past masters."}
+      - word: 收藏
+        pinyin: shōucáng
+        pos: v./n.
+        en: "to collect; collection"
+        example: {zh: 这家博物馆收藏了很多古代的字画。, en: "This museum has a large collection of old calligraphy and paintings."}
+      - word: 工艺
+        pinyin: gōngyì
+        pos: n.
+        en: "craft; technique (of making)"
+        example: {zh: 做宣纸的工艺很复杂。, en: "The craft of making Xuan paper is very complex."}
+      - word: 展示
+        pinyin: zhǎnshì
+        pos: v.
+        en: "to display; to show"
+        example: {zh: 展览展示了五十多幅古代的画。, en: "The exhibition displays more than fifty old paintings."}
+      - word: 文艺
+        pinyin: wényì
+        pos: n.
+        en: "literature and art; the arts"
+        example: {zh: 她特别喜欢文艺，常常去看展览和演出。, en: "She loves the arts and often goes to exhibitions and performances."}
+      - word: 古典
+        pinyin: gǔdiǎn
+        pos: adj.
+        en: classical
+        example: {zh: 他喜欢听古典音乐。, en: "He likes listening to classical music."}
+      - word: 经典
+        pinyin: jīngdiǎn
+        pos: n./adj.
+        en: "classic; classical work"
+        example: {zh: 这是一部经典的电影，我看了三遍。, en: "This is a classic film: I've seen it three times."}
+      - word: 典型
+        pinyin: diǎnxíng
+        pos: adj./n.
+        en: "typical; typical example"
+        example: {zh: 这是一幅典型的宋代山水画。, en: "This is a typical Song landscape painting."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[书法, calligraphy], [毛笔, "writing brush"], [大师, master], [收藏, "to collect"], [经典, classic]]
+
+  - id: v3
+    title: {zh: 样子和风格, en: "Appearance and style"}
+    words:
+      - word: 风格
+        pinyin: fēnggé
+        pos: n.
+        en: style
+        example: {zh: 每个书法家都有自己的风格。, en: "Every calligrapher has their own style."}
+      - word: 色彩
+        pinyin: sècǎi
+        pos: n.
+        en: "colour; colours"
+        example: {zh: 这幅画的色彩很简单，只有黑和白。, en: "The colours of this painting are simple: only black and white."}
+      - word: 鲜艳
+        pinyin: xiānyàn
+        pos: adj.
+        en: "bright; colourful"
+        example: {zh: 这幅画的颜色特别鲜艳。, en: "This painting is very brightly coloured."}
+      - word: 图案
+        pinyin: tú'àn
+        pos: n.
+        en: "pattern; design"
+        example: {zh: 衣服上有很漂亮的花的图案。, en: "The clothes have a beautiful flower pattern."}
+      - word: 模糊
+        pinyin: móhu
+        pos: adj.
+        en: "blurred; vague"
+        example: {zh: 后面的山画得有点儿模糊，好像在云里。, en: "The mountains at the back are painted a little blurred, as if in cloud."}
+      - word: 层次
+        pinyin: céngcì
+        pos: n.
+        en: "layers; gradation"
+        example: {zh: 只用黑色的墨，也能画出很多层次。, en: "With only black ink you can still paint many layers of tone."}
+      - word: 平衡
+        pinyin: pínghéng
+        pos: n./adj.
+        en: "balance; balanced"
+        example: {zh: 这个字左边大，右边小，看上去不太平衡。, en: "This character is big on the left and small on the right, so it looks unbalanced."}
+      - word: 造型
+        pinyin: zàoxíng
+        pos: n.
+        en: "shape; design; form"
+        example: {zh: 这个杯子的造型很特别。, en: "This cup has a very unusual shape."}
+      - word: 细节
+        pinyin: xìjié
+        pos: n.
+        en: detail
+        example: {zh: 你认真看看画里的细节，桥上还有一个人。, en: "Look closely at the details: there is someone on the bridge."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[风格, style], [色彩, colour], [层次, "layers; gradation"], [细节, detail], [造型, shape]]
+
+  - id: v4
+    title: {zh: 欣赏和评价, en: "Appreciating and judging"}
+    words:
+      - word: 欣赏
+        pinyin: xīnshǎng
+        pos: v.
+        en: "to appreciate; to enjoy; to admire"
+        example: {zh: 欣赏国画，要慢慢地看。, en: "To appreciate a Chinese painting, you have to look slowly."}
+      - word: 描写
+        pinyin: miáoxiě
+        pos: v.
+        en: "to describe; to depict"
+        example: {zh: 这首诗描写了西湖春天的景色。, en: "This poem describes the West Lake in spring."}
+      - word: 形容
+        pinyin: xíngróng
+        pos: v.
+        en: "to describe; to characterise"
+        example: {zh: 我不会形容这幅画，只觉得很美。, en: "I can't describe this painting; I just find it beautiful."}
+      - word: 想象
+        pinyin: xiǎngxiàng
+        pos: v./n.
+        en: "to imagine; imagination"
+        example: {zh: 看着这幅画，你可以想象自己走在山里。, en: "Looking at this painting, you can imagine yourself walking in the mountains."}
+      - word: 创意
+        pinyin: chuàngyì
+        pos: n.
+        en: "creative idea; creativity"
+        example: {zh: 这个设计很有创意。, en: "This design is very creative."}
+      - word: 独特
+        pinyin: dútè
+        pos: adj.
+        en: "unique; distinctive"
+        example: {zh: 他的字有一种独特的风格。, en: "His writing has a distinctive style."}
+      - word: 精美
+        pinyin: jīngměi
+        pos: adj.
+        en: "exquisite; fine"
+        example: {zh: 这本书做得非常精美。, en: "This book is exquisitely made."}
+      - word: 优美
+        pinyin: yōuměi
+        pos: adj.
+        en: "graceful; beautiful"
+        example: {zh: 她的字写得很优美。, en: "Her handwriting is graceful."}
+      - word: 细致
+        pinyin: xìzhì
+        pos: adj.
+        en: "careful; meticulous; fine"
+        example: {zh: 这幅花鸟画画得非常细致，连鸟的眼睛都看得清楚。, en: "This bird-and-flower painting is so meticulous you can even see the birds' eyes clearly."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[欣赏, "to appreciate"], [独特, unique], [精美, exquisite], [优美, graceful], [创意, "creative idea"]]
+
+recognition:
+  - {word: 诗, pinyin: shī, en: "poem; poetry", text: r2}
+  - {word: 首, pinyin: shǒu, en: "(measure word for poems and songs)", text: r3}
+  - {word: 古人, pinyin: gǔrén, en: "people of the past; the ancients", text: r1}
+  - {word: 后人, pinyin: hòurén, en: "later generations", text: r1}
+  - {word: 甲骨文, pinyin: jiǎgǔwén, en: "oracle-bone script", text: r1}
+  - {word: 金文, pinyin: jīnwén, en: "bronze inscriptions", text: r1}
+  - {word: 篆书, pinyin: zhuànshū, en: "seal script", text: r1}
+  - {word: 隶书, pinyin: lìshū, en: "clerical script", text: r1}
+  - {word: 楷书, pinyin: kǎishū, en: "standard (regular) script", text: r1}
+  - {word: 行书, pinyin: xíngshū, en: "running script", text: r1}
+  - {word: 草书, pinyin: cǎoshū, en: "cursive script", text: r1}
+  - {word: 碑, pinyin: bēi, en: "stone tablet; stele", text: r1}
+  - {word: 拓片, pinyin: tàpiàn, en: "rubbing (of an inscription)", text: r1}
+  - {word: 笔画, pinyin: bǐhuà, en: "stroke (of a character)", text: r1}
+  - {word: 偏旁, pinyin: piānpáng, en: "component of a character", text: r1}
+  - {word: 部首, pinyin: bùshǒu, en: "radical (of a character)", text: r1}
+  - {word: 象形, pinyin: xiàngxíng, en: "pictographic", text: r1}
+  - {word: 形声字, pinyin: xíngshēngzì, en: "phonetic-semantic character", text: r1}
+  - {word: 简化字, pinyin: jiǎnhuàzì, en: "simplified character", text: r1}
+  - {word: 繁体字, pinyin: fántǐzì, en: "traditional character", text: r1}
+  - {word: 书圣, pinyin: shūshèng, en: "'sage of calligraphy' (Wang Xizhi)", text: r2}
+  - {word: 书法家, pinyin: shūfǎjiā, en: "calligrapher", text: r2}
+  - {word: 墨迹, pinyin: mòjì, en: "ink marks; original handwriting", text: r2}
+  - {word: 临摹, pinyin: línmó, en: "to copy (a model of calligraphy or painting)", text: r2}
+  - {word: 笔法, pinyin: bǐfǎ, en: "brushwork", text: r2}
+  - {word: 墨, pinyin: mò, en: "ink; inkstick", text: r2}
+  - {word: 山水画, pinyin: shānshuǐhuà, en: "landscape painting", text: r3}
+  - {word: 国画, pinyin: guóhuà, en: "Chinese painting", text: r3}
+  - {word: 水墨, pinyin: shuǐmò, en: "ink wash", text: r3}
+  - {word: 工笔, pinyin: gōngbǐ, en: "fine-brush (detailed) painting", text: r3}
+  - {word: 写意, pinyin: xiěyì, en: "freehand (expressive) painting", text: r3}
+  - {word: 构图, pinyin: gòutú, en: "composition (of a picture)", text: r3}
+  - {word: 留白, pinyin: liúbái, en: "empty space (in a painting)", text: r3}
+  - {word: 意境, pinyin: yìjìng, en: "mood; artistic conception", text: r3}
+  - {word: 线条, pinyin: xiàntiáo, en: "line (in art)", text: r3}
+  - {word: 文人画, pinyin: wénrénhuà, en: "literati painting", text: r3}
+  - {word: 题字, pinyin: tízì, en: "inscription; to write an inscription", text: r3}
+  - {word: 落款, pinyin: luòkuǎn, en: "signature and seal on a work", text: r3}
+  - {word: 印章, pinyin: yìnzhāng, en: "seal; stamp", text: r3}
+  - {word: 文房四宝, pinyin: wénfáng sì bǎo, en: "the four treasures of the study", text: x1}
+  - {word: 宣纸, pinyin: xuānzhǐ, en: "Xuan paper (for calligraphy and painting)", text: x1}
+  - {word: 砚台, pinyin: yàntai, en: "inkstone", text: x1}
+  - {word: 笔墨, pinyin: bǐmò, en: "brush and ink; writing", text: x1}
+  - {word: 装裱, pinyin: zhuāngbiǎo, en: "to mount (a painting or calligraphy)", text: x1}
+  - {word: 卷轴, pinyin: juànzhóu, en: "scroll", text: x1}

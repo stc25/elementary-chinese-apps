@@ -1,0 +1,121 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 我的高考这一年, en: "My gaokao year"}
+    audio: l1.mp3
+    lines:
+      - {speaker: yeqing, zh: 大家好，欢迎收听《叶晴聊文化》。今天的客人是十八岁的林佳，她上个星期刚参加完高考。林佳，你好！现在心情怎么样？}
+      - {speaker: linjia, zh: 叶晴姐好！现在终于可以睡个好觉了。说实话，考完的那天下午，我走出考场，觉得像做了一个很长的梦。}
+      - {speaker: yeqing, zh: 高三这一年，你每天是怎么过的？}
+      - {speaker: linjia, zh: 早上六点起床，七点上课，晚上还有晚自习，十点半才回家。周末也要上课，一个月只休息一天。大部分时间都在做题、考试、看试卷。}
+      - {speaker: yeqing, zh: 听说你上的是一所重点学校？}
+      - {speaker: linjia, zh: 对。为了让我上好的小学和中学，我爸妈很早就买了学区房，房子又小又贵。小时候，我周末要上好几个课外班：英语、数学、钢琴。现在网上有个词叫“鸡娃”，说的就是这样的父母。}
+      - {speaker: yeqing, zh: 2021年开始实行“双减”政策以后，情况有变化吗？}
+      - {speaker: linjia, zh: 有一些变化。我妹妹今年上小学四年级，作业少多了，学校也不让老师周末补课，校外的课外班也少了。不过，很多家长还是很着急，怕孩子落后。大家都在拼，这就是大家说的“内卷”吧。}
+      - {speaker: yeqing, zh: 你觉得这一年值得吗？}
+      - {speaker: linjia, zh: 尽管很辛苦，但我觉得是值得的。我学会了怎么安排时间，也知道了自己能坚持多久。不过，如果可以重新选择，我希望学校不是只看分数，而是也给我们一些时间做自己喜欢的事，比如读小说、运动。}
+      - {speaker: yeqing, zh: 下一步打算报考什么专业呢？}
+      - {speaker: linjia, zh: 我对心理学特别感兴趣，想报考师范大学的心理学专业，以后当一名老师，帮助像我这样有压力的学生。}
+    glosses:
+      - [心情, xīnqíng, "mood; feelings"]
+      - [终于, zhōngyú, "at last; finally"]
+      - [梦, mèng, "dream"]
+      - [高三, gāosān, "final year of senior high school"]
+      - [晚自习, wǎnzìxí, "evening study period (at school)"]
+      - [钢琴, gāngqín, "piano"]
+      - [政策, zhèngcè, "policy"]
+      - [补课, bǔkè, "to give or take extra classes"]
+      - [校外, xiàowài, "outside school"]
+      - [家长, jiāzhǎng, "parent(s) (of a pupil)"]
+      - [落后, luòhòu, "to fall behind"]
+      - [拼, pīn, "to go all out; to struggle hard"]
+      - [安排, ānpái, "to arrange; to plan"]
+      - [坚持, jiānchí, "to keep going"]
+      - [专业, zhuānyè, "subject; major"]
+      - [心理学, xīnlǐxué, "psychology"]
+      - [师范大学, shīfàn dàxué, "teacher-training university"]
+    checked: [聊, 那天, 不值得, 下午, 失望, 叶晴姐, 学会, 感兴趣, 爸妈, 着急, 睡个好觉, 说实话, 辛苦, 选择]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "How did Lin Jia feel when she walked out of the last exam?"}
+        options: [像做了一个很长的梦, 非常紧张, 很失望]
+        answer: 0
+      - id: l1-q2
+        type: true_false
+        statement: {zh: 高三的时候，林佳周末一般不用上课。}
+        answer: false
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "Why did her parents buy a flat in a school catchment area?"}
+        options: [为了让她上好的小学和中学, 因为那里的房子很便宜, 为了离爸爸的公司近一点儿]
+        answer: 0
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "According to Lin Jia, what has changed since the 双减 policy?"}
+        options: [小学生的作业少了，课外班也少了, 高考的科目少了, 家长都不着急了]
+        answer: 0
+      - id: l1-q5
+        type: true_false
+        statement: {zh: 林佳觉得高三这一年完全不值得。}
+        answer: false
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {en: "What does Lin Jia want to do in the future?"}
+        options: [学心理学，以后当老师, 出国读书, 当医生]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 方博士讲科举, en: "Dr Fang on the imperial examinations"}
+    audio: l2.mp3
+    lines:
+      - {speaker: fang, zh: 同学们好！今天我们简单地讲一讲中国古代的科举制度。}
+      - {speaker: fang, zh: 科举从隋朝开始，到1905年结束，一共存在了一千三百多年。在科举以前，做官主要靠出身和别人推荐，普通人家的孩子很难有机会。科举的目的，是按照考试成绩选择官员，以便国家得到真正有学问的人才。}
+      - {speaker: fang, zh: 考试的科目在不同的朝代有变化，但是最主要的内容一直是儒家的经典。到了明清时候，考试的文章必须用八股文的格式写。考生不仅要背很多书，而且要会写这种非常死板的文章。}
+      - {speaker: fang, zh: 中国人常说“十年寒窗”。很多读书人从小开始读书，一考就是几十年。考上了，就有了功名，全家人的生活都会改变；考不上，可能一辈子都很穷。}
+      - {speaker: fang, zh: 对于科举，学者们的评价并不一样。一方面，它比较公平，给了普通人改变命运的机会，也让中国各地的读书人有了共同的文化。有学者认为，十九世纪英国建立文官考试制度的时候，也参考了中国的科举。另一方面，考试的内容太窄，读书人只为考试而读书，以致不太关心科学和实际的问题。到了清朝末年，很多人认为科举已经不能适应新的时代，所以它在1905年被废除了。}
+      - {speaker: fang, zh: 今天的高考当然跟科举很不一样。不过，你们可以想一想：重视考试的传统，对今天的中国社会还有什么影响？下次课我们来讨论这个问题。}
+    glosses:
+      - [古代, gǔdài, "ancient times"]
+      - [制度, zhìdù, "system"]
+      - [推荐, tuījiàn, "to recommend"]
+      - [官员, guānyuán, "official"]
+      - [人才, réncái, "talented people"]
+      - [朝代, cháodài, "dynasty"]
+      - [儒家, Rújiā, "Confucianism; Confucian"]
+      - [经典, jīngdiǎn, "classic (text)"]
+      - [格式, géshi, "form; format"]
+      - [死板, sǐbǎn, "rigid; inflexible"]
+      - [评价, píngjià, "assessment; evaluation"]
+      - [共同, gòngtóng, "common; shared"]
+      - [世纪, shìjì, "century"]
+      - [建立, jiànlì, "to set up"]
+      - [文官, wénguān, "civil servant"]
+      - [参考, cānkǎo, "to refer to; to draw on"]
+      - [窄, zhǎi, "narrow"]
+      - [科学, kēxué, "science"]
+      - [末年, mònián, "last years (of a dynasty)"]
+      - [适应, shìyìng, "to adapt to; to suit"]
+      - [废除, fèichú, "to abolish"]
+      - [讨论, tǎolùn, "to discuss"]
+    checked: [普通人, 传统, 出身, 一千三百多年, 学问, 做官, 普通人家, 有机会, 穷, 而, 选择, 都会]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "What was the purpose of the imperial examination?"}
+        options: [按照考试成绩选择官员, 让读书人有更多时间学习, 选择最好的老师]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 科举考试的内容主要是科学。}
+        answer: false
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "Which of these does Dr Fang give as a weakness of the imperial examination?"}
+        options: [考试的内容太窄, 普通人不能参加, 考试的时间太短]
+        answer: 0
+      - id: l2-q4
+        type: true_false
+        statement: {zh: 方博士说，有学者认为英国的文官考试参考了科举。}
+        answer: true

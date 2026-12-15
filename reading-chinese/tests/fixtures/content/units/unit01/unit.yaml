@@ -1,0 +1,18 @@
+unit: 1
+title: {zh: 公共文字, en: "Public texts"}
+hero: {image: unit01.jpg, alt: "A university noticeboard and a red banner over a street."}
+
+can_do:
+  - {id: cd1, en: "I can understand common signs and prohibitions."}
+  - {id: cd2, en: "I can find the key information in a short notice."}
+  - {id: cd3, en: "I can understand what a slogan banner asks people to do."}
+
+intro:
+  id: in
+  genre: "Signs, notices and slogan banners"
+  theme: "Daily life in a Chinese city and on campus"
+  skill: "Recognising set formulas; scanning a notice"
+  overview: |
+    Test fixture. The theme is 「公共文字」: texts you meet in public places.
+  questions:
+    - {en: "What do public notices have in common?"}

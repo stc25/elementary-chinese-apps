@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, exercise %}
+{% block title %}Unit {{ n }} reading skill{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/exercises.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Reading skill</span> How to read it</h1>
+<p class="lead">A strategy to use on this unit's texts, and on texts of your own. Read the explanation, then
+  try it on the short practice texts before you go on to the unit's texts.</p>
+
+<nav class="toc" aria-label="Skills">
+  <ol>
+    {% for p in points %}<li><a href="#s-{{ p.code or loop.index }}"><span lang="zh-Hans">{{ p.title.zh | script }}</span></a></li>{% endfor %}
+  </ol>
+</nav>
+
+{% for p in points %}
+<section class="unit-section" id="s-{{ p.code or loop.index }}" aria-labelledby="s-{{ p.code or loop.index }}-title">
+  <h2 id="s-{{ p.code or loop.index }}-title">{{ p.title.en | zh(p.pinyin_overrides) }}
+</h2>
+  {% if p.structure %}<p class="structure">{{ p.structure | zh(p.pinyin_overrides) }}</p>{% endif %}
+  <div class="prose">{{ p.explanation | rich(p.pinyin_overrides) }}</div>
+  {% if p.examples %}
+  <h3>Examples</h3>
+  <ul class="examples">
+    {% for e in p.examples %}
+    <li><p class="examples__zh">{{ e.zh | zh(p.pinyin_overrides) }}</p><p class="examples__en small">{{ e.en }}</p></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% if p.exercises %}
+  <h3>Practice</h3>
+  {% for ex in p.exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+  {% endif %}
+</section>
+{% endfor %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

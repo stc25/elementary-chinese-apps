@@ -1,0 +1,401 @@
+# Unit 6 vocabulary: 60 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 交通工具, en: "Getting around"}
+    words:
+      - word: 高铁
+        pinyin: gāotiě
+        pos: n.
+        en: high-speed rail
+        example: {zh: 坐高铁从上海到杭州只要一个小时左右。, en: "By high-speed train it only takes about an hour from Shanghai to Hangzhou."}
+      - word: 列车
+        pinyin: lièchē
+        pos: n.
+        en: train
+        example: {zh: 本次列车开往上海。, en: "This train is going to Shanghai."}
+      - word: 长途
+        pinyin: chángtú
+        pos: adj.
+        en: long-distance
+        example: {zh: 坐长途汽车比坐高铁便宜，但是慢多了。, en: "Long-distance coaches are cheaper than high-speed trains, but much slower."}
+      - word: 大巴
+        pinyin: dàbā
+        pos: n.
+        en: coach, large bus
+        example: {zh: 机场有大巴到市中心。, en: "There's a coach from the airport to the city centre."}
+      - word: 乘坐
+        pinyin: chéngzuò
+        pos: v.
+        en: to ride, to travel by (formal)
+        example: {zh: 欢迎乘坐杭州地铁。, en: "Welcome aboard the Hangzhou Metro."}
+      - word: 乘客
+        pinyin: chéngkè
+        pos: n.
+        en: passenger
+        example: {zh: 早上八点，地铁里的乘客特别多。, en: "At eight in the morning there are lots of passengers on the metro."}
+      - word: 驾驶
+        pinyin: jiàshǐ
+        pos: v.
+        en: to drive (a vehicle; formal)
+        example: {zh: 外国人在中国驾驶汽车，手续比较多。, en: "For foreigners, driving a car in China involves quite a lot of paperwork."}
+      - word: 电动车
+        pinyin: diàndòngchē
+        pos: n.
+        en: electric scooter, e-bike
+        example: {zh: 很多人骑电动车上班。, en: "Lots of people go to work on e-bikes."}
+      - word: 步行
+        pinyin: bùxíng
+        pos: v.
+        en: to go on foot, to walk
+        example: {zh: 从地铁站步行到学校，只要五分钟。, en: "It's only five minutes' walk from the metro station to the university."}
+      - word: 共享单车
+        pinyin: gòngxiǎng dānchē
+        pos: n.
+        en: shared bike, dockless hire bike
+        example: {zh: 有了手机，就可以骑共享单车，非常方便。, en: "With a phone you can ride a shared bike; it's very convenient."}
+      - word: 网约车
+        pinyin: wǎngyuēchē
+        pos: n.
+        en: ride-hailing car
+        example: {zh: 晚上地铁停了，我们只好叫网约车。, en: "The metro had stopped for the night, so we had to call a ride-hailing car."}
+      - word: 导航
+        pinyin: dǎoháng
+        pos: n./v.
+        en: navigation (app); to navigate
+        example: {zh: 用手机导航，就不会走错路了。, en: "If you use navigation on your phone, you won't go the wrong way."}
+      - word: 换乘
+        pinyin: huànchéng
+        pos: v.
+        en: to change (lines, trains)
+        example: {zh: 去西湖，要在武林广场站换乘一号线。, en: "To go to West Lake, change to Line 1 at Wulin Square."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [高铁, "high-speed rail"]
+          - [乘客, "passenger"]
+          - [步行, "to go on foot"]
+          - [网约车, "ride-hailing car"]
+          - [导航, "navigation"]
+          - [换乘, "to change lines"]
+      - id: v1-g1
+        type: gap_fill
+        text: "去西湖，要在武林广场站{1}一号线。出了地铁站，再{2}五分钟就到了。"
+        answers: {1: [换乘, 换], 2: [步行, 走]}
+        word_bank: [换乘, 步行, 驾驶, 乘客]
+
+  - id: v2
+    title: {zh: 方向和地方, en: "Directions and places"}
+    words:
+      - word: 堵车
+        pinyin: dǔchē
+        pos: v.
+        en: to be stuck in traffic; traffic jam
+        example: {zh: 早上这条路经常堵车。, en: "This road is often jammed in the morning."}
+      - word: 转弯
+        pinyin: zhuǎnwān
+        pos: v.
+        en: to turn (a corner)
+        example: {zh: 到了前面的路口往左转弯。, en: "Turn left at the junction ahead."}
+      - word: 距离
+        pinyin: jùlí
+        pos: n./v.
+        en: distance; to be at a distance from
+        example: {zh: 小区距离地铁站只有五百米。, en: "The estate is only 500 metres from the metro station."}
+      - word: 两边
+        pinyin: liǎngbiān
+        pos: n.
+        en: both sides
+        example: {zh: 运河两边都是公园。, en: "There are parks on both sides of the canal."}
+      - word: 一带
+        pinyin: yídài
+        pos: n.
+        en: area, around (a place)
+        example: {zh: 拱宸桥一带有很多老房子。, en: "There are lots of old houses around Gongchen Bridge."}
+      - word: 四周
+        pinyin: sìzhōu
+        pos: n.
+        en: all around, surroundings
+        example: {zh: 小区四周都是高楼。, en: "The estate is surrounded by tall buildings."}
+      - word: 街道
+        pinyin: jiēdào
+        pos: n.
+        en: street; neighbourhood (administrative area)
+        example: {zh: 老城区的街道不宽，开车不太方便。, en: "The streets in the old town aren't wide, so driving isn't easy."}
+      - word: 胡同儿
+        pinyin: hútòngr
+        pos: n.
+        en: lane, alley (especially in Beijing)
+        example: {zh: 北京的老城区有很多胡同儿。, en: "There are lots of hutongs in Beijing's old city."}
+      - word: 码头
+        pinyin: mǎtou
+        pos: n.
+        en: wharf, pier
+        example: {zh: 以前运河边有很多码头。, en: "There used to be lots of wharves along the canal."}
+      - word: 岸
+        pinyin: àn
+        pos: n.
+        en: bank, shore
+        example: {zh: 坐船从这边的岸到那边，只要两分钟。, en: "By boat it takes only two minutes to cross from this bank to the other."}
+      - word: 江
+        pinyin: jiāng
+        pos: n.
+        en: (large) river
+        example: {zh: 杭州有一条大江，叫钱塘江。, en: "Hangzhou has a big river called the Qiantang."}
+      - word: 区域
+        pinyin: qūyù
+        pos: n.
+        en: area, region, district
+        example: {zh: 这个区域以前都是工厂。, en: "This area used to be all factories."}
+      - word: 地带
+        pinyin: dìdài
+        pos: n.
+        en: zone, belt (of land)
+        example: {zh: 运河两边是一条绿色地带。, en: "Both sides of the canal form a green belt."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [堵车, "traffic jam"]
+          - [转弯, "to turn"]
+          - [距离, "distance"]
+          - [四周, "all around"]
+          - [码头, "wharf"]
+          - [岸, "bank (of a river)"]
+      - id: v2-g1
+        type: gap_fill
+        text: "运北小区{1}地铁站只有五百米，到了路口往左{2}就到了。"
+        answers: {1: [距离, 离], 2: [转弯, 拐, 转]}
+        word_bank: [距离, 转弯, 一带, 堵车]
+
+  - id: v3
+    title: {zh: 城市的变化, en: "A changing city"}
+    words:
+      - word: 扩大
+        pinyin: kuòdà
+        pos: v.
+        en: to expand, to enlarge
+        example: {zh: 这几年，学校扩大了很多。, en: "The university has grown a lot in the last few years."}
+      - word: 扩展
+        pinyin: kuòzhǎn
+        pos: v.
+        en: to extend, to spread out
+        example: {zh: 城市一直在向四周扩展。, en: "The city keeps spreading outwards in all directions."}
+      - word: 规模
+        pinyin: guīmó
+        pos: n.
+        en: scale, size
+        example: {zh: 这个项目的规模不大，但是很有意思。, en: "This project isn't large in scale, but it's very interesting."}
+      - word: 大规模
+        pinyin: dàguīmó
+        pos: adj.
+        en: large-scale
+        example: {zh: 九十年代，杭州开始大规模建设。, en: "In the 1990s, Hangzhou started building on a large scale."}
+      - word: 增多
+        pinyin: zēngduō
+        pos: v.
+        en: to increase (in number)
+        example: {zh: 来杭州旅游的人一年比一年增多。, en: "Each year more tourists come to Hangzhou."}
+      - word: 下降
+        pinyin: xiàjiàng
+        pos: v.
+        en: to fall, to drop
+        example: {zh: 开车的人少了，空气污染也下降了。, en: "Fewer people drive now, and air pollution has fallen too."}
+      - word: 减少
+        pinyin: jiǎnshǎo
+        pos: v.
+        en: to reduce, to decrease
+        example: {zh: 坐地铁可以减少堵车。, en: "Taking the metro can reduce traffic jams."}
+      - word: 改善
+        pinyin: gǎishàn
+        pos: v./n.
+        en: to improve; improvement
+        example: {zh: 老小区的生活条件需要改善。, en: "Living conditions on old estates need to be improved."}
+      - word: 趋势
+        pinyin: qūshì
+        pos: n.
+        en: trend
+        example: {zh: 骑车上班的人越来越多，这是一个新趋势。, en: "More and more people cycle to work; it's a new trend."}
+      - word: 繁荣
+        pinyin: fánróng
+        pos: adj./v.
+        en: prosperous, thriving; to flourish
+        example: {zh: 以前运河边的商业非常繁荣。, en: "Trade along the canal used to be very prosperous."}
+      - word: 污染
+        pinyin: wūrǎn
+        pos: n./v.
+        en: pollution; to pollute
+        example: {zh: 以前运河的污染很大，现在水干净多了。, en: "The canal used to be badly polluted; now the water is much cleaner."}
+      - word: 城市化
+        pinyin: chéngshìhuà
+        pos: n.
+        en: urbanisation
+        example: {zh: 中国的城市化发展得非常快。, en: "Urbanisation in China has happened very fast."}
+      - word: 基础设施
+        pinyin: jīchǔ shèshī
+        pos: n.
+        en: infrastructure
+        example: {zh: 地铁、公路都是城市的基础设施。, en: "Metros and roads are part of a city's infrastructure."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [扩大, "to expand"]
+          - [规模, "scale"]
+          - [下降, "to fall"]
+          - [改善, "to improve"]
+          - [趋势, "trend"]
+          - [污染, "pollution"]
+      - id: v3-g1
+        type: gap_fill
+        text: "坐地铁的人越来越多，堵车{1}了，空气也{2}了。"
+        answers: {1: [减少, 少], 2: [改善, 好多]}
+        word_bank: [减少, 改善, 扩展, 繁荣]
+
+  - id: v4
+    title: {zh: 城市的历史, en: "The city's history"}
+    words:
+      - word: 近代
+        pinyin: jìndài
+        pos: n.
+        en: modern times (in China, roughly 1840–1949)
+        example: {zh: 近代以后，运河慢慢不那么重要了。, en: "In modern times, the canal gradually became less important."}
+      - word: 古老
+        pinyin: gǔlǎo
+        pos: adj.
+        en: ancient, very old
+        example: {zh: 杭州是一座古老又年轻的城市。, en: "Hangzhou is a city that is both ancient and young."}
+      - word: 面貌
+        pinyin: miànmào
+        pos: n.
+        en: appearance, look (of a place)
+        example: {zh: 十年来，这一带的面貌变化很大。, en: "This area has changed its face a great deal in the last ten years."}
+      - word: 景象
+        pinyin: jǐngxiàng
+        pos: n.
+        en: scene, sight
+        example: {zh: 早上的运河边，人来人往，是一片美丽的景象。, en: "In the morning people come and go along the canal: a lovely scene."}
+      - word: 建造
+        pinyin: jiànzào
+        pos: v.
+        en: to build, to construct
+        example: {zh: 这座桥是明朝建造的。, en: "This bridge was built in the Ming dynasty."}
+      - word: 修建
+        pinyin: xiūjiàn
+        pos: v.
+        en: to build (roads, bridges, railways)
+        example: {zh: 城市正在修建新的地铁线。, en: "The city is building new metro lines."}
+      - word: 公元
+        pinyin: gōngyuán
+        pos: n.
+        en: the Common Era (AD)
+        example: {zh: 公元六一〇年，大运河已经连到了杭州。, en: "By AD 610, the Grand Canal had already reached Hangzhou."}
+      - word: 京杭大运河
+        pinyin: Jīng-Háng Dàyùnhé
+        pos: n.
+        en: the Beijing–Hangzhou Grand Canal
+        example: {zh: 京杭大运河北起北京，南到杭州。, en: "The Grand Canal runs from Beijing in the north to Hangzhou in the south."}
+      - word: 西湖
+        pinyin: Xī Hú
+        pos: n.
+        en: West Lake (in Hangzhou)
+        example: {zh: 周末西湖边的游客特别多。, en: "There are lots of visitors around West Lake at weekends."}
+      - word: 连接
+        pinyin: liánjiē
+        pos: v.
+        en: to connect, to link
+        example: {zh: 大运河连接了中国的南方和北方。, en: "The Grand Canal linked southern and northern China."}
+      - word: 流动
+        pinyin: liúdòng
+        pos: v.
+        en: to flow; to move around (people)
+        example: {zh: 运河的水一直在慢慢流动。, en: "The canal water is always slowly flowing."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [古老, "ancient"]
+          - [面貌, "appearance (of a place)"]
+          - [建造, "to build"]
+          - [连接, "to connect"]
+          - [流动, "to flow"]
+          - [近代, "modern times"]
+      - id: v4-g1
+        type: gap_fill
+        text: "大运河{1}了中国的南方和北方。拱宸桥是明朝{2}的。"
+        answers: {1: [连接], 2: [建造, 修建]}
+        word_bank: [连接, 建造, 流动, 面貌]
+
+  - id: v5
+    title: {zh: 速度和数字, en: "Speed and numbers"}
+    words:
+      - word: 倍
+        pinyin: bèi
+        pos: m.
+        en: times, -fold
+        example: {zh: 这条路上的车是以前的三倍。, en: "There are three times as many cars on this road as before."}
+      - word: 平均
+        pinyin: píngjūn
+        pos: adj./v.
+        en: average; on average
+        example: {zh: 我每天平均坐两次地铁。, en: "On average I take the metro twice a day."}
+      - word: 如今
+        pinyin: rújīn
+        pos: n.
+        en: nowadays, now
+        example: {zh: 以前这里是工厂，如今成了公园。, en: "This used to be a factory; now it has become a park."}
+      - word: 逐渐
+        pinyin: zhújiàn
+        pos: adv.
+        en: gradually (step by step)
+        example: {zh: 小区的环境逐渐改善了。, en: "The environment on the estate has gradually improved."}
+      - word: 渐渐
+        pinyin: jiànjiàn
+        pos: adv.
+        en: gradually, little by little
+        example: {zh: 天渐渐黑了，河边的灯都亮了。, en: "It gradually grew dark, and the lights came on along the river."}
+      - word: 迅速
+        pinyin: xùnsù
+        pos: adj.
+        en: rapid, fast
+        example: {zh: 杭州发展得非常迅速。, en: "Hangzhou has developed very rapidly."}
+      - word: 显著
+        pinyin: xiǎnzhù
+        pos: adj.
+        en: marked, notable
+        example: {zh: 运河的环境有了显著的改善。, en: "The canal environment has improved markedly."}
+      - word: 分布
+        pinyin: fēnbù
+        pos: v./n.
+        en: to be distributed, to be spread; distribution
+        example: {zh: 老小区主要分布在运河两边。, en: "The old estates are mainly spread along both sides of the canal."}
+      - word: 随着
+        pinyin: suízhe
+        pos: prep.
+        en: along with, as (something changes)
+        example: {zh: 随着地铁的开通，这一带越来越方便。, en: "With the opening of the metro, this area has become more and more convenient."}
+      - word: 自
+        pinyin: zì
+        pos: prep.
+        en: from, since (formal)
+        example: {zh: 本次列车自北京开往杭州。, en: "This train runs from Beijing to Hangzhou."}
+    exercises:
+      - id: v5-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [倍, "times (-fold)"]
+          - [平均, "average"]
+          - [如今, "nowadays"]
+          - [逐渐, "gradually"]
+          - [迅速, "rapid"]
+          - [分布, "to be spread (over an area)"]
+      - id: v5-g1
+        type: gap_fill
+        text: "杭州发展得非常{1}，{2}已经是一个一千多万人口的大城市了。"
+        answers: {1: [迅速, 快], 2: [如今, 现在]}
+        word_bank: [迅速, 如今, 渐渐, 平均]

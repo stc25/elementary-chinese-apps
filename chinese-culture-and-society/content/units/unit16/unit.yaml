@@ -1,0 +1,44 @@
+unit: 16
+assessment: true
+title: {zh: 回顾, en: "Review"}
+hero: {image: unit16.jpg, alt: "Objects from the course, a teacup, a brush, a terracotta figurine and a poetry book, gathered round a learner's notebook."}
+
+intro:
+  en: |
+    This unit is a **formative assessment**: it helps you see what you can do at the end of the course and
+    what is worth revising. There is no pass mark and no certificate, and nobody else sees your results.
+
+    The texts are new, but their topics come from all fifteen units:
+
+    - **Reading:** four texts: an article, an adapted literary text, an official notice and a forum thread.
+    - **Listening:** three recordings: a lecture extract, an interview and a radio feature.
+    - **Writing:** a summary of the forum thread, with automatic feedback.
+    - **Discussion:** a conversation with Su Wen about a topic of your choice, with automatic feedback.
+    - **Can-do review:** rate yourself against the aims of the course.
+
+    Try to work without the vocabulary lists and grammar notes, and do the tasks in any order. You can still
+    tap a word to see its meaning, as in the units. Your **profile** at the end shows your results by skill
+    and by unit, with links to the units and grammar points worth revising. Your best score for each task
+    counts, so you can come back and try again.
+
+can_do:
+  - id: ca1
+    en: "I can read articles, essays and adapted literary texts on cultural, historical and social topics, follow the line of argument and tell fact from opinion."
+    units: [3, 6, 7, 10, 11, 14]
+    skills: [reading]
+  - id: ca2
+    en: "I can follow short lectures, radio features and interviews in clear standard Mandarin and pick out the main points and key details."
+    units: [1, 2, 7, 9, 13]
+    skills: [listening]
+  - id: ca3
+    en: "I can summarise a text, write short reading notes and reviews, and give an opinion with reasons in connected sentences."
+    units: [10, 12, 13, 15]
+    skills: [writing]
+  - id: ca4
+    en: "I can discuss a familiar cultural topic, compare China with other countries, and ask and answer follow-up questions."
+    units: [2, 4, 6, 12, 14, 15]
+    skills: [speaking]
+  - id: ca5
+    en: "I can recognise common classical words in set phrases and famous quotations, and understand a short quotation with a modern Chinese gloss."
+    units: [6, 7, 9, 10]
+    skills: [reading]

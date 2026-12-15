@@ -1,0 +1,112 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 运河边的杭州, en: "Hangzhou on the Grand Canal"}
+    lines:
+      - zh: 杭州是一座古老的城市，也是京杭大运河的南端。京杭大运河北起北京，南到杭州，全长一千七百多公里，是世界上最长的运河。早在公元七世纪初，大运河就已经连接了中国的南方和北方。
+      - zh: 古代，大量的粮食和货物通过运河运到北方。运河两岸建起了很多码头，拱宸桥一带非常繁荣。
+      - zh: 近代以后，随着铁路和公路的发展，运河逐渐不那么重要了。二十世纪八十年代，运河的污染很大，两岸的老房子也越来越破旧。
+      - zh: 自两千年以来，杭州开始大规模治理运河。如今，运河的水质有了显著的改善，两岸修建了十几公里的步行道和公园。二〇一四年，中国大运河成为世界文化遗产。
+      - zh: 杭州的城市面貌也发生了很大的变化。两千年，杭州的人口不到七百万；如今已经超过一千二百万，增加了将近一倍。地铁二〇一二年才开通，现在已经有十几条线。
+      - zh: 不过，城市迅速扩展，也带来了一些问题，比如堵车、房价上涨，还有运河边的老小区。这些小区大多建于二十世纪八十年代，在一些小区里，三分之一以上的居民超过六十岁。怎样改善这些小区的居住条件，是城市面临的新问题。
+    glosses:
+      - [南端, nánduān, southern end]
+      - [两岸, liǎng'àn, both banks]
+      - [遗产, yíchǎn, heritage]
+      - [全长, quáncháng, total length]
+      - [公里, gōnglǐ, kilometre]
+      - [世纪, shìjì, century]
+      - [古代, gǔdài, ancient times]
+      - [大量, dàliàng, large quantities of]
+      - [粮食, liángshi, grain; food]
+      - [货物, huòwù, goods]
+      - [运, yùn, to transport]
+      - [铁路, tiělù, railway]
+      - [年代, niándài, decade]
+      - [破旧, pòjiù, old and shabby]
+      - [治理, zhìlǐ, to clean up; to manage]
+      - [水质, shuǐzhì, water quality]
+      - [世界文化遗产, shìjiè wénhuà yíchǎn, World Heritage Site]
+      - [人口, rénkǒu, population]
+      - [超过, chāoguò, to exceed]
+      - [将近, jiāngjìn, nearly]
+      - [房价, fángjià, house prices]
+      - [上涨, shàngzhǎng, to rise]
+      - [大多, dàduō, mostly]
+      - [建于, jiàn yú, built in]
+      - [面临, miànlín, to face]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "How long is the Beijing–Hangzhou Grand Canal?"}
+        options: [一千七百多公里, 七百多公里, 一千二百多公里]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 公元七世纪初，大运河已经连接了南方和北方。}
+        answer: true
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "Why did the canal become less important in modern times?"}
+        options: [铁路和公路发展了, 运河的水太脏了, 码头太少了]
+        answer: 0
+      - id: r1-q4
+        type: true_false
+        statement: {zh: 自两千年以来，杭州的人口增加了两倍。}
+        answer: false
+        explanation: {en: "It rose from under 7 million to over 12 million: 增加了将近一倍, nearly doubled."}
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "Which problem of rapid growth does the article NOT mention?"}
+        options: [空气污染, 堵车, 房价上涨]
+        answer: 0
+      - id: r1-q6
+        type: true_false
+        statement: {zh: 在一些老小区里，三分之一以上的居民超过六十岁。}
+        answer: true
+
+  - id: r2
+    kind: article
+    title: {zh: 在杭州怎么出行, en: "Getting around Hangzhou"}
+    lines:
+      - zh: 地铁：最快、最准时，不会堵车。用支付宝或者微信扫码就能进站。高峰时间（早上七点半到九点，下午五点到七点）乘客很多。
+      - zh: 公交车：线路多，票价便宜，一般两块钱。不过高峰时间经常堵车。
+      - zh: 共享单车：适合三公里以内的短距离。在路边扫码就能骑，价格很便宜。用完请停在指定的地方。
+      - zh: 网约车：用手机叫车，导航会告诉司机怎么走。晚上地铁停了以后，网约车是最好的选择。
+      - zh: 步行：西湖和运河边都有很好的步行道。只有自己走一走，才能真正认识这座城市。
+    glosses:
+      - [出行, chūxíng, to get around; travel]
+      - [扫码, sǎomǎ, to scan a QR code]
+      - [进站, jìn zhàn, to enter the station]
+      - [高峰, gāofēng, peak; rush (hour)]
+      - [线路, xiànlù, route]
+      - [票价, piàojià, fare]
+      - [适合, shìhé, to be suitable for]
+      - [公里, gōnglǐ, kilometre]
+      - [指定, zhǐdìng, designated]
+      - [选择, xuǎnzé, choice]
+      - [步行道, bùxíngdào, footpath]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "Which is the most reliable way to avoid traffic jams?"}
+        options: [地铁, 公交车, 网约车]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 坐公交车一般要两块钱。}
+        answer: true
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "What are shared bikes best for?"}
+        options: [三公里以内的短距离, 晚上回家, 去机场]
+        answer: 0
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "What is recommended when the metro has stopped for the night?"}
+        options: [网约车, 共享单车, 公交车]
+        answer: 0
+      - id: r2-q5
+        type: true_false
+        statement: {zh: 下午三点到五点是地铁的高峰时间。}
+        answer: false

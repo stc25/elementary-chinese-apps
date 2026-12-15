@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, text_lines, script_note, glossary, exercise %}
+{% block title %}Unit {{ n }} extensive reading{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/exercises.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Extensive reading</span> Read for the gist</h1>
+<p class="lead">A longer text to read at a steady pace. Don't stop at every new word: read for the main points,
+  and tap a word only when you need it to follow the text. If you like, time yourself: start the timer, read
+  the text once, and stop it when you reach the end.</p>
+
+{% for text in texts %}
+{% set trad = text.script == "trad" %}
+{% set best = speeds.get(text.id) %}
+<section class="unit-section{% if trad %} as-trad{% endif %}" id="{{ text.id }}" aria-labelledby="{{ text.id }}-title">
+  <h2 id="{{ text.id }}-title"><span lang="zh-Hans">{{ text.title.zh | script(trad) }}</span> · {{ text.title.en }}</h2>
+  {% if text.genre %}<p class="text-genre small">{{ text.genre }}</p>{% endif %}
+  <div class="card timer" data-timer="{{ text.id }}" data-speed-url="{{ url_for('main.speed', n=n, text_id=text.id) }}"
+       data-chars="{{ lengths[text.id] }}">
+    <p class="timer__info">{{ lengths[text.id] }} characters.
+      {% if best %}Your last time: <strong>{{ best.cpm }} characters a minute</strong>.{% endif %}</p>
+    <div class="exercise__actions">
+      <button type="button" class="button" data-timer-start>Start the timer</button>
+      <button type="button" class="button" data-timer-stop hidden>I've finished reading</button>
+    </div>
+    <p class="timer__clock" data-timer-clock aria-live="off" hidden></p>
+    <p class="llm-status" data-timer-status role="status"></p>
+  </div>
+  {{ script_note(text) }}
+  <article class="card text-card text-card--{{ text.kind }}">
+    {{ text_lines(text, url_for('main.gloss', n=n)) }}
+    {{ glossary(text.glosses, trad=trad) }}
+  </article>
+  <div class="timer-end">
+    <button type="button" class="button" data-timer-stop data-timer-for="{{ text.id }}" hidden>I've finished reading</button>
+  </div>
+  {% if text.exercises %}
+  <h3>After reading</h3>
+  {% for ex in text.exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+  {% endif %}
+</section>
+{% endfor %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

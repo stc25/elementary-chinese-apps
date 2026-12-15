@@ -1,0 +1,35 @@
+unit: 6
+title: {zh: 长句分析, en: "Long sentences: business and the economy"}
+hero:
+  image: unit06.jpg
+  alt: "Tea pickers on terraced hillsides in the mist, with a delivery van and boxes by a packing shed on the road below."
+
+can_do:
+  - {id: cd1, en: "I can follow a business news article, a company profile or an article on the economy and find the main facts and figures."}
+  - {id: cd2, en: "I can break down a long sentence: find its subject and main verb, and see where a long phrase before 的 begins and ends."}
+  - {id: cd3, en: "I can read long noun phrases (对⋯⋯的⋯⋯, 的发展) and the frames 在⋯⋯下/中 and 随着⋯⋯."}
+  - {id: cd4, en: "I can give the gist of a long Chinese sentence in clear English."}
+
+intro:
+  id: in
+  genre: "Business news, company profiles, articles on the economy"
+  theme: "The economy and technology: new energy vehicles, start-ups, e-commerce"
+  skill: "Breaking down long sentences"
+  overview: |
+    From this unit on, the texts are longer, and so are the sentences. Business and economic writing
+    packs a great deal into one sentence: a long description before the noun, several phrases before
+    the verb, and nouns made from verbs (「的发展」, 「的提高」). A sentence of fifty or sixty characters
+    is normal.
+
+    The good news is that a long sentence still has a short **core**: a subject, a verb and usually an
+    object. Everything else hangs on those three. The skill of this unit is to find the core first and
+    then to add the rest back piece by piece. Two questions do most of the work: **where is the main
+    verb?** and **where does the phrase before 的 begin?**
+
+    The texts are about China's economy and technology: a battery maker in the course's fictional city
+    of Linjiang, a Hangzhou start-up that builds machines for tea gardens, the digital economy, and, in
+    the long text, a tea village that has started selling online.
+  questions:
+    - {en: "How do you find the main verb of a sentence that has several verbs in it?"}
+    - {en: "In 「一家专门为茶农研发机器人的初创企业」, what is the head noun, and where does its description begin?"}
+    - {en: "What does 「随着⋯⋯」 tell you about the rest of the sentence?"}

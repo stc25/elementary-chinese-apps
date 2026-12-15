@@ -1,0 +1,174 @@
+points:
+  - code: 四36
+    title: {zh: 多项定语, en: "Several descriptions before a noun"}
+    structure: whose + this/that + number-measure + phrase 的 + adjective + noun
+    checked: [着眼, 镜, 几乎, 定语, 那, 位, 戴, 着, 眼镜, 白头发, 头发, 高个子, 个子, 老人, 校长, 条, 漂亮, 红, 围巾, 几条, 自动化, 生产线, 新, 三条, 公司, 那家, 家, 年轻, 电动汽车, 刚, 白色, 长, 衬衫, 两件, 放在, 哪里]
+    explanation: |
+      When several words describe one noun, Chinese puts them **all before** it, in a fairly fixed order.
+      From the outside in:
+
+      | 1 whose | 2 this/that | 3 number + measure | 4 phrase + 的 | 5 adjective / noun (no 的) | head |
+      |---|---|---|---|---|---|
+      | 公司的 | | 三条 | 刚建好的 | 自动化 | 生产线 |
+      | | 那位 | | 戴着眼镜的 | 白头发高个子 | 老人 |
+      | 我 | 那 | 两件 | | 白色长 | 衬衫 |
+
+      Two things help when reading:
+
+      - The words **closest to the noun** (column 5) are the most permanent qualities and often form a
+        compound with it: 「自动化生产线」, 「电动汽车」, 「龙头企业」.
+      - A **number and measure word** (column 3) usually marks where a long description begins, and the
+        measure word tells you what kind of noun is coming: 「一家⋯⋯」 a company, 「一位⋯⋯」 a person,
+        「一条⋯⋯」 a line or a road.
+    examples:
+      - {zh: 那位戴着眼镜的白头发高个子老人就是我们的校长。, en: "That tall, white-haired old man with glasses is our head teacher."}
+      - {zh: 公司的三条刚建好的自动化生产线几乎每天二十四小时运作。, en: "The company's three newly built automated production lines run almost twenty-four hours a day."}
+    exercises:
+      - id: l1-q1
+        type: word_order
+        prompt: {en: "\"a young high-tech company in Hangzhou\""}
+        tokens: [一家, 在杭州的, 年轻的, 高科技, 公司]
+      - id: l1-q2
+        type: select_word
+        prompt: {en: "「那家专门生产电池的民营企业」 Select the head noun."}
+        tokens: [那家, 专门生产电池的, 民营, 企业]
+        answer: 3
+        checked: [专门, 生产, 民营]
+
+  - beyond: "对⋯⋯的 + noun; verb as noun (的发展, 的提高)"
+    title: {zh: 长名词短语：对⋯⋯的⋯⋯；的发展、的提高, en: "Long noun phrases: 对⋯⋯的⋯⋯ and verbs used as nouns"}
+    checked: [随着, 对, 的, 发展, 提高, 增长, 普及, 影响, 定义, 支持, 需求, 不断, 快速, 海外, 环境, 理解, 关心, 重视, 经济, 效率, 数字经济, 新能源汽车, 加快, 人们, 生活, 带来, 很大, 变化, 国家, 技术, 中国]
+    explanation: |
+      Written Chinese often turns a whole sentence into a **noun phrase** so that it can be the subject
+      or object of another verb. Two patterns do this.
+
+      **A verb used as a noun after 的.** 「经济发展」 is a sentence ("the economy develops"); 「经济的
+      发展」 is a noun phrase ("the development of the economy"). An adverb before the verb becomes an
+      adjective: 「需求不断增长」 → 「需求的不断增长」 (the continuous growth of demand).
+
+      | Sentence | Noun phrase |
+      |---|---|
+      | 新能源汽车快速普及 | 新能源汽车**的**快速**普及** |
+      | 效率提高了 | 效率**的提高** |
+      | 海外需求不断增长 | 海外需求**的**不断**增长** |
+
+      **对⋯⋯的 + noun.** 「对」 marks what the noun is about or directed at: 「对数字经济的定义」 (the
+      definition of the digital economy), 「对环境的影响」 (the effect on the environment).
+
+      When you read, turn the phrase back into a sentence in your head: 「随着新能源汽车的快速普及」
+      → "as NEVs spread quickly".
+    examples:
+      - {zh: 随着经济的发展，人们的生活发生了很大的变化。, en: "As the economy has developed, people's lives have changed greatly."}
+      - {zh: 各国对数字经济的定义并不完全一样。, en: "Countries do not all define the digital economy in quite the same way."}
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "「海外需求的不断增长」 What does it mean?"}
+        options: ["the continuous growth of demand abroad", "demand abroad has stopped growing", "growing abroad all the time"]
+        answer: 0
+      - id: l2-q2
+        type: select_word
+        prompt: {en: "「新技术对传统行业的影响很大」 Select the head noun of the subject."}
+        tokens: [新技术, 对传统行业的, 影响, 很大]
+        answer: 2
+        checked: [新技术, 传统]
+      - id: l2-q3
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "政府{1}新兴行业{2}支持越来越大。"
+        answers: {1: [对], 2: [的]}
+        word_bank: [对, 的, 在]
+        checked: [政府]
+
+  - code: 四33
+    title: {zh: 在⋯⋯上 / 下 / 中, en: "Frames with 在: 在⋯⋯上, 在⋯⋯下, 在⋯⋯中"}
+    structure: 在 + noun phrase + 上 / 下 / 中
+    checked: [茶叶, 在, 上, 下, 中, 这件事情, 父母, 意见, 影响, 支持, 帮助, 领导, 过程, 课文, 生词, 一共, 规划, 市政府, 竞争, 激烈, 方面, 问题, 政府, 技术, 准确率, 名优茶, 要求, 合作社, 建议, 村委会]
+    explanation: |
+      These frames set the scene for the whole sentence. They come before the verb (or at the start),
+      and the word at the end tells you what kind of scene it is:
+
+      | Frame | Meaning | Example |
+      |---|---|---|
+      | 「在⋯⋯上」 | as regards, in (an area or matter) | 「在名优茶上，它的准确率还不够高」 |
+      | 「在⋯⋯下」 | under (support, leadership, influence) | 「在市政府的规划和支持下」 |
+      | 「在⋯⋯中」 | in, during (a process, a group, a text) | 「在越来越激烈的市场竞争中」 |
+
+      The noun phrase inside can be long; read on to 上, 下 or 中 before you look for the subject and verb.
+    examples:
+      - {zh: 在他的影响下，我喜欢上了中文。, en: "Under his influence, I came to like Chinese."}
+      - {zh: 在这件事情上，最好多听听父母的意见。, en: "On this matter, you'd better listen to your parents."}
+      - {zh: 在村委会的支持下，村里成立了茶叶合作社。, en: "With the support of the village committee, the village set up a tea cooperative."}
+    exercises:
+      - id: l3-q1
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "在政府的帮助{1}，这家企业很快走出了困难。在激烈的竞争{2}，它还提高了市场份额。"
+        answers: {1: [下], 2: [中]}
+        word_bank: [上, 下, 中]
+        checked: [走出, 困难]
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {en: "「在价格上，我们没有优势。」 What does 在价格上 mean?"}
+        options: ["as regards price", "on top of the price", "under the price"]
+        answer: 0
+        checked: [优势]
+
+  - code: 五09
+    title: {zh: 随着, en: "As, along with: 随着"}
+    structure: 随着 + noun phrase，(subject) + change
+    checked: [随着, 时间, 推进, 慢慢, 理解, 做法, 冬天, 到来, 房间, 越来越, 冷, 普及, 发展, 增长, 变化, 提高, 网购, 人, 多, 快递, 行业, 发展得]
+    explanation: |
+      「随着⋯⋯」 introduces a change that brings about another change: "as …, …". The second clause
+      usually has a word of change: 「越来越」, 「增加」, 「提高」, 「⋯⋯了」.
+
+      The phrase after 随着 is a **noun phrase**, very often a verb used as a noun: 「随着时间的推进」,
+      「随着冬天的到来」, 「随着新能源汽车的快速普及」.
+
+      When you see 随着, expect the main clause to come after the comma.
+    examples:
+      - {zh: 随着冬天的到来，房间越来越冷。, en: "As winter came, the room grew colder and colder."}
+      - {zh: 随着网购的普及，快递行业发展得越来越快。, en: "As online shopping has spread, the courier industry has grown faster and faster."}
+    exercises:
+      - id: l4-q1
+        type: word_order
+        prompt: {en: "\"As technology develops, costs are falling.\""}
+        tokens: [随着, 技术的发展, ，, 成本, 越来越低]
+        checked: [技术]
+      - id: l4-q2
+        type: multiple_choice
+        prompt: {en: "「随着年轻人回到村里，云岭村越来越热闹。」 What caused the village to become livelier?"}
+        options: ["young people coming back", "more tourists", "the new tea brand"]
+        answer: 0
+        checked: [热闹, 云岭村]
+
+  - code: 五33
+    title: {zh: 多项状语, en: "Several phrases before the verb"}
+    structure: subject + time + place + (对/为/manner) + verb
+    checked: [状语, 昨天, 教室, 教室里, 认真, 认真地, 写完, 作业, 为了, 通过, 考试, 在家, 复习, 一整天, 前天, 路上, 意外, 意外地, 碰见, 多年, 老朋友, 下午, 都, 非常, 对, 报告, 进行, 讨论, 首次, 盈利, 海外, 市场]
+    explanation: |
+      Chinese puts time, place, manner and other circumstances **before** the verb, usually in this
+      order:
+
+      | Subject | Time | Place | 对 / 为 / manner | Verb … |
+      |---|---|---|---|---|
+      | 我们 | 下午 | 在教室里 | 都非常认真地对昨天的报告 | 进行了讨论 |
+      | 公司 | 去年 | 在海外市场 | 首次 | 实现了盈利 |
+
+      In a long sentence, all of this can come between the subject and the verb, so the verb may be
+      twenty characters away from its subject. Read past the phrases: the verb usually comes **after**
+      the last 地 or the last 对⋯⋯ / 为⋯⋯ phrase.
+    examples:
+      - {zh: 他昨天在教室里认真地写完了作业。, en: "He did his homework carefully in the classroom yesterday."}
+      - {zh: 我们下午在教室里都非常认真地对昨天的报告进行了讨论。, en: "In the afternoon, in the classroom, we all discussed yesterday's report very seriously."}
+    exercises:
+      - id: l5-q1
+        type: word_order
+        prompt: {en: "\"Last year the company made a profit in overseas markets for the first time.\""}
+        tokens: [公司, 去年, 在海外市场, 首次, 实现了盈利]
+      - id: l5-q2
+        type: select_word
+        prompt: {en: "Select the main verb."}
+        tokens: [她, 为了打造品牌, 每天晚上, 在茶室里, 认真地, 做, 两个小时的直播]
+        answer: 5
+        checked: [打造, 品牌, 茶室, 直播]

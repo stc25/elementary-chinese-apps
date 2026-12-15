@@ -1,0 +1,38 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs: [[孝顺, "dutiful to one's parents"], [相亲, "arranged blind date"], [养老, "care in old age"], [代沟, "generation gap"]]
+  - id: s-q2
+    type: gap_fill
+    text: "{1}城市越来越大，越来越多的年轻人离开了农村。"
+    answers: {1: [随着]}
+    word_bank: [随着, 尽管, 以及]
+  - id: s-q3
+    type: word_order
+    tokens: [尽管, 工作, 很忙, 他, 每个周末, 还是, 回家看父母]
+    translation: {en: "Although he is busy at work, he still goes home to see his parents every weekend."}
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "Which sentence is correct written Chinese?"}
+    options: [他年纪虽小，但经验不少。, 虽他年纪小，但经验不少。, 他年纪小虽，但经验不少。]
+    answer: 0
+  - id: s-q5
+    type: gap_fill
+    text: "她从英国回到了杭州，{1}在一家公司找到了工作。"
+    answers: {1: [并]}
+    word_bank: [并, 以及, 和]
+  - id: s-q6
+    type: true_false
+    statement: {zh: 现在在中国，最常见的家庭是四世同堂。}
+    answer: false
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "What does 父母在，不远游，游必有方 ask children to do?"}
+    options: [去远的地方要让父母知道, 永远不离开父母, 带父母去旅游]
+    answer: 0
+  - id: s-q8
+    type: matching
+    prompt: {en: "Match the people with their family relationship."}
+    pairs: [[祖母, "father's mother"], [孙女, "son's daughter"], [公婆, "husband's parents"], [女婿, "son-in-law"]]

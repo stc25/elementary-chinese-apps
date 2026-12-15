@@ -1,0 +1,483 @@
+texts:
+  - id: r1
+    kind: article
+    genre: "Humanities track: an extract from an article in art history"
+    title: {zh: 《清明上河图》中的城市生活, en: "Humanities: city life in the scroll 'Along the River during the Qingming Festival'"}
+    source: "Written for the course in the style of an art-history article. The facts about the painting follow standard reference works."
+    before: |
+      **Humanities track.** An extract from an article in art history and urban history about one of the
+      most famous Chinese paintings, a twelfth-century scroll of the capital of the Northern Song. Notice
+      how the writer moves between **describing** the painting, **reporting** what other scholars think,
+      and giving their **own view**.
+
+      If this is not your field, skim it: read the headings, the first sentence of each paragraph and the
+      conclusion, and answer the first two questions.
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Read the headings. What will the article mainly discuss?"}
+        options: ["what the painting shows of Song city life, the debate over its title, and how it can be used as a historical source", "how to paint in the Song style", "the life of the painter"]
+        answer: 0
+    lines:
+      - {zh: 《清明上河图》中的城市生活：图像作为史料的可能与局限（节选）, heading: true}
+      - {zh: 一、引言, heading: true}
+      - zh: 《清明上河图》是北宋画家张择端的作品，现藏北京故宫博物院。这幅画为绢本设色，宽约25厘米，长约528厘米，以长卷的形式描绘了北宋都城东京（今河南开封）汴河两岸的景象。画中人物众多，不同学者的统计从五百多到八百多不等，此外还有牲畜、船只、车轿和各种建筑。近百年来，这幅画不仅是绘画史研究的重要对象，也越来越多地被历史学家用来研究宋代城市生活。本文试图讨论的问题是：一幅画能在多大程度上被当作历史的“证据”？
+      - {zh: 二、画中的城市, heading: true}
+      - zh: 从构图来看，全画大致可以分为三段。开头是城外的郊野：树木稀疏，几个人赶着驮炭的驴子走向城里，一切显得安静而缓慢。中段以汴河为中心：河中船只往来，岸上有人拉纤；画面的高潮是一座横跨汴河的木拱桥，即所谓“虹桥”。桥下一条大船正要穿过桥洞，船上的人有的放倒桅杆，有的用长竿撑住桥身，桥上和岸上的人则大声呼喊，情节紧张而生动。后段进入城门，街道两旁店铺林立，有酒楼、茶坊、药铺、算命的摊子，也有卖布、卖香料的商店，行人、轿子和骆驼队混在一起。
+      - zh: 画家的手法以写实为主。他对建筑结构、船只构造和人物动作的描绘都相当精确，有学者甚至根据画中的虹桥复原了宋代木拱桥的结构。从题材上看，这幅画最重要的特点是把普通人放在中心：画中几乎没有帝王将相，主角是船工、商人、小贩、车夫和读书人。在以山水和花鸟为主的宋代宫廷绘画中，这样的风格是相当少见的。
+      - {zh: 三、“清明”是什么意思？, heading: true}
+      - zh: 关于画名中的“清明”，学界至今仍有不同看法。第一种观点认为，“清明”指清明节，画中描绘的是清明时节的汴河。持这种观点的学者指出，画中有人扫墓归来，轿子上插着柳枝，这符合清明节的风俗。第二种观点认为画中有扇子、西瓜等夏秋季节的事物，因此画的不是清明节，“清明”应理解为“政治清明”，是对太平盛世的赞美。还有学者提出，“清明”可能是东京城里一个坊的名字，即地名。三种说法各有一定的根据，但都还不能完全说服对方。
+      - zh: 这场争论看起来只是一个名称问题，实际上关系到我们如何理解这幅画的性质：如果它是对节日风俗的记录，那么它更接近一种“风俗画”；如果它是对太平盛世的颂扬，那么它就带有一定的政治象征意义，画中的繁荣景象不一定完全符合当时的实际情况。
+      - {zh: 四、图像作为史料, heading: true}
+      - zh: 正因为如此，历史学家在使用《清明上河图》时需要格外小心。一方面，画中大量细节，如店铺的招牌、船只的结构、交通工具的种类，与《东京梦华录》等宋代文献的记载基本一致，可以互相印证。另一方面，绘画毕竟不是照片。画家要选择画什么、不画什么，要安排构图，还可能受到当时审美习惯和政治需要的影响。例如，画中很少出现贫困和冲突的场面，城市的卫生、治安等问题几乎看不到。如果仅仅根据这幅画来判断北宋城市的生活水平，结论很可能会出现偏差。
+      - zh: 因此，本文主张把《清明上河图》看作一种特殊的“文本”：它既记录了城市生活的某些真实面貌，也表达了画家和当时社会对理想城市的想象。研究者应当把图像与文献、考古材料结合起来，在具体的历史语境中解读，而不是简单地“看图说话”。
+      - {zh: 五、结语, heading: true}
+      - zh: 九百年后的今天，《清明上河图》依然吸引着大量观众，也启发了动画、戏剧和城市设计等多种形式的再创作。对研究者来说，它的价值不在于提供一幅北宋城市的“照片”，而在于让我们看到：一个宋代画家是如何观察、选择和呈现他所生活的城市的。
+    pinyin_overrides: {画为绢本: huà wéi juàn běn, 长约: cháng yuē, 长竿: cháng gān, 理解为: lǐ jiě wéi}
+    glosses:
+      - [清明, "Qīngmíng", "(清明上河图) Along the River during the Qingming Festival"]
+      - [图像, "túxiàng", "image, picture"]
+      - [作为, "zuòwéi", "as"]
+      - [史, "shǐ", "history (史料: historical source)"]
+      - [料, "liào", "material"]
+      - [择, "Zé", "(张择端) Zhang Zeduan, painter (12th century)"]
+      - [端, "duān", "(张择端) Zhang Zeduan"]
+      - [现, "xiàn", "now"]
+      - [藏, "cáng", "to be kept (in a collection)"]
+      - [博物, "bówù", "(博物院) museum"]
+      - [幅, "fú", "(measure word for paintings)"]
+      - [绢, "juàn", "silk"]
+      - [设, "shè", "(设色) coloured"]
+      - [色, "sè", "colour"]
+      - [宽, "kuān", "wide"]
+      - [厘米, "límǐ", "centimetre"]
+      - [卷, "juàn", "scroll"]
+      - [描绘, "miáohuì", "to depict"]
+      - [今, "jīn", "today's"]
+      - [汴, "Biàn", "(汴河) the Bian river"]
+      - [景象, "jǐngxiàng", "scene"]
+      - [众多, "zhòngduō", "numerous"]
+      - [牲畜, "shēngchù", "livestock"]
+      - [船只, "chuánzhī", "boats"]
+      - [轿, "jiào", "sedan chair"]
+      - [研究, "yánjiū", "research"]
+      - [家用, "jiā yòng", "(历史学家用来) historians (历史学家) use (用来)"]
+      - [宋, "Sòng", "the Song dynasty"]
+      - [试图, "shìtú", "to attempt"]
+      - [当作, "dàngzuò", "to treat as"]
+      - [构, "gòu", "(构图) composition"]
+      - [开头, "kāitóu", "beginning"]
+      - [郊, "jiāo", "outskirts (郊野: countryside)"]
+      - [野, "yě", "open country"]
+      - [树木, "shùmù", "trees"]
+      - [稀, "xī", "sparse"]
+      - [疏, "shū", "sparse"]
+      - [驮, "tuó", "to carry on the back (of an animal)"]
+      - [炭, "tàn", "charcoal"]
+      - [驴, "lǘ", "donkey"]
+      - [城里, "chéng li", "into the city"]
+      - [缓慢, "huǎnmàn", "slow"]
+      - [岸上, "àn shang", "on the bank"]
+      - [纤, "qiàn", "tow rope (拉纤: to tow a boat)"]
+      - [画面, "huàmiàn", "picture"]
+      - [高潮, "gāocháo", "climax"]
+      - [横, "héng", "across"]
+      - [木, "mù", "wooden"]
+      - [拱, "gǒng", "arch"]
+      - [虹, "hóng", "rainbow (虹桥: the Rainbow Bridge)"]
+      - [穿过, "chuānguò", "to pass through"]
+      - [洞, "dòng", "hole (桥洞: arch of a bridge)"]
+      - [桅, "wéi", "mast"]
+      - [杆, "gān", "pole"]
+      - [竿, "gān", "pole"]
+      - [撑, "chēng", "to push against"]
+      - [身, "shēn", "body (桥身: the bridge)"]
+      - [呼, "hū", "to shout (呼喊)"]
+      - [街道, "jiēdào", "street"]
+      - [旁, "páng", "side"]
+      - [铺, "pù", "shop (店铺; 药铺: pharmacy)"]
+      - [林, "lín", "forest (林立: to stand in great numbers)"]
+      - [立, "lì", "to stand"]
+      - [酒楼, "jiǔlóu", "restaurant"]
+      - [坊, "fāng", "shop; ward (of a city)"]
+      - [摊, "tān", "stall"]
+      - [香料, "xiāngliào", "spices"]
+      - [骆驼, "luòtuo", "camel"]
+      - [混, "hùn", "to mix"]
+      - [实, "shí", "real (写实: realistic)"]
+      - [为主, "wéi zhǔ", "mainly"]
+      - [构造, "gòuzào", "structure"]
+      - [精确, "jīngquè", "precise"]
+      - [根据, "gēnjù", "on the basis of"]
+      - [复原, "fùyuán", "to reconstruct"]
+      - [普通人, "pǔtōng rén", "ordinary people"]
+      - [几乎, "jīhū", "almost"]
+      - [帝, "dì", "emperor"]
+      - [王, "wáng", "king"]
+      - [相, "xiàng", "minister (帝王将相: emperors, kings, generals and ministers)"]
+      - [主角, "zhǔjué", "main character"]
+      - [工, "gōng", "worker (船工: boatman)"]
+      - [小贩, "xiǎofàn", "pedlar"]
+      - [夫, "fū", "(车夫) carter"]
+      - [宫廷, "gōngtíng", "court"]
+      - [少见, "shǎojiàn", "rare"]
+      - [关于, "guānyú", "about"]
+      - [清明节, "Qīngmíng jié", "the Qingming (tomb-sweeping) festival"]
+      - [时节, "shíjié", "season"]
+      - [持, "chí", "to hold (持⋯⋯观点: to hold a view)"]
+      - [扫墓, "sǎomù", "to tend graves"]
+      - [归来, "guīlái", "to return"]
+      - [插, "chā", "to stick in"]
+      - [柳, "liǔ", "willow"]
+      - [枝, "zhī", "twig"]
+      - [符合, "fúhé", "to accord with"]
+      - [扇子, "shànzi", "fan"]
+      - [西瓜, "xīguā", "watermelon"]
+      - [夏, "xià", "summer"]
+      - [秋季, "qiūjì", "autumn"]
+      - [事物, "shìwù", "things"]
+      - [政治, "zhèngzhì", "politics (政治清明: good government)"]
+      - [太平, "tàipíng", "peaceful"]
+      - [盛, "shèng", "flourishing (盛世: a golden age)"]
+      - [世, "shì", "age, era"]
+      - [赞美, "zànměi", "to praise"]
+      - [地名, "dìmíng", "place name"]
+      - [说服, "shuōfú", "to convince"]
+      - [颂, "sòng", "to praise (颂扬)"]
+      - [扬, "yáng", "to extol"]
+      - [带有, "dàiyǒu", "to have, carry"]
+      - [如此, "rúcǐ", "so"]
+      - [格外, "géwài", "especially"]
+      - [细节, "xìjié", "detail"]
+      - [如, "rú", "such as"]
+      - [招牌, "zhāopai", "shop sign"]
+      - [梦, "mèng", "dream (《东京梦华录》: Dreams of Splendour of the Eastern Capital, a Song memoir)"]
+      - [华, "huá", "splendour"]
+      - [印证, "yìnzhèng", "to confirm"]
+      - [选择, "xuǎnzé", "to choose"]
+      - [审美, "shěnměi", "aesthetic"]
+      - [冲突, "chōngtū", "conflict"]
+      - [场面, "chǎngmiàn", "scene"]
+      - [治安, "zhì'ān", "public order"]
+      - [看作, "kànzuò", "to regard as"]
+      - [特殊, "tèshū", "special"]
+      - [既, "jì", "both … (and)"]
+      - [些, "xiē", "(某些) some"]
+      - [面貌, "miànmào", "appearance, features"]
+      - [想象, "xiǎngxiàng", "imagination"]
+      - [材料, "cáiliào", "material"]
+      - [解读, "jiědú", "to interpret"]
+      - [吸引, "xīyǐn", "to attract"]
+      - [动画, "dònghuà", "animation"]
+      - [多种, "duō zhǒng", "many kinds"]
+      - [提供, "tígōng", "to provide"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What question does the article set out to discuss?"}
+        options: ["To what extent can a painting be used as historical evidence?", "Who painted the scroll?", "Where is the scroll kept today?"]
+        answer: 0
+      - id: r1-q2
+        type: sentence_order
+        prompt: {en: "Put the three sections of the painting in order, as the article describes them."}
+        sentences: [城外的郊野, 汴河和虹桥, 城门和街道]
+        checked: [城外, 郊野, 汴河, 虹桥, 城门, 街道]
+      - id: r1-q3
+        type: matching
+        prompt: {en: "Match each view of 「清明」 with its evidence."}
+        pairs:
+          - ["the Qingming festival", "people returning from tending graves; willow twigs on a sedan chair"]
+          - ["political order and peace (政治清明)", "fans and watermelons: the season is not spring"]
+          - ["a place name", "the name of a ward (坊) in the capital"]
+        checked: [清明, 政治清明, 坊]
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "Why does the debate over the title matter, according to the writer?"}
+        options: ["It decides whether the painting is a record of customs or a political celebration, so how far its prosperity can be trusted.", "It decides the date of the painter's birth.", "It matters only to collectors."]
+        answer: 0
+      - id: r1-q5
+        type: true_false
+        statement: {en: "The writer thinks the details of the painting cannot be checked against any written sources."}
+        answer: false
+        explanation: {en: "Shop signs, boats and vehicles agree with 《东京梦华录》 and other Song texts and can confirm each other (互相印证)."}
+        checked: [东京梦华录, 互相印证]
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "What does the writer recommend?"}
+        options: ["Treat the painting as a 'text', reading it with documents and archaeology in its historical context.", "Stop using paintings as sources.", "Trust the painting as a photograph of Song life."]
+        answer: 0
+
+  - id: r2
+    kind: article
+    genre: "Social sciences track: an extract from an article in political science"
+    title: {zh: 城市外交, en: "Social sciences: city diplomacy"}
+    source: "Written for the course in the style of a political-science article."
+    before: |
+      **Social sciences track.** An extract from an article in political science and international
+      relations. It defines a new term, 「城市外交」 (city diplomacy), traces its history, gives types and
+      examples, and discusses its limits. Notice how definitions and classifications are signalled:
+      「所谓⋯⋯是指⋯⋯」, 「大致可以分为」, 「第一类⋯⋯第二类⋯⋯」.
+
+      If this is not your field, skim it: read the headings and the first and last paragraphs, and answer
+      the first two questions.
+    pre_exercises:
+      - id: r2-pre
+        type: multiple_choice
+        prompt: {en: "Skim the first section. What is 城市外交?"}
+        options: ["international activity by cities and their governments, alongside the diplomacy of states", "the work of diplomats who live in cities", "tourism between cities"]
+        answer: 0
+    lines:
+      - {zh: 城市外交：概念、类型与限度（节选）, heading: true}
+      - {zh: 一、什么是城市外交, heading: true}
+      - zh: 在传统的国际关系研究中，外交被看作国家之间的事情：外交官代表国家进行谈判，国家首脑在峰会上作出决定。然而，近几十年来，越来越多的城市开始在国际舞台上发挥作用。它们与外国城市建立友好关系，组成跨国城市联盟，派代表参加国际会议，甚至就气候变化、移民和公共卫生等全球问题发表共同声明。学界一般把这类活动称为“城市外交”。所谓城市外交，是指城市政府为了实现本地的利益和目标，以城市的名义与其他国家的城市或国际组织开展的交往与合作。
+      - zh: 需要指出的是，城市外交并不是要代替国家外交。在大多数国家，外交权属于中央政府，城市不能与外国签订条约。城市外交的作用主要在于补充：在国家之间的会谈难以取得进展的领域，城市之间的合作往往更加灵活、务实。
+      - {zh: 二、从“友好城市”到城市联盟, heading: true}
+      - zh: 城市之间的国际交往并不是新现象。第二次世界大战以后，欧洲许多城市为了促进和解与相互了解，开始结为“姐妹城市”或“友好城市”。二十世纪七十年代以后，中国的城市也陆续与外国城市建立了友好城市关系，交流内容从早期的文化和教育访问，逐步扩大到经济、科技和城市管理等领域。
+      - zh: 进入二十一世纪，城市外交出现了两个新的特点。一是从“一对一”发展为“多边”：许多城市加入了跨国城市联盟和网络，例如2005年成立的“C40城市气候领导联盟”，目前已有近百个大城市参加。二是议题更加集中于全球性问题，尤其是气候变化。由于世界上大部分人口和碳排放都集中在城市，城市在减少碳排放方面的政策往往能产生直接的效果。2015年巴黎气候大会期间，来自世界各地的上千名市长和地方领导人也举行了会议，表示将支持全球减排目标。
+      - {zh: 三、城市外交的主要类型, heading: true}
+      - zh: 根据目标和形式的不同，城市外交大致可以分为三类。第一类是经济型，目的是吸引外国投资、开拓海外市场、发展旅游。这类活动涉及大量资金，城市政府在决策时需要考虑汇率变化和外汇风险：一个以外币计算金额的项目，可能因为汇率波动而大大增加成本。第二类是文化型，包括艺术节、教育交流和留学生项目等，目的在于提高城市的国际知名度。第三类是政策型，即城市之间就城市更新、交通、环境等具体问题交流经验，共同制定标准。本文的案例研究表明，在三类活动中，政策型合作的实际效果最为明显，但也最不容易被公众看到。
+      - {zh: 四、城市外交的限度, heading: true}
+      - zh: 当然，城市外交也存在明显的限度。首先，城市的资源有限。大城市可以设立专门的国际事务部门，而中小城市往往缺少人员和资金，在城市联盟中的声音也较小，这可能使城市外交成为“大城市的俱乐部”。其次，城市外交的成本最终由本地纳税人承担。如果市民认为国际活动与自己的生活关系不大，民意的支持就会下降。我们在两个城市所做的调查显示，市民对于“与外国城市交流治理经验”普遍表示支持，但对于“花公共资金参加国际会议”则意见分歧较大。第三，城市的国际承诺常常缺乏约束力：一份共同声明发表以后，是否真正落实，主要取决于各城市自身的政治意愿和财政能力。
+      - zh: 总之，城市外交不应被高估，也不应被忽视。它为解决全球问题提供了一条“自下而上”的途径，但它的有效性取决于城市能否把国际合作与本地居民的实际需要结合起来。
+    glosses:
+      - [限度, "xiàndù", "limit"]
+      - [研究, "yánjiū", "research"]
+      - [看作, "kànzuò", "to regard as"]
+      - [之间, "zhījiān", "between"]
+      - [作出, "zuòchū", "to make (a decision)"]
+      - [发挥, "fāhuī", "to play (a role)"]
+      - [跨国, "kuàguó", "transnational"]
+      - [利益, "lìyì", "interest"]
+      - [名义, "míngyì", "name (以⋯⋯的名义: in the name of)"]
+      - [组织, "zǔzhī", "organisation"]
+      - [代替, "dàitì", "to replace"]
+      - [权, "quán", "power, right"]
+      - [条约, "tiáoyuē", "treaty"]
+      - [灵活, "línghuó", "flexible"]
+      - [务实, "wùshí", "practical"]
+      - [战, "zhàn", "war"]
+      - [欧洲, "Ōuzhōu", "Europe"]
+      - [和解, "héjiě", "reconciliation"]
+      - [了解, "liǎojiě", "understanding"]
+      - [结, "jié", "to form (结为: to become)"]
+      - [姐妹, "jiěmèi", "sisters"]
+      - [陆续, "lùxù", "one after another"]
+      - [扩大, "kuòdà", "to expand"]
+      - [多边, "duōbiān", "multilateral"]
+      - [加入, "jiārù", "to join"]
+      - [议题, "yìtí", "topic, issue"]
+      - [尤其, "yóuqí", "especially"]
+      - [减少, "jiǎnshǎo", "to reduce"]
+      - [巴黎, "Bālí", "Paris"]
+      - [大会, "dàhuì", "conference"]
+      - [减, "jiǎn", "to reduce (减排: to cut emissions)"]
+      - [根据, "gēnjù", "according to"]
+      - [型, "xíng", "type"]
+      - [吸引, "xīyǐn", "to attract"]
+      - [开拓, "kāituò", "to open up"]
+      - [决策, "juécè", "decision-making"]
+      - [考虑, "kǎolǜ", "to consider"]
+      - [币, "bì", "currency (外币: foreign currency)"]
+      - [项目, "xiàngmù", "project"]
+      - [包括, "bāokuò", "to include"]
+      - [不容, "bù róng", "(不容易) not easy"]
+      - [易, "yì", "easy"]
+      - [有限, "yǒuxiàn", "limited"]
+      - [事务, "shìwù", "affairs"]
+      - [俱乐部, "jùlèbù", "club"]
+      - [最终, "zuìzhōng", "in the end"]
+      - [纳税人, "nàshuìrén", "taxpayer"]
+      - [对于, "duìyú", "as for"]
+      - [分歧, "fēnqí", "divergence (意见分歧: opinions divided)"]
+      - [承诺, "chéngnuò", "commitment"]
+      - [缺乏, "quēfá", "to lack"]
+      - [是否, "shìfǒu", "whether"]
+      - [取决于, "qǔjué yú", "to depend on"]
+      - [政治, "zhèngzhì", "political"]
+      - [财政, "cáizhèng", "finance"]
+      - [估, "gū", "to estimate (高估: to overestimate)"]
+      - [忽视, "hūshì", "to ignore"]
+      - [提供, "tígōng", "to provide"]
+      - [自, "zì", "from (自下而上: bottom-up)"]
+      - [能否, "néngfǒu", "whether … can"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "How does the article define 城市外交?"}
+        options: ["exchange and co-operation by city governments, in the city's name, with foreign cities or international organisations, for local interests", "national diplomacy conducted in capital cities", "agreements between cities and foreign states"]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {en: "The writer argues that city diplomacy could replace the diplomacy of states."}
+        answer: false
+        explanation: {en: "「城市外交并不是要代替国家外交」: its role is mainly to supplement (补充)."}
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "What two new features of city diplomacy in the 21st century does the article name?"}
+        options: ["from one-to-one ties to multilateral networks; a focus on global issues, especially climate change", "more sister cities; more tourism", "more diplomats; more summits between heads of state"]
+        answer: 0
+      - id: r2-q4
+        type: matching
+        prompt: {en: "Match the type of city diplomacy with its example."}
+        pairs:
+          - [经济型, "attracting foreign investment"]
+          - [文化型, "an arts festival or student exchange"]
+          - [政策型, "sharing experience of urban renewal"]
+        checked: [经济型, 文化型, 政策型]
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "Why must cities consider exchange rates in economic projects?"}
+        options: ["A project priced in a foreign currency can cost much more if the rate moves.", "Exchange rates decide which cities can join an alliance.", "Taxes are paid in foreign currency."]
+        answer: 0
+      - id: r2-q6
+        type: matching
+        prompt: {en: "Match each limit of city diplomacy with its explanation."}
+        pairs:
+          - ["limited resources", "small cities lack staff and money: a 'big-city club'"]
+          - ["public opinion", "taxpayers may not support spending on international meetings"]
+          - ["weak commitments", "joint statements are not binding"]
+
+  - id: r3
+    kind: abstract
+    genre: "Sciences track: a clinical study (abstract, methods, results and discussion)"
+    title: {zh: 社区康复训练对老年髋部骨折术后康复的影响, en: "Sciences: community rehabilitation after hip-fracture surgery in older people"}
+    source: "Written for the course in the style of a Chinese medical journal. The study, its data and its authors are fictional."
+    before: |
+      **Sciences track.** Parts of a research article in clinical medicine: the abstract, then extracts
+      from the methods, results and discussion. Medical articles in Chinese follow the international
+      structure (目的、方法、结果、结论) closely, and much of the terminology is translated directly from
+      English: 随机对照试验 (randomised controlled trial), 对照组, 实验组, 样本量.
+
+      If this is not your field, read only the abstract and the discussion, and answer the first three
+      questions.
+    pre_exercises:
+      - id: r3-pre
+        type: multiple_choice
+        prompt: {en: "Read the abstract. What was compared?"}
+        options: ["usual care alone versus usual care plus a 12-week community rehabilitation programme", "two kinds of hip operation", "patients in two different hospitals"]
+        answer: 0
+    lines:
+      - {zh: 社区康复训练对老年髋部骨折术后康复效果的随机对照试验, heading: true}
+      - {zh: 【摘要】, heading: true}
+      - {who: 目的, zh: 评价以社区为基础的康复训练对老年髋部骨折患者术后行走能力和生活质量的影响。}
+      - {who: 方法, zh: 采用随机对照试验设计。2024年3月至2025年2月，在临江市某医院骨科接受手术的65岁及以上髋部骨折患者中，选取符合标准的160例，随机分为实验组和对照组，每组80例。对照组出院后接受常规护理；实验组在常规护理的基础上，在社区卫生服务中心接受为期12周的康复训练。主要结局指标为术后6个月的行走能力评分，次要结局指标包括生活质量、跌倒次数和再入院率。}
+      - {who: 结果, zh: 共148例患者完成随访（实验组75例，对照组73例）。术后6个月，实验组的行走能力得分明显高于对照组（P<0.01），生活质量评分也较高（P<0.05）；实验组的跌倒次数较少，但两组的再入院率差异无统计学意义。}
+      - {who: 结论, zh: 社区康复训练能够改善老年髋部骨折患者的术后行走能力和生活质量，值得在社区推广。}
+      - {who: 关键词, zh: 髋部骨折；老年人；康复；社区卫生服务；随机对照试验}
+      - {zh: 1　对象与方法（节选）, heading: true}
+      - zh: 1.1　研究对象　纳入标准：（1）年龄≥65岁；（2）经诊断为髋部骨折，并接受手术治疗；（3）受伤前能够独立行走；（4）居住在临江市城区；（5）本人或家属知情同意。排除标准：严重心肺疾病、认知障碍或其他影响训练的病情。样本量根据前期研究的结果计算，考虑到约10%的失访率，最终确定为每组80例。
+      - zh: 1.2　干预方法　实验组患者出院后，由社区卫生服务中心的康复治疗师制订个人训练计划，内容包括肌肉力量训练、平衡训练和行走训练，每周3次，每次45分钟，共12周。治疗师每两周进行一次家庭访视，检查家中的安全情况，并指导家属协助训练。对照组患者出院时获得书面的康复指导，按常规到医院复查。
+      - zh: 1.3　评价方法　由不了解分组情况的评估人员在出院时、术后3个月和6个月分别进行评价。所有数据使用统计软件进行分析。
+      - {zh: 2　结果（节选）, heading: true}
+      - zh: 两组患者的年龄、性别、骨折类型和手术方式等基本情况差异无统计学意义，具有可比性。实验组有5例、对照组有7例未完成随访，原因主要是搬家、拒绝继续参加或因其他疾病住院。术后6个月，实验组的行走能力评分为（78.4±9.6）分，对照组为（69.1±11.2）分，差异有统计学意义。随访期间，实验组共发生跌倒6次，对照组为15次。
+      - {zh: 3　讨论（节选）, heading: true}
+      - zh: 本研究结果表明，在社区开展有组织的康复训练，可以明显提高老年患者术后的行走能力。这与国外同类研究的结果基本一致。我们认为，社区康复的优势在于方便和持续：老年患者往往行动不便，难以经常往返医院，而社区卫生服务中心离家近，治疗师还能根据患者家中的实际情况提出建议，例如改善照明、安装扶手等，这可能是实验组跌倒次数较少的原因之一。
+      - zh: 本研究也存在一定的局限性。第一，本研究为单中心研究，患者均来自同一城市，结果能否推广到其他地区，还需要多中心研究加以验证。第二，由于干预的性质，患者和治疗师不可能不知道分组情况，这可能带来一定的偏差，尽管评估人员并不知道分组。第三，随访时间只有6个月，社区康复的长期效果尚不清楚。此外，本研究未进行成本分析，社区康复是否比常规护理更经济，有待今后进一步研究。
+    glosses:
+      - [髋, "kuān", "hip (髋部骨折: hip fracture)"]
+      - [骨折, "gǔzhé", "fracture"]
+      - [术, "shù", "operation (术后: after surgery)"]
+      - [随机, "suíjī", "random"]
+      - [对照, "duìzhào", "control (随机对照试验: randomised controlled trial)"]
+      - [行走, "xíngzǒu", "walking"]
+      - [质量, "zhìliàng", "quality (生活质量: quality of life)"]
+      - [至, "zhì", "to (年⋯⋯至⋯⋯年)"]
+      - [骨, "gǔ", "bone (骨科: orthopaedics)"]
+      - [符合, "fúhé", "to meet (criteria)"]
+      - [例, "lì", "case (160例: 160 cases)"]
+      - [常规, "chángguī", "routine, usual"]
+      - [护理, "hùlǐ", "nursing care"]
+      - [为期, "wéiqī", "lasting (为期12周: for 12 weeks)"]
+      - [结局, "jiéjú", "outcome (结局指标: outcome measure)"]
+      - [评, "píng", "(评分) score"]
+      - [包括, "bāokuò", "to include"]
+      - [次数, "cìshù", "number of times"]
+      - [入, "rù", "(再入院率) readmission rate"]
+      - [率, "lǜ", "rate"]
+      - [共, "gòng", "in all"]
+      - [访, "fǎng", "(随访) follow-up"]
+      - [无, "wú", "no (无统计学意义: not statistically significant)"]
+      - [研究, "yánjiū", "study"]
+      - [纳入, "nàrù", "(纳入标准) inclusion criteria"]
+      - [经, "jīng", "after, through"]
+      - [独立, "dúlì", "independently"]
+      - [本人, "běnrén", "the patient himself or herself"]
+      - [知, "zhī", "(知情同意) informed consent"]
+      - [情, "qíng", "information"]
+      - [排除, "páichú", "to exclude"]
+      - [严重, "yánzhòng", "serious"]
+      - [肺, "fèi", "lung"]
+      - [认知, "rènzhī", "cognition"]
+      - [障碍, "zhàng'ài", "impairment"]
+      - [根据, "gēnjù", "on the basis of"]
+      - [前期, "qiánqī", "earlier"]
+      - [考虑, "kǎolǜ", "to consider"]
+      - [失访, "shī fǎng", "loss to follow-up"]
+      - [最终, "zuìzhōng", "finally"]
+      - [干预, "gānyù", "intervention"]
+      - [师, "shī", "(治疗师) therapist"]
+      - [制订, "zhìdìng", "to draw up"]
+      - [访视, "fǎngshì", "visit"]
+      - [协助, "xiézhù", "to assist"]
+      - [获得, "huòdé", "to receive"]
+      - [书面, "shūmiàn", "written"]
+      - [复查, "fùchá", "follow-up check"]
+      - [了解, "liǎojiě", "to know"]
+      - [可, "kě", "(可比性) comparability"]
+      - [未, "wèi", "not"]
+      - [拒绝, "jùjué", "to refuse"]
+      - [因, "yīn", "because of"]
+      - [组织, "zǔzhī", "organised"]
+      - [同类, "tónglèi", "similar"]
+      - [不便, "búbiàn", "inconvenient (行动不便: of limited mobility)"]
+      - [往返, "wǎngfǎn", "to go back and forth"]
+      - [照明, "zhàomíng", "lighting"]
+      - [扶, "fú", "(扶手) handrail"]
+      - [之一, "zhī yī", "one of"]
+      - [单, "dān", "single (单中心: single-centre)"]
+      - [同一, "tóngyī", "the same"]
+      - [能否, "néngfǒu", "whether … can"]
+      - [不知, "bù zhī", "not know"]
+      - [尚, "shàng", "still"]
+      - [是否, "shìfǒu", "whether"]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "What was the main outcome measure?"}
+        options: ["walking ability score six months after surgery", "the number of falls", "the readmission rate"]
+        answer: 0
+      - id: r3-q2
+        type: true_false
+        statement: {en: "The rehabilitation group had fewer readmissions to hospital, and this difference was statistically significant."}
+        answer: false
+        explanation: {en: "「两组的再入院率差异无统计学意义」: the difference in readmission was not significant."}
+        checked: [再入院率, 差异, 无统计学意义]
+      - id: r3-q3
+        type: matching
+        prompt: {en: "Match the parts of the abstract with their content."}
+        pairs:
+          - [目的, "to evaluate community rehabilitation after hip-fracture surgery"]
+          - [方法, "a randomised controlled trial with 160 patients"]
+          - [结果, "better walking scores in the experimental group"]
+          - [结论, "community rehabilitation is worth extending"]
+        checked: [目的, 方法, 结果, 结论]
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "Why was the sample size set at 80 per group?"}
+        options: ["It was calculated from earlier research, allowing for about 10% loss to follow-up.", "Only 160 patients had hip fractures that year.", "The hospital could only treat 80 patients."]
+        answer: 0
+        checked: [失访率]
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "What did the experimental group receive?"}
+        options: ["12 weeks of training at a community health centre (3 sessions a week) plus home visits every two weeks", "written rehabilitation advice only", "a second operation"]
+        answer: 0
+      - id: r3-q6
+        type: matching
+        prompt: {en: "Match each limitation with its explanation."}
+        pairs:
+          - [单中心研究, "all patients from one city: results may not generalise"]
+          - ["分组不能保密 (blinding)", "patients and therapists knew the groups: possible bias"]
+          - [随访时间短, "long-term effects are unknown"]
+          - [未进行成本分析, "it is not known whether it is cheaper"]
+        checked: [单中心研究, 分组, 保密, 随访时间, 短, 未进行成本分析]

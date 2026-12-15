@@ -1,0 +1,12 @@
+texts:
+  - id: x1
+    kind: article
+    title: {zh: 剑桥的中文名字, en: "Cambridge's Chinese name"}
+    lines:
+      - zh: 剑桥的中文名字很有意思。“剑”是Cam，“桥”是bridge。
+      - zh: 很多中国学生都知道这个名字。
+    exercises:
+      - id: x1-q1
+        type: true_false
+        statement: {zh: “桥”是bridge的意思。}
+        answer: true

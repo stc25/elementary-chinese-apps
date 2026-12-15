@@ -1,0 +1,36 @@
+unit: 11
+title: {zh: 学术摘要与检索, en: "Academic abstracts and finding sources"}
+hero:
+  image: unit11.jpg
+  alt: "A reading room in a university library, with a researcher searching a Chinese database on a laptop beside a pile of journals."
+
+can_do:
+  - {id: cd1, en: "I can read an abstract by its parts (purpose, method, results, conclusion) and say quickly whether an article is relevant to my research."}
+  - {id: cd2, en: "I can use the front matter of an article, a journal's table of contents and a library catalogue record to find what I need."}
+  - {id: cd3, en: "I can recognise the language of academic summaries: 本文, 旨在, 采用, 基于, 以⋯⋯为例, 通过⋯⋯, 对⋯⋯进行⋯⋯, 至于."}
+  - {id: cd4, en: "I can search Chinese academic databases (such as CNKI) with suitable search fields and terms, in simplified and traditional characters."}
+
+intro:
+  id: in
+  genre: "Abstracts, tables of contents and catalogue records"
+  theme: "Research across disciplines: history, the social sciences and public health"
+  skill: "Reading an abstract by its parts; finding sources"
+  overview: |
+    From this unit on, the course turns to academic reading. Before you read a Chinese article, you
+    usually read its **abstract** (摘要): it is what a database shows you first, and it decides
+    whether you read on. Chinese abstracts follow a regular pattern (purpose, method, results,
+    conclusion) and use a small set of phrases to signal each part. Once you know them, you can read
+    an abstract in a minute or two.
+
+    The unit also covers what surrounds the abstract: the keywords, the author's institution, the
+    funding note and the classification number; a journal's table of contents; and a library catalogue
+    record. The extensive reading is a guide to the main Chinese databases and journal lists (CNKI,
+    核心期刊, CSSCI) and to searching them.
+
+    The three abstracts come from three fields: history, the social sciences and public health. One
+    is a Taiwan master's thesis, in traditional characters. All are written for the course, modelled
+    on real ones; the authors, journal and universities are fictional.
+  questions:
+    - {en: "How do you decide whether to read an article in your own field? What do you look at first?"}
+    - {en: "Have you used a Chinese database such as CNKI? What was easy or difficult?"}
+    - {en: "What do you expect to find in the abstract of an empirical study?"}

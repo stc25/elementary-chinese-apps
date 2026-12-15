@@ -1,0 +1,39 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[情节, plot], [悲剧, tragedy], [童话, "fairy tale"], [英雄, hero]]
+  - id: s-q2
+    type: matching
+    prompt: {zh: 把作家和作品连起来。}
+    pairs: [[鲁迅, 孔乙己], [朱自清, 背影], [曹雪芹, 红楼梦]]
+  - id: s-q3
+    type: gap_fill
+    text: "她高兴得像个孩子{1}。读到最后一句，我{2}笑了起来。"
+    answers: {1: [似的], 2: [不禁]}
+    word_bank: [似的, 不禁, 特意]
+  - id: s-q4
+    type: gap_fill
+    text: "我在床上看小说，看{1}看{2}就睡了。"
+    answers: {1: [着], 2: [着]}
+    word_bank: [着, 了, 过]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Where did the traditional chapter novel (章回小说) come from?"}
+    options: [说书人在茶馆和市场里讲的故事, 皇帝写的书, 外国的小说]
+    answer: 0
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "Which sentence uses 仿佛 correctly?"}
+    options: [看着这张照片，我仿佛回到了小时候。, 我仿佛明天去北京。, 这本书仿佛三百页。]
+    answer: 0
+  - id: s-q7
+    type: true_false
+    statement: {zh: 《背影》里，父亲直接对儿子说“我爱你”。}
+    answer: false
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "In Journey to the West, why does the monk Tang send Monkey away?"}
+    options: [他以为孙悟空随便打死了好人, 孙悟空拿了他的东西, 孙悟空不想去西天了]
+    answer: 0

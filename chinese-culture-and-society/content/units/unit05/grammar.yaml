@@ -1,0 +1,132 @@
+points:
+  - code: 六19
+    title: {zh: 据, en: "据: according to (reporting a source)"}
+    structure: 据 + source（+ 说 / 报道 / 统计 / 介绍），⋯⋯
+    explanation: |
+      「据」 means "according to" and introduces the source of information, mostly in news, reports and
+      formal speech. It usually combines with a verb of saying or finding:
+
+      - 「据说」 it is said (no source named)
+      - 「据统计」 according to statistics
+      - 「据报道」 / 「据⋯⋯报道」 according to (media) reports
+      - 「据⋯⋯介绍 / 调查 / 研究」 according to (someone's) explanation / survey / research
+
+      Using 「据」 shows that the information comes from someone else, so the speaker does not vouch for it
+      personally, which is useful when you report rumours or claims.
+    examples:
+      - {zh: 据统计，中国的网民已经超过了十亿。, en: "According to statistics, China has more than a billion internet users."}
+      - {zh: 据报道，有的主播卖的东西有问题。, en: "According to reports, some streamers sell faulty goods."}
+      - {zh: 据说这家店的奶茶特别好喝。, en: "It's said that the bubble tea at this shop is especially good."}
+    exercises:
+      - id: g-六19-p1
+        type: gap_fill
+        text: "{1}本市发布的消息，这个传言是谣言。"
+        answers: {1: [据]}
+        word_bank: [据, 对于, 随着]
+      - id: g-六19-p2
+        type: multiple_choice
+        prompt: {en: "Which phrase means 'it is said that'?"}
+        options: [据说, 据统计, 据报道]
+        answer: 0
+      - id: g-六19-p3
+        type: word_order
+        tokens: [据, 一些专家说, 经常刷短视频的人, 很难, 专心看书]
+        translation: {en: "According to some experts, people who often watch short videos find it hard to concentrate on books."}
+
+  - code: 六23
+    title: {zh: 语气助词：罢了、啦、嘛, en: "Tone particles: 罢了, 啦, 嘛"}
+    structure: sentence + 罢了 / 啦 / 嘛
+    explanation: |
+      Particles at the end of a sentence show the speaker's attitude. They are typical of speech, chat
+      messages and online comments.
+
+      - **罢了** (bàle) plays something down: "that's all, merely". It often goes with 「只是」 or 「不过」:
+        「我只是开个玩笑罢了。」
+      - **啦** (la) is 「了」 + 「啊」: lively, friendly, sometimes excited: 「今天去西湖打卡啦！」
+      - **嘛** (ma) says that something is obvious, or should be: 「我就说嘛！」 (I told you so!)
+        「语言本来就是在变化的嘛。」 It can also soften a request: 「你就试一试嘛。」
+
+      Don't confuse 「嘛」 with the question particle 「吗」: 「嘛」 never asks a question.
+    examples:
+      - {zh: 我只是看看罢了，不买。, en: "I'm just looking, that's all. I'm not buying."}
+      - {zh: 我终于把这个视频做好啦！, en: "I've finally finished this video!"}
+      - {zh: 别紧张，第一次直播嘛，这很正常。, en: "Don't worry: it's your first live stream, so it's normal to be nervous."}
+    exercises:
+      - id: g-六23-p1
+        type: multiple_choice
+        prompt: {en: "Which particle fits? 「这不是什么大问题，我只是随便说说____。」"}
+        options: [罢了, 吗, 呢]
+        answer: 0
+      - id: g-六23-p2
+        type: multiple_choice
+        prompt: {en: "Which particle fits? 「你看，我就说____！他果然没来。」"}
+        options: [嘛, 吗, 罢了]
+        answer: 0
+        explanation: {en: "嘛 says that something was obvious: 'I told you so!'"}
+      - id: g-六23-p3
+        type: gap_fill
+        text: "他不是不喜欢你，只是不太爱说话{1}。"
+        answers: {1: [罢了]}
+        word_bank: [罢了, 吗, 啦]
+
+  - code: 四27
+    title: {zh: 说不定, en: "说不定: perhaps, maybe, it's possible that"}
+    structure: 说不定 + guess ｜ subject + 说不定 + guess
+    explanation: |
+      「说不定」 introduces a guess about something possible but uncertain: "maybe, could be, who knows".
+      It can stand at the start of the sentence or after the subject:
+
+      - 「说不定下个月就轮到咖啡啦。」
+      - 「这件事说不定就是他干的。」
+
+      It is more colloquial than 「也许」 and 「可能」, and often suggests that the outcome would be
+      surprising. 「说不定」 can also mean "it is hard to say": 「他什么时候来，还说不定。」
+    examples:
+      - {zh: 大家可以先试一个星期，说不定会发现自己多了很多时间。, en: "Try it for a week: you may find you have much more time."}
+      - {zh: 这本小说说不定以后会被拍成电影。, en: "This novel may be made into a film one day."}
+      - {zh: 别急，他说不定在路上堵车了。, en: "Don't worry: he may be stuck in traffic."}
+    exercises:
+      - id: g-四27-p1
+        type: word_order
+        tokens: [这个视频, 说不定, 明天, 就会, 刷屏]
+        translation: {en: "This video might go viral tomorrow."}
+      - id: g-四27-p2
+        type: multiple_choice
+        prompt: {en: "What does 说不定 mean in 「他什么时候回来，还说不定。」?"}
+        options: ["it's hard to say", "he won't say", "certainly"]
+        answer: 0
+
+  - code: 四11
+    title: {zh: 几乎、似乎, en: "几乎 'almost' and 似乎 'seem to'"}
+    structure: 几乎 + verb / 所有 / 每 / 都 ｜ 似乎 + verb / adjective
+    explanation: |
+      **几乎** (jīhū) means "almost, nearly": something is very close to a limit. It often goes with
+      「所有」, 「每」, 「都」 or 「没」: 「几乎所有人都用智能手机。」 「我几乎没睡。」
+
+      **似乎** (sìhū) means "it seems, apparently": the speaker is not sure. It is more formal than
+      「好像」: 「似乎很多人只看标题就转发了。」
+
+      Both are adverbs and stand before the verb or adjective, after the subject.
+    examples:
+      - {zh: 几乎所有人都用智能手机上网。, en: "Almost everyone goes online on a smartphone."}
+      - {zh: 经常刷短视频的人，似乎很难专心看书。, en: "People who often watch short videos seem to find it hard to concentrate on books."}
+      - {zh: 他似乎不太喜欢这个话题。, en: "He doesn't seem to like this topic much."}
+    exercises:
+      - id: g-四11-p1
+        type: gap_fill
+        text: "我{1}每天都看新闻，可是他{2}不太关心时事。"
+        answers: {1: [几乎], 2: [似乎, 好像]}
+        word_bank: [几乎, 似乎, 罢了]
+      - id: g-四11-p2
+        type: multiple_choice
+        prompt: {en: "Which word fits? 「这个消息____不太可靠，我们再查一查吧。」"}
+        options: [似乎, 几乎, 罢了]
+        answer: 0
+
+reviews:
+  - code: 二34
+    note: |
+      The basic tone particles 「啊」 (exclamation, softening), 「吧」 (suggestion, guess) and 「的」 (certainty)
+      work alongside 罢了, 啦 and 嘛: 「原来专家也刷啊！」 「我们换一个吧。」 「这是真的。」
+    examples:
+      - {zh: 原来专家也刷手机啊！, en: "So even experts scroll through their phones!"}

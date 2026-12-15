@@ -1,0 +1,47 @@
+unit: 13
+title: {zh: 向区里汇报, en: "Presenting to the district"}
+hero: {image: unit13.jpg, alt: "Alex presents a chart to Director Zheng and other officials at a long meeting table with lidded tea cups, as Professor Chen and Engineer Fang look on."}
+
+can_do:
+  - {id: cd1, en: "I can give a prepared presentation to a formal audience."}
+  - {id: cd2, en: "I can handle questions, hedging and clarifying where necessary."}
+  - {id: cd3, en: "I can make professional contacts and follow them up."}
+  - {id: cd4, en: "I can understand a simplified policy summary and a formal invitation."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 汇报那天, en: "The day of the presentation"}
+  lines:
+    - {speaker: narrator, zh: 一月八号上午九点，Alex和陈教授、林晓来到运河区住建局。会议室里已经坐满了人：郑局长、刘科长、街道的工作人员，还有运北社区的何主任。}
+    - {speaker: narrator, zh: Alex几乎一夜没睡好，可是一开口，她就不紧张了。二十分钟的汇报，她讲得清清楚楚，图表也做得简单明了。郑局长一边听，一边点头。}
+    - {speaker: narrator, zh: 提问的时候，刘科长第一个发言：“你们只调查了一个小区，结论未必能代表全区吧？”}
+    - {speaker: narrator, zh: Alex早就想到会有这个问题：“您说得对，毕竟这只是一个案例研究。不过，依据我们看过的文献，其他城市的老小区也有类似的情况。说不定以后我们可以多调查几个小区。”}
+    - {speaker: narrator, zh: 何主任也提出了一个问题：“晚上开议事会，想法很好。然而，居委会只有六个人，哪怕大家都加班，也忙不过来。”陈教授笑着说：“这个问题提得好，我们回去一定认真研究。”}
+    - {speaker: narrator, zh: 最后，郑局长说：“你们的调研很扎实，建议也有针对性。至于具体怎么做，我们区里还要讨论。我们打算今年先在运北小区做个试点，请你们写一份建议书。”}
+    - {speaker: narrator, zh: 会后，一位年轻的女工程师走过来，递上了名片：“莫博士，我是规划设计院的方工，是区里改造项目的顾问。您的汇报对我们很有启发，以后可以多交流！”}
+    - {speaker: narrator, zh: 回学校的路上，陈教授说：“莫老师，今天讲得非常好。区里愿意做试点，似乎比我们想的还顺利。”Alex这才松了一口气。}
+  glosses:
+    - [会议室, huìyìshì, meeting room]
+    - [一夜, yí yè, all night]
+    - [紧张, jǐnzhāng, nervous]
+    - [清清楚楚, qīngqīngchǔchǔ, very clearly]
+    - [简单明了, jiǎndān míngliǎo, simple and clear]
+    - [点头, diǎntóu, to nod]
+    - [提问, tíwèn, questions]
+    - [发言, fāyán, to speak]
+    - [结论, jiélùn, conclusion]
+    - [代表, dàibiǎo, to represent]
+    - [类似, lèisì, similar]
+    - [加班, jiābān, to work overtime]
+    - [忙不过来, máng bu guòlái, to have more than one can handle]
+    - [扎实, zhāshi, solid; thorough]
+    - [具体, jùtǐ, specific]
+    - [工程师, gōngchéngshī, engineer]
+    - [递, dì, to hand over]
+    - [名片, míngpiàn, business card]
+    - [规划设计院, guīhuà shèjìyuàn, planning and design institute]
+    - [交流, jiāoliú, to exchange ideas]
+    - [顺利, shùnlì, smoothly]
+    - [松了一口气, sōng le yì kǒu qì, to breathe a sigh of relief]
+  audio: ep.mp3

@@ -1,0 +1,233 @@
+points:
+  - code: 四25
+    title: {zh: 看来, en: "看来: it seems, it looks as if"}
+    structure: 看来，+ conclusion ｜ subject + 看来 + verb phrase
+    explanation: |
+      「看来」 draws a **conclusion from what you can see**: *it looks as if, apparently*.
+
+      - 「看来，今天是达不成协议了。」 (It looks as if no agreement will be reached today.)
+      - 「大家都没说话，看来是同意了。」 (Nobody said anything, so apparently they agree.)
+
+      It usually comes at the start of a sentence or after the subject. The evidence often comes first:
+      「会开了两个小时还没结果，看来……」. Don't confuse it with 「在……看来」 (in someone's opinion),
+      below.
+    examples:
+      - {zh: 大家你一句、我一句，看来今天是决定不了了。, en: "Everyone's arguing back and forth; it looks as if nothing will be decided today."}
+      - {zh: 马师傅一直不说话，看来他还是有顾虑。, en: "Master Ma hasn't said a word; it seems he still has misgivings."}
+      - {zh: 来开会的人这么多，看来大家都很关心这件事。, en: "So many people have come; everyone seems to care a lot about this."}
+    exercises:
+      - id: g-四25-p1
+        type: gap_fill
+        text: "会开了两个小时还没有结果，{1}今天是决定不了了。"
+        answers: {1: [看来]}
+        word_bank: [看来, 尽管, 甚至]
+      - id: g-四25-p2
+        type: multiple_choice
+        prompt: {en: "What does 看来他不太同意 mean?"}
+        options: ["It looks as if he doesn't really agree.", "In his opinion, it isn't right.", "He looked and didn't agree."]
+        answer: 0
+
+  - code: 四28
+    title: {zh: 一般来说, en: "一般来说: generally speaking"}
+    structure: 一般来说，+ general statement
+    explanation: |
+      「一般来说」 introduces what is **usually true**, often before you mention an exception:
+
+      - 「一般来说，住得越高，越需要电梯。」 (Generally speaking, the higher you live, the more you
+        need a lift.)
+      - 「一般来说，一楼不用出钱。不过……」
+
+      It goes at the start of the sentence, followed by a comma. 「一般」 alone before a verb means
+      *usually*: 「我一般七点起床」.
+    examples:
+      - {zh: 一般来说，住得越高，越需要电梯。, en: "Generally speaking, the higher you live, the more you need a lift."}
+      - {zh: 一般来说，老小区的居民年纪都比较大。, en: "Generally speaking, residents of old estates tend to be older."}
+      - {zh: 一般来说，楼层越高，出的钱越多。, en: "Generally speaking, the higher the floor, the more you pay."}
+    exercises:
+      - id: g-四28-p1
+        type: word_order
+        tokens: [一般来说, 楼层, 越高, 出的钱, 越多]
+        translation: {en: "Generally speaking, the higher the floor, the more you pay."}
+      - id: g-四28-p2
+        type: gap_fill
+        text: "{1}，老人比年轻人更需要电梯。"
+        answers: {1: [一般来说]}
+        word_bank: [一般来说, 看来, 拿他来说]
+
+  - code: 五31
+    title: {zh: 在……看来, en: "在……看来: in someone's view"}
+    structure: 在 + person + 看来，+ opinion
+    explanation: |
+      「在……看来」 gives **someone's opinion**, and suggests that others may see it differently:
+
+      - 「在马师傅看来，电梯对一楼一点好处也没有。」 (As Master Ma sees it, the lift does nothing for
+        the ground floor.)
+      - 「在我看来，……」 (In my view, …)
+
+      It is very useful for **reporting** different points of view side by side: 「在周大爷看来……；可是在
+      马师傅看来……」. Compare 「看来」 on its own, which draws a conclusion and has no person.
+    examples:
+      - {zh: 在马师傅看来，电梯对一楼一点好处也没有。, en: "As Master Ma sees it, the lift brings no benefit at all to the ground floor."}
+      - {zh: 在周大爷看来，装电梯是对大家都有好处的事。, en: "In Old Mr Zhou's view, a lift is good for everyone."}
+      - {zh: 在年轻人看来，五楼不算高。, en: "To young people, the fifth floor isn't very high."}
+    exercises:
+      - id: g-五31-p1
+        type: gap_fill
+        text: "{1}冯阿姨{2}，这个办法不太公正。"
+        answers: {1: [在], 2: [看来]}
+        word_bank: [在, 看来, 拿, 来说]
+      - id: g-五31-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence gives someone's opinion?"}
+        options: [在小杨看来，五楼不算高。, 看来，小杨住五楼。, 小杨看了看五楼。]
+        answer: 0
+
+  - code: 五29
+    title: {zh: 拿……来说, en: "拿……来说: take … for example"}
+    structure: general point。拿 + example + 来说，+ details
+    explanation: |
+      「拿……来说」 introduces a **concrete example** after a general statement, like *take … for
+      example*:
+
+      - 「很多老人住在高层很不方便。拿周大爷来说，他住五楼，老伴儿一个月也下不了几次楼。」
+
+      The example (a person, a place, a thing) goes between 「拿」 and 「来说」. It is very useful in
+      reports and summaries. Similar: 「比如」, 「以……为例」 (more formal).
+    examples:
+      - {zh: 很多老人住在高层很不方便。拿周大爷来说，他住五楼，每天回家都要停好几次。, en: "Living high up is hard for many older people. Take Old Mr Zhou: he lives on the fifth floor and has to stop several times on his way home."}
+      - {zh: 费用是大家最关心的问题。拿冯阿姨来说，她觉得二楼出钱不公正。, en: "Cost is what concerns people most. Take Auntie Feng: she thinks it's unfair for the first floor to pay."}
+    exercises:
+      - id: g-五29-p1
+        type: gap_fill
+        text: "一楼的居民有很多顾虑。{1}马师傅{2}，他担心电梯对一楼没有好处。"
+        answers: {1: [拿], 2: [来说]}
+        word_bank: [拿, 来说, 在, 看来]
+      - id: g-五29-p2
+        type: word_order
+        tokens: [拿, 周大爷, 来说, 他, 住, 五楼]
+        translation: {en: "Take Old Mr Zhou, for example: he lives on the fifth floor."}
+
+  - code: 四47
+    title: {zh: ……，甚至……, en: "……，甚至……: even"}
+    structure: statement，甚至 + a stronger, more surprising case
+    explanation: |
+      「甚至」 adds a **more extreme** example that goes further than what came before, like *even* or *to
+      the point that*:
+
+      - 「电梯会挡住阳光，甚至还会有噪音。」 (The lift will block the sunlight, and there might even be
+        noise.)
+      - 「有的老人很少出门，甚至一个月都不出一次门。」
+
+      After 「甚至」 you often find 「也」, 「都」 or 「还」. It can also come before a noun: 「甚至连……都」.
+    examples:
+      - {zh: 有的老人很少出门，甚至一个月都不出一次门。, en: "Some old people rarely go out; some don't even go out once a month."}
+      - {zh: 会开了两个小时，有的人甚至一直站着。, en: "The meeting went on for two hours; some people even stood the whole time."}
+      - {zh: 这件事大家讨论了好几个月，甚至还去别的小区看过。, en: "People discussed it for months and even went to look at another estate."}
+    exercises:
+      - id: g-四47-p1
+        type: gap_fill
+        text: "马师傅担心电梯对一楼没有好处，{1}还会影响一楼的生活。"
+        answers: {1: [甚至]}
+        word_bank: [甚至, 尽管, 却]
+      - id: g-四47-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence uses 甚至 correctly?"}
+        options: [他很少出门，甚至一个月都不出一次门。, 他甚至很少出门，一个月出一次门。, 他很少出门，甚至每天都出门。]
+        answer: 0
+        explanation: {en: "甚至 introduces a stronger case that goes further in the same direction."}
+
+  - code: 五45
+    title: {zh: 尽管……，但是/可是……, en: "尽管……，但是……: although"}
+    structure: 尽管 + fact，但是 / 可是 / 却 + contrasting result
+    explanation: |
+      「尽管」 means *although, even though*. It introduces a **real fact**, and the second half says what
+      happens in spite of it:
+
+      - 「尽管要出钱，但是我们愿意。」 (Although we'll have to pay, we're willing.)
+
+      It is like 「虽然」 but a little more formal and emphatic. The second half usually has 「但是」,
+      「可是」, 「还是」 or 「却」. Don't confuse it with 「不管」 (no matter whether), which is followed by
+      a question form.
+    examples:
+      - {zh: 尽管要出钱，但是我们愿意装电梯。, en: "Although we'll have to pay, we're willing to have a lift put in."}
+      - {zh: 尽管有不同的意见，可是大家都很有礼貌。, en: "Although there were different opinions, everyone was very polite."}
+      - {zh: 尽管一楼不用出钱，马师傅还是反对。, en: "Even though the ground floor doesn't have to pay, Master Ma is still against it."}
+    exercises:
+      - id: g-五45-p1
+        type: gap_fill
+        text: "{1}一楼不用出钱，马师傅{2}反对。"
+        answers: {1: [尽管, 虽然], 2: [还是]}
+        word_bank: [尽管, 还是, 不管, 甚至]
+      - id: g-五45-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [尽管大家都同意，但是还要投票。, 尽管大家想不想装，都要投票。, 尽管大家都同意，所以不用投票。]
+        answer: 0
+        explanation: {en: "尽管 introduces a real fact followed by a contrast (但是). 'Whether or not' needs 不管."}
+
+  - code: 四09
+    title: {zh: 却, en: "却: but, yet"}
+    structure: subject A + verb phrase，subject B + 却 + contrasting verb phrase
+    explanation: |
+      「却」 marks a **contrast** with what came before or with what you would expect. It is an adverb, so
+      it goes **after the subject**, before the verb:
+
+      - 「楼上的人很高兴，一楼的人却很担心。」 (The people upstairs were pleased, but those on the
+        ground floor were worried.)
+      - 「电梯对一楼没有好处，代价却都是我们的。」
+
+      Unlike 「但是」 and 「可是」, which come at the start of a clause, 「却」 can never come before the
+      subject: not ~~却一楼的人很担心~~. It can be used together with them: 「但是他却……」.
+    examples:
+      - {zh: 楼上的人很高兴，一楼的人却很担心。, en: "The people upstairs were pleased, but those on the ground floor were worried."}
+      - {zh: 我以为他会同意，他却第一个反对。, en: "I thought he'd agree, yet he was the first to object."}
+      - {zh: 电梯对一楼没有好处，代价却都是我们的。, en: "The lift does nothing for the ground floor, yet we bear all the cost."}
+    exercises:
+      - id: g-四09-p1
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [大家都同意，马师傅却反对。, 大家都同意，却马师傅反对。, 却大家都同意，马师傅反对。]
+        answer: 0
+        explanation: {en: "却 is an adverb: it goes after the subject (马师傅), not before it."}
+      - id: g-四09-p2
+        type: word_order
+        tokens: [楼上的人, 很高兴, 一楼的人, 却, 很担心]
+        translation: {en: "The people upstairs were pleased, but those on the ground floor were worried."}
+
+  - code: 四70
+    title: {zh: X是X，Y是Y, en: "X是X，Y是Y: X is one thing, Y is another"}
+    structure: noun X + 是 + X，noun Y + 是 + Y
+    explanation: |
+      Repeating each noun around 「是」 **keeps two things apart**: they shouldn't be mixed up.
+
+      - 「邻居是邻居，意见是意见。」 (Being neighbours is one thing, opinions are another: we can
+        disagree and still be good neighbours.)
+      - 「朋友是朋友，钱是钱。」 (Friendship is one thing, money is another.)
+
+      Use it to say that a relationship should not be affected by a disagreement, or that two matters
+      should be handled separately. A related pattern with an adjective, 「好是好，就是太贵」 (it's good,
+      but it's too expensive), concedes one point before raising another.
+    examples:
+      - {zh: 邻居是邻居，意见是意见，有不同的想法很正常。, en: "Being neighbours is one thing, opinions are another; it's normal to see things differently."}
+      - {zh: 补贴是补贴，维修是维修，以后的费用还要大家出。, en: "The subsidy is one thing, maintenance another: the running costs will still be paid by residents."}
+      - {zh: 电梯好是好，就是太贵了。, en: "A lift is good, all right, but it's just too expensive."}
+    exercises:
+      - id: g-四70-p1
+        type: gap_fill
+        text: "邻居{1}邻居，意见{2}意见。"
+        answers: {1: [是], 2: [是]}
+        word_bank: [是, 有, 和]
+      - id: g-四70-p2
+        type: multiple_choice
+        prompt: {en: "What does 朋友是朋友，钱是钱 mean?"}
+        options: ["Friendship and money should be kept separate.", "Friends are more important than money.", "Friends should lend each other money."]
+        answer: 0
+
+reviews:
+  - code: 三62
+    note: |
+      「一方面……，另一方面……」 sets out **two sides** or two aspects of a question. It is the backbone of a
+      balanced summary, which you will write in this unit.
+    examples:
+      - {zh: 一方面，电梯给老人带来方便；另一方面，一楼的居民也有自己的困难。, en: "On the one hand, a lift makes life easier for older people; on the other, the ground-floor residents have their own problems."}
+      - {zh: 一方面要听大家的意见，另一方面也要考虑费用。, en: "On the one hand we need to listen to everyone; on the other, we have to think about cost."}

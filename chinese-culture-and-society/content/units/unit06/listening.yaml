@@ -1,0 +1,132 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 方博士讲儒释道, en: "Dr Fang on the three teachings"}
+    audio: l1.mp3
+    lines:
+      - {speaker: fang, zh: 同学们好！今天我们讲一个大问题：中国人到底信什么？在欧洲，一个人通常只属于一种宗教。如果你是基督徒，就不会同时去别的宗教的寺庙。可是在中国，情况很不一样。中国人常说“儒释道”三教，其中“释”指的是佛教，因为佛教的创立者叫释迦牟尼。}
+      - {speaker: fang, zh: 这三家各有各的特点。儒家主要关心的是人和社会：怎样做一个好儿子、好父亲、好官员，怎样让家庭和国家和谐。严格地说，儒家不是宗教，它不太讨论神和死后的世界。孔子说：“未知生，焉知死？”意思是，活着的事还没弄明白，怎么能知道死后的事呢？}
+      - {speaker: fang, zh: 道家和道教关心的是人和自然，以及怎样让身体健康、长寿。佛教则关心人的内心和来世，教人放下欲望，得到心灵的宁静。}
+      - {speaker: fang, zh: 在历史上，这三家也有过竞争和冲突。比如，唐朝和后来的一些皇帝，曾经下令拆毁寺庙，让和尚还俗。不过，总的来说，三教逐渐走向了融合。宋朝以后，很多人主张“三教合一”。南宋的孝宗皇帝有一句话说得很清楚：“以佛治心，以道治身，以儒治世。”就是说，用佛教来管理内心，用道教来照顾身体，用儒家来治理社会。在一些寺庙里，你甚至能看到孔子、老子和释迦牟尼被放在同一个殿里。}
+      - {speaker: fang, zh: 那么，今天的中国人怎么样呢？中国宪法规定，公民有宗教信仰的自由。政府正式承认的宗教有五种：佛教、道教、伊斯兰教、天主教和基督教新教。宗教活动必须在登记的场所进行，并受到政府的管理。有多少中国人信宗教？这个问题很难回答，不同调查的数字差别很大。很多人会说自己“没有宗教信仰”，可是他们过年祭祖，去寺庙烧香，买房子看风水。所以有学者认为，用西方“信不信某种宗教”的标准，很难完全理解中国人的信仰生活。}
+      - {speaker: fang, zh: 好，下一次课，我们来具体看看佛教在唐朝的发展。请大家先读一下关于玄奘的材料。}
+    glosses:
+      - [通常, tōngcháng, "usually"]
+      - [属于, shǔyú, "to belong to"]
+      - [基督徒, Jīdūtú, "Christian"]
+      - [释迦牟尼, Shìjiāmóuní, "Shakyamuni (the Buddha)"]
+      - [官员, guānyuán, "official"]
+      - [严格, yángé, "strict"]
+      - [未知生，焉知死, "wèi zhī shēng, yān zhī sǐ", "if you don't yet understand life, how can you understand death?"]
+      - [欲望, yùwàng, "desire"]
+      - [冲突, chōngtū, "conflict"]
+      - [下令, xiàlìng, "to order"]
+      - [拆毁, chāihuǐ, "to pull down; to destroy"]
+      - [还俗, huánsú, "to return to lay life"]
+      - [融合, rónghé, "to merge; to blend"]
+      - [主张, zhǔzhāng, "to advocate"]
+      - [孝宗, Xiàozōng, "Emperor Xiaozong of Song (r. 1162–1189)"]
+      - [治, zhì, "to govern; to look after"]
+      - [殿, diàn, "hall (of a temple or palace)"]
+      - [宪法, xiànfǎ, "constitution"]
+      - [公民, gōngmín, "citizen"]
+      - [承认, chéngrèn, "to recognise"]
+      - [伊斯兰教, Yīsīlánjiào, "Islam"]
+      - [天主教, Tiānzhǔjiào, "Catholicism"]
+      - [基督教新教, Jīdūjiào Xīnjiào, "Protestantism"]
+      - [登记, dēngjì, "to register"]
+      - [场所, chǎngsuǒ, "place; venue"]
+      - [调查, diàochá, "survey"]
+      - [标准, biāozhǔn, "standard"]
+      - [具体, jùtǐ, "concrete; in detail"]
+    checked: [来世, 一句话, 一世纪, 以佛治心, 以道治身, 以儒治世, 释, 关于, 则, 创立, 历史, 同一, 差别, 总的来说, 政府, 材料, 甚至, 皇帝]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: “儒释道”里的“释”指的是什么？}
+        options: [佛教, 道教, 基督教]
+        answer: 0
+      - id: l1-q2
+        type: matching
+        prompt: {zh: 把三家和它们主要关心的问题连起来。}
+        pairs: [[儒家, "people and society"], [道家和道教, "nature, health and long life"], [佛教, "the inner self and the next life"]]
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 方博士说，在历史上，儒释道三家从来没有冲突。}
+        answer: false
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "What does 以佛治心，以道治身，以儒治世 mean?"}
+        options: [用佛教管内心，用道教照顾身体，用儒家治理社会, 三种宗教只能选一种, 皇帝应该自己当和尚]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "Why is it hard to say how many Chinese people are religious?"}
+        options: [很多人说没有信仰，但还是祭祖、烧香, 政府不让做调查, 中国人都不说真话]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 灵隐寺语音导览, en: "Audio guide to Lingyin Temple"}
+    audio: l2.mp3
+    lines:
+      - {speaker: templeguide, zh: 欢迎来到灵隐寺！灵隐寺位于杭州西湖的西北面，是中国最有名的佛教寺庙之一。它建于公元326年，到现在已经有一千七百年左右的历史了。据说，当时一位印度和尚叫慧理，来到这里，看到这座山，说：“这不是印度的一座山吗？怎么飞到这里来了？”于是，这座山就被叫作“飞来峰”。寺庙的名字“灵隐”，意思是“神仙在这里隐居”。}
+      - {speaker: templeguide, zh: 请您先看看左边的飞来峰。山上的石壁上刻着三百多尊佛像，大部分是五代到元朝的作品。其中最有名的，是一尊笑口常开的大肚子弥勒佛。他代表着快乐和宽容。}
+      - {speaker: templeguide, zh: 现在，请您走进第一座殿，天王殿。正面是弥勒佛，两边是四大天王，他们是保护佛法的神。在弥勒佛的后面，站着一位穿着盔甲的韦驮菩萨，他面对着大雄宝殿，保护着寺庙。}
+      - {speaker: templeguide, zh: 穿过天王殿，就是灵隐寺的主殿——大雄宝殿。所谓“大雄”，就是对释迦牟尼的尊称。殿里的释迦牟尼佛像高二十四点八米，是中国最大的木雕坐佛之一。请您抬头看一看：佛像的表情非常宁静，好像在静静地看着来来往往的人们。}
+      - {speaker: templeguide, zh: 在这里提醒您几件事。第一，寺庙是宗教场所，请保持安静，尊重正在拜佛的信徒。第二，殿内不能拍照，请不要用手指着佛像。第三，如果您想烧香，请使用寺庙提供的香，一般三支就够了，不要烧太多，以免污染空气。最后，进出大殿的时候，请不要踩门槛。}
+      - {speaker: templeguide, zh: 灵隐寺还和一位有名的和尚有关，他就是济公。传说济公不守规矩，喝酒吃肉，穿得破破烂烂，可是他心地善良，常常帮助穷人，惩罚坏人，所以老百姓都很喜欢他。在寺内的济公殿，您可以了解更多关于他的故事。感谢您的收听，祝您参观愉快！}
+    glosses:
+      - [灵隐寺, Língyǐn Sì, "Lingyin Temple"]
+      - [位于, wèiyú, "to be located in"]
+      - [慧理, Huìlǐ, "Huili (an Indian monk)"]
+      - [飞来峰, Fēilái Fēng, "the Peak that Flew Here"]
+      - [神仙, shénxiān, "immortal"]
+      - [隐居, yǐnjū, "to live in seclusion"]
+      - [石壁, shíbì, "rock face"]
+      - [刻, kè, "to carve"]
+      - [尊, zūn, "(measure word for statues)"]
+      - [佛像, fóxiàng, "statue of Buddha"]
+      - [五代, Wǔdài, "the Five Dynasties (907–960)"]
+      - [笑口常开, xiào kǒu cháng kāi, "always smiling"]
+      - [弥勒佛, Mílèfó, "Maitreya Buddha"]
+      - [宽容, kuānróng, "tolerance"]
+      - [天王, tiānwáng, "Heavenly King"]
+      - [盔甲, kuījiǎ, "armour"]
+      - [韦驮, Wéituó, "Skanda (a guardian bodhisattva)"]
+      - [大雄宝殿, Dàxióng Bǎodiàn, "Hall of the Great Hero (main hall)"]
+      - [尊称, zūnchēng, "respectful title"]
+      - [木雕, mùdiāo, "wood carving"]
+      - [抬头, táitóu, "to look up"]
+      - [表情, biǎoqíng, "expression"]
+      - [提醒, tíxǐng, "to remind"]
+      - [场所, chǎngsuǒ, "place"]
+      - [支, zhī, "(measure word for sticks)"]
+      - [以免, yǐmiǎn, "so as to avoid"]
+      - [踩, cǎi, "to step on"]
+      - [门槛, ménkǎn, "threshold"]
+      - [济公, Jìgōng, "Jigong (a legendary monk)"]
+      - [破破烂烂, pòpò lànlàn, "ragged"]
+      - [心地, xīndì, "heart; nature"]
+      - [惩罚, chéngfá, "to punish"]
+    checked: [两边, 主殿, 殿, 了解, 建于, 于是, 公元, 关于, 历史, 不守规矩, 很守规矩, 愉快, 拍照, 拜, 提供, 有关, 来往, 正面, 佛法, 灵隐, 留念, 皇帝, 穷人, 穿着, 穿过, 肚子, 规矩, 进出, 大雄, 西北面]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: 飞来峰这个名字是怎么来的？}
+        options: [一位印度和尚觉得这座山像是从印度飞来的, 山上有很多鸟, 一位皇帝从天上看到了这座山]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 大雄宝殿里的佛像是用石头做的。}
+        answer: false
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "Which of these does the guide NOT ask visitors to do?"}
+        options: [在殿内拍照留念, 保持安静, 不要踩门槛]
+        answer: 0
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {zh: 为什么老百姓喜欢济公？}
+        options: [他心地善良，帮助穷人, 他很守规矩, 他是一位皇帝]
+        answer: 0

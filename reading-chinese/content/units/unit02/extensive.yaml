@@ -1,0 +1,159 @@
+texts:
+  - id: e1
+    kind: news
+    genre: "Course text: a longer news report"
+    title: {zh: 临江市发布“十五五”养老服务规划, en: "Linjiang publishes its five-year plan for older residents"}
+    source: "Written for the course. Linjiang is a fictional city; the figures are invented."
+    lines:
+      - {zh: 临江市发布“十五五”养老服务规划　“老有所养”有了时间表, heading: true}
+      - zh: 本报讯（记者 王芳）临江市政府日前发布《临江市“十五五”养老服务发展规划》，提出到2030年，全市将基本建成“15分钟养老服务圈”，让老人在家门口就能得到吃饭、看病、学习等服务。
+      - zh: 据市民政局介绍，截至去年底，临江市60岁及以上的老人已有约152万人，占全市人口的26%，比五年前增加了约30万人。其中，独居老人和空巢老人约40万人。市民政局有关负责人表示，人口老龄化速度很快，养老服务的需求越来越大，“很多老人不想去养老院，希望在自己熟悉的社区里养老”。
+      - zh: 根据规划，临江市将在五年内新建和改建社区养老服务中心300个，并在每个街道设立至少一家老年食堂。规划还提出，将为困难老人家庭的住宅进行适老化改造，比如在卫生间安装扶手、去掉门口的台阶等，政府将提供补贴。
+      - zh: 记者在东湖社区的老年食堂看到，中午十一点刚过，食堂里已经坐满了老人。一份午餐有两个菜、一个汤和米饭，价格是12元，80岁以上的老人还可以少付3元。食堂的工作人员说，每天来吃饭的老人有一百多位，还有二十多位行动不便的老人，由志愿者把饭送到家里。一位八十多岁的老人告诉记者：“自己做饭太麻烦，在这里吃又便宜又热闹，还能跟老朋友聊聊天。”
+      - zh: 在医疗方面，社区医生将为65岁以上的老人建立健康档案，并定期上门服务。行动不便的老人，可以通过电话或手机预约，医生上门看病。
+      - zh: 规划也关注老人的精神生活。目前，全市已有老年大学和社区老年学校120所，但很多课程“一座难求”。据悉，到2030年，学校数量将增加一倍，书法、摄影、手机使用等课程均将扩大招生。
+      - zh: 规划还鼓励更多市民参与养老服务。临江市从三年前开始试行“时间银行”：年轻一些的老人或者其他志愿者帮助需要照顾的老人，比如陪他们看病、买东西、聊天，服务的时间会记录下来，等自己将来需要帮助的时候，可以用这些时间“换”别人的服务。据统计，目前全市已有约2万名志愿者参加，累计服务时间超过50万小时。规划提出，到2030年，“时间银行”将覆盖全市所有社区。
+      - zh: 此外，规划提出，将适当提高低收入老人的养老金补贴，并建设一批保障房，优先提供给需要照顾的老人家庭。
+      - zh: 对于这份规划，市民的看法不完全相同。家住东湖社区的退休教师张阿姨说：“我一个人住，最担心的是生病的时候没人知道。如果社区真的能定期上门，我就放心多了。”也有市民表示担心，规划虽然很好，但养老服务需要大量的人员和经费，“钱从哪里来？谁来做这些工作？”一位研究养老问题的大学教授在接受采访时称，目前养老服务人员普遍工资不高、人手不足，规划能不能实现，关键在于能不能吸引更多年轻人从事这个行业。
+      - zh: 市民政局表示，将通过提高工资、提供培训等措施吸引更多人参与养老服务，并将每年向社会公布规划的实施情况，接受市民监督。规划全文已在市政府网站公布，市民可以在网上查看，并提出意见和建议。
+    checked: [政, 局, 年前, 老人家, 庭, 多年, 聊]   # 市民政局, 五年前, 老人家庭, 更多年轻人 are split wrongly
+    glosses:
+      - [十五五, shíwǔwǔ, "the 15th Five-Year Plan period (2026–2030)"]
+      - [规划, guīhuà, "(long-term) plan"]
+      - [老有所养, lǎo yǒu suǒ yǎng, "care for all in old age (set phrase)"]
+      - [时间表, shíjiānbiǎo, "timetable"]
+      - [王芳, Wáng Fāng, "Wang Fang (a name)"]
+      - [政府, zhèngfǔ, government]
+      - [提出, tíchū, "to put forward, to propose"]
+      - [基本, jīběn, "basically, by and large"]
+      - [建成, jiànchéng, "to complete (building)"]
+      - [服务圈, fúwù quān, "service circle (area served within walking distance)"]
+      - [家门口, jiā ménkǒu, "on one's doorstep"]
+      - [民政局, mínzhèngjú, "civil affairs bureau"]
+      - [去年底, qùnián dǐ, "the end of last year"]
+      - [占, zhàn, "to make up, to account for"]
+      - [人口, rénkǒu, population]
+      - [增加, zēngjiā, "to increase"]
+      - [其中, qízhōng, "among them"]
+      - [负责人, fùzérén, "person in charge"]
+      - [老龄化, lǎolínghuà, "ageing (of a population)"]
+      - [速度, sùdù, speed]
+      - [需求, xūqiú, "demand, needs"]
+      - [养老院, yǎnglǎoyuàn, "care home, old people's home"]
+      - [熟悉, shúxī, "familiar"]
+      - [改建, gǎijiàn, "to rebuild, to convert"]
+      - [中心, zhōngxīn, centre]
+      - [街道, jiēdào, "subdistrict (urban administrative area)"]
+      - [设立, shèlì, "to set up"]
+      - [至少, zhìshǎo, "at least"]
+      - [老年食堂, lǎonián shítáng, "canteen for older people"]
+      - [困难, kùnnan, "hardship; in difficulty"]
+      - [进行, jìnxíng, "to carry out"]
+      - [改造, gǎizào, "to convert, to refurbish"]
+      - [扶手, fúshou, "handrail"]
+      - [去掉, qùdiào, "to remove"]
+      - [台阶, táijiē, "step (at a doorway)"]
+      - [提供, tígōng, "to provide"]
+      - [方面, fāngmiàn, "aspect, area"]
+      - [建立, jiànlì, "to set up, to establish"]
+      - [健康档案, jiànkāng dàng'àn, "health record"]
+      - [定期, dìngqī, "regularly"]
+      - [上门, shàngmén, "to visit someone at home"]
+      - [行动不便, xíngdòng búbiàn, "with limited mobility"]
+      - [预约, yùyuē, "to make an appointment"]
+      - [精神生活, jīngshén shēnghuó, "cultural and emotional life"]
+      - [所, suǒ, "(measure word for schools)"]
+      - [课程, kèchéng, "course"]
+      - [数量, shùliàng, "number, quantity"]
+      - [一倍, yí bèi, "twice as many (增加一倍: to double)"]
+      - [书法, shūfǎ, calligraphy]
+      - [摄影, shèyǐng, photography]
+      - [扩大招生, kuòdà zhāoshēng, "to take more students"]
+      - [此外, cǐwài, "in addition"]
+      - [适当, shìdàng, "appropriately, suitably"]
+      - [提高, tígāo, "to raise"]
+      - [低收入, dī shōurù, "low-income"]
+      - [建设, jiànshè, "to build"]
+      - [一批, yì pī, "a batch, a number of"]
+      - [优先, yōuxiān, "with priority, first"]
+      - [照顾, zhàogù, "to look after"]
+      - [对于, duìyú, "as for, regarding"]
+      - [份, fèn, "(measure word for documents)"]
+      - [看法, kànfǎ, "view, opinion"]
+      - [完全, wánquán, "completely"]
+      - [东湖, Dōnghú, "Donghu (a neighbourhood)"]
+      - [退休, tuìxiū, "retired"]
+      - [张阿姨, Zhāng āyí, "Mrs Zhang ('Auntie Zhang')"]
+      - [担心, dānxīn, "to worry"]
+      - [放心, fàngxīn, "to be at ease"]
+      - [大量, dàliàng, "a large amount of"]
+      - [经费, jīngfèi, "funding"]
+      - [教授, jiàoshòu, professor]
+      - [接受, jiēshòu, "to accept, to receive"]
+      - [普遍, pǔbiàn, "generally, widely"]
+      - [工资, gōngzī, "pay, wages"]
+      - [人手不足, rénshǒu bùzú, "short of staff"]
+      - [实现, shíxiàn, "to achieve, to realise"]
+      - [关键在于, guānjiàn zàiyú, "the key lies in"]
+      - [吸引, xīyǐn, "to attract"]
+      - [从事, cóngshì, "to work in (a field)"]
+      - [行业, hángyè, "industry, sector"]
+      - [培训, péixùn, "training"]
+      - [参与, cānyù, "to take part"]
+      - [公布, gōngbù, "to make public"]
+      - [情况, qíngkuàng, "situation, progress"]
+      - [接受……监督, jiēshòu … jiāndū, "to be open to oversight by …"]
+      - [根据, gēnjù, "according to"]
+      - [研究, yánjiū, "to research, to study"]
+      - [刚过, gāng guò, "just past"]
+      - [食堂, shítáng, canteen]
+      - [聊天, liáotiān, "to chat"]
+      - [聊聊, liáoliao, "to have a chat"]
+      - [全文, quánwén, "full text"]
+      - [查看, chákàn, "to look at, to view"]
+      - [网站, wǎngzhàn, website]
+      - [建议, jiànyì, suggestion]
+      - [坐满, zuòmǎn, "to be full (of people sitting)"]
+      - [付, fù, "to pay"]
+      - [由, yóu, "by (someone)"]
+      - [热闹, rènao, "lively"]
+      - [鼓励, gǔlì, "to encourage"]
+      - [试行, shìxíng, "to try out, to pilot"]
+      - [时间银行, shíjiān yínháng, "time bank (volunteer hours saved for later)"]
+      - [陪, péi, "to accompany"]
+      - [记录, jìlù, "to record"]
+      - [将来, jiānglái, "in the future"]
+      - [换, huàn, "to exchange"]
+      - [统计, tǒngjì, "statistics"]
+      - [累计, lěijì, "in total, cumulative"]
+      - [超过, chāoguò, "to exceed"]
+      - [覆盖, fùgài, "to cover"]
+      - [所有, suǒyǒu, "all"]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "What is the main point of the report?"}
+        options: ["The city has a five-year plan to bring care services close to older people's homes, though some doubt it can be delivered.",
+                  "The city is building many new care homes.", "Older people in the city are unhappy with their pensions."]
+        answer: 0
+      - id: e1-q2
+        type: true_false
+        statement: {en: "More than a quarter of the city's population is 60 or older."}
+        answer: true
+        explanation: {en: "「占全市人口的26%」."}
+      - id: e1-q3
+        type: true_false
+        statement: {en: "According to the official, most older people would prefer to move into a care home."}
+        answer: false
+        explanation: {en: "「很多老人不想去养老院，希望在自己熟悉的社区里养老」."}
+      - id: e1-q4
+        type: multiple_choice
+        prompt: {en: "What does the professor see as the key problem?"}
+        options: ["attracting enough (young) people to work in care, when pay is low",
+                  "older people don't want to use the services", "there is not enough land for new buildings"]
+        answer: 0
+      - id: e1-q5
+        type: sentence_order
+        prompt: {en: "Put the topics in the order they appear in the report."}
+        sentences: ["the plan's main aim", "figures on the older population", "new centres, canteens and home adaptations",
+                    "health care at home", "universities for older people", "residents' and an expert's views"]

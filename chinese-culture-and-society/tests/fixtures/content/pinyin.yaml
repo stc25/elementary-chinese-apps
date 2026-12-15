@@ -1,0 +1,122 @@
+# Corrections to the automatic pinyin, used everywhere in the app (texts, examples, exercises).
+# One syllable per character, separated by spaces. A longer phrase can fix a reading that depends on
+# context, such as 得 = děi ("must") before a verb. For a fix in one text only, use pinyin_overrides
+# in that text block instead (see docs/content-format.md).
+phrases:
+  时差: shí chā
+  倒时差: dǎo shí chā
+  倒倒时差: dǎo dǎo shí chā
+  收拾: shōu shi
+  得抓紧: děi zhuā jǐn
+  得多带: děi duō dài
+  得先: děi xiān
+  得早: děi zǎo
+  # 得 = děi ("must") in Unit 3
+  得提供: děi tí gōng
+  开户得有: kāi hù děi yǒu
+  得明天: děi míng tiān
+  得实名: děi shí míng
+  得用护照: děi yòng hù zhào
+  得带: děi dài
+  我得走: wǒ děi zǒu
+  得去: děi qù
+  得办: děi bàn
+  得是: děi shì
+  得充电: děi chōng diàn
+  也得: yě děi
+  不得带: bù děi dài
+  不得去: bù děi qù
+  得不带: děi bù dài
+  得不去: děi bù qù
+  手机卡得: shǒu jī kǎ děi
+  # Unit 4
+  得赶快: děi gǎn kuài
+  得投诉: děi tóu sù
+  卷纸: juǎn zhǐ
+  一卷: yī juǎn
+  两卷: liǎng juǎn
+  先生发: xiān sheng fā
+  晒干: shài gān
+  # Unit 5
+  问卷: wèn juàn
+  调研: diào yán
+  下调研: xià diào yán
+  # Unit 6
+  全长: quán cháng
+  最长: zuì cháng
+  # Unit 7
+  大爷: dà ye
+  街坊: jiē fang
+  了当年: le dāng nián
+  舍不得: shě bu de
+  太长: tài cháng
+  要得到: yào dé dào
+  得问问: děi wèn wen
+  得停: děi tíng
+  得耐心: děi nài xīn
+  电梯得: diàn tī děi
+  # Unit 8 (neutral tones, as in the vocabulary lists)
+  豆腐: dòu fu
+  月饼: yuè bing
+  热闹: rè nao
+  招呼: zhāo hu
+  葡萄: pú tao
+  讲究: jiǎng jiu
+  客气: kè qi
+  大方: dà fang
+  痛快: tòng kuai
+  在乎: zài hu
+  人家请: rén jia qǐng
+  谢谢人家: xiè xie rén jia
+  人家陈: rén jia chén
+  看人家: kàn rén jia
+  # Unit 9
+  中了病毒: zhòng le bìng dú
+  中病毒: zhòng bìng dú
+  恶心: ě xin
+  嗓子: sǎng zi
+  护士: hù shi
+  # Unit 10
+  商量: shāng liang
+  关系: guān xi
+  师傅: shī fu
+  窗户: chuāng hu
+  道理: dào li
+  意识: yì shi
+  说法: shuō fa
+  位置: wèi zhi
+  一部: yí bù
+  有道理: yǒu dào li
+  # Unit 11
+  倒是: dào shì
+  当是: dàng shì
+  # Unit 12
+  人参与: rén cān yù
+  相关: xiāng guān
+  下调查: xià diào chá
+  当我是: dàng wǒ shì
+  人参加: rén cān jiā
+  看相关: kàn xiāng guān
+  # Unit 13
+  说不定: shuō bu dìng
+  扎实: zhā shi
+  # Unit 14
+  地道个歉: de dào ge qiàn
+  地道了歉: de dào le qiàn
+  地道歉: de dào qiàn
+  查重: chá chóng
+  # Unit 15
+  都会: dōu huì
+  项目的: xiàng mù de
+  一草一木: yì cǎo yí mù
+  一点一滴: yì diǎn yì dī
+  一问一答: yí wèn yì dá
+  # Unit 16
+  片儿川: piàn r chuān
+  您得把: nín děi bǎ
+  发问卷: fā wèn juàn
+  怪不得: guài bu de
+  空着手: kōng zhe shǒu
+  多长时间: duō cháng shí jiān
+  地道: dì dao
+  不得了: bù dé liǎo

@@ -1,0 +1,31 @@
+unit: 5
+title: {zh: 第一次组会, en: "The first team meeting"}
+hero: {image: unit05.jpg, alt: "Professor Chen goes through a printed page with Alex and Lin Xiao at a desk, with West Lake and a pagoda through the window behind them."}
+
+can_do:
+  - {id: cd1, en: "I can take part in a simple meeting and report on my work."}
+  - {id: cd2, en: "I can describe roles and responsibilities in a team."}
+  - {id: cd3, en: "I can agree and disagree politely."}
+  - {id: cd4, en: "I can understand a meeting agenda and minutes, and summarise action points."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 谁负责什么, en: "Who does what"}
+  lines:
+    - {speaker: narrator, zh: 九月底的一个星期一，Alex参加了课题组的第一次组会。课题组由五个人组成：陈教授、Alex、林晓，还有两个硕士生，小王和小张。}
+    - {speaker: narrator, zh: 会议八点半开始，可是八点二十，大家就都到了。林晓已经把会议室的电脑打开了，小张给每个人倒好了茶。}
+    - {speaker: narrator, zh: 陈教授先介绍了项目的计划。项目分为三个阶段：第一阶段是问卷调查，第二阶段是采访居民，第三阶段是分析数据、写报告。}
+    - {speaker: narrator, zh: 接着，大家讨论了分工。问卷由林晓和小王设计，数据统计由小张负责，Alex负责采访居民。陈教授说，他会跟社区联系，并安排大家去运北小区考察。}
+    - {speaker: narrator, zh: 讨论问卷的时候，Alex有一个不同的看法：先采访几位居民，再设计问卷。她有点担心：在中国，跟导师意见不一致的时候，可以直接说吗？}
+    - {speaker: narrator, zh: 她小心地说：“我不是反对这个方案，而是觉得先听听居民的想法，问卷的问题会更有针对性。”}
+    - {speaker: narrator, zh: 陈教授想了想，说：“这个建议很好，既能节约时间，又能让问卷更有针对性。就按莫老师说的办就是了。”}
+    - {speaker: narrator, zh: 会后，林晓笑着对她说：“陈老师很少当场改计划。他表扬你，说明他真的觉得你的意见有道理。”}
+  glosses:
+    - [会议室, huìyìshì, meeting room]
+    - [社区, shèqū, (local) community]
+    - [有针对性, yǒu zhēnduìxìng, targeted; to the point]
+    - [节约, jiéyuē, to save]
+    - [当场, dāngchǎng, on the spot]
+    - [道理, dàoli, sense; reason]
+  audio: ep.mp3

@@ -1,0 +1,121 @@
+texts:
+  - id: l1
+    kind: message
+    title: {zh: 地铁广播, en: "Metro announcements"}
+    lines:
+      - {speaker: narrator, zh: 欢迎乘坐杭州地铁。本次列车开往运河大学方向。下一站，武林广场。可以换乘一号线和三号线。请要下车的乘客提前做好准备。}
+      - {speaker: narrator, zh: 武林广场站到了。请从列车运行方向的右边车门下车。下车时请注意安全。}
+      - {speaker: narrator, zh: 乘客您好：为了您和他人的健康，请不要在车厢里吃东西。请把座位让给老人和需要帮助的乘客。谢谢您的合作。}
+      - {speaker: narrator, zh: 各位乘客：由于前方信号故障，列车将停车两分钟左右，请耐心等待。给您带来不便，请您原谅。}
+    glosses:
+      - [广播, guǎngbō, announcement; broadcast]
+      - [方向, fāngxiàng, direction]
+      - [提前, tíqián, in advance]
+      - [运行, yùnxíng, to run; travel (of a train)]
+      - [车门, chēmén, (train) door]
+      - [他人, tārén, other people]
+      - [车厢, chēxiāng, carriage]
+      - [座位, zuòwèi, seat]
+      - [让给, ràng gěi, to give up (a seat) to]
+      - [由于, yóuyú, owing to]
+      - [前方, qiánfāng, ahead]
+      - [信号, xìnhào, signal]
+      - [故障, gùzhàng, fault]
+      - [耐心, nàixīn, patiently]
+      - [不便, búbiàn, inconvenience]
+      - [原谅, yuánliàng, to forgive]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "What is the next station?"}
+        options: [武林广场, 运河大学, 拱宸桥]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Which lines can you change to there?"}
+        options: [一号线和三号线, 一号线和二号线, 只有三号线]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 在武林广场站，要从左边的车门下车。}
+        answer: false
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "What are passengers asked not to do?"}
+        options: [在车厢里吃东西, 在车厢里打电话, 带大箱子]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "Why does the train stop?"}
+        options: [前方信号有故障, 前方有乘客上车, 列车要换司机]
+        answer: 0
+      - id: l1-q6
+        type: true_false
+        statement: {zh: 列车要停两分钟左右。}
+        answer: true
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 林晓带路, en: "Lin Xiao's walking tour"}
+    lines:
+      - {speaker: linxiao, zh: 你看，这就是拱宸桥。它是明朝末年建造的，已经有将近四百年的历史了。}
+      - {speaker: alex, zh: 真古老！桥上走的人还这么多。}
+      - {speaker: linxiao, zh: 以前，从北京来的船到了这儿，就算到杭州了。所以桥的四周有很多码头、商店和茶馆，非常繁荣。}
+      - {speaker: alex, zh: 现在这一带也很热闹啊。}
+      - {speaker: linxiao, zh: 对。这几年两岸修建了步行道，还把一些老房子改成了博物馆和咖啡馆。周末来玩的人越来越多。}
+      - {speaker: alex, zh: 运河的水看起来挺干净的。}
+      - {speaker: linxiao, zh: 现在是干净多了。我小时候，这里的水又黑又臭，没人愿意来河边散步。}
+      - {speaker: alex, zh: 变化真大！运北小区离这儿远吗？}
+      - {speaker: linxiao, zh: 不远，沿着河往北走十来分钟就到了。不过那边的变化就小多了：楼都是三十多年以前的，没有电梯，三分之一以上的居民超过六十岁。}
+      - {speaker: alex, zh: 所以老人上楼下楼很不方便。}
+      - {speaker: linxiao, zh: 是啊。陈老师常说，只有让居民自己参与进来，改造才能真正改善他们的生活。}
+    glosses:
+      - [末年, mònián, last years (of a dynasty)]
+      - [历史, lìshǐ, history]
+      - [两岸, liǎng'àn, both banks]
+      - [咖啡馆, kāfēiguǎn, café]
+      - [将近, jiāngjìn, nearly]
+      - [船, chuán, boat]
+      - [算, suàn, to count as]
+      - [茶馆, cháguǎn, teahouse]
+      - [热闹, rènao, lively]
+      - [博物馆, bówùguǎn, museum]
+      - [臭, chòu, smelly]
+      - [愿意, yuànyì, to be willing]
+      - [散步, sànbù, to go for a walk]
+      - [沿着, yánzhe, along]
+      - [超过, chāoguò, to exceed]
+      - [参与, cānyù, to take part]
+      - [改造, gǎizào, renewal]
+    checked: [玩, 多年, 上楼, 下楼]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "When was Gongchen Bridge built?"}
+        options: [明朝末年, 近代, 二十世纪八十年代]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 以前，从北京来的船到了拱宸桥，就算到杭州了。}
+        answer: true
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "What have some old houses by the canal been turned into?"}
+        options: [博物馆和咖啡馆, 码头和茶馆, 学校和医院]
+        answer: 0
+      - id: l2-q4
+        type: true_false
+        statement: {zh: 林晓小时候，运河的水也很干净。}
+        answer: false
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {en: "How far is the Yunbei estate from the bridge?"}
+        options: [走十来分钟, 坐地铁二十来分钟, 走一个小时]
+        answer: 0
+      - id: l2-q6
+        type: multiple_choice
+        prompt: {en: "According to Prof. Chen, what is needed for renewal to really improve residents' lives?"}
+        options: [让居民自己参与, 修建更多步行道, 把老房子改成博物馆]
+        answer: 0

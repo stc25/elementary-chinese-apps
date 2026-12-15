@@ -1,0 +1,160 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 从科举到高考, en: "From the imperial examinations to the gaokao"}
+    lines:
+      - zh: 在中国历史上，有一种考试影响了一千三百多年，这就是科举。从隋朝开始，国家通过考试选择官员。不管出身是穷还是富，只要读书勤奋、考试合格，就有机会做官。对于普通人家的孩子来说，这几乎是改变命运的唯一办法。
+      - zh: 科举一般分三级。考过第一级的叫秀才，考过第二级的叫举人，最后在京城考试合格的叫进士，进士里的第一名就是“状元”。考试的内容主要是儒家的经典。明清时候，考生还要写一种格式非常固定的文章，叫“八股文”。为了准备考试，孩子们很小就在私塾里识字、背书，后来再去书院学习。考上了叫“金榜题名”，考不上叫“名落孙山”。很多人考了一辈子，也没考上。
+      - zh: 1905年，清朝废除了科举。不过，重视考试的传统并没有消失。1977年，中国恢复了高考。今天，每年有一千三百多万学生参加高考。考完以后，学生根据成绩填报志愿，大学按分数录取。高考的分数，几乎决定了一个人能上什么样的大学。
+      - zh: 对于高考，人们的看法不一样。有人认为，高考是最公平的办法：不管家里有没有钱，大家考的都是同一张试卷。也有人批评说，高考是“应试教育”，学生只会背书、做题，以致失去了对学习的兴趣。这些年，政府一直提倡“素质教育”，并对高考进行了改革，比如让学生自己选择一部分考试科目。可是，怎样才能既公平，又能培养学生的全面素质，还是一个很大的挑战。
+    glosses:
+      - [官员, guānyuán, "official"]
+      - [出身, chūshēn, "family background"]
+      - [合格, hégé, "qualified; up to standard"]
+      - [普通, pǔtōng, "ordinary"]
+      - [命运, mìngyùn, "fate; destiny"]
+      - [唯一, wéiyī, "only; sole"]
+      - [级, jí, "level; grade"]
+      - [京城, jīngchéng, "the capital"]
+      - [儒家, Rújiā, "Confucianism; Confucian"]
+      - [经典, jīngdiǎn, "classic (text)"]
+      - [考生, kǎoshēng, "exam candidate"]
+      - [格式, géshi, "form; format"]
+      - [固定, gùdìng, "fixed"]
+      - [背书, bèishū, "to learn texts by heart"]
+      - [废除, fèichú, "to abolish"]
+      - [消失, xiāoshī, "to disappear"]
+      - [恢复, huīfù, "to restore; to resume"]
+      - [志愿, zhìyuàn, "(list of) choices (of university and subject)"]
+      - [分数, fēnshù, "mark; score"]
+      - [公平, gōngpíng, "fair"]
+      - [批评, pīpíng, "to criticise"]
+      - [失去, shīqù, "to lose"]
+      - [提倡, tíchàng, "to promote; to advocate"]
+      - [全面, quánmiàn, "all-round; comprehensive"]
+    pinyin_overrides: {还要写: hái yào xiě}
+    checked: [不管, 普通人家, 传统, 兴趣, 几乎, 历史, 同一张, 一千三百多年, 做官, 政府, 既, 有机会, 有没有, 根据, 穷, 选择]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "Why was the imperial examination so important for ordinary families?"}
+        options: [考上了就可以做官，改变命运, 考试的内容很容易, 只有有钱人的孩子才能参加]
+        answer: 0
+      - id: r1-q2
+        type: sentence_order
+        prompt: {en: "Put the levels of the imperial examination in order, from lowest to highest."}
+        sentences: [秀才, 举人, 进士]
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 中国在1905年恢复了高考。}
+        answer: false
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "Why do some people think the gaokao is fair?"}
+        options: [不管家里有没有钱，大家考的都是同一张试卷, 学生可以自己决定考试的时间, 考试的内容每年都一样]
+        answer: 0
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "What do critics of 应试教育 say?"}
+        options: [学生只会背书、做题，失去了对学习的兴趣, 考试太容易，学生学不到东西, 学生选择的科目太多]
+        answer: 0
+      - id: r1-q6
+        type: true_false
+        statement: {zh: 文章认为，高考的问题已经完全解决了。}
+        answer: false
+
+  - id: r2
+    kind: narrative
+    title: {zh: 高考前的日记, en: "A diary before the gaokao"}
+    lines:
+      - zh: 5月8日 星期五：离高考还有一个月，最后的冲刺开始了。每天早上六点起床，晚上十一点才睡。班主任说：“现在不是休息的时候，而是最关键的时候。”桌上的试卷越来越高，我每天都在题海里游泳。我的同桌是我们班的学霸，她说，刷题不是最重要的，最重要的是把做错的题弄明白。
+      - zh: 5月20日 星期三：今天的模拟考试没考好，数学只考了98分。晚自习的时候，我一个人偷偷地哭了。班主任找我谈话，她没有批评我，而是鼓励我：“一次考试说明不了什么。这是一个教训，把错的题再做一遍。”晚上妈妈给我送来了汤。她说，为了我的高考，她已经一个多月没看电视了。
+      - zh: 6月1日 星期一：这几天，我每天晚上给自己留半个小时跑步，以便放松一下。物理老师下课以后还给我们几个同学辅导。六个科目，我最担心的还是数学。不过我开始明白，只有心里不紧张，才能考出好成绩。
+      - zh: 6月6日 星期六：明天就要进考场了。我把准考证和笔都放进了书包，为的是明天早上不着急。爸爸说：“考得好不好都没关系，你已经很努力了。”不管结果怎么样，这一年我积累了很多，也学会了坚持。加油！
+    glosses:
+      - [关键, guānjiàn, "crucial; key"]
+      - [同桌, tóngzhuō, "desk-mate"]
+      - [模拟考试, mónǐ kǎoshì, "mock exam"]
+      - [晚自习, wǎnzìxí, "evening study period (at school)"]
+      - [偷偷, tōutōu, "secretly; quietly"]
+      - [谈话, tánhuà, "to have a talk"]
+      - [放松, fàngsōng, "to relax"]
+      - [物理, wùlǐ, "physics"]
+      - [紧张, jǐnzhāng, "nervous"]
+      - [准考证, zhǔnkǎozhèng, "exam admission card"]
+      - [坚持, jiānchí, "to keep going; to persist"]
+      - [加油, jiāyóu, "come on! keep it up!"]
+    checked: [不管, 学会, 担心, 桌上, 着急]
+    pinyin_overrides: {还给我们: hái gěi wǒ men}
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What does the class teacher mean by 「现在不是休息的时候，而是最关键的时候」?"}
+        options: [最后一个月非常重要，要努力学习, 学生应该多休息, 考试已经结束了]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 她的同桌认为，刷题是最重要的。}
+        answer: false
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "How did the class teacher react to the bad mock exam?"}
+        options: [鼓励她，让她把错的题再做一遍, 批评她不够努力, 给她的父母打电话]
+        answer: 0
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "Why does she go running every evening?"}
+        options: [为了放松一下, 为了参加跑步比赛, 因为物理老师让她跑步]
+        answer: 0
+      - id: r2-q5
+        type: true_false
+        statement: {zh: 她的爸爸觉得考试成绩最重要。}
+        answer: false
+
+  - id: r3
+    kind: article
+    title: {zh: 留学：越来越多的人回国了, en: "Studying abroad: more and more choose to return"}
+    lines:
+      - zh: 近二十年来，中国一直是世界上出国留学人数最多的国家。英国、美国和澳大利亚是中国学生最喜欢去的国家。在英国，中国学生大约有十五万人，在很多大学的硕士课程里，中国学生占了很大一部分。
+      - zh: 为什么这么多人出国求学？首先，一些家庭希望孩子接受不同的教育，开阔眼界；其次，跟国内激烈的升学竞争相比，有的学生觉得出国更容易进好大学。在英国攻读硕士一般只要一年，这对很多人很有吸引力。也有不少学生申请到了奖学金，去国外读博士。
+      - zh: 不过，留学也有很多挑战。在剑桥大学就读的博士生王晨说：“第一年最难的不是语言，而是学习方法。导师很少告诉你该做什么，你得自己找问题、自己读书。”英国的大学大多是公立的，但是对外国学生来说，学费还是很贵。
+      - zh: 过去，很多留学生毕业以后留在国外工作。现在情况不一样了，越来越多的留学生选择回国，成为“海归”。一方面，中国经济的发展给年轻人提供了很多机会；另一方面，一张外国文凭已经不像以前那么重要了，公司更看重实际能力。有学者认为，以后留学的人数可能会减少，但是留学的意义并没有变：它培养的是能跟不同文化的人沟通的人才。
+    glosses:
+      - [课程, kèchéng, "course; programme"]
+      - [占, zhàn, "to make up (a proportion)"]
+      - [接受, jiēshòu, "to receive; to accept"]
+      - [开阔眼界, kāikuò yǎnjiè, "to broaden one's horizons"]
+      - [吸引力, xīyǐnlì, "attraction; appeal"]
+      - [学费, xuéfèi, "tuition fees"]
+      - [一方面, yì fāngmiàn, "on the one hand"]
+      - [经济, jīngjì, "economy"]
+      - [提供, tígōng, "to provide"]
+      - [看重, kànzhòng, "to value"]
+      - [实际, shíjì, "practical; real"]
+      - [意义, yìyì, "meaning; significance"]
+      - [人才, réncái, "talented people"]
+    checked: [留学人数, 中国学生, 减少, 大多, 对外国, 选择, 毕业]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "What is the main point of the article?"}
+        options: [留学的人很多，但现在越来越多的人回国了, 在英国留学比在美国便宜, 留学生毕业以后都留在国外工作]
+        answer: 0
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "Which of these is given as a reason for studying abroad?"}
+        options: [跟国内的升学竞争相比，出国更容易进好大学, 国外的学费比国内便宜, 国外的大学不用考试]
+        answer: 0
+      - id: r3-q3
+        type: true_false
+        statement: {zh: 王晨觉得，在英国读博士最难的是语言。}
+        answer: false
+      - id: r3-q4
+        type: true_false
+        statement: {zh: 王晨在英国读了三年本科。}
+        answer: not_mentioned
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "Why do more students return to China now?"}
+        options: [国内机会多，外国文凭也没有以前那么重要了, 国外的大学不让他们留下, 他们的父母要求他们回国]
+        answer: 0

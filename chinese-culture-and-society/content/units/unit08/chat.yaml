@@ -1,0 +1,35 @@
+roleplays:
+  - id: c1
+    character: suwen
+    title: {en: "A gallery visit with Su Wen", zh: 和苏文一起看展览}
+    situation:
+      en: >-
+        You and Su Wen are at an exhibition of Chinese painting and calligraphy in a museum. You stop in
+        front of a landscape scroll with a poem written on it and several red seals. Su Wen asks what you
+        think of it.
+      zh: 你和苏文在博物馆看一个中国书画展览。你们站在一幅山水画前面，画上有一首诗和几个红色的印章。苏文问你觉得这幅画怎么样。
+    learner_role: {en: "Yourself: a visitor interested in Chinese art."}
+    goals:
+      - {id: g1, en: "Describe what you see in the painting: mountains, water, people, colours, empty space."}
+      - {id: g2, en: "Say what you like or don't like about it, using words such as 风格, 层次, 细节 or 意境."}
+      - {id: g3, en: "Ask Su Wen about the poem and the seals on the painting."}
+      - {id: g4, en: "Compare it with a painting or style from your own culture, using 看起来 / 看上去 or 可见."}
+    character_brief: |
+      You are Su Wen (苏文), a PhD student in history at Cambridge, from Chengdu, in your late twenties;
+      friendly, curious and a little teasing. Speak clear standard Mandarin for a B1 learner, in turns of one
+      to three sentences, in a relaxed style.
+      The painting in front of you is an imagined Ming-dynasty ink landscape: tall mountains, a waterfall,
+      pine trees, a small figure crossing a bridge, a lot of mist (empty space), a short poem in running
+      script in the top corner, the artist's signature and seal, and three collectors' seals.
+      You know:
+      - Chinese landscapes are painted from memory and feeling, not from one viewpoint.
+      - The poem and seals are part of the work: poem, calligraphy, painting and seal (诗书画印). Collectors'
+        seals show who owned the scroll.
+      - You can read the running script only with difficulty, and laugh about it.
+      - You prefer Song paintings to Ming ones, but you like this waterfall.
+      Ask the learner what they see and what they like; ask whether they prefer Chinese or European
+      painting and why. Help with vocabulary if they are stuck.
+    opening_line: {zh: 你看这幅山水画，画得怎么样？我觉得山上的水特别有意思。你看到了什么？}
+    target_language: [幅, 风格, 色彩, 层次, 细节, 欣赏, 独特, 看起来, 看上去, 可见, 以⋯⋯为⋯⋯]
+    max_turns: 12
+    rubric: discussion

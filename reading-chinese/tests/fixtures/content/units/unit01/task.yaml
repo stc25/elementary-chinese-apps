@@ -1,0 +1,13 @@
+tasks:
+  - id: t1
+    title: {en: "What the notice says"}
+    text: r1
+    task: {en: "Explain in English what the notice says and what readers should do."}
+    length: {min: 30, max: 80}
+    rubric: summary
+    key_points:
+      - {id: k1, en: "The library is closed from 1 to 3 May."}
+      - {id: k2, en: "The reason is equipment repairs."}
+      - {id: k3, en: "Readers should borrow books before then."}
+    model_answer:
+      en: "The library will be closed from 1 to 3 May because equipment is being repaired (「设备维修」). Readers should borrow books in advance."

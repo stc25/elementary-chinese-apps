@@ -1,0 +1,39 @@
+tasks:
+  - id: t1
+    title: {en: "An abstract summarised for a literature review"}
+    text: r1
+    task:
+      en: |
+        You are writing a literature review on resident participation in urban renewal. Summarise the
+        **second abstract** in Text 1 (李晓 and 王海 on three communities in Linjiang) in English, in the
+        form you would use in your review: one paragraph, starting with the authors and year (Li and
+        Wang 2026). Include:
+
+        - **the question** and the gap in earlier research the authors identify;
+        - **the framework and method**: theory, data, cases;
+        - **the main findings**;
+        - **the conclusion** the authors draw.
+
+        Keep to what the abstract says: do not add claims of your own. Quote one or two key Chinese terms
+        in brackets where they help a reader who knows the field.
+    length: {min: 100, max: 200}
+    rubric: summary
+    key_points:
+      - {id: k1, en: "Question and gap: resident participation is key to the success of renovating old compounds; earlier research looked mainly at government policy (governance perspective) and paid little attention to the process of participation and what affects it."}
+      - {id: k2, en: "Framework and method: based on the 'ladder of participation', a framework with three dimensions (information, consultation, decision-making); case study of three old compounds in Linjiang; 46 in-depth interviews, participant observation and analysis of government documents; comparing the ways, degree and effects of participation."}
+      - {id: k3, en: "Findings: participation differed clearly between the three; where the residents' council worked well and the owners' committee was active, residents were consulted at the planning stage and were more satisfied; where the sub-district office and the builders drove the work, participation stayed at 'being informed'."}
+      - {id: k4, en: "Consultation mattered most on questions of distributing benefits and costs, such as adding lifts."}
+      - {id: k5, en: "Conclusion: the key is an institutionalised platform for consultation, and continued resident self-governance after renovation."}
+    model_answer:
+      en: |
+        Li and Wang (2026) argue that resident participation is key to renovating old residential
+        compounds, but that earlier work has looked mainly at government policy rather than at how
+        participation happens. Drawing on the "ladder of participation", they analyse participation along
+        three dimensions (information, consultation and decision-making) in a case study of three
+        compounds in Linjiang, using 46 in-depth interviews, participant observation and government
+        documents. Participation varied widely: where residents' councils worked well and owners'
+        committees were active, residents were consulted while plans were drawn up and were more satisfied;
+        where the sub-district office and builders drove the work, residents were merely informed
+        (被告知). Consultation mattered most where costs and benefits had to be shared, as in adding lifts.
+        The authors conclude that participation depends on an institutionalised platform for
+        consultation (制度化的协商平台) that continues after renovation.

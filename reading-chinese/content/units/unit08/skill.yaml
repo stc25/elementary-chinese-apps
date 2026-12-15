@@ -1,0 +1,110 @@
+points:
+  - title: {zh: 怎样读繁体字, en: "How to read traditional characters"}
+    checked: [學校, 抽, 籤, 沒, 附近]
+    explanation: |
+      You don't need to learn traditional characters one by one before you start reading. About two thirds
+      of common characters are **the same** in both scripts (人, 大, 中, 天, 好 …), and
+      most of the rest follow a handful of patterns (see Language). A good reader works like this:
+
+      1. **Read words, not characters.** 「電腦」 is hard as two strange characters, easy as a word in a
+         sentence about work. The characters you know will usually tell you what the word is.
+      2. **Look for the part you know.** A traditional character usually contains its simplified form or
+         something close to it: 「聽」 has no 「听」 in it, but 「調」, 「說」 and 「語」 all have 「言」
+         where you expect 「讠」, and the right-hand side is the same.
+      3. **Use the context.** In 「在學校附近找房子」 you can guess 「學」 from 「校」 alone.
+      4. **Check only when you need to.** Switch the text to simplified to check a guess, then switch back.
+         With practice you will need the switch less and less.
+
+      Expect the first texts to feel slow. Readers who know simplified usually read traditional
+      comfortably after a few weeks of regular reading; writing them is another matter, and you don't
+      need to.
+    examples:
+      - {zh: 學校的宿舍要抽籤，他沒有抽到，只好在學校附近找房子。, en: "The university's halls are allocated by lottery; he didn't get a place, so he had to look for somewhere near the university."}
+    exercises:
+      - id: sk-q1
+        type: matching
+        prompt: {en: "Match the traditional words with the simplified ones."}
+        pairs:
+          - [學習, 学习]
+          - [電話, 电话]
+          - [東西, 东西]
+          - [開車, 开车]
+          - [時間, 时间]
+        checked: [學習, 電話, 東西, 開車, 時間]
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "「我們應該先買車票，再去吃飯。」 What do they plan to do first?"}
+        options: ["buy tickets", "eat", "go home"]
+        answer: 0
+        checked: [我們, 應該, 先買, 車票, 再去, 吃飯]
+
+  - title: {zh: 大陆、台湾还是香港？, en: "Mainland, Taiwan or Hong Kong?"}
+    checked: [學, 搭, 捷運時, 港, 鐵, 巴士, 服, 務, 會, 影響]
+    explanation: |
+      Traditional characters alone tell you only that a text is **not** a mainland text. Other clues tell
+      you where it comes from, and therefore which words to expect.
+
+      | Clue | Mainland | Taiwan | Hong Kong |
+      |---|---|---|---|
+      | Script | simplified | traditional (正體字) | traditional (繁體字) |
+      | Quotation marks | “ ” | 「 」 | 「 」 |
+      | Some character forms | 里 | 裡, 臺 / 台 | 裏, 台 |
+      | Metro, taxi | 地铁, 出租车 | 捷運, 計程車 | 港鐵, 的士 |
+      | Software, internet | 软件, 网络 | 軟體, 網路 | 軟件, 網絡 |
+      | Video, screen | 视频, 屏幕 | 影片 / 影音, 螢幕 | 影片, 屏幕 |
+      | Quality, information | 质量, 信息 | 品質, 資訊 | 質素, 資訊 |
+      | Years | 2025年 | 2025年 or 民國114年 | 2025年 |
+      | Mandarin is called | 普通话 | 國語, 華語 | 普通話 |
+
+      Hong Kong texts may also contain **English loans written in Chinese characters** (巴士 bus, 的士
+      taxi, 多士 toast, 三文治 sandwich) and, in informal writing, **Cantonese** (see Language).
+
+      None of these is a rule: words travel, and mainland readers know 捷運 just as Taiwan readers know
+      视频. But together they tell you quickly where you are.
+    examples:
+      - {zh: 不少學生搭捷運時也在看影片。, en: "Many students watch videos on the metro too. (Taiwan: 搭捷運, 影片)"}
+      - {zh: 港鐵及巴士服務或會受到影響。, en: "MTR and bus services may be affected. (Hong Kong: 港鐵, 巴士, 或會)"}
+    exercises:
+      - id: sk-q3
+        type: matching
+        prompt: {en: "Where is each sentence most likely from?"}
+        pairs:
+          - [我每天坐地铁上班。, "the mainland"]
+          - [我每天搭捷運上班。, "Taiwan"]
+          - [我每日搭港鐵返工。, "Hong Kong"]
+        checked: [搭捷運, 搭港鐵, 返工, 每日, 捷運, 港鐵, 搭]
+      - id: sk-q4
+        type: multiple_choice
+        prompt: {en: "Which clue is NOT enough to tell a Taiwan text from a Hong Kong one?"}
+        options: ["traditional characters", "the word for 'metro'", "the word for 'taxi'"]
+        answer: 0
+
+  - title: {zh: 日期、单位和数字, en: "Dates, units and numbers"}
+    checked: [中央, 脈, 玉, 將, 公, 尺, 間, 坪, 房, 個, 萬兩]
+    explanation: |
+      **Years.** Taiwan's official documents, and some newspapers, count years from 1912, the founding of
+      the Republic of China (民國): **民國 + n = 1911 + n**. So 民國114年 is 2025, and 民國88年 is 1999.
+      Many Taiwan texts use the Western year, and some give both: 「2025年（民國114年）」.
+
+      **Units.** Taiwan writes metric units with 公: 「公分」 (cm), 「公尺」 (m), 「公里」 (km), 「公斤」
+      (kg), 「公噸」 (tonne). Flats are measured in **坪** (píng, about 3.3 m²). Hong Kong flats are
+      measured in square feet (「呎」), and its prices in Hong Kong dollars (「港元」, 「港幣」).
+
+      **Numbers.** Taiwan writes rents and prices in thousands with 萬: 「一萬兩千元」 = NT$12,000. The
+      same 「元」 means a different currency in each place: renminbi on the mainland, New Taiwan dollars in
+      Taiwan, Hong Kong dollars in Hong Kong.
+    examples:
+      - {zh: 中央山脈的玉山海拔將近四千公尺。, en: "Yushan, in the Central Mountain Range, is nearly 4,000 m high."}
+      - {zh: 一間不到六坪的套房，每個月要一萬兩千元。, en: "A studio of under 6 ping (about 20 m²) costs NT$12,000 a month."}
+    exercises:
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "A Taiwan document is dated 民國113年. Which year is that?"}
+        options: ["2024", "2013", "1913"]
+        answer: 0
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "「這棟大樓高五百零八公尺。」 How tall is the building?"}
+        options: ["508 m", "508 cm", "508 feet"]
+        answer: 0
+        checked: [這棟, 大樓, 公尺, 棟, 這]

@@ -1,0 +1,333 @@
+# Unit 7 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 观点和争论, en: "Views and debate"}
+    words:
+      - {word: 立场, pinyin: lìchǎng, pos: n., en: "position, standpoint",
+         example: {zh: 在这个问题上，他的立场很清楚。, en: "His position on this question is clear."}}
+      - {word: 说法, pinyin: shuōfǎ, pos: n., en: "way of putting it; view, claim",
+         example: {zh: 我不同意这种说法。, en: "I don't agree with this view."}, checked: [意, 同意]}
+      - {word: 看待, pinyin: kàndài, pos: v., en: "to look upon, to regard",
+         example: {zh: 你怎么看待这个问题？, en: "How do you see this question?"}}
+      - {word: 视为, pinyin: shìwéi, pos: v., en: "to regard as, to see as",
+         example: {zh: 很多父母把高考视为孩子一生中最重要的考试。, en: "Many parents see the gaokao as the most important exam of their child's life."}, checked: [一生]}
+      - {word: 认同, pinyin: rèntóng, pos: v., en: "to identify with, to agree with",
+         example: {zh: 很多年轻人认同这个看法。, en: "Many young people agree with this view."}, checked: [多年]}
+      - {word: 赞成, pinyin: zànchéng, pos: v., en: "to be in favour of, to approve",
+         example: {zh: 我赞成你的意见。, en: "I agree with your suggestion."}}
+      - {word: 倾向, pinyin: qīngxiàng, pos: "v./n.", en: "to tend to, to lean towards; tendency",
+         example: {zh: 现在的学生倾向于先工作再读研。, en: "Students now tend to work first and do a master's later."}, checked: [于, 读研]}
+      - {word: 主流, pinyin: zhǔliú, pos: "n./adj.", en: "mainstream",
+         example: {zh: 这种看法已经成为主流。, en: "This view has become mainstream."}, checked: [成为]}
+      - {word: 争议, pinyin: zhēngyì, pos: n., en: "controversy, dispute",
+         example: {zh: 这个新规定引起了很大的争议。, en: "The new rule caused a great deal of controversy."}, checked: [规定]}
+      - {word: 争论, pinyin: zhēnglùn, pos: "v./n.", en: "to argue, to debate; argument",
+         example: {zh: 他们为这件事争论了一个晚上。, en: "They argued about it all evening."}}
+      - {word: 辩论, pinyin: biànlùn, pos: "v./n.", en: "to debate; debate",
+         example: {zh: 学生们正在辩论“读书有没有用”。, en: "The students are debating whether studying is any use."}, checked: [有没有]}
+      - {word: 指责, pinyin: zhǐzé, pos: v., en: "to criticise, to blame",
+         example: {zh: 我们不应该随便指责别人。, en: "We shouldn't blame others lightly."}, checked: [随便]}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [立场, "position"]
+          - [赞成, "to be in favour of"]
+          - [主流, "mainstream"]
+          - [争议, "controversy"]
+          - [辩论, "debate"]
+          - [指责, "to criticise"]
+      - id: v1-q2
+        type: multiple_choice
+        prompt: {en: "「把读研视为唯一的出路」 What does 视为 mean here?"}
+        options: ["to regard as", "to look at", "to show that"]
+        answer: 0
+        checked: [读研, 唯一, 出路]
+
+  - id: v2
+    title: {zh: 教育和考试, en: "Education and exams"}
+    words:
+      - {word: 高考, pinyin: gāokǎo, pos: n., en: "the gaokao (national university entrance exam)",
+         example: {zh: 每年有一千多万人参加高考。, en: "Over ten million people sit the gaokao every year."}}
+      - {word: 升学, pinyin: shēngxué, pos: v., en: "to go on to a higher school",
+         example: {zh: 很多中学只关心升学率。, en: "Many secondary schools care only about the progression rate."}, checked: [关心, 率]}
+      - {word: 补习, pinyin: bǔxí, pos: v., en: "to take extra lessons, to be tutored",
+         example: {zh: 她周末去补习数学。, en: "She goes for extra maths lessons at the weekend."}, checked: [数学]}
+      - {word: 补课, pinyin: bǔkè, pos: v., en: "to have (or give) extra classes",
+         example: {zh: 学校暑假不能给学生补课。, en: "Schools may not give students extra classes in the summer holidays."}, checked: [暑假]}
+      - {word: 选拔, pinyin: xuǎnbá, pos: v., en: "to select (the best)",
+         example: {zh: 高考是一种选拔考试。, en: "The gaokao is a selection exam."}}
+      - {word: 衡量, pinyin: héngliáng, pos: v., en: "to measure, to judge",
+         example: {zh: 不能只用分数衡量一个学生。, en: "You can't judge a student by marks alone."}, checked: [分数]}
+      - {word: 评估, pinyin: pínggū, pos: "v./n.", en: "to assess; assessment",
+         example: {zh: 学校每年都会评估老师的工作。, en: "The school assesses teachers' work every year."}, checked: [都会]}
+      - {word: 培养, pinyin: péiyǎng, pos: v., en: "to train, to cultivate, to foster",
+         example: {zh: 教育要培养学生的能力。, en: "Education should develop students' abilities."}}
+      - {word: 素质, pinyin: sùzhì, pos: n., en: "quality (of a person), all-round ability",
+         example: {zh: 这些学生的综合素质很高。, en: "These students are very capable all round."}, checked: [综合]}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [高考, "university entrance exam"]
+          - [补习, "to take extra lessons"]
+          - [选拔, "to select"]
+          - [衡量, "to measure, to judge"]
+          - [培养, "to foster"]
+      - id: v2-q2
+        type: multiple_choice
+        prompt: {en: "「升学压力」 is …"}
+        options: ["the pressure to get into the next school", "pressure at work", "the pressure of a promotion"]
+        answer: 0
+
+  - id: v3
+    title: {zh: 求职和工作, en: "Looking for work"}
+    words:
+      - {word: 求职, pinyin: qiúzhí, pos: v., en: "to look for a job",
+         example: {zh: 毕业以前，他开始求职。, en: "He started looking for work before he graduated."}, checked: [毕业]}
+      - {word: 招聘, pinyin: zhāopìn, pos: v., en: "to recruit, to advertise for (staff)",
+         example: {zh: 这家公司正在招聘工程师。, en: "The company is recruiting engineers."}, checked: [工程师]}
+      - {word: 岗位, pinyin: gǎngwèi, pos: n., en: "post, job",
+         example: {zh: 今年的工作岗位比去年少。, en: "There are fewer jobs this year than last year."}}
+      - {word: 职位, pinyin: zhíwèi, pos: n., en: "position, post",
+         example: {zh: 她申请了一个经理的职位。, en: "She applied for a manager's position."}, checked: [申请]}
+      - {word: 薪水, pinyin: xīnshui, pos: n., en: "salary, pay",
+         example: {zh: 这份工作的薪水不高，但是很稳定。, en: "The pay isn't high, but the job is secure."}, checked: [稳定]}
+      - {word: 加班, pinyin: jiābān, pos: v., en: "to work overtime",
+         example: {zh: 他几乎每天都加班到晚上十点。, en: "He works until ten almost every evening."}, checked: [几乎]}
+      - {word: 辞职, pinyin: cízhí, pos: v., en: "to resign, to quit (a job)",
+         example: {zh: 她辞职以后去读研了。, en: "She quit her job to do a master's."}, checked: [读研]}
+      - {word: 白领, pinyin: báilǐng, pos: n., en: "white-collar worker",
+         example: {zh: 很多白领每天坐地铁上班。, en: "Many office workers commute by underground."}}
+      - {word: 蓝领, pinyin: lánlǐng, pos: n., en: "blue-collar worker",
+         example: {zh: 有些蓝领的收入比白领还高。, en: "Some blue-collar workers earn more than office workers."}}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [求职, "to look for a job"]
+          - [招聘, "to recruit"]
+          - [薪水, "salary"]
+          - [加班, "to work overtime"]
+          - [辞职, "to resign"]
+          - [蓝领, "blue-collar worker"]
+      - id: v3-q2
+        type: multiple_choice
+        prompt: {en: "Who is doing the 招聘?"}
+        options: ["the employer", "the job seeker", "the university"]
+        answer: 0
+
+  - id: v4
+    title: {zh: 想法和态度, en: "Ways of thinking"}
+    words:
+      - {word: 心态, pinyin: xīntài, pos: n., en: "attitude, state of mind",
+         example: {zh: 考试以前要保持好的心态。, en: "Keep a positive frame of mind before an exam."}, checked: [保持]}
+      - {word: 自我, pinyin: zìwǒ, pos: "pron./n.", en: "self, oneself",
+         example: {zh: 大学是一个认识自我的阶段。, en: "University is a stage for getting to know yourself."}, checked: [阶段]}
+      - {word: 意识, pinyin: yìshi, pos: "n./v.", en: "awareness; to be aware",
+         example: {zh: 他意识到自己错了。, en: "He realised he was wrong."}}
+      - {word: 思维, pinyin: sīwéi, pos: n., en: "thinking, way of thinking",
+         example: {zh: 学习历史可以培养思维能力。, en: "Studying history develops thinking skills."}, checked: [历史]}
+      - {word: 片面, pinyin: piànmiàn, pos: adj., en: "one-sided",
+         example: {zh: 这种看法太片面了。, en: "That view is too one-sided."}}
+      - {word: 主观, pinyin: zhǔguān, pos: adj., en: "subjective",
+         example: {zh: 这只是我的主观看法。, en: "This is just my subjective view."}}
+      - {word: 极端, pinyin: jíduān, pos: "adj./n.", en: "extreme",
+         example: {zh: 他的说法有点儿极端。, en: "What he says is a bit extreme."}}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [心态, "attitude"]
+          - [意识, "awareness"]
+          - [思维, "thinking"]
+          - [片面, "one-sided"]
+          - [主观, "subjective"]
+          - [极端, "extreme"]
+
+  - id: v5
+    title: {zh: 语气和判断, en: "Tone and judgement"}
+    words:
+      - {word: 毕竟, pinyin: bìjìng, pos: adv., en: "after all",
+         example: {zh: 别怪他了，他毕竟还是个孩子。, en: "Don't blame him; he's only a child, after all."}, checked: [怪]}
+      - {word: 未必, pinyin: wèibì, pos: adv., en: "not necessarily",
+         example: {zh: 学历高的人未必能力强。, en: "People with higher degrees are not necessarily more capable."}}
+      - {word: 反而, pinyin: fǎn'ér, pos: adv., en: "on the contrary, instead",
+         example: {zh: 补课太多，成绩反而下降了。, en: "With too many extra classes, his marks actually fell."}, checked: [下降]}
+      - {word: 难免, pinyin: nánmiǎn, pos: adj., en: "hard to avoid, bound to happen",
+         example: {zh: 第一次做，出错是难免的。, en: "Mistakes are inevitable the first time."}, checked: [出错]}
+      - {word: 不免, pinyin: bùmiǎn, pos: adv., en: "cannot help (doing), inevitably",
+         example: {zh: 看到这么多人报名，他不免有些紧张。, en: "Seeing so many people sign up, he couldn't help feeling nervous."}, checked: [报名]}
+      - {word: 甚至, pinyin: shènzhì, pos: adv., en: "even",
+         example: {zh: 他忙得甚至没时间吃饭。, en: "He is so busy he doesn't even have time to eat."}}
+      - {word: 难以, pinyin: nányǐ, pos: adv., en: "hard to, difficult to",
+         example: {zh: 这个问题难以回答。, en: "This question is hard to answer."}}
+      - {word: 无疑, pinyin: wúyí, pos: adv., en: "undoubtedly",
+         example: {zh: 这无疑是一个好消息。, en: "This is undoubtedly good news."}, checked: [消息]}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [毕竟, "after all"]
+          - [未必, "not necessarily"]
+          - [反而, "on the contrary"]
+          - [难免, "hard to avoid"]
+          - [甚至, "even"]
+          - [无疑, "undoubtedly"]
+      - id: v5-q2
+        type: multiple_choice
+        prompt: {en: "「名校毕业未必能找到好工作。」 What does the writer say?"}
+        options: ["A top university does not guarantee a good job.", "Top graduates never find good jobs.",
+                  "Top graduates always find good jobs."]
+        answer: 0
+        checked: [名校]
+
+  - id: v6
+    title: {zh: 论证的连接词, en: "Connectives of argument"}
+    words:
+      - {word: 然而, pinyin: rán'ér, pos: conj., en: "however",
+         example: {zh: 大家都说这份工作好，然而他并不喜欢。, en: "Everyone says it's a good job; however, he doesn't like it."}}
+      - {word: 尽管, pinyin: jǐnguǎn, pos: conj., en: "although, even though",
+         example: {zh: 尽管工作很累，她还是坚持读完了硕士。, en: "Although work was tiring, she kept going and finished her master's."}, checked: [坚持, 完了]}
+      - {word: 即使, pinyin: jíshǐ, pos: conj., en: "even if",
+         example: {zh: 即使考不上，也是一次很好的经验。, en: "Even if you don't get in, it's a good experience."}}
+      - {word: 哪怕, pinyin: nǎpà, pos: conj., en: "even if (spoken, emphatic)",
+         example: {zh: 哪怕只有一次机会，我也要试试。, en: "Even if there's only one chance, I'll give it a try."}}
+      - {word: 否则, pinyin: fǒuzé, pos: conj., en: "otherwise",
+         example: {zh: 你得早点儿准备，否则来不及了。, en: "You must prepare early, otherwise it will be too late."}, checked: [儿, 来不及]}
+      - {word: 一旦, pinyin: yídàn, pos: adv., en: "once, if ever",
+         example: {zh: 一旦选择了这条路，就不容易回头。, en: "Once you choose this path, it's hard to turn back."}, checked: [选择, 回头, 不容, 易]}
+      - {word: 除非, pinyin: chúfēi, pos: conj., en: "unless, only if",
+         example: {zh: 除非你自己愿意，否则谁也帮不了你。, en: "Unless you want it yourself, nobody can help you."}}
+      - {word: 此外, pinyin: cǐwài, pos: conj., en: "in addition, besides",
+         example: {zh: 此外，我们还要考虑工作的地点。, en: "Besides, we also need to consider where the job is."}, checked: [考虑, 地点]}
+      - {word: 因而, pinyin: yīn'ér, pos: conj., en: "therefore, as a result",
+         example: {zh: 他准备得很充分，因而考得很好。, en: "He prepared thoroughly and so did very well."}, checked: [充分]}
+      - {word: 从而, pinyin: cóng'ér, pos: conj., en: "thus, thereby",
+         example: {zh: 学校减少了作业，从而让学生有更多时间运动。, en: "The school cut homework, giving students more time for exercise."}, checked: [减少]}
+      - {word: 由此, pinyin: yóucǐ, pos: adv., en: "from this, hence",
+         example: {zh: 由此我们可以看出，压力主要来自升学。, en: "From this we can see that the pressure comes mainly from exams for the next school."}, checked: [来自, 看出]}
+      - {word: 可见, pinyin: kějiàn, pos: conj., en: "it can be seen (that), so",
+         example: {zh: 报名的人越来越少，可见大家的想法变了。, en: "Fewer and fewer people are signing up, which shows that attitudes have changed."}, checked: [报名]}
+      - {word: 总之, pinyin: zǒngzhī, pos: conj., en: "in short, in a word",
+         example: {zh: 总之，选择什么样的路，要看自己。, en: "In short, which path you choose is up to you."}, checked: [选择]}
+    exercises:
+      - id: v6-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [然而, "however"]
+          - [尽管, "although"]
+          - [否则, "otherwise"]
+          - [一旦, "once"]
+          - [除非, "unless"]
+          - [总之, "in short"]
+      - id: v6-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "{1}薪水不高，他{2}很喜欢这份工作。"
+        answers: {1: [尽管, 虽然], 2: [还是, 却]}
+        word_bank: [尽管, 还是, 否则, 除非]
+
+theme:
+  - {word: 评论员, pinyin: pínglùnyuán, en: "commentator", text: r1}
+  - {word: 笔者, pinyin: bǐzhě, en: "the present writer (= I, in an article)", text: r1}
+  - {word: 考研, pinyin: kǎoyán, en: "to take the postgraduate entrance exam", text: r1}
+  - {word: 考公, pinyin: kǎogōng, en: "to take the civil service exam", text: r1}
+  - {word: 铁饭碗, pinyin: tiěfànwǎn, en: "'iron rice bowl': a secure job for life", text: r1}
+  - {word: 学历, pinyin: xuélì, en: "educational qualifications", text: r1}
+  - {word: 焦虑, pinyin: jiāolǜ, en: "anxiety; anxious", text: r1}
+  - {word: 理性, pinyin: lǐxìng, en: "rational; reason", text: r1}
+  - {word: 诚然, pinyin: chéngrán, en: "admittedly, it is true that", text: r1}
+  - {word: 论点, pinyin: lùndiǎn, en: "argument, thesis, point", text: e2}
+  - {word: 综上所述, pinyin: zōng shàng suǒ shù, en: "to sum up", text: r1}
+  - {word: 社论, pinyin: shèlùn, en: "editorial", text: r2}
+  - {word: 双减, pinyin: shuāngjiǎn, en: "'double reduction' (less homework and private tutoring, 2021)", text: r2}
+  - {word: 应试教育, pinyin: yìngshì jiàoyù, en: "exam-oriented education", text: r2}
+  - {word: 素质教育, pinyin: sùzhì jiàoyù, en: "all-round education", text: r2}
+  - {word: 学区房, pinyin: xuéqūfáng, en: "flat in a good school catchment area", text: r2}
+  - {word: 择校, pinyin: zéxiào, en: "to choose a school", text: r2}
+  - {word: 鸡娃, pinyin: jīwá, en: "to push one's children hard (slang)", text: r2}
+  - {word: 不可否认, pinyin: bù kě fǒurèn, en: "it cannot be denied", text: r2}
+  - {word: 毋庸置疑, pinyin: wúyōng zhìyí, en: "beyond doubt", text: r2}
+  - {word: 众所周知, pinyin: zhòng suǒ zhōu zhī, en: "as everyone knows", text: r2}
+  - {word: 竞争力, pinyin: jìngzhēnglì, en: "competitiveness", text: r3}
+  - {word: 灵活就业, pinyin: línghuó jiùyè, en: "flexible employment (freelance, gig work)", text: r3}
+  - {word: 何况, pinyin: hékuàng, en: "let alone; besides, moreover", text: r3}
+  - {word: 与其, pinyin: yǔqí, en: "rather than (in 与其⋯⋯不如⋯⋯)", text: r3}
+  - {word: 偏见, pinyin: piānjiàn, en: "prejudice, bias", text: r3}
+  - {word: 内卷, pinyin: nèijuǎn, en: "'involution': pointless, intense competition", text: e1}
+  - {word: 躺平, pinyin: tǎngpíng, en: "'lying flat': opting out of the rat race", text: e1}
+  - {word: 论证, pinyin: lùnzhèng, en: "to argue, to demonstrate; argumentation", text: e2}
+  - {word: 论据, pinyin: lùnjù, en: "evidence, grounds (of an argument)", text: e1}
+  - {word: 换言之, pinyin: huàn yán zhī, en: "in other words", text: e1}
+  - {word: 固然, pinyin: gùrán, en: "admittedly, of course (… but)", text: e2}
+  - {word: 由此可见, pinyin: yóu cǐ kě jiàn, en: "from this it can be seen", text: e2}
+  - {word: 反之, pinyin: fǎnzhī, en: "conversely", text: e2}
+
+word_building:
+  intro: |
+    Three characters build the vocabulary of argument and judgement: 「论」 (discussion, theory),
+    「观」 (view, outlook) and 「力」 (power, ability).
+  morphemes:
+    - morpheme: 论
+      pinyin: lùn
+      meaning: "to discuss, to argue; theory"
+      explanation: |
+        「论」 is reasoned discussion: 「讨论」 (to discuss), 「评论」 (commentary), 「论文」 (paper,
+        thesis). At the end of a word it can be a theory: 「进化论」 (the theory of evolution).
+      examples:
+        - [评论, pínglùn, "commentary; to comment"]
+        - [论文, lùnwén, "paper, thesis"]
+        - [论点, lùndiǎn, "argument, thesis"]
+        - [结论, jiélùn, "conclusion"]
+        - [进化论, jìnhuàlùn, "the theory of evolution"]
+    - morpheme: 观
+      pinyin: guān
+      meaning: "to look at; view, outlook"
+      explanation: |
+        「观」 is a way of looking at things: 「观点」 (point of view), 「主观」 (subjective), 「客观」
+        (objective). After a noun it is an outlook on it: 「价值观」 (values), 「世界观」 (world view).
+      examples:
+        - [观点, guāndiǎn, "point of view"]
+        - [主观, zhǔguān, "subjective"]
+        - [客观, kèguān, "objective"]
+        - [乐观, lèguān, "optimistic"]
+        - [价值观, jiàzhíguān, "values"]
+    - morpheme: 力
+      pinyin: lì
+      meaning: "power, force, ability"
+      explanation: |
+        「力」 after a noun or verb is a power or an ability: 「能力」 (ability), 「压力」 (pressure),
+        「竞争力」 (competitiveness), 「影响力」 (influence).
+      examples:
+        - [能力, nénglì, "ability"]
+        - [压力, yālì, "pressure"]
+        - [竞争力, jìngzhēnglì, "competitiveness"]
+        - [影响力, yǐngxiǎnglì, "influence"]
+        - [创造力, chuàngzàolì, "creativity"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "What is 悲观?"}
+      options: ["pessimistic", "a sad story", "a point of view"]
+      answer: 0
+    - id: wb-q2
+      type: multiple_choice
+      prompt: {en: "「想象力」 is …"}
+      options: ["imagination", "an idea", "a way of thinking"]
+      answer: 0
+    - id: wb-q3
+      type: matching
+      prompt: {en: "Match the words with their meanings."}
+      pairs:
+        - [结论, "conclusion"]
+        - [客观, "objective"]
+        - [价值观, "values"]
+        - [影响力, "influence"]

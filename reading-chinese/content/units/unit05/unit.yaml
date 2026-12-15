@@ -1,0 +1,39 @@
+unit: 5
+title: {zh: 百科条目, en: "Encyclopedia entries"}
+hero:
+  image: unit05.jpg
+  alt: "A stone arch bridge over a canal in a southern Chinese water town, with old houses along the water and a barge passing under the bridge."
+
+can_do:
+  - {id: cd1, en: "I can find the key facts in an encyclopedia entry on a place, a person or an institution: where, when, what it is known for."}
+  - {id: cd2, en: "I can look up an unknown character by pinyin, by radical or by handwriting, and choose the right meaning."}
+  - {id: cd3, en: "I can recognise transliterated foreign names and the written verbs of entries (位于, 始建于, 为, 系, 以⋯⋯著称, 被誉为)."}
+  - {id: cd4, en: "I can turn a Chinese entry into a short English one, keeping what an English reader needs."}
+
+intro:
+  id: in
+  genre: "Encyclopedia entries (百科条目)"
+  theme: "Places and people: a city, a scientist, a university, the Grand Canal"
+  skill: "Using a dictionary well; proper names and foreign names"
+  overview: |
+    An encyclopedia entry (词条) is one of the most predictable texts you will read in Chinese. It
+    starts with a **definition sentence** that says what the subject is, where it is and what it is known
+    for; then it goes through history, geography or life, and achievements, usually in order of time.
+    Most entries also have an **information box** (信息框) with the key facts.
+
+    Entries are written in a compact written style. A handful of verbs do most of the work:
+    「位于」 (is located in), 「始建于」 (was first built in), 「为」 and 「系」 (is), 「以⋯⋯著称」 (is
+    known for), 「被誉为」 (is hailed as). Once you know them, the first sentence of almost any entry is
+    easy to read.
+
+    Entries are also full of **names**: places, people, dynasties, and foreign names written with
+    characters chosen for their sound (「牛顿」 Newton) or their meaning (「牛津」 Ox-ford). This unit
+    shows you how to recognise them and how to use a dictionary app well when you need to look
+    something up.
+
+    The texts are entries on Hangzhou, the Song-dynasty scientist Shen Kuo and the University of
+    Cambridge, and a longer entry on the Grand Canal.
+  questions:
+    - {en: "What do you expect to find in the first sentence of an encyclopedia entry?"}
+    - {en: "How would you look up a character you can't pronounce?"}
+    - {en: "How can you tell that a string of characters is a foreign name?"}

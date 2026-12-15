@@ -1,0 +1,278 @@
+sets:
+  - id: v1
+    title: {zh: 宗教, en: "Religion"}
+    words:
+      - word: 宗教
+        pinyin: zōngjiào
+        pos: n.
+        en: religion
+        example: {zh: 中国有好几种宗教，比如佛教和道教。, en: "China has several religions, such as Buddhism and Daoism."}
+      - word: 佛教
+        pinyin: Fójiào
+        pos: n.
+        en: Buddhism
+        example: {zh: 佛教是两千年以前从印度传到中国的。, en: "Buddhism came to China from India about two thousand years ago."}
+      - word: 道教
+        pinyin: Dàojiào
+        pos: n.
+        en: "Daoism (as a religion)"
+        example: {zh: 道教是在中国产生的宗教。, en: "Daoism is a religion that arose in China."}
+      - word: 基督教
+        pinyin: Jīdūjiào
+        pos: n.
+        en: "Christianity; Protestantism"
+        example: {zh: 在英国，基督教是最大的宗教。, en: "In Britain, Christianity is the largest religion."}
+      - word: 信仰
+        pinyin: xìnyǎng
+        pos: n./v.
+        en: "belief; faith; to believe in"
+        example: {zh: 每个人都有自己信仰的自由。, en: "Everyone has freedom of belief."}
+      - word: 寺
+        pinyin: sì
+        pos: n.
+        en: "(Buddhist) temple"
+        example: {zh: 灵隐寺是杭州最有名的寺。, en: "Lingyin Temple is Hangzhou's most famous temple."}
+      - word: 佛
+        pinyin: fó
+        pos: n.
+        en: "Buddha; buddha"
+        example: {zh: 寺里有一个很大的佛。, en: "In the temple there is a very large statue of the Buddha."}
+      - word: 神
+        pinyin: shén
+        pos: n.
+        en: "god; deity; spirit"
+        example: {zh: 中国的民间信仰里有很多神，比如灶神。, en: "Chinese popular religion has many gods, such as the Kitchen God."}
+      - word: 上帝
+        pinyin: Shàngdì
+        pos: n.
+        en: God
+        example: {zh: 基督教的信徒相信上帝。, en: "Christians believe in God."}
+      - word: 崇拜
+        pinyin: chóngbài
+        pos: v.
+        en: "to worship; to adore"
+        example: {zh: 古代很多人崇拜太阳和月亮。, en: "In ancient times many people worshipped the sun and the moon."}
+      - word: 仪式
+        pinyin: yíshì
+        pos: n.
+        en: "ceremony; ritual"
+        example: {zh: 婚礼上有很多老的仪式。, en: "There are many old rituals at a wedding."}
+      - word: 神话
+        pinyin: shénhuà
+        pos: n.
+        en: "myth; mythology"
+        example: {zh: 很多中国神话都在讲大自然。, en: "Many Chinese myths are about nature."}
+      - word: 神秘
+        pinyin: shénmì
+        pos: adj.
+        en: mysterious
+        example: {zh: 老子是一个很神秘的人，我们对他知道得很少。, en: "Laozi is a mysterious figure: we know very little about him."}
+      - word: 迷信
+        pinyin: míxìn
+        pos: n./v.
+        en: "superstition; to believe blindly in"
+        example: {zh: 有人认为算命是迷信，也有人觉得是一种文化。, en: "Some think fortune-telling is superstition; others see it as part of culture."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[信仰, belief], [仪式, ritual], [神话, myth], [迷信, superstition], [崇拜, "to worship"]]
+
+  - id: v2
+    title: {zh: 思想, en: "Thought and ideas"}
+    words:
+      - word: 哲学
+        pinyin: zhéxué
+        pos: n.
+        en: philosophy
+        example: {zh: 中国古代哲学很重视人和人的关系。, en: "Ancient Chinese philosophy places great weight on relations between people."}
+      - word: 智慧
+        pinyin: zhìhuì
+        pos: n.
+        en: wisdom
+        example: {zh: 《论语》里有很多生活的智慧。, en: "The Analects is full of wisdom about life."}
+      - word: 思考
+        pinyin: sīkǎo
+        pos: v.
+        en: "to think (deeply); to reflect"
+        example: {zh: 读哲学书的时候，要一边读一边思考。, en: "When you read philosophy, you should think as you read."}
+      - word: 思维
+        pinyin: sīwéi
+        pos: n.
+        en: "thinking; way of thinking"
+        example: {zh: 学外语也能改变人的思维方式。, en: "Learning a foreign language can also change the way you think."}
+      - word: 意识
+        pinyin: yìshi
+        pos: n./v.
+        en: "consciousness; awareness; to realise"
+        example: {zh: 他突然意识到，自己错了。, en: "He suddenly realised that he was wrong."}
+      - word: 本质
+        pinyin: běnzhì
+        pos: n.
+        en: "essence; nature"
+        example: {zh: 这两种看法本质上是一样的。, en: "These two views are essentially the same."}
+      - word: 规律
+        pinyin: guīlǜ
+        pos: n.
+        en: "law (of nature); pattern; regularity"
+        example: {zh: 道家认为，人应该按照自然的规律生活。, en: "Daoists believe that people should live in harmony with the laws of nature."}
+      - word: 真理
+        pinyin: zhēnlǐ
+        pos: n.
+        en: truth
+        example: {zh: 哲学家们一直在找真理。, en: "Philosophers have always been searching for the truth."}
+      - word: 含义
+        pinyin: hányì
+        pos: n.
+        en: "meaning; implication"
+        example: {zh: 这句话的含义很深，要慢慢理解。, en: "The meaning of this sentence is deep and takes time to understand."}
+      - word: 探讨
+        pinyin: tàntǎo
+        pos: v.
+        en: "to explore; to discuss (a question in depth)"
+        example: {zh: 今天我们来探讨一下儒家和道家的不同。, en: "Today let's explore the differences between Confucianism and Daoism."}
+      - word: 原则
+        pinyin: yuánzé
+        pos: n.
+        en: principle
+        example: {zh: 做人要有自己的原则。, en: "You should have your own principles in life."}
+      - word: 象征
+        pinyin: xiàngzhēng
+        pos: n./v.
+        en: "symbol; to symbolise"
+        example: {zh: 在中国，红色象征着快乐。, en: "In China red symbolises happiness."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[智慧, wisdom], [真理, truth], [原则, principle], [象征, symbol], [规律, "law of nature; pattern"]]
+
+  - id: v3
+    title: {zh: 道德和做人, en: "Morality and character"}
+    words:
+      - word: 道德
+        pinyin: dàodé
+        pos: n.
+        en: "morality; ethics"
+        example: {zh: 儒家思想很重视个人的道德。, en: "Confucian thought places great weight on personal morality."}
+      - word: 品质
+        pinyin: pǐnzhì
+        pos: n.
+        en: "character; quality (of a person or product)"
+        example: {zh: 善良是一种很重要的品质。, en: "Kindness is a very important quality."}
+      - word: 修养
+        pinyin: xiūyǎng
+        pos: n.
+        en: "cultivation; self-cultivation; refinement"
+        example: {zh: 他说话很有礼，一看就很有修养。, en: "He speaks very politely: you can tell he is a cultivated person."}
+      - word: 善良
+        pinyin: shànliáng
+        pos: adj.
+        en: "kind; good-hearted"
+        example: {zh: 她是一个善良的人，常常帮助别人。, en: "She is a kind person who often helps others."}
+      - word: 高尚
+        pinyin: gāoshàng
+        pos: adj.
+        en: "noble; lofty"
+        example: {zh: 孔子认为，君子应该有高尚的品质。, en: "Confucius believed a gentleman should have a noble character."}
+      - word: 诚信
+        pinyin: chéngxìn
+        pos: n.
+        en: "honesty; integrity; good faith"
+        example: {zh: 开公司最重要的是诚信。, en: "In running a company, integrity matters most."}
+      - word: 义务
+        pinyin: yìwù
+        pos: n.
+        en: "duty; obligation"
+        example: {zh: 照顾父母是儿女的义务。, en: "Looking after one's parents is a child's duty."}
+      - word: 遵守
+        pinyin: zūnshǒu
+        pos: v.
+        en: "to observe; to abide by (rules)"
+        example: {zh: 进寺庙的时候，要遵守里面的规定。, en: "When you enter a temple, you should follow its rules."}
+      - word: 尊重
+        pinyin: zūnzhòng
+        pos: v.
+        en: "to respect"
+        example: {zh: 我们应该尊重不同的信仰。, en: "We should respect different beliefs."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[道德, morality], [善良, kind], [义务, duty], [遵守, "to abide by"], [尊重, "to respect"]]
+
+  - id: v4
+    title: {zh: 内心和世界, en: "Inner life and the world"}
+    words:
+      - word: 心灵
+        pinyin: xīnlíng
+        pos: n.
+        en: "soul; heart; inner self"
+        example: {zh: 很多人到寺庙来，是为了让心灵安静下来。, en: "Many people come to temples to quieten their minds."}
+      - word: 宁静
+        pinyin: níngjìng
+        pos: adj.
+        en: "peaceful; tranquil"
+        example: {zh: 早上的寺庙非常宁静。, en: "The temple is very peaceful in the morning."}
+      - word: 和谐
+        pinyin: héxié
+        pos: adj.
+        en: "harmonious"
+        example: {zh: 儒家希望家庭和社会都能和谐。, en: "Confucianism hopes for harmony in both the family and society."}
+      - word: 天下
+        pinyin: tiānxià
+        pos: n.
+        en: "all under heaven; the world; the empire"
+        example: {zh: 古代的读书人希望能让天下和平。, en: "Scholars in ancient times hoped to bring peace to the world."}
+      - word: 人间
+        pinyin: rénjiān
+        pos: n.
+        en: "the human world; on earth"
+        example: {zh: 神话里，有的神会到人间来帮助老百姓。, en: "In myths, some gods come down to earth to help ordinary people."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[心灵, "soul; inner self"], [宁静, peaceful], [和谐, harmonious], [天下, "all under heaven"], [人间, "the human world"]]
+
+recognition:
+  - {word: 思想家, pinyin: sīxiǎngjiā, en: "thinker", text: r1}
+  - {word: 诸子百家, pinyin: zhūzǐ bǎijiā, en: "the Hundred Schools of Thought", text: r1}
+  - {word: 百家争鸣, pinyin: bǎijiā zhēngmíng, en: "a hundred schools contend", text: r1}
+  - {word: 儒家, pinyin: Rújiā, en: "Confucianism; Confucian", text: r1}
+  - {word: 弟子, pinyin: dìzǐ, en: "disciple; pupil", text: r1}
+  - {word: 学说, pinyin: xuéshuō, en: "theory; doctrine", text: r1}
+  - {word: 仁, pinyin: rén, en: "benevolence; humaneness (Confucian virtue)", text: r1}
+  - {word: 礼, pinyin: lǐ, en: "ritual; propriety; rites", text: r1}
+  - {word: 孝, pinyin: xiào, en: "filial piety", text: r1}
+  - {word: 君子, pinyin: jūnzǐ, en: "gentleman; person of virtue", text: r1}
+  - {word: 小人, pinyin: xiǎorén, en: "petty person", text: r1}
+  - {word: 中庸, pinyin: zhōngyōng, en: "the golden mean; moderation", text: r1}
+  - {word: 道家, pinyin: Dàojiā, en: "Daoism (as a school of thought)", text: r2}
+  - {word: 无为, pinyin: wúwéi, en: "non-action; effortless action (Daoist idea)", text: r2}
+  - {word: 顺其自然, pinyin: shùn qí zìrán, en: "to let nature take its course", text: r2}
+  - {word: 阴阳, pinyin: yīnyáng, en: "yin and yang", text: r2}
+  - {word: 道观, pinyin: dàoguàn, en: "Daoist temple", text: r2}
+  - {word: 修行, pinyin: xiūxíng, en: "religious practice; to practise (Buddhism, Daoism)", text: r2}
+  - {word: 取经, pinyin: qǔjīng, en: "to go on a pilgrimage for Buddhist scriptures", text: r3}
+  - {word: 寺庙, pinyin: sìmiào, en: "temple", text: r3}
+  - {word: 和尚, pinyin: héshang, en: "Buddhist monk", text: r3}
+  - {word: 菩萨, pinyin: púsà, en: "bodhisattva", text: r3}
+  - {word: 禅, pinyin: chán, en: "Chan (Zen) Buddhism; meditation", text: r3}
+  - {word: 教义, pinyin: jiàoyì, en: "doctrine; teachings", text: r3}
+  - {word: 因果, pinyin: yīnguǒ, en: "cause and effect; karma", text: r3}
+  - {word: 轮回, pinyin: lúnhuí, en: "reincarnation; cycle of rebirth", text: r3}
+  - {word: 慈悲, pinyin: cíbēi, en: "compassion", text: r3}
+  - {word: 信徒, pinyin: xìntú, en: "believer; follower", text: r3}
+  - {word: 藏传佛教, pinyin: Zàngchuán Fójiào, en: "Tibetan Buddhism", text: r3}
+  - {word: 庙会, pinyin: miàohuì, en: "temple fair", text: x1}
+  - {word: 烧香, pinyin: shāoxiāng, en: "to burn incense", text: x1}
+  - {word: 求签, pinyin: qiúqiān, en: "to draw a fortune stick (at a temple)", text: x1}
+  - {word: 算命, pinyin: suànmìng, en: "to tell fortunes", text: x1}
+  - {word: 灶神, pinyin: Zàoshén, en: "Kitchen God", text: x1}
+  - {word: 祖先, pinyin: zǔxiān, en: "ancestors", text: x1}
+  - {word: 祭祀, pinyin: jìsì, en: "to offer sacrifices (to gods or ancestors)", text: x1}
+  - {word: 祭祖, pinyin: jìzǔ, en: "to offer sacrifices to one's ancestors", text: x1}
+  - {word: 香火, pinyin: xiānghuǒ, en: "incense burned at a temple; family line", text: x1}
+  - {word: 风水, pinyin: fēngshuǐ, en: "feng shui; geomancy", text: x1}
+  - {word: 儒释道, pinyin: Rú Shì Dào, en: "Confucianism, Buddhism and Daoism", text: x1}

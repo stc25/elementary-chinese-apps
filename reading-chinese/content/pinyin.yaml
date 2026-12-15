@@ -1,0 +1,131 @@
+# Corrections to the automatic pinyin, used everywhere in the app (texts, examples, exercises).
+# One syllable per character, separated by spaces. A longer phrase can fix a reading that depends on
+# context, such as 得 = děi ("must") before a verb. For a fix in one text only, use pinyin_overrides
+# in that text block instead (see docs/content-format.md).
+#
+# Started from the general corrections found while writing Elementary Chinese.
+phrases:
+  # Neutral tones, as in the vocabulary lists
+  收拾: shōu shi
+  豆腐: dòu fu
+  月饼: yuè bing
+  热闹: rè nao
+  招呼: zhāo hu
+  葡萄: pú tao
+  讲究: jiǎng jiu
+  客气: kè qi
+  大方: dà fang
+  痛快: tòng kuai
+  在乎: zài hu
+  恶心: ě xin
+  嗓子: sǎng zi
+  护士: hù shi
+  商量: shāng liang
+  关系: guān xi
+  师傅: shī fu
+  窗户: chuāng hu
+  道理: dào li
+  意识: yì shi
+  说法: shuō fa
+  位置: wèi zhi
+  有道理: yǒu dào li
+  扎实: zhā shi
+  大爷: dà ye
+  街坊: jiē fang
+  # Readings the segmenter gets wrong in context
+  舍不得: shě bu de
+  说不定: shuō bu dìng
+  怪不得: guài bu de
+  不得了: bù dé liǎo
+  也得: yě děi
+  得先: děi xiān
+  得去: děi qù
+  倒是: dào shì
+  都会: dōu huì
+  一部: yí bù
+  相关: xiāng guān
+  一草一木: yì cǎo yí mù
+  一点一滴: yì diǎn yì dī
+  一问一答: yí wèn yì dá
+  多长时间: duō cháng shí jiān
+  地道: dì dao
+  # Found in Chinese Culture and Society, Unit 1
+  切成: qiē chéng
+  时间长: shí jiān cháng
+  越长: yuè cháng
+  火候: huǒ hou
+  种茶: zhòng chá
+  # Unit 3
+  不亦说乎: bú yì yuè hū
+  很长: hěn cháng
+  长时间: cháng shí jiān
+  比得上: bǐ de shàng
+  # Units 4–5
+  干垃圾: gān lā jī
+  长度: cháng dù
+  总长度: zǒng cháng dù
+  全长: quán cháng
+  游子: yóu zǐ
+  长篇: cháng piān
+  短篇: duǎn piān
+  擦干: cā gān
+  没过多久: méi guò duō jiǔ
+  戴着: dài zhe
+  点着油灯: diǎn zhe yóu dēng
+  # Units 9–10 (legal text)
+  所得: suǒ dé
+  征得: zhēng dé
+  得以: dé yǐ
+  并处: bìng chǔ
+  处一万: chǔ yí wàn
+  处五十: chǔ wǔ shí
+  处一千: chǔ yì qiān
+  得要求: dé yāo qiú
+  # Unit 11 (academic writing): 以⋯⋯为例 and other 为 = wéi
+  为例: wéi lì
+  为对象: wéi duì xiàng
+  为中心: wéi zhōng xīn
+  为基础: wéi jī chǔ
+  为案例: wéi àn lì
+  为主: wéi zhǔ
+  此为: cǐ wéi
+  尤为: yóu wéi
+  列为: liè wéi
+  为准: wéi zhǔn
+  一般为: yì bān wéi
+  为横断: wéi héng duàn
+  长时段: cháng shí duàn
+  不长: bù cháng
+  共得: gòng dé
+  # Unit 12 (the academic article): 为 = wéi after numbers and verbs, 城市长期, 差序格局
+  均为: jūn wéi
+  平均为: píng jūn wéi
+  归属感为: guī shǔ gǎn wéi
+  多为老年: duō wéi lǎo nián
+  转化为: zhuǎn huà wéi
+  方向为: fāng xiàng wéi
+  城市长期: chéng shì cháng qī
+  差序: chā xù
+  # Unit 13 (early modern texts)
+  心得: xīn dé
+  正当: zhèng dàng
+  朝鲜: cháo xiǎn
+  处在: chǔ zài
+  改名为: gǎi míng wéi
+  # Unit 14 (classical quotations)
+  乡原: xiāng yuàn
+  蔺相如: lìn xiàng rú
+  流长: liú cháng
+  出处: chū chù
+  民为贵: mín wéi guì
+  和为贵: hé wéi guì
+  民为本: mín wéi běn
+  得不到: dé bu dào
+  君为轻: jūn wéi qīng
+  知为不知: zhī wéi bù zhī
+  身为: shēn wéi
+  # Unit 15 (field texts)
+  差别: chā bié
+  结为: jié wéi
+  发展为: fā zhǎn wéi
+  最为: zuì wéi

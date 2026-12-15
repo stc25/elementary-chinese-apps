@@ -1,0 +1,125 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 讨论论文的结构, en: "Planning the structure of the paper"}
+    lines:
+      - {speaker: chen, zh: 好，我们今天主要讨论两件事：论文的结构和分工。截稿时间是四月三十号，一旦错过，就要等明年了。}
+      - {speaker: linxiao, zh: 陈老师，我建议论文分五个部分：引言、文献综述、研究方法、研究发现、讨论和建议。}
+      - {speaker: alex, zh: 我同意。不过研究发现那部分数据很多，我觉得可以分成两节：一节讲参与的差距，一节讲不同群体的差别，以便读者看得更清楚。}
+      - {speaker: chen, zh: 这个想法好。至于讨论部分，要把我们的建议跟区里的试点联系起来，从而说明研究的实际价值。}
+      - {speaker: xiaozhang, zh: 陈老师，参考文献我来整理吧。我最近刚学会用文献管理软件，加上我也看过很多相关的论文。}
+      - {speaker: chen, zh: 好，那就麻烦小张了。分工就这样：文献综述林晓写，研究方法和发现莫老师写，讨论部分我来写，参考文献小张整理。}
+      - {speaker: linxiao, zh: 陈老师，我这个月要常去运北小区，试点刚开始，事情比较多。文献部分我宁可晚上多写一点，也不会耽误进度。}
+      - {speaker: alex, zh: 那我们定一个时间表吧：除非有特别的情况，否则每个人四月十五号以前交初稿，四月二十号以前互相修改，二十五号交给陈老师。}
+      - {speaker: chen, zh: 很好。还有一点：引用别人的观点，一定要写清楚来源，以免出问题。这本期刊要查重，非常严格。}
+      - {speaker: xiaozhang, zh: 明白！}
+    glosses:
+      - [截稿, jiégǎo, deadline]
+      - [错过, cuòguò, to miss]
+      - [引言, yǐnyán, introduction]
+      - [文献综述, wénxiàn zōngshù, literature review]
+      - [方法, fāngfǎ, method]
+      - [节, jié, section]
+      - [读者, dúzhě, reader]
+      - [联系, liánxì, to connect]
+      - [实际, shíjì, practical]
+      - [价值, jiàzhí, value]
+      - [管理软件, guǎnlǐ ruǎnjiàn, management software]
+      - [相关, xiāngguān, related]
+      - [耽误, dānwu, to hold up]
+      - [进度, jìndù, progress; schedule]
+      - [定, dìng, to set]
+      - [时间表, shíjiānbiǎo, timetable]
+      - [初稿, chūgǎo, first draft]
+      - [互相, hùxiāng, each other]
+      - [查重, cháchóng, plagiarism check]
+      - [严格, yángé, strict]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "How many parts does Lin Xiao suggest for the paper?"}
+        options: [五个, 三个, 两个]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Why does Alex want to split the findings into two sections?"}
+        options: [以便读者看得更清楚, 因为字数不够, 因为陈教授要求]
+        answer: 0
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "Who will write the literature review?"}
+        options: [林晓, 莫安, 小张]
+        answer: 0
+      - id: l1-q4
+        type: true_false
+        statement: {zh: 林晓说他这个月不太忙。}
+        answer: false
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "When are first drafts due?"}
+        options: [四月十五号以前, 四月二十号以前, 四月三十号以前]
+        answer: 0
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {en: "What does Prof. Chen warn about?"}
+        options: [引用要写清楚来源, 论文不要太长, 不要用英文]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 向莉娜请教, en: "Asking Lena for advice"}
+    lines:
+      - {speaker: alex, zh: 莉娜，我好像做错事了。林晓这几天都不怎么理我。}
+      - {speaker: lena, zh: 怎么了？你们吵架了？}
+      - {speaker: alex, zh: 没有吵架。他的文献部分十五号该交，到现在还没交。我就给他发了一封邮件，问他什么时候能交，顺手抄送给了陈老师。}
+      - {speaker: lena, zh: 啊，问题就在这儿。你把邮件抄送给他的导师，在他看来，就是在陈老师面前批评他。他会觉得很没面子。}
+      - {speaker: alex, zh: 可是我没有批评他的意思啊。在英国，抄送给项目负责人是很正常的，为的是让大家都知道进度。}
+      - {speaker: lena, zh: 我明白。我刚来的时候也犯过一样的错误。在中国，跟同事有分歧，最好先私下谈，除非实在解决不了，才找领导。}
+      - {speaker: alex, zh: 那我现在该怎么办？}
+      - {speaker: lena, zh: 别给他发邮件了，当面跟他谈。先真诚地道个歉，说你不是那个意思。然后问问他有什么困难，说不定他真的忙不过来。最后一起商量一个新的时间。}
+      - {speaker: alex, zh: 好。我明天约他喝咖啡。}
+      - {speaker: lena, zh: 对，别冲动，也别太着急。林晓人很好，说清楚了就没事了。}
+    glosses:
+      - [理, lǐ, to pay attention to]
+      - [吵架, chǎojià, to quarrel]
+      - [该, gāi, should; be due]
+      - [顺手, shùnshǒu, while at it]
+      - [抄送, chāosòng, to cc]
+      - [导师, dǎoshī, supervisor]
+      - [面子, miànzi, face]
+      - [负责人, fùzérén, person in charge]
+      - [进度, jìndù, progress]
+      - [犯, fàn, to make (a mistake)]
+      - [错误, cuòwù, mistake]
+      - [私下, sīxià, in private]
+      - [实在, shízài, really]
+      - [领导, lǐngdǎo, boss]
+      - [当面, dāngmiàn, face to face]
+      - [道个歉, dào ge qiàn, to apologise]
+      - [忙不过来, máng bu guòlái, to have more than one can handle]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "Why does Alex think something is wrong?"}
+        options: [林晓这几天不怎么理她, 林晓跟她吵架了, 陈教授批评了她]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "According to Lena, why is Lin Xiao upset?"}
+        options: [邮件抄送给了他的导师，他觉得没面子, 邮件写得太长, Alex没有回他的邮件]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 在英国，抄送给项目负责人是很正常的。}
+        answer: true
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "What does Lena advise Alex to do first?"}
+        options: [当面真诚地说对不起, 再发一封邮件, 请陈教授帮忙]
+        answer: 0
+      - id: l2-q5
+        type: true_false
+        statement: {zh: 莉娜刚来中国的时候，也犯过一样的错误。}
+        answer: true

@@ -1,0 +1,126 @@
+points:
+  - title: {zh: 怎样读一篇论文, en: "Reading an article strategically"}
+    checked: [引言, 回顾, 设计, 结语, 本文, 研究]
+    explanation: |
+      Most Chinese empirical articles in the social sciences have the same sections, numbered
+      「一、二、三⋯⋯」 with subsections 「（一）（二）」:
+
+      | Section | Usual headings | What you find there |
+      |---|---|---|
+      | Introduction | 「引言」, 「问题的提出」 | the topic, the gap, the research questions, the plan of the article |
+      | Literature review | 「文献回顾」, 「文献综述」, 「理论框架」 | what others have said, and where this article fits |
+      | Research design | 「研究设计」, 「研究方法与资料」 | the place, the cases, the data, the method |
+      | Findings | 「研究发现」, 「结果与分析」 | the results, with tables and quotations |
+      | Discussion | 「讨论」 | the findings compared with earlier work; limitations |
+      | Conclusion | 「结语」, 「结论与讨论」 | the main claim, implications, further research |
+
+      You rarely need to read an article from beginning to end. A good order for a first reading:
+
+      1. **Abstract and keywords**: is it relevant?
+      2. **The last paragraph or two of the introduction**: the research questions (「试图回答以下问题」)
+         and the plan of the article (「本文分为⋯⋯部分」).
+      3. **Conclusion**: the main claim.
+      4. **Headings and tables of the findings**: what the evidence is.
+      5. **Discussion**, especially the limitations (「局限」).
+
+      Then decide which sections to read closely. The literature review is often the hardest part, full of
+      names and other people's views, but it is also the quickest way into the Chinese debate on a topic.
+    examples:
+      - {zh: 本文分为六个部分：第二部分回顾相关文献；第三部分介绍研究设计；第四部分报告研究发现。, en: "The article has six sections: Section 2 reviews the literature; Section 3 describes the research design; Section 4 reports the findings."}
+    exercises:
+      - id: sk-q1
+        type: matching
+        prompt: {en: "Where in an article do you look for …"}
+        pairs:
+          - ["the research questions", "the end of the introduction"]
+          - ["the data and the cases", "the research design"]
+          - ["the limitations", "the discussion"]
+          - ["the main claim, briefly", "the conclusion"]
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "「本文试图回答以下三个问题」 Which section is this sentence most likely to be in?"}
+        options: ["引言 (introduction)", "研究发现 (findings)", "参考文献 (references)"]
+        answer: 0
+        checked: [本文, 试图, 引言, 发现, 参考文献]
+
+  - title: {zh: 注释和参考文献, en: "Notes and references"}
+    checked: [陈立新, 导论, 前引文, 参见, 杨帆, 页, 期, 出版社]
+    explanation: |
+      Chinese articles cite sources in **notes** (「注释」), numbered ①②③ at the foot of the page
+      (「脚注」) or at the end, and often also in a **reference list** (「参考文献」) at the end.
+      These short forms are common in notes:
+
+      | Form | Meaning |
+      |---|---|
+      | 「转引自」 | quoted in: the author did not read the original, but quotes it from another work |
+      | 「同上」 | ibid.: the same work as the note before |
+      | 「前引文」, 「前引书」 | op. cit.: the work (article, book) cited in full in an earlier note |
+      | 「参见」, 「见」 | see |
+      | 「第87页」 | page 87 |
+      | 「2015年第4期」 | 2015, issue 4 |
+
+      Reference lists follow the national standard GB/T 7714 (Unit 11). A letter in brackets says what
+      kind of work it is: 「［M］」 a book (monograph), 「［J］」 a journal article, 「［D］」 a thesis,
+      「［C］」 a conference volume, 「［N］」 a newspaper, 「［EB/OL］」 an online source. Titles of books
+      and journals are in 《》 in notes; in Taiwan, the title of an article or a chapter is in 〈〉.
+
+      「转引自」 matters when you judge evidence: a quotation taken at second hand may have been shortened
+      or translated, and if you use it you should cite it the same way or find the original.
+    examples:
+      - {zh: ①　转引自陈立新：《城市社会学导论》，临江：临江大学出版社，2021年，第87页。②　同上，第90—92页。, en: "① Quoted in Chen Lixin, An Introduction to Urban Sociology, Linjiang University Press, 2021, p. 87. ② Ibid., pp. 90–92."}
+    exercises:
+      - id: sk-q3
+        type: matching
+        prompt: {en: "Match the forms with their meanings."}
+        pairs:
+          - [转引自, "quoted in (second-hand)"]
+          - [同上, "ibid."]
+          - [前引文, "op. cit."]
+          - [参见, "see"]
+      - id: sk-q4
+        type: multiple_choice
+        prompt: {en: "「［2］费孝通．乡土中国［M］．北京：生活·读书·新知三联书店，1985．」 What kind of work is this?"}
+        options: ["a book", "a journal article", "a thesis"]
+        answer: 0
+        checked: [费孝通, 乡土, 三联书店, 读书, 新知, 生活]
+
+  - title: {zh: 论点、证据和限度, en: "Claims, evidence and how far it goes"}
+    checked: [本文, 研究, 笔者, 一般认为, 有待, 局限, 相关, 因果, 不无道理, 在一定程度上, 值得注意的是, 学界, 有学者, 忽视]
+    explanation: |
+      To judge an article, separate three things:
+
+      1. **Whose view is it?** The author's own claims are marked 「本文认为」, 「笔者认为」, 「本文发现」.
+         Other people's views are marked by a name or 「有学者」, 「学界」, 「一般认为」 with a reporting verb
+         (「指出」, 「认为」, 「提出」). Literature reviews and discussions mix the two, so check each
+         sentence: is the author reporting a view, or holding it?
+      2. **What is the evidence?** In an empirical article, find the figures (a questionnaire, a table) and
+         the quotations (interviews). Ask which finding each one supports. Figures from a survey at one
+         time show a **correlation** (「相关关系」), not a cause (「因果关系」).
+      3. **How strongly is the claim made?** Chinese academic writing hedges with
+         「在一定程度上」, 「可能」, 「似乎」, 「有待进一步研究」, 「还需要更多数据的检验」. A hedged claim
+         is not weak writing: it tells you what the author thinks the evidence can bear.
+
+      Then compare the claim with the evidence. A study of two neighbourhoods can show how integration
+      **happens** there; it cannot show how common it is across China. The limitations section
+      (「局限」) is where a careful author says this, and it is the first place a reviewer looks.
+    examples:
+      - {zh: 这种看法不无道理，但它在一定程度上忽视了城市社区本身的变化。, en: "This view is not without reason, but to some extent it overlooks the changes in city neighbourhoods themselves. (another scholar's view, then the author's)"}
+    exercises:
+      - id: sk-q5
+        type: matching
+        prompt: {en: "Whose view is it?"}
+        pairs:
+          - [笔者认为, "the author's own view"]
+          - [有学者指出, "another scholar's view"]
+          - [一般认为, "the common view in the field"]
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "A questionnaire finds that people who take part in activities feel they belong more. What can it show?"}
+        options: ["that the two go together (correlation)", "that taking part causes belonging", "that belonging causes taking part"]
+        answer: 0
+      - id: sk-q7
+        type: multiple_choice
+        prompt: {en: "「其结论能否推广到其他城市，有待进一步研究。」 What is the author saying?"}
+        options: ["It is not yet known whether the conclusion applies to other cities.", "The conclusion applies to all cities.", "Other cities have already been studied."]
+        answer: 0
+        checked: [结论, 能否, 推广]

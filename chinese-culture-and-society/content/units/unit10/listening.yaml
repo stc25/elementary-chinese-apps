@@ -1,0 +1,159 @@
+texts:
+  - id: l1
+    kind: monologue
+    title: {zh: 说书：孙悟空一借芭蕉扇, en: "Storytelling: Monkey borrows the palm-leaf fan"}
+    audio: l1.mp3
+    lines:
+      - {speaker: yeqing, zh: 各位听众，大家好！今天我们来到杭州的一家老茶馆，请钱先生给大家说一段评书。钱先生说书已经说了四十多年了。今天他要讲的，是《西游记》里的一个故事。钱先生，请！}
+      - {speaker: qianxiansheng, zh: 谢谢！各位朋友，书接上回。话说唐僧师徒四人，离开了长安，一路往西走。走着走着，天气越来越热。明明已经是秋天了，可是这里热得像火炉似的，地上的石头都是烫的。猪八戒热得满头大汗，一边走一边叹气：“哎呀，热死了，热死了！师父，咱们回去吧！”}
+      - {speaker: qianxiansheng, zh: 师徒几个走到一户人家门口，一问才知道，前边六十里，有一座火焰山，山上的大火一年到头都不灭，八百里以内寸草不生。要想过山，只有一个办法：找铁扇公主借她的芭蕉扇。这把扇子，扇一下，火就灭了；扇两下，就起风；扇三下，就下雨。}
+      - {speaker: qianxiansheng, zh: 孙悟空一听，说：“这有何难？老孙去借来就是了！”他一个跟头，就到了铁扇公主住的山洞门口。可是各位，孙悟空不知道，这个铁扇公主，正是牛魔王的妻子、红孩儿的母亲。前些日子，孙悟空刚刚把她的儿子红孩儿收服了，送到观音菩萨那里去了。铁扇公主一看来的是孙悟空，那真是仇人相见，分外眼红！}
+      - {speaker: qianxiansheng, zh: 她拿着宝剑就砍，孙悟空也不还手，伸着脑袋让她砍。砍了十几下，孙悟空的头一点儿事都没有。铁扇公主一看打不过他，就拿出芭蕉扇，对着孙悟空，“呼”地一扇！好家伙，孙悟空就像一片树叶似的，被吹到了天上，飘啊飘啊，飘了一天一夜，一直飘了五万多里，才落在一座山上。}
+      - {speaker: qianxiansheng, zh: 孙悟空爬起来一看，这不是灵吉菩萨住的小须弥山吗？灵吉菩萨听说了这件事，笑了笑，送给他一颗定风丹，说：“你把它带在身上，她再怎么扇，你也不会动了。”孙悟空高兴极了，谢过菩萨，又一个跟头，回到了山洞门口。}
+      - {speaker: qianxiansheng, zh: 这一回，铁扇公主又是一扇，可是孙悟空站在那里，就像一座山似的，一动也不动。铁扇公主吃了一惊，慌忙跑回洞里，把门关得紧紧的。孙悟空在门外想：“你不开门，难道老孙就进不去了吗？”他摇身一变，变成了一只小虫子，从门缝里飞了进去。正好铁扇公主口渴了，叫人倒了一杯茶。孙悟空“嗖”地一下，跟着茶水，就飞进了她的肚子里！}
+      - {speaker: qianxiansheng, zh: 他在肚子里又打又踢，疼得铁扇公主在地上直打滚，连声叫：“孙叔叔饶命！孙叔叔饶命！扇子我借给你就是了！”可是各位，铁扇公主借给他的，是真扇子，还是假扇子呢？孙悟空能不能过火焰山呢？欲知后事如何，且听下回分解！}
+      - {speaker: yeqing, zh: 太精彩了！谢谢钱先生！各位听众，一个故事要分好几次讲，每次都停在最紧张的地方，这就是说书的传统。下一回的故事，我们下周同一时间再听。}
+    pinyin_overrides: {书接上回: shū jiē shàng huí, 话说: huà shuō, 一年到头: yì nián dào tóu, 八百里: bā bǎi lǐ, 寸草不生: cùn cǎo bù shēng, 芭蕉扇: bā jiāo shàn, 扇一下: shān yí xià, 扇两下: shān liǎng xià, 扇三下: shān sān xià, 一扇: yì shān, 再怎么扇: zài zěn me shān, 这有何难: zhè yǒu hé nán, 老孙: Lǎo Sūn, 一个跟头: yí ge gēn tou, 红孩儿: Hóng Hái ér, 观音菩萨: Guān yīn Pú sà, 仇人相见: chóu rén xiāng jiàn, 分外眼红: fèn wài yǎn hóng, 好家伙: hǎo jiā huo, 飘了一天一夜: piāo le yì tiān yí yè, 灵吉菩萨: Líng jí Pú sà, 小须弥山: Xiǎo Xū mí Shān, 定风丹: dìng fēng dān, 门缝: mén fèng, 打滚: dǎ gǔn, 饶命: ráo mìng, 欲知后事如何: yù zhī hòu shì rú hé, 且听下回分解: qiě tīng xià huí fēn jiě, 摇身一变: yáo shēn yí biàn, 嗖: sōu, 呼: hū}
+    glosses:
+      - [书接上回, shū jiē shàng huí, "continuing from last time (storyteller's formula)"]
+      - [话说, huàshuō, "now, the story goes…"]
+      - [火炉, huǒlú, "stove; furnace"]
+      - [烫, tàng, "scalding hot"]
+      - [满头大汗, mǎn tóu dà hàn, "dripping with sweat"]
+      - [咱们, zánmen, "we; us"]
+      - [户, hù, "(measure word for households)"]
+      - [火焰山, Huǒyàn Shān, "the Flaming Mountains"]
+      - [一年到头, yì nián dào tóu, "all year round"]
+      - [灭, miè, "to go out (of a fire)"]
+      - [寸草不生, cùn cǎo bù shēng, "not a blade of grass grows"]
+      - [铁扇公主, Tiěshàn Gōngzhǔ, "Princess Iron Fan"]
+      - [芭蕉扇, bājiāoshàn, "palm-leaf fan"]
+      - [扇, shān, "to fan"]
+      - [这有何难, zhè yǒu hé nán, "what's so hard about that?"]
+      - [老孙, Lǎo Sūn, "old Sun (Monkey calling himself)"]
+      - [跟头, gēntou, somersault]
+      - [山洞, shāndòng, cave]
+      - [牛魔王, Niúmówáng, "the Bull Demon King"]
+      - [红孩儿, Hóng Hái'ér, "Red Boy"]
+      - [收服, shōufú, "to subdue"]
+      - [观音菩萨, Guānyīn Púsà, "the bodhisattva Guanyin"]
+      - [仇人相见，分外眼红, "chóurén xiāng jiàn, fènwài yǎn hóng", "when enemies meet, their eyes blaze with hatred"]
+      - [宝剑, bǎojiàn, "sword"]
+      - [砍, kǎn, "to chop; to hack"]
+      - [还手, huánshǒu, "to hit back"]
+      - [脑袋, nǎodai, head]
+      - [好家伙, hǎo jiāhuo, "my goodness!"]
+      - [飘, piāo, "to float; to drift"]
+      - [灵吉菩萨, Língjí Púsà, "the bodhisattva Lingji"]
+      - [小须弥山, Xiǎo Xūmí Shān, "Little Mount Sumeru"]
+      - [定风丹, dìngfēngdān, "wind-calming pill"]
+      - [摇身一变, yáo shēn yí biàn, "to change shape in an instant"]
+      - [虫子, chóngzi, insect]
+      - [门缝, ménfèng, "crack in the door"]
+      - [口渴, kǒukě, thirsty]
+      - [嗖, sōu, "whoosh"]
+      - [肚子, dùzi, "belly; stomach"]
+      - [踢, tī, "to kick"]
+      - [打滚, dǎgǔn, "to roll about"]
+      - [饶命, ráomìng, "spare my life!"]
+      - [欲知后事如何，且听下回分解, "yù zhī hòu shì rú hé, qiě tīng xià huí fēn jiě", "if you want to know what happens next, listen to the next instalment"]
+      - [精彩, jīngcǎi, "wonderful; brilliant"]
+    checked: [多年, 唐僧师徒, 一路, 明明, 哎呀, 师父, 师徒几, 人家, 以内, 扇子, 不知, 妻子, 前些, 看来, 仇人, 仇人相, 分外, 眼红, 伸着, 呼, 树叶, 才落, 一颗, 谢过, 一惊, 回洞, 紧紧, 连声, 孙叔叔, 叔叔, 欲知, 且听, 分解, 传统, 同一, 孙悟空偷, 丈夫, 窗户, 停下]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: 唐僧师徒为什么要借芭蕉扇？}
+        options: [要过火焰山，必须先把火扇灭, 天气太热，想用扇子凉快一下, 铁扇公主请他们去做客]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Why is Princess Iron Fan so angry when she sees Monkey?"}
+        options: [孙悟空刚把她的儿子红孩儿收服了, 孙悟空偷过她的扇子, 孙悟空骂了她的丈夫]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 第一次，铁扇公主一扇，孙悟空就被吹到了五万多里以外。}
+        answer: true
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "How does Monkey get into her stomach?"}
+        options: [他变成小虫子，跟着茶水飞了进去, 他从窗户爬了进去, 他变成了一颗定风丹]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {zh: 钱先生为什么在最紧张的地方停下来？}
+        options: [这是说书的传统，让听众下次再来听, 因为他忘了后面的故事, 因为节目时间到了，后面没有了]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 读书会：读当代中国小说, en: "Book club: reading contemporary Chinese fiction"}
+    audio: l2.mp3
+    lines:
+      - {speaker: yeqing, zh: 欢迎大家来到我们的读书会！这个月的主题是当代中国小说。苏文，你先说说吧，你推荐哪本书？}
+      - {speaker: suwen, zh: 我推荐余华的《活着》。这本书1993年出版，篇幅不长，两百页左右。主角福贵年轻时是一个有钱人家的少爷，后来把家产都输光了。后来的几十年里，中国发生了很多大事，他的家人一个一个地离开了他，最后只剩下他和一头老牛。}
+      - {speaker: yeqing, zh: 听起来是一个很悲伤的故事。}
+      - {speaker: suwen, zh: 是的，可是余华的叙事特别平静，没有一句话让你哭，可是读着读着，你就忍不住哭了。我觉得这本书写的不只是一个人的悲剧，而是普通人怎样在苦难中活下去。它被翻译成了很多种语言，英文译本我也读过，翻译得挺好的。}
+      - {speaker: yeqing, zh: 方博士呢？}
+      - {speaker: fang, zh: 我想推荐一本完全不一样的书：刘慈欣的《三体》。这是一部科幻小说，讲的是人类和外星文明的第一次接触。2015年，它的英文译本得了雨果奖，这是亚洲作家第一次获得这个奖。我觉得刘慈欣的构思非常大胆，我第一次读的时候，居然一个晚上没睡觉。书里的想象仿佛没有边界似的。不过老实说，有的人物写得比较简单，有的读者嫌它太长、科学的部分太难。}
+      - {speaker: yeqing, zh: 我自己最近在读莫言。2012年，莫言获得了诺贝尔文学奖，是第一位获得这个奖的中国籍作家。他的《红高粱家族》写的是他家乡山东高密的故事，后来被张艺谋拍成了电影《红高粱》。他的小说想象力很丰富，语言很有力量，可是也有一些暴力的描写，有的读者不太喜欢。}
+      - {speaker: suwen, zh: 我很好奇，在中国，年轻人读的最多的是这些作家吗？}
+      - {speaker: fang, zh: 不完全是。年轻人也很爱读网络小说，还有金庸的武侠小说。另外，很多出版社现在出版外国小说的中文译本，卖得也很好。}
+      - {speaker: yeqing, zh: 好，下个月我们一起读《活着》，读完以后再来讨论它的结局。谢谢大家！}
+    pinyin_overrides: {篇幅不长: piān fu bù cháng, 太长: tài cháng, 少爷: shào ye, 输光了: shū guāng le, 只剩下: zhǐ shèng xià, 雨果奖: Yǔ guǒ jiǎng, 红高粱: Hóng Gāo liang, 高密: Gāo mì, 中国籍: Zhōng guó jí}
+    glosses:
+      - [活着, Huózhe, "To Live (novel)"]
+      - [篇幅, piānfu, "length (of a text)"]
+      - [福贵, Fúguì, "Fugui"]
+      - [少爷, shàoye, "young master"]
+      - [家产, jiāchǎn, "family property"]
+      - [输光, shūguāng, "to gamble away everything"]
+      - [头, tóu, "(measure word for cattle)"]
+      - [苦难, kǔnàn, "suffering; hardship"]
+      - [人类, rénlèi, "humankind"]
+      - [外星, wàixīng, "alien; extraterrestrial"]
+      - [文明, wénmíng, "civilisation"]
+      - [接触, jiēchù, "contact"]
+      - [雨果奖, Yǔguǒ jiǎng, "the Hugo Award"]
+      - [亚洲, Yàzhōu, Asia]
+      - [大胆, dàdǎn, "bold"]
+      - [边界, biānjiè, "border; limit"]
+      - [老实说, lǎoshi shuō, "to be honest"]
+      - [中国籍, Zhōngguó jí, "of Chinese nationality"]
+      - [红高粱家族, Hóng Gāoliang Jiāzú, "Red Sorghum (novel)"]
+      - [红高粱, Hóng Gāoliang, "Red Sorghum (film)"]
+      - [高密, Gāomì, "Gaomi (in Shandong)"]
+      - [暴力, bàolì, "violence"]
+      - [好奇, hàoqí, "curious"]
+      - [网络小说, wǎngluò xiǎoshuō, "web novel"]
+      - [金庸, Jīn Yōng, "Jin Yong (1924–2018)"]
+    checked: [当代, 推荐, 人家, 大事, 剩下, 一头, 平静, 一句话, 书写, 普通人, 翻译, 多种, 得了, 获得, 个奖, 有力, 有力量, 下个月]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: 《活着》的主人公福贵最后怎么样了？}
+        options: [家人都离开了他，只剩下他和一头老牛, 他又成了有钱人, 他去了外国]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "What does Su Wen say about Yu Hua's way of telling the story?"}
+        options: [叙事很平静，可是读着读着就忍不住哭了, 语言很幽默，常常让人笑, 情节很复杂，很难看懂]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 《三体》的英文译本得了雨果奖。}
+        answer: true
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "Which criticism of The Three-Body Problem does Dr Fang mention?"}
+        options: [有的人物比较简单，有的读者嫌它太长, 想象力不够, 没有翻译成英文]
+        answer: 0
+      - id: l2-q5
+        type: matching
+        prompt: {zh: 把作家和作品连起来。}
+        pairs: [[余华, 活着], [刘慈欣, 三体], [莫言, 红高粱家族]]
+      - id: l2-q6
+        type: multiple_choice
+        prompt: {en: "According to Dr Fang, what else do young people in China like to read?"}
+        options: [网络小说、武侠小说和外国小说, 只读古典小说, 只读科幻小说]
+        answer: 0

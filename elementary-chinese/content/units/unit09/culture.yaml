@@ -1,0 +1,42 @@
+id: cu
+title: {zh: 在中国看病, en: "Seeing a doctor in China"}
+body: |
+  ## Hospitals, not GPs
+
+  China has no GP system like the NHS. For anything more than a minor problem, most people go straight to a
+  hospital outpatient department (「门诊」). Large city hospitals are graded, and the top ones
+  (「三甲医院」) are very busy. Smaller community health centres (「社区卫生服务中心」) are quieter and
+  fine for colds and prescriptions.
+
+  ## Registering and paying
+
+  You choose the **department** yourself when you register (「挂号」): 「内科」 for fevers, coughs and
+  stomach problems, 「外科」 for injuries. Registration is usually on a phone app, a WeChat account or a
+  self-service machine. You can often choose an ordinary doctor or, for a higher fee, a specialist
+  (「专家号」). You pay for each step (registration, tests, medicine) as you go, normally at a machine
+  or on your phone. 「急诊」 (emergency) is open 24 hours.
+
+  ## Western and Chinese medicine
+
+  Most hospitals offer both Western medicine (「西医」) and traditional Chinese medicine (「中医」), and
+  doctors often prescribe a mix, as Alex's doctor does. Chinese medicine may come as pills, granules or
+  herbs to boil at home. Many Chinese people also believe in drinking hot water (「多喝热水」) and avoiding
+  cold drinks when ill. Drips (「输液」) used to be common even for colds, though doctors now prescribe
+  them much less.
+
+  ## For international staff
+
+  Foreign staff at a Chinese university usually have commercial health insurance arranged through
+  their employer; some are also in the local state scheme (「医保」). Bring your passport to register.
+  Large hospitals often have an international clinic (「国际医疗部」) with English-speaking staff, at a
+  higher price. A sick note (「病假条」) from the doctor is normally needed for sick leave.
+key_terms:
+  - [门诊, ménzhěn, outpatient department]
+  - [挂号, guàhào, to register]
+  - [三甲医院, sānjiǎ yīyuàn, top-grade hospital]
+  - [专家号, zhuānjiāhào, specialist appointment]
+  - [西医, xīyī, Western medicine]
+  - [中医, zhōngyī, traditional Chinese medicine]
+  - [输液, shūyè, intravenous drip]
+  - [病假条, bìngjiàtiáo, sick note]
+reflection: {en: "Compare seeing a doctor in China with your experience in the UK (or another country). What would you find easier, and what harder? What would you want to prepare before your first visit?"}

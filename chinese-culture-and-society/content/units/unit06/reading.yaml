@@ -1,0 +1,262 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 孔子和《论语》, en: "Confucius and the Analects"}
+    lines:
+      - zh: 两千五百多年前，中国处于春秋战国时期。那时国家分裂，战争不断，很多思想家都在思考同一个问题：怎样才能让天下重新安定下来？他们提出了各种各样的学说，历史上把这些思想家叫作“诸子百家”，把那个时代叫作“百家争鸣”。在所有的学说中，影响最大的是孔子创立的儒家。
+      - zh: 孔子生于公元前551年，是鲁国人。他年轻时做过小官，后来主要以教书为生。据说他有三千个弟子，其中最优秀的有七十多人。在孔子以前，只有贵族的孩子才能读书；孔子却提出“有教无类”，即不管出身贵贱，人人都可以受教育。所以，中国人把他看作“万世师表”，他的生日九月二十八日在台湾等地还是教师节。
+      - zh: 孔子五十多岁时离开鲁国，带着弟子周游列国，前后十四年，希望有一位君主能采用他的主张，可是一直没有成功。有时候他们连饭都吃不上，有人笑他“累累若丧家之犬”，孔子听了也只是笑笑。晚年他回到鲁国，专心教书，整理古代的文献，据说《诗经》《尚书》等书都经过他的整理。公元前479年，孔子去世，终年七十三岁。
+      - zh: 孔子本人没有写书。他去世以后，弟子们把他的话记录下来，编成了《论语》。所谓“论语”，就是“讨论和记录下来的话”。《论语》不长，只有一万多字，大部分是孔子和弟子的对话，读起来很像一本谈话录。《论语》的第一句是“学而时习之，不亦说乎”，意思是学了以后经常复习，不是很快乐吗？书里的很多句子，比如“三人行，必有我师焉”“温故而知新”，今天已经成了中国人常用的格言。
+      - zh: 孔子思想的核心是“仁”。有弟子问他什么是仁，他回答：“爱人。”也就是说，要关心和尊重别人。为了实现仁，社会还需要“礼”，即一套规定人和人关系的仪式和规矩。在家里，儿女要对父母“孝”；在社会上，每个人都要做好自己应该做的事。孔子常常把“君子”和“小人”放在一起比较：君子有高尚的道德修养，遵守礼，看重义；小人只看重自己的利益。另外，孔子还提倡“中庸”，即做事不要过分，也不要不够。
+      - zh: 孔子在世的时候，他的学说并没有被君主们接受。直到汉朝，汉武帝“独尊儒术”，儒家才成为国家的正统思想，此后影响了中国两千多年。二十世纪初，很多知识分子批评儒家思想太保守，限制了人的自由，提出要“打倒孔家店”。可是近几十年，人们对孔子又重新产生了兴趣，很多学校让学生读《论语》。对于孔子的思想，今天的人看法不一：有人认为它是中华文化的根，有人则认为其中一些内容已经不适合现代社会。
+    glosses:
+      - [周游列国, zhōuyóu lièguó, "to travel around the states"]
+      - [采用, cǎiyòng, "to adopt"]
+      - [主张, zhǔzhāng, "proposal; view"]
+      - [累累若丧家之犬, léiléi ruò sàng jiā zhī quǎn, "worn out, like a stray dog"]
+      - [晚年, wǎnnián, "old age; later years"]
+      - [整理, zhěnglǐ, "to put in order; to edit"]
+      - [文献, wénxiàn, "documents; texts"]
+      - [诗经, Shījīng, "the Book of Songs"]
+      - [尚书, Shàngshū, "the Book of Documents"]
+      - [终年, zhōngnián, "age at death"]
+      - [学而时习之，不亦说乎, "xué ér shí xí zhī, bú yì yuè hū", "isn't it a joy to learn and practise often?"]
+      - [三人行，必有我师焉, "sān rén xíng, bì yǒu wǒ shī yān", "among any three people, one can be my teacher"]
+      - [温故而知新, wēn gù ér zhī xīn, "review the old to learn the new"]
+      - [格言, géyán, "maxim; saying"]
+      - [处于, chǔyú, "to be in (a situation, period)"]
+      - [春秋战国, Chūnqiū Zhànguó, "the Spring and Autumn and Warring States periods (770–221 BC)"]
+      - [分裂, fēnliè, "to be divided; split"]
+      - [安定, āndìng, "stable; settled"]
+      - [创立, chuànglì, "to found"]
+      - [鲁国, Lǔguó, "the state of Lu (in today's Shandong)"]
+      - [以⋯⋯为生, yǐ⋯wéi shēng, "to make a living by …"]
+      - [优秀, yōuxiù, "outstanding"]
+      - [贵族, guìzú, "nobility; aristocrat"]
+      - [有教无类, yǒu jiào wú lèi, "education for all, without distinction"]
+      - [贵贱, guìjiàn, "noble or humble (birth)"]
+      - [万世师表, wànshì shībiǎo, "a model teacher for all ages"]
+      - [编, biān, "to compile"]
+      - [谈话录, tánhuàlù, "record of conversations"]
+      - [核心, héxīn, "core"]
+      - [规矩, guīju, "rules; norms"]
+      - [义, yì, "righteousness; what is right"]
+      - [利益, lìyì, "interest; benefit"]
+      - [过分, guòfèn, "excessive; going too far"]
+      - [君主, jūnzhǔ, "monarch; ruler"]
+      - [汉武帝, Hàn Wǔdì, "Emperor Wu of Han (r. 141–87 BC)"]
+      - [独尊儒术, dú zūn rú shù, "to honour Confucianism alone"]
+      - [正统, zhèngtǒng, "orthodox"]
+      - [知识分子, zhīshi fènzǐ, "intellectuals"]
+      - [保守, bǎoshǒu, "conservative"]
+      - [打倒孔家店, dǎdǎo Kǒng jiā diàn, "'down with the Confucius shop' (May Fourth slogan)"]
+      - [根, gēn, "root"]
+    pinyin_overrides: {不长: bù cháng, 累累若: léi léi ruò}
+    checked: [吃不上, 不管, 不适合, 在世, 中华, 生于, 以教书为生, 公元, 兴趣, 出身, 则, 历史, 同一, 多年, 官, 战争, 打败, 提倡, 时期, 各种各样, 看作, 看重, 万世, 一世纪]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {zh: 春秋战国时期，思想家们都在思考什么问题？}
+        options: [怎样让天下重新安定下来, 怎样打败别的国家, 怎样写好文章]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "What did 有教无类 mean in Confucius's time?"}
+        options: [不管出身贵贱，人人都可以受教育, 只有贵族的孩子才能读书, 读书的人不用工作]
+        answer: 0
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 《论语》是孔子自己写的。}
+        answer: false
+      - id: r1-q4
+        type: matching
+        prompt: {zh: 把儒家的概念和它们的意思连起来。}
+        pairs: [[仁, "love and care for others"], [礼, "rituals and rules for relationships"], [孝, "duty to one's parents"], [中庸, "neither too much nor too little"]]
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "When did Confucianism become the state's orthodox thought?"}
+        options: [汉朝, 孔子在世的时候, 二十世纪初]
+        answer: 0
+      - id: r1-q6
+        type: true_false
+        statement: {zh: 今天所有的人都认为孔子的思想完全适合现代社会。}
+        answer: false
+
+  - id: r2
+    kind: article
+    title: {zh: 老子和《道德经》, en: "Laozi and the Daodejing"}
+    lines:
+      - zh: 如果说孔子关心的是人和社会，那么老子关心的则是人和自然。关于老子，我们知道得很少。据司马迁的《史记》记载，老子姓李，名耳，曾经在周朝管理国家的图书。后来，他看到周朝越来越衰落，便骑着一头青牛向西出关，从此再也没有人见过他。据说出关以前，守关的官员请他留下一些文字，于是他写下了五千多字，这就是《道德经》，又叫《老子》。
+      - zh: 《道德经》的第一个字是“道”。所谓“道”，就是世界万物的本原和规律。它看不见，也摸不到，可是天地万物都是从道产生的，也都要遵守道的规律。老子说：“道可道，非常道。”意思是：能用语言说清楚的道，就不是永恒的道。所以，这本书读起来很神秘，两千多年来，人们对它的含义有各种不同的理解。
+      - zh: 老子思想中最有名的概念是“无为”。无为不是什么都不做，而是不要违背自然，顺其自然地做事。老子认为，统治者管得越多，老百姓越不自由，社会反而越乱。他有一句名言：“治大国，若烹小鲜。”意思是治理一个大国，就像煎小鱼一样，不能经常翻来翻去，否则鱼就碎了。他用水来比喻最高的品质：水对万物都有好处，却从来不跟别人争，总是流向最低的地方，可是它又能穿透最坚硬的石头。这就是“上善若水”。
+      - zh: 庄子是道家另一位重要的思想家，生活在战国时期。他的文章充满想象，喜欢用寓言故事说明道理。最有名的是“庄周梦蝶”：有一天，庄子梦见自己变成了一只蝴蝶，快乐地飞来飞去，完全忘了自己是庄子。醒来以后，他非常疑惑：到底是庄子梦见了蝴蝶，还是蝴蝶梦见了庄子？这个故事表达了道家的一个看法：人和万物之间，本来没有绝对的界限。庄子还看不起名利，据说楚王请他去做大官，他却说，自己宁愿像一只乌龟一样，在泥里自由自在地爬。
+      - zh: 后来，老子和庄子的思想被人们称为“道家”。道家对中国的哲学、艺术和医学都有很大的影响。比如，阴阳的观念认为，世界上的一切都有相反又相成的两个方面：黑和白、动和静、强和弱，它们互相依存，也会互相转化。中国山水画讲究留白，中医讲究阴阳平衡，都跟这种思维方式有关。
+      - zh: 要注意的是，“道家”和“道教”不是一回事。道家是一种哲学思想；道教则是一种宗教，东汉时才形成。道教把老子尊为神，信徒在道观里修行，追求健康长寿，甚至成仙。今天，《道德经》是被翻译成外语最多的中国书之一，在世界各地都有读者。
+    glosses:
+      - [治大国，若烹小鲜, "zhì dà guó, ruò pēng xiǎo xiān", "govern a big state as you cook a small fish"]
+      - [煎, jiān, "to fry"]
+      - [否则, fǒuzé, "otherwise"]
+      - [碎, suì, "broken into pieces"]
+      - [寓言, yùyán, "fable"]
+      - [道理, dàoli, "reason; principle"]
+      - [庄周梦蝶, Zhuāng Zhōu mèng dié, "Zhuangzi dreams he is a butterfly"]
+      - [梦见, mèngjiàn, "to dream of"]
+      - [蝴蝶, húdié, "butterfly"]
+      - [疑惑, yíhuò, "puzzled"]
+      - [绝对, juéduì, "absolute"]
+      - [界限, jièxiàn, "boundary"]
+      - [看不起, kànbuqǐ, "to look down on"]
+      - [名利, mínglì, "fame and wealth"]
+      - [楚王, Chǔ wáng, "the King of Chu"]
+      - [宁愿, nìngyuàn, "would rather"]
+      - [乌龟, wūguī, "tortoise"]
+      - [泥, ní, "mud"]
+      - [自由自在, zìyóu zìzài, "free and easy"]
+      - [爬, pá, "to crawl"]
+      - [司马迁, Sīmǎ Qiān, "Sima Qian (c. 145–86 BC), historian"]
+      - [史记, Shǐjì, "Records of the Grand Historian"]
+      - [周朝, Zhōucháo, "the Zhou dynasty"]
+      - [衰落, shuāiluò, "to decline"]
+      - [出关, chūguān, "to go out through the (frontier) pass"]
+      - [万物, wànwù, "all things"]
+      - [本原, běnyuán, "origin; source"]
+      - [摸, mō, "to touch"]
+      - [永恒, yǒnghéng, "eternal"]
+      - [概念, gàiniàn, "concept"]
+      - [违背, wéibèi, "to go against"]
+      - [统治者, tǒngzhìzhě, "ruler"]
+      - [反而, fǎn'ér, "on the contrary"]
+      - [比喻, bǐyù, "to compare (figuratively); metaphor"]
+      - [争, zhēng, "to compete; to fight over"]
+      - [穿透, chuāntòu, "to penetrate"]
+      - [坚硬, jiānyìng, "hard"]
+      - [上善若水, shàng shàn ruò shuǐ, "the highest good is like water"]
+      - [庄子, Zhuāngzǐ, "Zhuangzi (Daoist thinker, 4th century BC)"]
+      - [观念, guānniàn, "idea; notion"]
+      - [相反相成, xiāngfǎn xiāngchéng, "opposite yet complementary"]
+      - [依存, yīcún, "to depend on each other"]
+      - [转化, zhuǎnhuà, "to change into"]
+      - [留白, liúbái, "leaving blank space (in art)"]
+      - [平衡, pínghéng, "balance"]
+      - [形成, xíngchéng, "to take shape; to form"]
+      - [尊, zūn, "to honour; to revere"]
+      - [追求, zhuīqiú, "to pursue; to seek"]
+      - [成仙, chéngxiān, "to become an immortal"]
+    checked: [名言, 另一位, 战国时期, 时期, 想象, 醒来, 之间, 大官, 官, 高处, 有好处, 一回事, 一头青牛, 看不见, 摸不到, 于是, 从来不, 便, 关于, 再也, 则, 医学, 道可道, 图书, 好处, 多年来, 天地, 如果说, 守关, 官员, 强和弱, 有关, 法律, 流向, 甚至, 生平, 相成, 相反, 翻译, 名耳, 记载]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {zh: 跟孔子相比，老子更关心什么？}
+        options: [人和自然, 人和社会, 国家的法律]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 关于老子的生平，我们知道得很清楚。}
+        answer: false
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "What does 无为 mean, according to the text?"}
+        options: [不违背自然，顺其自然地做事, 什么事都不做, 统治者要多管老百姓]
+        answer: 0
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "Why does Laozi compare the highest good to water?"}
+        options: [水对万物有好处，却不跟别人争, 水总是向高处流, 水很神秘，看不见]
+        answer: 0
+      - id: r2-q5
+        type: true_false
+        statement: {zh: 道家和道教是一回事。}
+        answer: false
+
+  - id: r3
+    kind: article
+    title: {zh: 佛教传入中国, en: "How Buddhism came to China"}
+    lines:
+      - zh: 佛教产生于古代印度，创立者是释迦牟尼。大约在公元一世纪，也就是东汉时期，佛教沿着丝绸之路传到了中国。据说，汉明帝派人去西域求佛法，两位印度僧人用白马驮着佛经来到洛阳，皇帝便为他们修建了一座寺，取名“白马寺”。这是中国的第一座佛教寺庙。
+      - zh: 佛教的教义对当时的中国人来说是全新的。它认为，人生充满了痛苦，痛苦的根源是人的欲望。人死以后会在不同的生命形式中不断轮回；一个人今生做的事，会决定他来世的命运，这就是因果。只有放下欲望，修行觉悟，才能摆脱轮回，得到真正的解脱。佛教也提倡慈悲，即爱护一切生命。
+      - zh: 佛教要在中国扎根并不容易。它的一些做法，比如和尚不结婚、不生孩子，跟儒家重视孝道、传宗接代的观念有矛盾。为了让中国人理解，早期的翻译家常常借用道家的词语来解释佛教的概念。经过几百年，佛教逐渐跟中国文化结合在一起，形成了有中国特色的佛教，其中最有代表性的是禅宗。禅宗认为，每个人心里都有佛性，不一定要读很多经书，在日常生活中就能觉悟。
+      - zh: 在佛教传播的历史上，最有名的人物之一是唐代的和尚玄奘。当时的佛经翻译得不完整，玄奘决心亲自去印度取经。公元629年，他一个人从长安出发，穿过沙漠和高山，历尽千辛万苦，终于到达印度，在那里学习了十几年。回国时，他带回了六百多部佛经，此后的十九年一直在翻译。他还根据自己的经历写了《大唐西域记》，记录了一百多个国家和地区的地理、历史和风俗，今天仍然是研究中亚和印度历史的重要材料。几百年后，他的故事被写成了小说《西游记》，孙悟空保护唐僧去西天取经的故事，中国人几乎人人都知道。
+      - zh: 佛教给中国文化带来了很多新的东西。很多今天常用的词语，比如“世界”“平等”“刹那”“一尘不染”，都来自佛经的翻译。佛教艺术也留下了大量珍贵的遗产：甘肃的敦煌莫高窟、河南的龙门石窟和山西的云冈石窟里，有成千上万的佛像和壁画。中国的素食传统也跟佛教有很大的关系，很多寺庙到今天还开着自己的素菜馆。
+      - zh: 今天，中国的佛教主要有汉传佛教和藏传佛教等几个系统。藏传佛教主要流传于西藏、青海、内蒙古等地。在中国各地的寺庙里，常常可以看到信徒向佛和菩萨烧香、跪拜，其中最受欢迎的是观音菩萨，人们相信她会帮助所有受苦的人。
+    glosses:
+      - [大唐西域记, Dà Táng Xīyù Jì, "Great Tang Records on the Western Regions"]
+      - [地理, dìlǐ, "geography"]
+      - [风俗, fēngsú, "customs"]
+      - [中亚, Zhōngyà, "Central Asia"]
+      - [平等, píngděng, "equality"]
+      - [刹那, chànà, "instant"]
+      - [一尘不染, yì chén bù rǎn, "spotless"]
+      - [甘肃, Gānsù, "Gansu (a province)"]
+      - [敦煌莫高窟, Dūnhuáng Mògāo Kū, "the Mogao Caves at Dunhuang"]
+      - [龙门石窟, Lóngmén Shíkū, "the Longmen Grottoes"]
+      - [山西, Shānxī, "Shanxi (a province)"]
+      - [云冈石窟, Yúngāng Shíkū, "the Yungang Grottoes"]
+      - [成千上万, chéng qiān shàng wàn, "tens of thousands"]
+      - [壁画, bìhuà, "wall painting; mural"]
+      - [素食, sùshí, "vegetarian food"]
+      - [素菜馆, sùcàiguǎn, "vegetarian restaurant"]
+      - [印度, Yìndù, "India"]
+      - [释迦牟尼, Shìjiāmóuní, "Shakyamuni (the Buddha)"]
+      - [沿着, yánzhe, "along"]
+      - [汉明帝, Hàn Míngdì, "Emperor Ming of Han (r. 57–75)"]
+      - [西域, Xīyù, "the Western Regions (Central Asia)"]
+      - [佛法, fófǎ, "the Buddha's teaching (dharma)"]
+      - [僧人, sēngrén, "monk"]
+      - [驮, tuó, "to carry on the back (of an animal)"]
+      - [佛经, fójīng, "Buddhist scripture (sutra)"]
+      - [洛阳, Luòyáng, "Luoyang (a city in Henan)"]
+      - [痛苦, tòngkǔ, "suffering; pain"]
+      - [根源, gēnyuán, "root; source"]
+      - [欲望, yùwàng, "desire"]
+      - [生命, shēngmìng, "life"]
+      - [来世, láishì, "the next life"]
+      - [觉悟, juéwù, "to become enlightened"]
+      - [摆脱, bǎituō, "to free oneself from"]
+      - [解脱, jiětuō, "liberation (nirvana)"]
+      - [扎根, zhāgēn, "to take root"]
+      - [借用, jièyòng, "to borrow (words, ideas)"]
+      - [结合, jiéhé, "to combine"]
+      - [特色, tèsè, "characteristic; distinctive feature"]
+      - [禅宗, Chánzōng, "the Chan (Zen) school"]
+      - [传播, chuánbō, "to spread"]
+      - [完整, wánzhěng, "complete"]
+      - [亲自, qīnzì, "personally"]
+      - [沙漠, shāmò, "desert"]
+      - [历尽千辛万苦, lìjìn qiān xīn wàn kǔ, "after countless hardships"]
+      - [西游记, Xīyóu Jì, "Journey to the West (16th-century novel)"]
+      - [孙悟空, Sūn Wùkōng, "Sun Wukong, the Monkey King"]
+      - [唐僧, Táng Sēng, "the Tang monk (Xuanzang in the novel)"]
+      - [西藏, Xīzàng, "Tibet"]
+      - [青海, Qīnghǎi, "Qinghai (a province)"]
+      - [内蒙古, Nèi Měnggǔ, "Inner Mongolia"]
+      - [跪拜, guìbài, "to kneel and bow"]
+      - [观音, Guānyīn, "Guanyin (bodhisattva of compassion)"]
+    checked: [根据, 研究, 材料, 珍贵, 遗产, 传统, 在世, 不容易, 一世纪, 世纪, 丝绸之路, 产生于, 流传于, 人物, 今生, 便, 修建, 做生意, 全新, 公元, 创立, 历史, 受苦, 打仗, 排列, 提倡, 早期, 时期, 汉传佛教, 爱护, 皇帝, 穿过, 系统, 经书, 翻译, 解释, 顺序, 高山]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {zh: 佛教是什么时候传到中国的？}
+        options: [大约公元一世纪，东汉时期, 唐朝, 孔子在世的时候]
+        answer: 0
+      - id: r3-q2
+        type: true_false
+        statement: {zh: 白马寺是中国的第一座佛教寺庙。}
+        answer: true
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "Why was it hard for Buddhism to take root in China at first?"}
+        options: [和尚不结婚、不生孩子，跟孝道的观念有矛盾, 中国没有寺庙, 皇帝不让人们信佛教]
+        answer: 0
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "Why did Xuanzang go to India?"}
+        options: [当时的佛经翻译得不完整，他想去取经, 皇帝派他去打仗, 他想去做生意]
+        answer: 0
+      - id: r3-q5
+        type: sentence_order
+        prompt: {zh: 按照时间顺序排列下面的事情。}
+        sentences: [佛教从印度传到中国, 玄奘去印度取经, 玄奘的故事被写成《西游记》]
+      - id: r3-q6
+        type: true_false
+        statement: {zh: 禅宗认为，一定要读很多经书才能觉悟。}
+        answer: false

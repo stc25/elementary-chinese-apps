@@ -1,0 +1,52 @@
+texts:
+  - id: x1
+    kind: narrative
+    title: {zh: 奶奶进城, en: "Grandma comes to the city"}
+    lines:
+      - zh: 王奶奶今年六十五岁，一辈子住在安徽的一个小村子里。老伴去世以后，她一个人住在老房子里，每天喂喂鸡、种种菜，跟邻居聊聊天。村里的年轻人都去城里打工了，留下的大多是像她这样的“空巢老人”。
+      - zh: 去年秋天，儿子打来电话：“妈，您来杭州吧。我和小丽工作都太忙，豆豆没人带。请保姆太贵，我们也不放心。”豆豆是王奶奶的孙子，刚满两岁。王奶奶虽然舍不得离开老家，但还是收拾好东西，坐上了去杭州的火车。
+      - zh: 城里的生活跟村里很不一样。儿子家住在十八楼，王奶奶第一次坐电梯，心里很紧张。住了一个月，她连对门的邻居姓什么都不知道。在村里，谁家做了好吃的，都会给邻居送一碗；在这里，大家见面最多点点头。
+      - zh: 带孩子的方法，两代人也常常有矛盾。王奶奶怕豆豆冷，总给他穿很多衣服；媳妇小丽以前没跟公婆一起住过，她说，穿得太多孩子反而容易生病。王奶奶喂豆豆吃饭，小丽说要让孩子自己吃。王奶奶嘴上不说，心里却很难过：“我带大了三个孩子，难道还不会带孙子？”晚上儿子回来得很晚，她也不好意思跟他抱怨。那段时间，她常常一个人站在窗前，怀念村里的日子，觉得特别孤独。
+      - zh: 有一天，王奶奶带豆豆去小区的花园，看见一群老人在跳舞。一位姓陈的奶奶笑着拉她：“来，一起跳吧！”原来，陈奶奶也是从外地来帮儿女带孩子的。这些老人有的来自东北，有的来自四川，说话口音都不一样，可是她们的故事都差不多。从那以后，王奶奶每天傍晚都去跳舞，渐渐有了很多朋友。
+      - zh: 小丽也发现婆婆不容易。一个周末，她做了一桌菜，对王奶奶说：“妈，这一年您辛苦了。带孩子的事，我们以后多商量。”王奶奶听了，眼睛都红了。
+      - zh: 三年过去了，豆豆上了幼儿园。王奶奶决定回老家去。走的那天，豆豆拉着她的手不放：“奶奶，你别走！”王奶奶抱着孙子，心里很舍不得。现在，每天晚上，豆豆都要跟奶奶视频，给她唱幼儿园里学的歌。王奶奶说，这就是她的天伦之乐。
+    glosses:
+      - [老伴, lǎobàn, "(of an old couple) husband or wife"]
+      - [去世, qùshì, "to die; to pass away"]
+      - [喂, wèi, "to feed"]
+      - [鸡, jī, "chicken"]
+      - [打工, dǎgōng, "to work (as a migrant worker); to do a job"]
+      - [带, dài, "to look after (a child)"]
+      - [满, mǎn, "to reach (an age)"]
+      - [电梯, diàntī, "lift; elevator"]
+      - [紧张, jǐnzhāng, "nervous"]
+      - [对门, duìmén, "(the flat) opposite"]
+      - [反而, fǎn'ér, "on the contrary; instead"]
+      - [难道, nándào, "(rhetorical) surely … not?"]
+      - [小区, xiǎoqū, "housing estate; residential compound"]
+      - [外地, wàidì, "another part of the country"]
+      - [口音, kǒuyīn, "accent"]
+      - [傍晚, bàngwǎn, "early evening; dusk"]
+      - [婆婆, pópo, "mother-in-law (husband's mother)"]
+      - [商量, shāngliang, "to discuss; to talk over"]
+      - [视频, shìpín, "to video-call; video"]
+    checked: [不容易, 不知道, 小丽, 却, 城里, 大多, 妈, 幼儿园, 抱着, 收拾, 打来电话, 一桌菜, 王奶奶, 喂喂鸡, 种种菜, 窗前, 老家, 聊聊天, 豆豆, 辛苦, 都会, 陈奶奶]
+    exercises:
+      - id: x1-q1
+        type: multiple_choice
+        prompt: {en: "Why did Grandma Wang move to Hangzhou?"}
+        options: [帮儿子和媳妇带孙子, 她想在城里找工作, 她生病了，要去大医院看病]
+        answer: 0
+      - id: x1-q2
+        type: sentence_order
+        prompt: {en: "Put the events of the story in order."}
+        sentences: [王奶奶坐火车来到杭州, 她跟媳妇在带孩子的方法上有矛盾, 她在花园里认识了陈奶奶, 她回到了老家]
+      - id: x1-q3
+        type: true_false
+        statement: {zh: 在杭州，王奶奶很快就认识了所有的邻居。}
+        answer: false
+      - id: x1-q4
+        type: multiple_choice
+        prompt: {en: "What does the dinner Xiaoli cooks show?"}
+        options: [她明白了婆婆很辛苦，想跟她好好相处, 她想让婆婆早一点儿回老家, 她觉得自己做的菜比婆婆好]
+        answer: 0

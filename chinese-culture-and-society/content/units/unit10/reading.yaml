@@ -1,0 +1,247 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 中国古典小说的“四大名著”, en: "The Four Great Classical Novels"}
+    lines:
+      - zh: 在中国，说到古典小说，人们首先会想到“四大名著”：《三国演义》《水浒传》《西游记》和《红楼梦》。这四部长篇小说都是在明清两代问世的，几百年来一直受到读者的喜爱。今天，它们被改编成了电视剧、电影、动画片和游戏，就连没读过原著的中国人，也大都知道里面的人物和情节。
+      - zh: 这些小说跟今天的小说不太一样。宋代以后，城市里出现了很多说书的艺人，他们在茶馆和市场里给老百姓讲历史故事和英雄故事，一个故事常常要讲好几个月。为了让听众第二天再来，每次讲到最紧张的地方，说书人就停下来，说：“欲知后事如何，且听下回分解。”后来的作家根据这些故事写成了小说，也保留了这种形式：全书分成很多“回”，每回有一个题目，结尾常常留下一个问题。这样的小说叫“章回小说”。在这以前，文人写的大多是文言小说，读者主要是读书人；章回小说用的是接近口语的白话，普通人也能读懂。
+      - zh: 《三国演义》讲的是东汉末年魏、蜀、吴三国争夺天下的故事。小说塑造了几百个人物，其中最有名的是聪明的诸葛亮、忠诚的关羽和多疑的曹操。书里的很多故事，比如“草船借箭”，历史上并没有发生过，所以人们常说这本书是“七分事实，三分虚构”。
+      - zh: 《水浒传》写的是北宋末年一百零八位好汉的故事。他们受到官府的压迫，被逼上了梁山，一起反抗朝廷。“逼上梁山”今天成了一个常用的成语，意思是被逼得没有办法，只好去做某件事。
+      - zh: 《西游记》讲的是唐朝和尚唐僧去西天取经的故事。一路上，他的徒弟孙悟空、猪八戒和沙和尚保护着他，打败了很多想吃唐僧肉的妖怪。小说充满了想象，又很幽默，最受孩子们的欢迎，孙悟空也成了中国最有名的文学形象之一。
+      - zh: 《红楼梦》被很多人看作中国古典小说的最高成就。小说以贾宝玉和林黛玉的爱情悲剧为主线，写了一个大家族从繁荣走向衰落的过程。书里有名有姓的人物有好几百个，每个人物的心理都写得非常细致。作者曹雪芹没写完这本书就去世了。今天通行的版本一共一百二十回，一般认为后四十回是别人续写的，主人公的结局是不是曹雪芹本来的构思，学者们一直有争论。研究《红楼梦》的学问甚至有一个专门的名字，叫“红学”。
+    pinyin_overrides: {四部长篇小说: sì bù cháng piān xiǎo shuō, 欲知后事如何: yù zhī hòu shì rú hé, 且听下回分解: qiě tīng xià huí fēn jiě, 七分事实: qī fēn shì shí, 三分虚构: sān fēn xū gòu, 沙和尚: Shā Hé shang, 和尚: hé shang, 一百零八位好汉: yì bǎi líng bā wèi hǎo hàn}
+    glosses:
+      - [三国演义, Sānguó Yǎnyì, "Romance of the Three Kingdoms"]
+      - [水浒传, Shuǐhǔ Zhuàn, "The Water Margin"]
+      - [动画片, dònghuàpiàn, "animated film; cartoon"]
+      - [原著, yuánzhù, "the original (work)"]
+      - [艺人, yìrén, "performer"]
+      - [欲知后事如何，且听下回分解, "yù zhī hòu shì rú hé, qiě tīng xià huí fēn jiě", "if you want to know what happens next, listen to the next instalment"]
+      - [回, huí, "chapter (of a traditional novel)"]
+      - [白话, báihuà, "vernacular Chinese"]
+      - [东汉末年, Dōng Hàn mònián, "the last years of the Eastern Han (c. 190–220)"]
+      - [魏、蜀、吴, "Wèi, Shǔ, Wú", "Wei, Shu and Wu (the Three Kingdoms)"]
+      - [争夺, zhēngduó, "to fight over"]
+      - [天下, tiānxià, "the realm; the empire"]
+      - [诸葛亮, Zhūgě Liàng, "Zhuge Liang (strategist)"]
+      - [忠诚, zhōngchéng, "loyal"]
+      - [关羽, Guān Yǔ, "Guan Yu (general)"]
+      - [多疑, duōyí, "suspicious"]
+      - [曹操, Cáo Cāo, "Cao Cao (warlord)"]
+      - [草船借箭, cǎo chuán jiè jiàn, "'borrowing arrows with straw boats'"]
+      - [虚构, xūgòu, "fiction; made up"]
+      - [北宋末年, Běi Sòng mònián, "the last years of the Northern Song (early 12th century)"]
+      - [好汉, hǎohàn, "brave man; hero"]
+      - [官府, guānfǔ, "the authorities"]
+      - [压迫, yāpò, "to oppress"]
+      - [逼上梁山, bī shàng Liángshān, "driven to join the rebels on Mount Liang; forced to act"]
+      - [逼, bī, "to force"]
+      - [朝廷, cháotíng, "the imperial court"]
+      - [和尚, héshang, "Buddhist monk"]
+      - [西天, xītiān, "the Western Heaven (India)"]
+      - [取经, qǔjīng, "to fetch the scriptures"]
+      - [徒弟, túdì, "disciple; apprentice"]
+      - [沙和尚, Shā Héshang, "Friar Sand"]
+      - [形象, xíngxiàng, "image; figure"]
+      - [成就, chéngjiù, "achievement"]
+      - [贾宝玉, Jiǎ Bǎoyù, "Jia Baoyu"]
+      - [林黛玉, Lín Dàiyù, "Lin Daiyu"]
+      - [主线, zhǔxiàn, "main thread (of a plot)"]
+      - [衰落, shuāiluò, "to decline"]
+      - [曹雪芹, Cáo Xuěqín, "Cao Xueqin (c. 1715–c. 1763)"]
+      - [通行, tōngxíng, "current; in general use"]
+      - [续写, xùxiě, "to write a continuation"]
+      - [红学, Hóngxué, "Redology (study of the Dream of the Red Chamber)"]
+    checked: [是文言, 喜爱, 大都, 历史, 停下, 欲知, 且听, 分解, 根据, 分成, 结尾, 大多, 口语, 普通人, 东汉末年魏, 蜀, 吴三, 个人物, 聪明, 了梁, 反抗, 成语, 一路上, 打败, 看作, 大家族, 的版, 争论, 研究, 学问, 甚至, 是文, 文言, 关于]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {zh: 今天很多中国人是怎么知道四大名著里的故事的？}
+        options: [通过电视剧、电影和游戏等, 只通过读原著, 通过学校的考试]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "Why did storytellers stop at the most exciting moment?"}
+        options: [让听众第二天再来, 因为他们累了, 因为茶馆要关门了]
+        answer: 0
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 章回小说用的是文言，主要是给读书人看的。}
+        answer: false
+      - id: r1-q4
+        type: matching
+        prompt: {zh: 把小说和内容连起来。}
+        pairs: [[三国演义, "three states fight for the empire"], [水浒传, "108 outlaws rebel against the court"], [西游记, "a monk travels west for the scriptures"], [红楼梦, "a great family in decline"]]
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "What does 七分事实，三分虚构 say about Romance of the Three Kingdoms?"}
+        options: [大部分是历史，也有一些是作者想象的, 完全是历史, 完全是作者想象的]
+        answer: 0
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {zh: 关于《红楼梦》的后四十回，文章说了什么？}
+        options: [一般认为是别人续写的, 是曹雪芹最先写的, 已经找不到了]
+        answer: 0
+
+  - id: r2
+    kind: story
+    title: {zh: 鲁迅《孔乙己》（改写）, en: "Lu Xun, 'Kong Yiji' (adapted)"}
+    lines:
+      - zh: 鲁迅（1881—1936）是中国现代文学最重要的作家。1918年，他发表了中国第一篇用白话写的现代短篇小说《狂人日记》；第二年，又发表了《孔乙己》。下面是根据原文改写的故事，故事的叙述人“我”，是酒店里的一个小伙计。
+      - zh: 二十多年前，我十二岁，在鲁镇的咸亨酒店当伙计。来喝酒的大多是穿短衣的劳动者，他们没有多少钱，只能站在柜台外面喝；穿长衫的有钱人，才走进里面的屋子，坐着慢慢地喝。
+      - zh: 孔乙己是唯一一个站着喝酒却穿长衫的人。他个子很高，脸色青白，脸上常常带着伤，长衫又脏又破，好像十多年没有洗过。他一开口，就满口“之乎者也”，让人半懂不懂。他也读过书，可是一直没有考上，又不会做别的事，越来越穷，只能替人抄书，换一碗饭吃。可惜他又好喝懒做，有时还偷人家的书。不过，他在店里喝酒，很少赊账，就算一时没有钱，过不了一个月也一定还清。
+      - zh: 他一到店里，喝酒的人就都看着他笑。有人故意大声说：“孔乙己，你一定又偷了人家的东西了！”孔乙己睁大眼睛说：“你怎么能凭空污人清白……”“什么清白？我前天亲眼看见你偷了何家的书，被吊着打。”孔乙己的脸红了，争辩道：“窃书不能算偷……窃书！……读书人的事，能算偷么？”接着又是一些难懂的话，引得大家都哄笑起来，店里充满了快活的空气。
+      - zh: 有一次，他问我：“你读过书么？我考你一考。茴香豆的茴字，怎样写的？”我心里想，讨饭一样的人，也配考我么？就不理他。他等了很久，很认真地说：“不能写罢？我教给你。茴字有四样写法，你知道么？”我嫌他麻烦，走开了。他叹了一口气，显得非常失望。
+      - zh: 邻居的孩子们听见笑声，也赶来围住孔乙己，他就给他们一人一颗茴香豆。孩子们吃完了，还不走，眼睛都望着碟子。孔乙己慌忙用手盖住碟子，弯下腰说：“不多了，我已经不多了。”又看一看豆，自己摇头说：“不多不多！多乎哉？不多也。”孩子们都在笑声里跑开了。
+      - zh: 有一年中秋以后，掌柜忽然说：“孔乙己长久没有来了。还欠十九个钱呢！”一个喝酒的人说：“他打折了腿了。他竟然偷到丁举人家里去了。他家的东西，偷得的吗？”
+      - zh: 又过了很久，一个很冷的下午，柜台外面忽然有人说：“温一碗酒。”原来是孔乙己。他又黑又瘦，已经不成样子，看起来非常可怜；两条腿坐在一个草包上，是用手撑着地“走”来的。掌柜笑着说：“孔乙己，你又偷了东西了！”他不再争辩，只低声说：“跌断，跌，跌……”喝完酒，他又在别人的笑声中，用手慢慢“走”去了。
+      - zh: 从那以后，再也没有人看见过孔乙己。到了年底，掌柜还说：“孔乙己还欠十九个钱呢！”第二年就不再说了。“我到现在终于没有见——大约孔乙己的确死了。”
+      - zh: 鲁迅用一个孩子平静的眼睛，讲述了一个读书人的悲剧。这篇小说不但讽刺了只会读死书的旧读书人，更让读者看到了人性冷漠的一面：周围的人对孔乙己的痛苦一点儿也不同情，只把它当作笑话。
+    pinyin_overrides: {之乎者也: zhī hū zhě yě, 好喝懒做: hào hē lǎn zuò, 长衫: cháng shān, 吊着打: diào zhe dǎ, 茴字有四样写法: huí zì yǒu sì yàng xiě fǎ, 多乎哉: duō hū zāi, 不多也: bù duō yě, 打折了腿: dǎ shé le tuǐ, 偷得的吗: tōu de de ma, 长久: cháng jiǔ, 不能写罢: bù néng xiě ba, 跌断: diē duàn, 也配考我么: yě pèi kǎo wǒ me, 读书人的事: dú shū rén de shì, 能算偷么: néng suàn tōu me}
+    glosses:
+      - [狂人日记, Kuángrén Rìjì, "A Madman's Diary"]
+      - [伙计, huǒji, "shop assistant; waiter"]
+      - [鲁镇, Lǔzhèn, "Luzhen (a fictional town)"]
+      - [短衣, duǎnyī, "short jacket (worn by labourers)"]
+      - [柜台, guìtái, "counter"]
+      - [长衫, chángshān, "long gown (worn by scholars)"]
+      - [唯一, wéiyī, "only; sole"]
+      - [青白, qīngbái, "pale"]
+      - [之乎者也, zhī hū zhě yě, "classical particles; pedantic talk"]
+      - [抄书, chāo shū, "to copy books by hand"]
+      - [好喝懒做, hào hē lǎn zuò, "fond of drink and too lazy to work"]
+      - [故意, gùyì, "on purpose"]
+      - [睁, zhēng, "to open (eyes)"]
+      - [凭空污人清白, píngkōng wū rén qīngbái, "to blacken someone's good name without grounds"]
+      - [吊, diào, "to hang up"]
+      - [争辩, zhēngbiàn, "to argue; to protest"]
+      - [窃书, qiè shū, "to 'purloin' books (classical for 'steal')"]
+      - [哄笑, hōngxiào, "to roar with laughter"]
+      - [快活, kuàihuo, "cheerful; merry"]
+      - [茴香豆, huíxiāngdòu, "broad beans cooked with aniseed"]
+      - [茴, huí, "aniseed (the character)"]
+      - [讨饭, tǎofàn, "to beg (for food)"]
+      - [配, pèi, "to be worthy of; to be fit to"]
+      - [罢, ba, "(old form of 吧)"]
+      - [颗, kē, "(measure word for small round things)"]
+      - [碟子, diézi, "small plate"]
+      - [弯腰, wān yāo, "to bend down"]
+      - [多乎哉？不多也, "duō hū zāi? bù duō yě", "Many? Not many at all."]
+      - [欠, qiàn, "to owe"]
+      - [打折, dǎ shé, "to break (by beating)"]
+      - [丁举人, Dīng jǔrén, "the provincial graduate Ding"]
+      - [温, wēn, "to warm (wine)"]
+      - [草包, cǎobāo, "straw sack"]
+      - [撑, chēng, "to prop up; to push against"]
+      - [跌断, diē duàn, "broken in a fall"]
+      - [年底, niándǐ, "end of the year"]
+      - [大约, dàyuē, "probably"]
+      - [冷漠, lěngmò, "cold; indifferent"]
+      - [读死书, dú sǐ shū, "to study by rote without understanding"]
+    checked: [就算, 一时, 还清, 根据原文, 算偷么, 弯下腰, 根据, 根据原, 原文, 多年, 大多, 劳动, 脸色, 开口, 越来越穷, 只能替, 可惜, 还偷, 人家, 又偷, 什么清, 亲眼, 你偷, 了何, 算偷, 偷么, 引得, 书么, 我么, 不理, 四样, 写法, 知道么, 他叹, 一口气, 失望, 笑声, 完了, 手盖, 弯下, 下腰, 看豆, 摇头, 乎哉, 中秋, 长久, 竟然偷, 偷得, 又瘦, 不成, 不再, 低声, 跌, 再也, 的确, 平静, 一面, 不同情, 当作, 穿着, 家偷]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {zh: 在咸亨酒店，为什么孔乙己很特别？}
+        options: [他穿着长衫，却站着喝酒, 他是店里最有钱的人, 他每天都坐在里面的屋子里]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "How does Kong Yiji defend himself when he is accused of stealing?"}
+        options: [他说读书人“窃书”不能算偷, 他说他从来没有拿过书, 他说书是朋友送的]
+        answer: 0
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 小伙计很想学“茴”字的四种写法。}
+        answer: false
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "What happened to Kong Yiji's legs?"}
+        options: [他到丁举人家偷东西，被打折了, 他喝醉了，自己跌断了, 小说里没有说]
+        answer: 0
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {zh: 掌柜最关心孔乙己的什么？}
+        options: [他还欠十九个钱, 他的腿好了没有, 他还读不读书]
+        answer: 0
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {en: "According to the last paragraph, what does the story criticise besides the old-style scholar?"}
+        options: [周围的人对别人的痛苦很冷漠, 酒店的酒太贵, 孩子们不爱读书]
+        answer: 0
+
+  - id: r3
+    kind: essay
+    title: {zh: 朱自清《背影》（改写）, en: "Zhu Ziqing, 'My Father's Back' (adapted)"}
+    lines:
+      - zh: 朱自清（1898—1948）是中国现代有名的散文家，曾经在清华大学教书。他的散文《背影》写于1925年，很多年来一直收在中学语文课本里，几乎每个中国人都读过。下面是根据原文改写的片段。
+      - zh: 那年冬天，祖母去世了，父亲的工作也丢了，真是祸不单行。我从北京回家，跟父亲一起办完丧事，家里已经没有什么钱了。父亲要到南京找工作，我要回北京念书，我们就一起走。
+      - zh: 到了南京，父亲本来说不送我了，让旅馆里一个熟悉的茶房陪我去车站。可是他想来想去，还是不放心，最后决定自己送我。我劝他不必去，他只说：“不要紧，他们去不好！”
+      - zh: 到了车站，他忙着照看行李，又给我在车上找好座位，把他给我做的大衣铺在座位上。他一再嘱咐我路上要小心，夜里不要着凉，又请茶房好好照顾我。我心里暗暗笑他不懂事：我都二十岁了，难道还不能照顾自己吗？现在想想，那时的我真是太“聪明”了。
+      - zh: 我说：“爸爸，你走吧。”他往车外看了看，说：“我买几个橘子去。你就在此地，不要走动。”卖橘子的在对面的站台上，要穿过铁道，跳下去，再爬上去。父亲是一个胖子，走过去自然不容易。我本来要去，他不肯，只好让他去。
+      - zh: 我看见他戴着黑布小帽，穿着黑布大马褂和深青色的棉袍，慢慢地走到铁道边，慢慢地探身下去，还不太难。可是他穿过铁道，要爬上那边的站台，就不容易了。他用两手攀着上面，两脚再向上缩；他胖胖的身子向左边微微倾着，显出努力的样子。这时我看见他的背影，眼泪不禁很快地流了下来。我赶紧把眼泪擦干，怕他看见，也怕别人看见。
+      - zh: 我再向外看的时候，他已经抱着朱红的橘子往回走了。到这边的时候，我赶紧去扶他。他把橘子都放在我的大衣上，拍了拍衣服上的土，心里很轻松似的。过了一会儿，他说：“我走了，到那边来信！”我望着他走出去。他走了几步，回过头看见我，说：“进去吧，里边没人。”等他的背影混进来来往往的人群里，再也找不到了，我才进来坐下，眼泪又流了下来。
+      - zh: 八年以后，作者在北京收到父亲的一封信，信里说自己身体还好，只是胳膊疼得厉害，“大约大去之期不远矣”。读到这里，他在泪光中，又仿佛看见了父亲那胖胖的、穿着青布棉袍和黑布马褂的背影。
+      - zh: 这篇散文的文笔非常朴素，作者没有一句话直接说“我爱父亲”，只是描绘了一个平凡的父亲爬站台买橘子的背影，却打动了一代又一代的读者，成了一篇难忘的感人作品。有人说，中国的父亲很少把爱说出口，《背影》正好写出了这种默默的爱。这篇文章的素材，就来自作者自己的经历。
+    pinyin_overrides: {祸不单行: huò bù dān xíng, 丧事: sāng shì, 茶房: chá fáng, 不要紧: bú yào jǐn, 大马褂: dà mǎ guà, 着凉: zháo liáng, 往车外: wǎng chē wài, 大约大去之期不远矣: dà yuē dà qù zhī qī bù yuǎn yǐ, 微微倾着: wēi wēi qīng zhe, 两脚再向上缩: liǎng jiǎo zài xiàng shàng suō}
+    glosses:
+      - [清华大学, Qīnghuá Dàxué, "Tsinghua University"]
+      - [语文, yǔwén, "Chinese (as a school subject)"]
+      - [祸不单行, huò bù dān xíng, "misfortunes never come singly"]
+      - [丧事, sāngshì, "funeral arrangements"]
+      - [茶房, cháfáng, "attendant; porter"]
+      - [不要紧, bú yàojǐn, "it doesn't matter"]
+      - [照看, zhàokàn, "to look after"]
+      - [铺, pū, "to spread out"]
+      - [一再, yízài, "again and again"]
+      - [嘱咐, zhǔfù, "to tell; to urge"]
+      - [着凉, zháoliáng, "to catch a chill"]
+      - [暗暗, àn'àn, "secretly; inwardly"]
+      - [此地, cǐdì, "here"]
+      - [站台, zhàntái, "platform"]
+      - [铁道, tiědào, "railway track"]
+      - [胖子, pàngzi, "fat person"]
+      - [不肯, bù kěn, "to be unwilling"]
+      - [马褂, mǎguà, "short jacket worn over a gown"]
+      - [棉袍, miánpáo, "padded gown"]
+      - [探身, tànshēn, "to lean forward"]
+      - [攀, pān, "to hold on to; to climb"]
+      - [缩, suō, "to draw up; to pull in"]
+      - [微微, wēiwēi, "slightly"]
+      - [倾, qīng, "to lean"]
+      - [擦干, cā gān, "to wipe dry"]
+      - [朱红, zhūhóng, "vermilion"]
+      - [扶, fú, "to support (with one's hand)"]
+      - [拍, pāi, "to pat; to brush"]
+      - [混, hùn, "to mix; to blend into"]
+      - [人群, rénqún, "crowd"]
+      - [胳膊, gēbo, "arm"]
+      - [大约大去之期不远矣, dàyuē dà qù zhī qī bù yuǎn yǐ, "I fear the day of my great departure is not far off"]
+      - [泪光, lèiguāng, "glistening tears"]
+      - [朴素, pǔsù, "plain; simple"]
+    checked: [根据原文, 深青色, 多年来, 根据, 根据原, 原文, 也丢, 南京, 念书, 熟悉, 茶房陪, 我劝, 懂事, 聪明, 穿过, 不容, 不容易, 他戴, 小帽, 穿着, 深青, 青色, 两手, 向上, 身子, 显出, 眼泪, 已经抱, 轻松, 来信, 过头, 来往, 再也, 厉害, 穿着青, 一句话, 一代, 毕业]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {zh: 那年冬天，作者家里发生了什么事？}
+        options: [祖母去世了，父亲也丢了工作, 父亲生病住院了, 作者大学毕业了]
+        answer: 0
+      - id: r3-q2
+        type: true_false
+        statement: {zh: 父亲一开始就决定自己去送儿子。}
+        answer: false
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "Why was it hard for the father to fetch the oranges?"}
+        options: [他很胖，要穿过铁道爬上对面的站台, 卖橘子的地方很远, 橘子太重了]
+        answer: 0
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "How does the young narrator feel about his father's advice at the time?"}
+        options: [他心里暗暗笑父亲，觉得自己能照顾自己, 他非常感动，马上哭了, 他很生气，跟父亲吵了起来]
+        answer: 0
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {zh: 为什么这篇散文能打动这么多读者？}
+        options: [作者没有直接说爱，只是描绘了父亲的背影, 故事的情节非常复杂, 文章里有很多难懂的词]
+        answer: 0

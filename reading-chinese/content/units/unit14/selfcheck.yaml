@@ -1,0 +1,53 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: multiple_choice
+    prompt: {en: "「这句话出自《孟子·告子上》。」 What does it tell you?"}
+    options: ["the source of a quotation: the book Mencius, chapter Gaozi (part 1)", "the name of the writer of the modern article", "the date of the quotation"]
+    answer: 0
+    checked: [出自, 孟子, 告子]
+  - id: s-q2
+    type: multiple_choice
+    prompt: {en: "「己所不欲，勿施于人」 What does it mean?"}
+    options: ["Do not do to others what you would not want done to yourself.", "Do what you want, and others will follow.", "Help others before you help yourself."]
+    answer: 0
+    checked: [己所不欲, 勿施于人]
+  - id: s-q3
+    type: matching
+    prompt: {en: "Match the classical words with their modern equivalents."}
+    pairs:
+      - [曰, 说]
+      - [于, 在]
+      - [勿, 不要]
+      - [则, 就]
+    checked: [曰, 勿]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "「本次会议以“城市更新”为主题。」 What is 以⋯⋯为⋯⋯ here?"}
+    options: ["to take … as …: the meeting's theme is urban renewal", "because of … for …", "from … to …"]
+    answer: 0
+    checked: [本次, 更新]
+  - id: s-q5
+    type: matching
+    prompt: {en: "Match the chengyu with their meanings."}
+    pairs:
+      - [守株待兔, "to wait for luck instead of working"]
+      - [画蛇添足, "to spoil something by adding what is unnecessary"]
+      - [破釜沉舟, "to commit totally, with no way back"]
+      - [负荆请罪, "to offer a sincere apology"]
+    checked: [守株待兔, 画蛇添足, 破釜沉舟, 负荆请罪]
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "「这些问题或早或晚都要解决。」 What does 或早或晚 mean?"}
+    options: ["sooner or later", "early in the morning", "neither early nor late"]
+    answer: 0
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "「他走得无影无踪。」 What does it mean?"}
+    options: ["He disappeared without a trace.", "He left in the dark.", "He walked slowly."]
+    answer: 0
+  - id: s-q8
+    type: true_false
+    statement: {en: "Sima Qian included Xiang Yu among the emperors' annals (本纪) although Xiang Yu lost."}
+    answer: true
+    checked: [项羽, 本纪]

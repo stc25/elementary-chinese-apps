@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}My text{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/mytext.js') }}" defer></script>{% endblock %}
+{% block content %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ url_for('main.dashboard') }}">My course</a> › My text
+</nav>
+<h1><span class="eyebrow">我的文本</span> My text</h1>
+<p class="lead">Paste a short Chinese text from your own reading (up to {{ max_text }} characters), in simplified
+  or traditional characters. You can then tap any word to see its meaning, show pinyin, and ask the AI tutor
+  about the text.</p>
+<p class="privacy-note small"><strong>Your text is not saved.</strong> It stays in this browser tab until you close
+  it. When you ask a question, the text is sent to the AI service that gives the answers, so don't paste
+  confidential or unpublished material.</p>
+
+<div class="my-text" data-my-text data-show-url="{{ url_for('main.my_text_show') }}"
+     data-ask-url="{{ url_for('main.my_text_ask') }}" data-gloss-base="{{ url_for('main.gloss_any') }}">
+  <form class="writing" data-my-text-form>
+    <label for="my-text-input" class="writing__label">Chinese text</label>
+    <textarea id="my-text-input" class="writing__text" lang="zh" rows="8" maxlength="{{ max_text }}"
+              data-my-text-input spellcheck="false"></textarea>
+    <div class="exercise__actions">
+      <button type="submit" class="button">Show the text</button>
+      <button type="button" class="button button--secondary" data-my-text-clear>Clear</button>
+    </div>
+    <p class="llm-status" data-my-text-status role="status"></p>
+  </form>
+
+  <section class="unit-section" data-my-text-result hidden aria-labelledby="my-text-title">
+    <h2 id="my-text-title">Your text</h2>
+    <article class="card text-card" data-my-text-box>
+      <div class="zh-text" data-my-text-lines data-gloss-url="{{ url_for('main.gloss_any') }}"></div>
+    </article>
+
+    <h2>Ask about the text</h2>
+    <div class="exercise__actions">
+      <button type="button" class="button button--secondary" data-my-text-preset="Give me the gist of this text.">Give me the gist</button>
+      <button type="button" class="button button--secondary" data-my-text-preset="Explain how the first long sentence is built: its subject, main verb and any long modifiers.">Explain the first long sentence</button>
+    </div>
+    <form class="chat__form" data-my-text-ask>
+      <label for="my-text-question" class="visually-hidden">Your question</label>
+      <textarea id="my-text-question" class="chat__input" lang="en" rows="2" maxlength="{{ max_question }}"
+                placeholder="Ask about a word, a sentence or the whole text…"></textarea>
+      <button type="submit" class="button">Ask</button>
+    </form>
+    <p class="llm-status" data-my-text-ask-status role="status"></p>
+    <ol class="chat__log" data-my-text-answers aria-live="polite"></ol>
+    <p class="small feedback__note">Answers are generated automatically by an AI model and may sometimes be wrong.</p>
+  </section>
+</div>
+{% endblock %}

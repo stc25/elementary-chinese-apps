@@ -1,0 +1,248 @@
+points:
+  - code: 四46
+    title: {zh: ……，于是……, en: "……，于是……: so, and then"}
+    structure: event / situation，于是 + what happened next
+    explanation: |
+      「于是」 links two events in a story: the first one **leads naturally to** the second. It is like
+      English *so* or *and so*:
+
+      - 「文件打不开，于是她给林晓打了个电话。」 (The file wouldn't open, so she phoned Lin Xiao.)
+
+      「于是」 is used for **what actually happened** in the past, so it is common in narratives and
+      reports. It cannot introduce a suggestion or a command: say 「所以你应该……」, not 「于是你应该……」.
+      Compare 「所以」, which simply gives a result, and 「因此」, which is more formal.
+    examples:
+      - {zh: 小张的电脑中了病毒，于是她马上去找技术人员。, en: "Xiao Zhang's computer got a virus, so she went straight to find a technician."}
+      - {zh: Alex发烧了，于是林晓陪她去了医院。, en: "Alex had a fever, so Lin Xiao went with her to the hospital."}
+      - {zh: 数据出了问题，于是陈教授把计划推迟了。, en: "There was a problem with the data, so Professor Chen postponed the plan."}
+    exercises:
+      - id: g-四46-p1
+        type: gap_fill
+        text: "Alex嗓子疼得受不了，{1}去医院看了医生。"
+        answers: {1: [于是]}
+        word_bank: [于是, 万一, 反而]
+      - id: g-四46-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is NOT correct?"}
+        options: [你发烧了，于是你应该去医院。, 她发烧了，于是去了医院。, 文件打不开，于是她给林晓打了电话。]
+        answer: 0
+        explanation: {en: "于是 describes what actually happened next; it cannot introduce advice. Use 所以你应该……"}
+      - id: g-四46-p3
+        type: word_order
+        tokens: [文件, 打不开, 于是, 她, 去找了, 技术人员]
+        translation: {en: "The file wouldn't open, so she went to find a technician."}
+
+  - code: 四52
+    title: {zh: 万一……，（就）……, en: "万一……，（就）……: in case, if by any chance"}
+    structure: 万一 + unlikely (bad) event，（就）+ what to do / what will happen
+    explanation: |
+      「万一」 (literally *one in ten thousand*) introduces a possibility that is **unlikely but
+      unwelcome**. It is used to plan for problems:
+
+      - 「万一文件修不好，我们就再输入一遍。」 (If by any chance the file can't be repaired, we'll enter
+        it all again.)
+      - 「多带一件衣服吧，万一下雨呢？」 (Take an extra jacket: what if it rains?)
+
+      Compare 「如果」, which is neutral. 「万一」 always suggests that you hope it won't happen. It can
+      also stand at the end of a short question: 「……，万一呢？」 (… just in case?)
+    examples:
+      - {zh: 万一文件修不好，我们就再输入一遍。, en: "If the file can't be repaired, we'll just enter it all again."}
+      - {zh: 每天都要备份，万一电脑出问题呢？, en: "Back up every day: what if something goes wrong with the computer?"}
+      - {zh: 万一明天还发烧，你就再去一次医院。, en: "If you still have a fever tomorrow, go back to the hospital."}
+    exercises:
+      - id: g-四52-p1
+        type: gap_fill
+        text: "{1}明天还发烧，你{2}再去一次医院。"
+        answers: {1: [万一, 如果], 2: [就]}
+        word_bank: [万一, 就, 于是, 居然]
+      - id: g-四52-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence uses 万一 best?"}
+        options: [万一电脑出问题，数据就都没了。, 万一明天天气很好，我们就去爬山。, 万一你喜欢，就买吧。]
+        answer: 0
+        explanation: {en: "万一 is for unlikely and unwelcome possibilities, not for pleasant ones."}
+
+  - code: 四12
+    title: {zh: 竟然、反而, en: "竟然, 反而: surprisingly; on the contrary"}
+    structure: subject + 竟然 + verb phrase ｜ (不但没……，) 反而 + verb phrase
+    explanation: |
+      You met 「的确」 and 「究竟」 in Unit 7. Two more adverbs from the same group:
+
+      - 「竟然」 *actually, to my surprise*: something happened that you **did not expect** (often
+        surprising in a bad way). 「这么重要的数据，她竟然没有备份！」
+      - 「反而」 *instead, on the contrary*: the result is the **opposite** of what was expected.
+        It often follows 「不但没（有）……」 or 「不但不……」: 「吃了药，病不但没好，反而更严重了。」
+        (After taking the medicine, she didn't get better; she got worse.)
+
+      Both are adverbs and go **before the verb**, after the subject.
+    examples:
+      - {zh: 这么重要的数据，她竟然一次也没有备份！, en: "Data this important, and she hadn't backed it up even once!"}
+      - {zh: 休息了一天，她不但没好，反而咳得更严重了。, en: "After a day's rest she wasn't better; her cough was even worse."}
+      - {zh: 我以为陈教授会生气，他反而让我们别着急。, en: "I thought Professor Chen would be angry; instead he told us not to worry."}
+    exercises:
+      - id: g-四12-p1
+        type: gap_fill
+        text: "我以为陈教授会生气，他{1}让我们别着急。"
+        answers: {1: [反而]}
+        word_bank: [反而, 竟然, 万一]
+      - id: g-四12-p2
+        type: gap_fill
+        text: "这么重要的文件，他{1}忘了备份！"
+        answers: {1: [竟然, 居然]}
+        word_bank: [竟然, 反而, 于是]
+      - id: g-四12-p3
+        type: word_order
+        tokens: [吃了药, 病, 不但没好, 反而, 更严重了]
+        translation: {en: "After taking the medicine, the illness didn't get better; it got worse."}
+
+  - code: 五08
+    title: {zh: 居然、差点儿、干脆、总算, en: "居然, 差点儿, 干脆, 总算: attitude adverbs"}
+    structure: subject + 居然 / 差点儿 / 干脆 / 总算 + verb phrase
+    explanation: |
+      Four adverbs that show **how the speaker feels** about what happened:
+
+      - 「居然」 *to my surprise*: like 「竟然」, a little more colloquial. It can be a good surprise too:
+        「才三天，文件居然修好了！」
+      - 「差（一）点儿」 *almost, nearly*: something **nearly happened but didn't**. 「我差点儿把文件
+        丢了。」 (I nearly lost the file.)
+      - 「干脆」 *just, simply*: making a **clear, decisive choice** instead of hesitating. 「既然病了，
+        干脆在家休息吧。」 (Since you're ill, just stay at home.)
+      - 「总算」 *at last, finally*: something good happened **after a long wait or a lot of trouble**.
+        「等了两个小时，总算看上病了。」
+
+      Compare 「终于」 (finally), which is more neutral; 「总算」 adds a feeling of relief.
+    examples:
+      - {zh: 才三天，技术人员居然把文件修好了！, en: "In only three days, the technician actually fixed the file!"}
+      - {zh: 我早上太着急，差点儿忘了带手机。, en: "I was in such a hurry this morning I nearly forgot my phone."}
+      - {zh: 时间不够，陈教授干脆把计划推迟了两个星期。, en: "There wasn't enough time, so Professor Chen simply put the plan back two weeks."}
+      - {zh: 休息了三天，Alex总算不发烧了。, en: "After three days' rest, Alex's fever was finally gone."}
+    exercises:
+      - id: g-五08-p1
+        type: gap_fill
+        text: "等了两个小时，我{1}看上病了。"
+        answers: {1: [总算, 终于]}
+        word_bank: [总算, 差点儿, 干脆]
+      - id: g-五08-p2
+        type: gap_fill
+        text: "你病得这么严重，{1}在家休息吧，别去开会了。"
+        answers: {1: [干脆]}
+        word_bank: [干脆, 居然, 总算]
+      - id: g-五08-p3
+        type: multiple_choice
+        prompt: {en: "What does 我差点儿迟到了 mean?"}
+        options: ["I was almost late (but I wasn't).", "I was a little late.", "I was very late."]
+        answer: 0
+
+  - code: 五40
+    title: {zh: 意念被动句, en: "Notional passives: 票卖完了"}
+    structure: object (as topic) + verb + complement / 了
+    explanation: |
+      Chinese often makes the **thing** the topic of the sentence and leaves out the doer, without using
+      「被」. The meaning is passive, but the form is not:
+
+      - 「文件修好了。」 (The file has been fixed.)
+      - 「药已经拿了。」 (The medicine has been collected.)
+      - 「报告写完了吗？」 (Has the report been written?)
+
+      This is much more common than 「被」 when the doer is unimportant and nothing bad happens to
+      anyone. Use 「被」 (Unit 6) when you want to stress that something **happened to** someone or
+      something, often unpleasantly: 「我的电脑被病毒破坏了。」
+    examples:
+      - {zh: 文件修好了，数据一点儿也没丢。, en: "The file has been fixed, and not a bit of the data was lost."}
+      - {zh: 号已经挂了，我们去二楼等吧。, en: "We're registered; let's go and wait on the first floor."}
+      - {zh: 问卷都输进电脑了吗？, en: "Have all the questionnaires been entered into the computer?"}
+    exercises:
+      - id: g-五40-p1
+        type: multiple_choice
+        prompt: {en: "Which is the most natural way to say 'The medicine has been collected'?"}
+        options: [药已经拿了。, 药已经被拿了。, 已经拿药被了。]
+        answer: 0
+        explanation: {en: "When the doer is unimportant and nothing bad happens, Chinese simply puts the thing first, without 被."}
+      - id: g-五40-p2
+        type: word_order
+        tokens: [文件, 已经, 修好了]
+        translation: {en: "The file has already been fixed."}
+
+  - code: 四65
+    title: {zh: 一+量词+也/都+没/不, en: "一 + measure word + 也/都 + negative: not a single …"}
+    structure: 一 + measure word (+ noun) + 也 / 都 + 没 / 不 + verb
+    explanation: |
+      To say **not even one**, put 「一 + measure word (+ noun)」 before the verb, then 「也」 or 「都」 and
+      the negative:
+
+      - 「她一次也没备份过。」 (She never backed it up, not once.)
+      - 「我一点儿也不饿。」 (I'm not hungry at all.)
+      - 「一个人都没来。」 (Not a single person came.)
+
+      The object moves **in front of** the verb: say 「我一口饭也吃不下」, not ~~我吃不下一口饭也~~.
+      「一点儿也不/没」 is the most common form: 「一点儿也不严重」 (not serious at all).
+    examples:
+      - {zh: 最近两个星期，她一次也没有备份。, en: "In the last two weeks she hadn't backed up even once."}
+      - {zh: 我恶心得一口饭也吃不下。, en: "I feel so sick I can't eat a single mouthful."}
+      - {zh: 别担心，这个病一点儿也不严重。, en: "Don't worry, this illness isn't serious at all."}
+    exercises:
+      - id: g-四65-p1
+        type: word_order
+        tokens: [她, 一次, 也, 没有, 备份]
+        translation: {en: "She didn't back it up even once."}
+      - id: g-四65-p2
+        type: gap_fill
+        text: "我嗓子疼得{1}句话{2}说不出来。"
+        answers: {1: [一], 2: [也, 都]}
+        word_bank: [一, 也, 就, 有]
+      - id: g-四65-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [我一点儿也不饿。, 我也一点儿不饿。, 我不饿一点儿也。]
+        answer: 0
+
+  - code: 四69
+    title: {zh: （没）有什么（好）X的, en: "（没）有什么（好）X的: what's there to …?"}
+    structure: 有什么（好）+ verb / adjective + 的？ ｜ 没什么（好）+ verb + 的
+    explanation: |
+      This pattern **plays something down**: there is no reason to feel or do X.
+
+      - 「有什么好着急的？」 (What's there to worry about? = Don't worry.)
+      - 「没什么好后悔的。」 (There's nothing to regret.)
+      - 「这有什么难的？」 (What's so hard about that?)
+
+      The question form is a rhetorical question, not a real one. It can sound a little brusque, so use
+      it with friends and colleagues, or to reassure someone, rather than to criticise a superior.
+    examples:
+      - {zh: 有什么好着急的？身体最重要。, en: "What's there to worry about? Your health comes first."}
+      - {zh: 事情已经发生了，没什么好后悔的。, en: "It's happened; there's no point regretting it."}
+      - {zh: 再输入一遍，这有什么难的？, en: "Enter it all again: what's so hard about that?"}
+    exercises:
+      - id: g-四69-p1
+        type: gap_fill
+        text: "有什么好{1}的？身体最重要。"
+        answers: {1: [着急, 担心]}
+        word_bank: [着急, 修复, 引起]
+      - id: g-四69-p2
+        type: multiple_choice
+        prompt: {en: "Your friend says 这有什么难的？ What do they mean?"}
+        options: ["It isn't difficult at all.", "What exactly is difficult?", "It's too difficult."]
+        answer: 0
+
+reviews:
+  - code: 三25
+    note: |
+      「由于」 and 「因为」 both give a reason. 「由于」 is more formal and common in writing and reports:
+      「由于电脑中了病毒，部分数据丢失了。」
+    examples:
+      - {zh: 由于身体原因，我这个星期不能来上班。, en: "For health reasons, I can't come to work this week."}
+      - {zh: 因为病了，我没去开会。, en: "I didn't go to the meeting because I was ill."}
+  - code: 三71
+    note: |
+      「（由于）……，所以 / 因此……」: reason and result in one sentence. 「由于……，因此……」 is typical of
+      formal emails and reports, which you will need for this unit's writing task.
+    examples:
+      - {zh: 由于数据出了问题，因此计划要推迟两个星期。, en: "Because of the problem with the data, the plan will be put back two weeks."}
+      - {zh: 我发烧了，所以今天不能去学校。, en: "I've got a fever, so I can't go to the university today."}
+  - code: 三14
+    note: |
+      Time adverbs for quick reactions: 「立刻」 (immediately), 「赶紧」 and 「赶快」 (quickly, hurry),
+      「连忙」 (promptly, hastily; only for past events). Compare this unit's 「慌忙」, which adds panic.
+    examples:
+      - {zh: 发现问题以后，她连忙给林晓打电话。, en: "As soon as she found the problem, she hurried to phone Lin Xiao."}
+      - {zh: 你发烧了，赶紧去医院吧！, en: "You've got a fever; get to the hospital quickly!"}

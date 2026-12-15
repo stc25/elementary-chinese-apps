@@ -1,0 +1,268 @@
+texts:
+  - id: l1
+    kind: lecture
+    title: {zh: 方博士讲座：中国人的姓和名, en: "Dr Fang's lecture: Chinese surnames and given names"}
+    audio: l1.mp3
+    lines:
+      - {speaker: fang, zh: 同学们好。今天我们从一个很小的话题开始：中国人的名字。名字虽然小，却跟历史、家庭和社会都有密切的关系。}
+      - {speaker: fang, zh: 先说姓。很多中国孩子小时候都背过《百家姓》，第一句是“赵钱孙李，周吴郑王”。为什么“赵”排在第一？因为这本书是宋朝的时候编的，宋朝皇帝姓赵。可见，就连一本给孩子读的小书，也离不开政治。}
+      - {speaker: fang, zh: 中国人的姓虽然有几千个，但是用的人最多的，只有那么几个。根据公安部2020年公布的数据，人数最多的五个姓是王、李、张、刘、陈。光是王、李、张三个姓，加起来就有将近三亿人。所以在中国，同名同姓的人特别多。在一个大城市里，叫“张伟”或者“王芳”的人，可能有好几千个。}
+      - {speaker: fang, zh: 在传统社会里，孩子一般跟父亲姓。现在，法律规定孩子可以随父姓，也可以随母姓。另外，跟很多西方国家不同，中国女性结婚以后，一般不改姓，一辈子都用自己原来的姓。}
+      - {speaker: fang, zh: 再说名。古代的读书人，除了名以外，还有“字”，有的人还有“号”。拿李白来说，他名白，字太白；杜甫字子美；苏轼字子瞻，号东坡居士，所以我们也叫他苏东坡。古人认为，直接叫别人的名是不礼貌的，所以朋友之间一般称字。}
+      - {speaker: fang, zh: 很多大家族还有“字辈”。家谱里事先定好一首诗，每一代人的名字里用诗里的一个字。这样，一看名字，就知道这个人是哪一代的。比如孔子的后代，名字里常常有“德”“维”“垂”“佑”这样的字。不过，随着家庭越来越小，现在按字辈起名的人已经不多了。}
+      - {speaker: fang, zh: 名字也反映了时代的变化。五六十年代，很多人叫“建国”“国庆”“援朝”；后来，“伟”“芳”“丽”这样的名字特别多。这几年，父母们给孩子起名越来越讲究，喜欢用比较少见的字，有的还从《诗经》和唐诗里找。2020年，男孩用得最多的名字是“奕辰”，女孩是“一诺”。}
+      - {speaker: fang, zh: 最后说说外国人的中文名字。很多来中国的外国人，都会起一个中文名字。好的中文名字，一般第一个字像中国的姓，后面再加一两个字，读起来跟原来的名字有点儿像，意思也好。比如，英国学者李约瑟原来的名字叫Joseph Needham，他就选了“李”作为自己的姓。也有人直接用音译，名字很长，中国人一听就知道是外国人。}
+      - {speaker: fang, zh: 总之，一个名字里，有家族的历史，有父母的希望，也有时代的影子。下面请大家想一想：你的中文名字是怎么来的？}
+    pinyin_overrides: {百家姓: Bǎi jiā xìng, 赵钱孙李: Zhào Qián Sūn Lǐ, 周吴郑王: Zhōu Wú Zhèng Wáng, 排在: pái zài, 编的: biān de, 公安部: gōng ān bù, 光是: guāng shì, 将近: jiāng jìn, 随父姓: suí fù xìng, 随母姓: suí mǔ xìng, 苏轼: Sū Shì, 字子瞻: zì Zǐ zhān, 子美: Zǐ měi, 东坡居士: Dōng pō jū shì, 称字: chēng zì, 字辈: zì bèi, 家谱: jiā pǔ, 事先: shì xiān, 垂: chuí, 佑: yòu, 援朝: Yuán cháo, 诗经: Shī jīng, 奕辰: Yì chén, 一诺: Yí nuò, 起名: qǐ míng, 那么几个: nà me jǐ gè}
+    glosses:
+      - [百家姓, Bǎijiāxìng, "The Hundred Family Surnames"]
+      - [编, biān, "to compile"]
+      - [皇帝, huángdì, emperor]
+      - [公安部, Gōng'ānbù, "Ministry of Public Security"]
+      - [公布, gōngbù, "to publish"]
+      - [数据, shùjù, data]
+      - [将近, jiāngjìn, "nearly"]
+      - [同名同姓, tóng míng tóng xìng, "with the same full name"]
+      - [随, suí, "to follow"]
+      - [改姓, gǎi xìng, "to change one's surname"]
+      - [号, hào, "pen name; literary name"]
+      - [居士, jūshì, "(a lay Buddhist; used in literary names)"]
+      - [直接, zhíjiē, directly]
+      - [礼貌, lǐmào, polite]
+      - [称, chēng, "to call"]
+      - [家族, jiāzú, clan]
+      - [字辈, zìbèi, "generation names"]
+      - [家谱, jiāpǔ, "family tree"]
+      - [事先, shìxiān, "in advance"]
+      - [后代, hòudài, descendants]
+      - [起名, qǐ míng, "to give a name"]
+      - [音译, yīnyì, transliteration]
+      - [李约瑟, Lǐ Yuēsè, "Joseph Needham"]
+      - [反映, fǎnyìng, "to reflect"]
+      - [援朝, yuán Cháo, "aid Korea"]
+      - [少见, shǎojiàn, rare]
+      - [诗经, Shījīng, "the Book of Songs"]
+      - [奕辰, Yìchén, Yichen]
+      - [一诺, Yīnuò, Yinuo]
+      - [影子, yǐngzi, shadow]
+    checked: [都会, 也好, 赵钱孙, 历史, 密切, 赵钱, 钱孙, 周吴郑, 赵, 姓赵, 离不开, 根据, 传统, 随父, 随母, 女性, 再说, 子瞻, 东坡, 之间, 大家族, 事先定, 德, 维, 垂, 佑, 伟, 芳, 丽, 男孩, 女孩, 丈夫]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: 《百家姓》为什么从“赵”开始？}
+        options: [因为编这本书的时候，皇帝姓赵, 因为姓赵的人最多, 因为“赵”字最容易写]
+        answer: 0
+        units: [7]
+        grammar: [四56]
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {zh: 根据2020年的数据，人数最多的姓是哪一个？}
+        options: [王, 赵, 陈]
+        answer: 0
+        units: [2]
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 中国女性结婚以后，一般要改成丈夫的姓。}
+        answer: false
+        units: [2]
+      - id: l1-q4
+        type: matching
+        prompt: {zh: 把人和他们的“字”或“号”连起来。}
+        pairs: [[李白, 太白], [杜甫, 子美], [苏轼, 东坡居士]]
+        units: [9]
+        grammar: [五29]
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {zh: “字辈”有什么用？}
+        options: [一看名字就知道这个人是家族里哪一代的, 让名字更好听, 让别人知道这个人在哪儿出生]
+        answer: 0
+        units: [2, 6]
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {zh: 方博士说“名字也反映了时代的变化”，他举了什么例子？}
+        options: [五六十年代很多人叫“建国”“国庆”, 古人朋友之间称字, 孔子的后代用字辈]
+        answer: 0
+        units: [11]
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 采访：龙井村的炒茶师傅, en: "Interview: a tea roaster in Longjing Village"}
+    audio: l2.mp3
+    lines:
+      - {speaker: yeqing, zh: 听众朋友们好！今天我来到了西湖西边的龙井村。现在是三月底，清明节还没到，山上的茶园里，到处都是采茶的人。我身边这位是唐师傅，他炒了四十多年的龙井茶。唐师傅，您好！}
+      - {speaker: tangshifu, zh: 你好，你好！欢迎来我们村。}
+      - {speaker: yeqing, zh: 唐师傅，为什么大家都说“明前茶”最好？}
+      - {speaker: tangshifu, zh: “明前”，就是清明节以前。这时候的茶叶刚长出来，又小又嫩，味道特别鲜，产量也少，所以价格最高。过了清明，茶叶长大了，味道就没有那么好了。}
+      - {speaker: yeqing, zh: 您是怎么学会炒茶的？}
+      - {speaker: tangshifu, zh: 跟我父亲学的。我十六岁那年开始学，那时候家里穷，学会了炒茶，就能多挣点儿钱。炒茶全靠一双手，锅里温度很高，开始的时候，我的手上天天起泡。我父亲说，手不知道烫了，茶也就炒好了。我练了三年，他才让我一个人炒。}
+      - {speaker: yeqing, zh: 听说手工炒龙井有“十大手法”？}
+      - {speaker: tangshifu, zh: 对，抖、带、挤、甩、挺、拓、扣、抓、压、磨，一共十种。什么时候用哪一种，要看锅里茶叶的样子，书上是学不会的，只能一锅一锅地练。2008年，西湖龙井的制作技艺被列入了国家级非物质文化遗产，我们这些老师傅心里都很高兴。}
+      - {speaker: yeqing, zh: 现在还有年轻人愿意学吗？}
+      - {speaker: tangshifu, zh: 比以前少多了。炒茶又累又热，一年里最忙的就是这一个多月，年轻人更愿意去城里上班。现在很多茶农都用机器炒，又快又便宜。说实话，机器炒的茶也不错，可是手工炒的茶，香味更丰富，这是机器比不了的。所以我每年春天都在村里办一个培训班，教年轻人炒茶，今年来了十几个人，还有两个大学生。}
+      - {speaker: yeqing, zh: 现在市场上的“龙井茶”很多，价格差别也很大。普通人怎么知道买到的是不是真正的西湖龙井？}
+      - {speaker: tangshifu, zh: 这个问题很多人问我。西湖龙井只能产在西湖边规定的那几个地方，现在正规的西湖龙井都有专门的防伪标志，买的时候可以看一看。另外，一斤明前的手工龙井，要用好几万个嫩芽，价格不可能很便宜。如果太便宜，就要小心了。}
+      - {speaker: yeqing, zh: 我听说，您的女儿在网上卖茶？}
+      - {speaker: tangshifu, zh: 是啊。以前我们的茶主要卖给来村里的游客和老客户，现在我女儿每天晚上在手机上直播，一边炒茶一边介绍，全国各地的人都能买到。去年网上卖的茶，已经占了我们家一半以上。我年纪大了，不太懂这些，不过我觉得是好事。只要茶好，卖的方式变了没关系。}
+      - {speaker: yeqing, zh: 最后一个问题：对您来说，龙井茶意味着什么？}
+      - {speaker: tangshifu, zh: 龙井茶就是我的一辈子。我希望一百年以后，龙井村还有人用手炒茶，西湖边还能喝到这样的一杯好茶。}
+    pinyin_overrides: {防伪标志: fáng wěi biāo zhì, 嫩芽: nèn yá, 产在: chǎn zài, 龙井村: Lóng jǐng cūn, 清明节: Qīng míng jié, 采茶: cǎi chá, 明前茶: míng qián chá, 嫩: nèn, 产量: chǎn liàng, 起泡: qǐ pào, 烫了: tàng le, 抖: dǒu, 带: dài, 挤: jǐ, 甩: shuǎi, 挺: tǐng, 拓: tuò, 扣: kòu, 抓: zhuā, 压: yā, 磨: mó, 一锅一锅地: yì guō yì guō de, 列入了: liè rù le, 茶农: chá nóng, 香味: xiāng wèi, 比不了: bǐ bù liǎo, 培训班: péi xùn bān, 直播: zhí bō, 意味着: yì wèi zhe}
+    glosses:
+      - [龙井村, Lóngjǐng Cūn, "Longjing Village"]
+      - [清明节, Qīngmíng Jié, "the Qingming Festival (early April)"]
+      - [茶园, cháyuán, "tea garden"]
+      - [采茶, cǎi chá, "to pick tea"]
+      - [炒茶, chǎo chá, "to roast tea (by hand in a wok)"]
+      - [明前茶, míngqián chá, "tea picked before Qingming"]
+      - [嫩, nèn, tender]
+      - [鲜, xiān, fresh]
+      - [产量, chǎnliàng, output]
+      - [挣钱, zhèng qián, "to earn money"]
+      - [锅, guō, wok]
+      - [起泡, qǐ pào, "to blister"]
+      - [烫, tàng, "burning hot"]
+      - [手工, shǒugōng, "by hand"]
+      - [手法, shǒufǎ, technique]
+      - [抖、带、挤、甩、挺、拓、扣、抓、压、磨, "dǒu, dài, jǐ, shuǎi, tǐng, tuò, kòu, zhuā, yā, mó", "(names of the ten hand movements)"]
+      - [制作技艺, zhìzuò jìyì, "craft; technique of making"]
+      - [列入, lièrù, "to include in (a list)"]
+      - [非物质文化遗产, fēi wùzhì wénhuà yíchǎn, "intangible cultural heritage"]
+      - [茶农, chánóng, "tea farmer"]
+      - [产, chǎn, "to be produced"]
+      - [正规, zhèngguī, "genuine; regular"]
+      - [防伪标志, fángwěi biāozhì, "anti-counterfeiting label"]
+      - [斤, jīn, "jin (half a kilo)"]
+      - [嫩芽, nènyá, "tender bud"]
+      - [机器, jīqì, machine]
+      - [香味, xiāngwèi, aroma]
+      - [培训班, péixùnbān, "training course"]
+      - [客户, kèhù, customer]
+      - [直播, zhíbō, "to live-stream"]
+      - [占, zhàn, "to make up"]
+      - [意味着, yìwèizhe, "to mean"]
+    checked: [差别, 普通人, 月底, 多年, 明前, 清明, 学会, 家里穷, 多挣, 点儿, 双手, 不知, 抖, 挤, 甩, 拓, 扣, 磨, 老师傅, 城里, 说实话, 不再]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: “明前茶”为什么价格最高？}
+        options: [茶叶又小又嫩，味道鲜，产量少, 是用机器炒的, 只在网上卖]
+        answer: 0
+        units: [1]
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {zh: 唐师傅是怎么学会炒茶的？}
+        options: [十六岁开始跟父亲学，练了三年, 在大学里学的, 在城里的培训班学的]
+        answer: 0
+        units: [1, 3]
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 唐师傅认为，“十大手法”可以从书上学会。}
+        answer: false
+        units: [1]
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {zh: 唐师傅怎么看机器炒的茶？}
+        options: [也不错，但手工炒的香味更丰富, 完全不能喝, 比手工炒的好得多]
+        answer: 0
+        units: [1, 13]
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {zh: 唐师傅家卖茶的方式有什么变化？}
+        options: [女儿在网上直播卖茶，网上卖的已经占一半以上, 不再卖给游客了, 全部卖给城里的饭馆]
+        answer: 0
+        units: [5, 13]
+        grammar: [四62]
+      - id: l2-q6
+        type: multiple_choice
+        prompt: {zh: 唐师傅最大的希望是什么？}
+        options: [一百年以后还有人用手炒龙井茶, 女儿回村里炒茶, 多买几台机器]
+        answer: 0
+        units: [1, 13]
+
+  - id: l3
+    kind: dialogue
+    title: {zh: 广播特写：在剑桥过中秋, en: "Radio feature: Mid-Autumn Festival in Cambridge"}
+    audio: l3.mp3
+    lines:
+      - {speaker: yeqing, zh: 今天是中秋节。在中国，这是家人团圆的日子。可是，对在国外的中国人来说，中秋节常常是最想家的一天。今天的特写，我们来到远在欧洲的英国剑桥，看看这里的中国留学生和学者是怎样过中秋的。}
+      - {speaker: yeqing, zh: 晚上七点，康河边的一个小院子里，已经来了三十多个人。桌子上放着月饼、柚子和茶，还有几个同学自己做的家乡菜。组织这次活动的，是历史系的博士生苏文。}
+      - {speaker: suwen, zh: 我来剑桥已经第四年了。第一年中秋，我一个人在宿舍里吃了一个从超市买的月饼，然后给爸妈打视频电话，越聊越难过。后来我就想，大家都一样想家，不如一起过节。从那以后，我们每年都办一个小小的中秋晚会，今年还来了好几个英国同学。}
+      - {speaker: yeqing, zh: 这里的月饼是从哪儿来的？}
+      - {speaker: suwen, zh: 有的是从伦敦的唐人街买的，有的是同学自己做的。剑桥有好几家亚洲超市，中秋前月饼卖得特别快。今年还有一个马来西亚的华人同学带来了冰皮月饼，大家都说好吃。其实，中秋节不只是中国人过，越南、新加坡、马来西亚的很多人也过，只是习惯不太一样。}
+      - {speaker: yeqing, zh: 晚会的最后，大家走到河边，一起朗读了苏轼的《水调歌头》。“但愿人长久，千里共婵娟。”这两句话，九百多年来，不知安慰过多少离家的人。在北京，高老师在电话里跟我们谈起了这首词。}
+      - {speaker: gao, zh: 这首词是苏轼1076年中秋写的，那时候他跟弟弟苏辙已经好几年没见面了。他说，人有悲欢离合，月有阴晴圆缺，这件事自古以来就很难完美。只要我们都健康长寿，哪怕相隔千里，也能一起看到同一个美丽的月亮。我女儿在深圳，每年中秋，我们也是这样，一个在北京，一个在深圳，打着视频电话，看着同一个月亮。}
+      - {speaker: yeqing, zh: 一位来自英国的同学，第一次参加中秋晚会。他说，他在中文课上学过这首词，但是今天晚上，在康河边，看着月亮，他才第一次真正明白了它的意思。}
+      - {speaker: suwen, zh: 我觉得，过节不一定要在家里。跟一群朋友在一起，互相照顾，其实也是一种“团圆”。我毕业以后不知道会去哪里，也许回成都，也许留在英国，但我一定会记得剑桥的这些中秋，记得在康河边一起看过的月亮。}
+      - {speaker: yeqing, zh: 月亮升起来了，河边响起了笑声。也许，这就是苏轼说的“千里共婵娟”吧。听众朋友们，中秋快乐！}
+    pinyin_overrides: {中秋节: Zhōng qiū jié, 团圆: tuán yuán, 月饼: yuè bǐng, 柚子: yòu zi, 冰皮月饼: bīng pí yuè bǐng, 水调歌头: Shuǐ diào Gē tóu, 但愿人长久: dàn yuàn rén cháng jiǔ, 千里共婵娟: qiān lǐ gòng chán juān, 这首词: zhè shǒu cí, 苏辙: Sū Zhé, 悲欢离合: bēi huān lí hé, 阴晴圆缺: yīn qíng yuán quē, 长寿: cháng shòu, 相隔千里: xiāng gé qiān lǐ, 一个在深圳: yí gè zài Shēn zhèn, 升起来: shēng qǐ lái}
+    glosses:
+      - [中秋节, Zhōngqiū Jié, "the Mid-Autumn Festival"]
+      - [团圆, tuányuán, "to be reunited (as a family)"]
+      - [特写, tèxiě, feature]
+      - [学者, xuézhě, scholar]
+      - [院子, yuànzi, courtyard]
+      - [月饼, yuèbing, mooncake]
+      - [柚子, yòuzi, pomelo]
+      - [家乡菜, jiāxiāng cài, "food from one's home town"]
+      - [博士生, bóshìshēng, "PhD student"]
+      - [宿舍, sùshè, "student room"]
+      - [晚会, wǎnhuì, "evening party"]
+      - [亚洲, Yàzhōu, Asia]
+      - [马来西亚, Mǎláixīyà, Malaysia]
+      - [冰皮月饼, bīngpí yuèbing, "snow-skin mooncake"]
+      - [越南, Yuènán, Vietnam]
+      - [朗读, lǎngdú, "to read aloud"]
+      - [苏轼, Sū Shì, "Su Shi (1037–1101)"]
+      - [水调歌头, Shuǐdiào Gētóu, "Prelude to the Water Melody"]
+      - [但愿, dànyuàn, "if only"]
+      - [千里共婵娟, qiān lǐ gòng chánjuān, "share the lovely moon though a thousand miles apart"]
+      - [安慰, ānwèi, "to comfort"]
+      - [词, cí, "ci poem (a song lyric)"]
+      - [苏辙, Sū Zhé, "Su Zhe (Su Shi's younger brother)"]
+      - [悲欢离合, bēi huān lí hé, "sorrows and joys, partings and reunions"]
+      - [阴晴圆缺, yīn qíng yuán quē, "(the moon) dim or bright, full or waning"]
+      - [自古以来, zì gǔ yǐlái, "since ancient times"]
+      - [完美, wánměi, perfect]
+      - [长寿, chángshòu, "long life"]
+      - [哪怕, nǎpà, "even if"]
+      - [相隔, xiānggé, "to be apart"]
+      - [群, qún, group]
+      - [升, shēng, "to rise"]
+      - [笑声, xiàoshēng, laughter]
+    checked: [中秋, 康河, 历史, 给爸妈, 越聊, 过节, 加坡, 长久, 多年来, 不知, 谈起, 同一, 在康, 毕业, 响起, 根据, 总是圆]
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {zh: 这个特写主要讲的是什么？}
+        options: [剑桥的中国留学生和学者怎样过中秋节, 怎样做月饼, 苏轼的一生]
+        answer: 0
+        units: [15, 2]
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {zh: 苏文为什么开始办中秋晚会？}
+        options: [第一年一个人过中秋很难过，她觉得大家不如一起过节, 学校要求她办, 她想卖月饼]
+        answer: 0
+        units: [2, 15]
+      - id: l3-q3
+        type: true_false
+        statement: {zh: 根据苏文的话，只有中国人过中秋节。}
+        answer: false
+        units: [15]
+      - id: l3-q4
+        type: multiple_choice
+        prompt: {zh: 苏轼写《水调歌头》的时候，为什么想念弟弟？}
+        options: [他们已经好几年没见面了, 弟弟生病了, 弟弟要去国外]
+        answer: 0
+        units: [9]
+      - id: l3-q5
+        type: multiple_choice
+        prompt: {zh: 高老师怎么理解“但愿人长久，千里共婵娟”？}
+        options: [只要大家都健康，离得再远也能一起看同一个月亮, 人应该一直住在一起, 月亮总是圆的]
+        answer: 0
+        units: [9, 2]
+        grammar: [四30]
+      - id: l3-q6
+        type: multiple_choice
+        prompt: {zh: 苏文认为，“团圆”还可以是什么？}
+        options: [跟一群朋友在一起，互相照顾, 一个人在宿舍里吃月饼, 回国跟父母在一起]
+        answer: 0
+        units: [2, 15]

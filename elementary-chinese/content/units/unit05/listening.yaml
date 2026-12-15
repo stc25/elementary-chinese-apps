@@ -1,0 +1,100 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 组会：谁做什么, en: "The group meeting: who does what"}
+    lines:
+      - {speaker: chen, zh: 好，方案大家都同意了。下面我们讨论一下分工。第一阶段的关键是采访。莫老师，采访居民的工作由你负责，可以吗？}
+      - {speaker: alex, zh: 没问题。我打算采访十位左右的居民，既有老人，也有年轻人，这样结论不会太片面。}
+      - {speaker: chen, zh: 很好。林晓，你协助莫老师。你是杭州人，跟老人说话比较方便。}
+      - {speaker: linxiao, zh: 好的。不过我十月五号到八号要去上海开会，采访能不能安排在十号以后？}
+      - {speaker: alex, zh: 那我们十号开始，二十号以前完成，来得及吗？}
+      - {speaker: linxiao, zh: 来得及。}
+      - {speaker: chen, zh: 小区那边由我来联系。国庆节以后，我们一起去运北小区考察一次。小张，会议纪要你来写，并发给大家。}
+      - {speaker: xiaozhang, zh: 好的，陈老师。数据统计也是我负责吗？}
+      - {speaker: chen, zh: 对。问卷交上来以后，你统计一下，并在组会上汇报。}
+      - {speaker: xiaozhang, zh: 陈老师，我想问一下，问卷大概要多少个样本？}
+      - {speaker: chen, zh: 这个问题由林晓和小王来考虑。先做采访，问卷的细节下次再讨论。}
+      - {speaker: linxiao, zh: 陈老师，问卷的初稿什么时候交？}
+      - {speaker: chen, zh: 十月底吧。大家还有什么问题？……没有的话，今天就到这里。}
+    glosses:
+      - [协助, xiézhù, to assist]
+      - [国庆节, Guóqìngjié, National Day (1 October)]
+      - [初稿, chūgǎo, first draft]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "How many residents does Alex plan to interview?"}
+        options: [十位左右, 二十位左右, 五位左右]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Why does Alex want to interview both older and younger residents?"}
+        options: [这样结论不会太片面, 老人不愿意参加, 年轻人比较有时间]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 林晓十月五号到八号要去上海开会。}
+        answer: true
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "Who will contact the estate?"}
+        options: [陈教授, 林晓, 小张]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "What is Xiao Zhang responsible for?"}
+        options: [写会议纪要和统计数据, 设计问卷, 采访居民]
+        answer: 0
+      - id: l1-q6
+        type: true_false
+        statement: {zh: 会上已经确定了问卷的样本数量。}
+        answer: false
+        explanation: {en: "Prof. Chen says Lin Xiao and Xiao Wang will think about it, and the details will be discussed next time."}
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 组会的“规矩”, en: "The unwritten rules of the group meeting"}
+    lines:
+      - {speaker: lena, zh: 怎么样？第一次组会感觉如何？}
+      - {speaker: alex, zh: 挺好的，不过有点紧张。我八点二十五到，大家都已经到了！}
+      - {speaker: lena, zh: 哈哈，我第一次也是这样。在我们这儿，学生一般早到十分钟，帮老师把电脑打开，把茶倒好。}
+      - {speaker: alex, zh: 我还发现，陈老师说话的时候，学生们都不太发表意见。}
+      - {speaker: lena, zh: 对。学生一般先听导师的意见。要是不赞成，常常会后再单独跟老师说。}
+      - {speaker: alex, zh: 可是我在会上提了一个不同的建议……}
+      - {speaker: lena, zh: 你是访问学者，跟学生不一样。而且你说得很有礼貌吧？}
+      - {speaker: alex, zh: 我说：“我不是反对这个方案，而是觉得可以先听听居民的想法。”}
+      - {speaker: lena, zh: 那就没问题。陈老师最后同意了吗？}
+      - {speaker: alex, zh: 同意了，还表扬我考虑得很全面。}
+      - {speaker: lena, zh: 那太好了！还有一件事：组会以后，大家常常一起去食堂吃午饭。别一个人走哦！}
+    glosses:
+      - [规矩, guīju, (unwritten) rules; customs]
+      - [单独, dāndú, alone; one-to-one]
+      - [礼貌, lǐmào, polite; politeness]
+      - [全面, quánmiàn, comprehensive; all-round]
+    checked: [哈哈, 哦]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "What do students usually do before the meeting?"}
+        options: [早到，帮老师准备, 先吃早饭, 给老师发邮件]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "According to Lena, what do students usually do if they disagree with their supervisor?"}
+        options: [会后单独跟老师说, 在会上直接说, 不说]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 莉娜觉得，访问学者和学生不一样。}
+        answer: true
+      - id: l2-q4
+        type: true_false
+        statement: {zh: 陈老师没有同意Alex的建议。}
+        answer: false
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {en: "What does Lena advise Alex to do after group meetings?"}
+        options: [跟大家一起去食堂吃饭, 马上回办公室工作, 单独跟陈老师谈话]
+        answer: 0

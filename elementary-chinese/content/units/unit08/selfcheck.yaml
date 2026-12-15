@@ -1,0 +1,44 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: word_order
+    tokens: [他, 连, 东坡肉, 都, 没, 吃过]
+    translation: {en: "He hasn't even tried Dongpo pork."}
+  - id: s-q2
+    type: gap_fill
+    text: "{1}你喝不喝酒，敬酒的时候{2}要站起来。"
+    answers: {1: [不管, 无论], 2: [都]}
+    word_bank: [不管, 都, 虽然, 就]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "What does 这么好吃的菜，谁不喜欢？ mean?"}
+    options: ["Everyone likes such good food.", "Who likes such good food?", "Nobody likes such good food."]
+    answer: 0
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "What does 这么重要的聚会，我不能不去 mean?"}
+    options: ["I really must go.", "I can't go.", "I don't want to go."]
+    answer: 0
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Someone praises your Chinese. Which is the most traditional reply?"}
+    options: [不敢当，我还差得远呢。, 对，我说得很好。, 没问题。]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [敬酒, "to propose a toast"]
+      - [买单, "to pay the bill"]
+      - [素菜, "vegetarian dish"]
+      - [团圆, "to be reunited"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "A friend invites you out, but you're busy. Which reply is most polite?"}
+    options: [谢谢你想着我！可是这个周末我恐怕去不了，下次吧？, 不去。, 我没时间，你找别人吧。]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "Prof. Chen has invited you to dinner. At the end of the meal, what should you do?"}
+    options: ["thank him, and invite him yourself another time", "quietly pay the bill before he does", "suggest splitting the bill"]
+    answer: 0

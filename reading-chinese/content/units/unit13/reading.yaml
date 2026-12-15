@@ -1,0 +1,823 @@
+texts:
+  - id: r1
+    kind: essay
+    genre: "A late Qing essay in reformed classical prose (新文体)"
+    title: {zh: 少年中国说, en: "Young China (Liang Qichao, 1900)"}
+    source: "梁启超《少年中国说》, first published in 《清议报》, 1900; public domain. Text from Chinese Wikisource (少年中國說), converted to simplified characters; abridged (⋯⋯ marks omissions). The introduction (导读) is written for the course."
+    before: |
+      This is the hardest kind of text in the course: prose written in 1900, before the vernacular movement,
+      in the reformed classical style that 梁启超 made famous. Read the modern introduction (导读) first.
+      Then read the essay for its **argument**, not for every word: what does 梁启超 say about "old" and
+      "young" people, and about China?
+
+      Watch the small classical words, which carry the structure: 「也」 (is; marks a topic), 「其」 (its, his;
+      a question particle in 「其果⋯⋯乎」), 「惟」 (only; because), 「故」 (therefore), 「则」 (then), 「之」
+      (的), 「者」 (the one who; topic marker).
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Read the 导读. What did foreigners call China at the time, and how did 梁启超 answer?"}
+        options: ["an 'old empire'; he said China was a young nation whose future lay with its youth", "a 'young republic'; he agreed", "a 'sleeping lion'; he said it would soon wake"]
+        answer: 0
+        checked: [老大]
+    lines:
+      - zh: "导读：梁启超（1873—1929）是清末最有影响的思想家和作家之一。1898年变法失败以后，他逃往日本，办报写文章，介绍西方的思想。他的文章介于文言和白话之间，句子长短相间，感情强烈，常常用排比，当时被称为“新文体”。1900年，他发表了《少年中国说》。当时，外国人常把中国叫作“老大帝国”。梁启超反驳说：中国并不是一个衰老的国家，而是一个正在成长的“少年”国家；中国的前途，全在中国的少年。下面节选的是文章的开头、中间的一段和结尾部分。文中的“任公”是梁启超的号。"
+      - {zh: "少年中国说（节选）", heading: true}
+      - zh: "梁启超（1900年）"
+      - zh: "日本人之称我中国也，一则曰老大帝国，再则曰老大帝国。是语也，盖袭译欧西人之言也。呜呼！我中国其果老大矣乎？任公曰：恶！是何言！是何言！吾心目中有一少年中国在！"
+      - zh: "欲言国之老少，请先言人之老少。老年人常思既往，少年人常思将来；惟思既往也故生留恋心，惟思将来也故生希望心；惟留恋也故保守，惟希望也故进取；惟保守也故永旧，惟进取也故日新。惟思既往也，事事皆其所已经者，故惟知照例；惟思将来也，事事皆其所未经者，故常敢破格。老年人常多忧虑，少年人常好行乐；惟多忧也故灰心，惟行乐也故盛气；惟灰心也故怯懦，惟盛气也故豪壮；惟怯懦也故苟且，惟豪壮也故冒险；惟苟且也故能灭世界，惟冒险也故能造世界。老年人常厌事，少年人常喜事；惟厌事也故常觉一切事无可为者，惟好事也故常觉一切事无不可为者。老年人如夕照，少年人如朝阳；老年人如瘠牛，少年人如乳虎；老年人如僧，少年人如侠；老年人如字典，少年人如戏文；老年人如鸦片烟，少年人如泼兰地酒；老年人如别行星之陨石，少年人如大洋海之珊瑚岛；老年人如埃及沙漠之金字塔，少年人如西伯利亚之铁路；老年人如秋后之柳，少年人如春前之草；老年人如死海之潴为泽，少年人如长江之初发源：此老年与少年性格不同之大略也。任公曰：人固有之，国亦宜然。"
+      - zh: "⋯⋯"
+      - zh: "玛志尼者，意大利三杰之魁也。以国事被罪，逃窜异邦。乃创立一会，名曰“少年意大利”。举国志士，云涌雾集以应之。卒乃光复旧物，使意大利为欧洲之一雄邦。夫意大利者，欧洲第一之老大国也。自罗马亡后，土地隶于教皇，政权归于奥国，殆所谓老而濒于死者矣。而得一玛志尼，且能举全国而少年之，况我中国之实为少年时代者耶！堂堂四百余州之国土，凛凛四百余兆之国民，岂遂无一玛志尼其人者！"
+      - zh: "⋯⋯"
+      - zh: "任公曰：造成今日之老大中国者，则中国老朽之冤业也；制出将来之少年中国者，则中国少年之责任也。⋯⋯"
+      - zh: "故今日之责任，不在他人，而全在我少年。少年智则国智，少年富则国富；少年强则国强，少年独立则国独立；少年自由则国自由；少年进步则国进步；少年胜于欧洲，则国胜于欧洲；少年雄于地球，则国雄于地球。红日初升，其道大光。河出伏流，一泻汪洋。潜龙腾渊，鳞爪飞扬。乳虎啸谷，百兽震惶。鹰隼试翼，风尘翕张。奇花初胎，矞矞皇皇。干将发硎，有作其芒。天戴其苍，地履其黄。纵有千古，横有八荒。前途似海，来日方长。美哉我少年中国，与天不老；壮哉我中国少年，与国无疆！"
+    pinyin_overrides: {可为者: kě wéi zhě, 潴为泽: zhū wéi zé, 利为欧洲: lì wéi ōu zhōu, 实为: shí wéi, 恶: wū, 以应之: yǐ yìng zhī, 似海: sì hǎi, 夫意: fú yì, 而得一: ér dé yī}
+    glosses:
+      - [导, "dǎo", "(导读) introduction, reader's guide"]
+      - [本人, "běn rén", "(日本人) 日 + 本人: Japanese people"]
+      - [梁启, "Liáng Qǐ", "(梁启超) Liang Qichao (1873–1929), reformer and writer"]
+      - [超, "chāo", "(梁启超) Liang Qichao"]
+      - [清, "Qīng", "the Qing dynasty (1644–1911)"]
+      - [末, "mò", "end (清末: the late Qing)"]
+      - [之一, "zhī yī", "one of"]
+      - [法, "fǎ", "(变法) political reform (1898)"]
+      - [失败, "shībài", "to fail"]
+      - [逃, "táo", "to flee"]
+      - [往日, "wǎng Rì", "(逃往日本) 逃往 + 日本 (fled to Japan)"]
+      - [介于, "jièyú", "to lie between"]
+      - [之间, "zhījiān", "between"]
+      - [长短, "chángduǎn", "long and short"]
+      - [相, "xiāng", "(相间) alternating"]
+      - [文, "wén", "(新文体) the 'new style' of prose"]
+      - [体, "tǐ", "style, form"]
+      - [老大, "lǎodà", "old, aged (老大帝国: an aged empire)"]
+      - [衰老, "shuāilǎo", "old and declining"]
+      - [而是, "ér shì", "(不是⋯⋯而是⋯⋯) not … but …"]
+      - [前途, "qiántú", "future, prospects"]
+      - [开头, "kāitóu", "beginning"]
+      - [结尾, "jiéwěi", "ending"]
+      - [公, "gōng", "(任公) Rengong, Liang Qichao's style name"]
+      - [曰, "yuē", "to say; to call"]
+      - [语, "yǔ", "words, saying (是语也: this saying)"]
+      - [袭, "xí", "to copy, to take over (袭译: to copy and translate)"]
+      - [译, "yì", "to translate"]
+      - [欧, "Ōu", "Europe (欧西: the West)"]
+      - [言, "yán", "words; to say"]
+      - [呜呼, "wūhū", "alas!"]
+      - [果, "guǒ", "really (其果⋯⋯乎: is it really …?)"]
+      - [矣, "yǐ", "(classical particle) = 了"]
+      - [乎, "hū", "(classical question particle) = 吗"]
+      - [恶, "wū", "(exclamation) oh! nonsense!"]
+      - [何言, "hé yán", "what words! (是何言: what a thing to say!)"]
+      - [心目, "xīnmù", "mind (心目中: in my mind)"]
+      - [欲言, "yù yán", "to wish to speak of (欲 = 想)"]
+      - [思, "sī", "to think of"]
+      - [既, "jì", "already (既往: the past)"]
+      - [故, "gù", "therefore"]
+      - [留恋, "liúliàn", "to be reluctant to leave, attachment"]
+      - [保守, "bǎoshǒu", "conservative"]
+      - [永, "yǒng", "forever"]
+      - [知, "zhī", "to know"]
+      - [照例, "zhàolì", "as usual, by precedent"]
+      - [未经, "wèi jīng", "not yet experienced"]
+      - [格, "gé", "rule (破格: to break the rules)"]
+      - [忧虑, "yōulǜ", "worry"]
+      - [忧, "yōu", "to worry"]
+      - [灰心, "huīxīn", "disheartened"]
+      - [盛, "shèng", "full, vigorous (盛气: high spirits)"]
+      - [怯懦, "qiènuò", "timid"]
+      - [豪, "háo", "bold (豪壮: heroic)"]
+      - [壮, "zhuàng", "strong, heroic"]
+      - [苟, "gǒu", "careless (苟且: to make do)"]
+      - [且, "qiě", "(苟且) to muddle along"]
+      - [冒险, "màoxiǎn", "to take risks"]
+      - [厌, "yàn", "to be tired of"]
+      - [喜事, "xǐ shì", "(喜事) to like action"]
+      - [觉, "jué", "to feel"]
+      - [无, "wú", "not, no (无可为: nothing can be done)"]
+      - [可, "kě", "can"]
+      - [无不, "wú bù", "all, without exception"]
+      - [如, "rú", "like"]
+      - [夕, "xī", "evening (夕照: the setting sun)"]
+      - [阳, "yáng", "sun (朝阳: the morning sun)"]
+      - [瘠, "jí", "thin, lean"]
+      - [乳, "rǔ", "(乳虎) tiger cub"]
+      - [虎, "hǔ", "tiger"]
+      - [僧, "sēng", "monk"]
+      - [侠, "xiá", "knight-errant"]
+      - [戏, "xì", "(戏文) play, drama"]
+      - [鸦, "yā", "(鸦片烟) opium"]
+      - [泼, "pō", "(泼兰地) brandy"]
+      - [兰, "lán", "(泼兰地) brandy"]
+      - [星, "xīng", "(行星) planet"]
+      - [陨石, "yǔnshí", "meteorite"]
+      - [洋, "yáng", "ocean"]
+      - [珊瑚, "shānhú", "coral"]
+      - [埃, "Āi", "(埃及) Egypt"]
+      - [金字塔, "jīnzìtǎ", "pyramid"]
+      - [伯, "bó", "(西伯利亚) Siberia"]
+      - [利, "lì", "(西伯利亚) Siberia"]
+      - [亚, "yà", "(西伯利亚) Siberia"]
+      - [秋, "qiū", "autumn"]
+      - [柳, "liǔ", "willow"]
+      - [春, "chūn", "spring"]
+      - [潴, "zhū", "(潴为泽) to collect into a marsh"]
+      - [泽, "zé", "marsh"]
+      - [源, "yuán", "source"]
+      - [此, "cǐ", "this"]
+      - [略, "lüè", "outline (大略: general outline)"]
+      - [固, "gù", "certainly (固有之: certainly have it)"]
+      - [宜然, "yí rán", "should be so"]
+      - [玛志尼, "Mǎzhìní", "Mazzini (1805–72), Italian patriot"]
+      - [意, "Yì", "(意大利) Italy"]
+      - [杰, "jié", "outstanding person (三杰: the three heroes)"]
+      - [魁, "kuí", "chief, leader"]
+      - [以, "yǐ", "because of"]
+      - [窜, "cuàn", "to flee"]
+      - [异邦, "yìbāng", "foreign land"]
+      - [志士, "zhìshì", "patriot"]
+      - [涌, "yǒng", "to surge (云涌雾集: to gather like clouds)"]
+      - [雾, "wù", "fog"]
+      - [集, "jí", "to gather"]
+      - [卒, "zú", "in the end"]
+      - [复, "fù", "to restore (光复: to recover)"]
+      - [物, "wù", "(旧物) former territory"]
+      - [欧洲, "Ōuzhōu", "Europe"]
+      - [雄邦, "xióngbāng", "powerful country"]
+      - [夫意, "fú Yì", "夫 (now, as for) + 意大利"]
+      - [自, "zì", "since"]
+      - [罗, "Luó", "(罗马) Rome"]
+      - [亡, "wáng", "to fall"]
+      - [隶, "lì", "to be subject to"]
+      - [于, "yú", "to, in, than"]
+      - [皇, "huáng", "(教皇) the Pope"]
+      - [归, "guī", "to belong to"]
+      - [奥, "Ào", "(奥国) Austria"]
+      - [殆, "dài", "almost"]
+      - [濒, "bīn", "on the verge of"]
+      - [况, "kuàng", "how much more (况⋯⋯耶: let alone …)"]
+      - [实, "shí", "really"]
+      - [耶, "yé", "(question particle) = 吗"]
+      - [堂, "táng", "(堂堂) grand"]
+      - [余, "yú", "more than (四百余州)"]
+      - [州, "zhōu", "region"]
+      - [国土, "guótǔ", "territory"]
+      - [凛凛, "lǐnlǐn", "awe-inspiring"]
+      - [兆, "zhào", "million (四百余兆: over 400 million)"]
+      - [岂遂, "qǐ suì", "can it be that …?"]
+      - [今日, "jīnrì", "today"]
+      - [朽, "xiǔ", "decrepit (老朽: old and useless)"]
+      - [冤, "yuān", "wrong, injustice (冤业: evil karma)"]
+      - [业, "yè", "karma, deeds"]
+      - [制, "zhì", "to make"]
+      - [他人, "tārén", "others"]
+      - [智, "zhì", "wise"]
+      - [独立, "dúlì", "independent"]
+      - [雄, "xióng", "powerful (雄于地球: leads the world)"]
+      - [伏, "fú", "hidden (伏流: underground stream)"]
+      - [泻, "xiè", "to pour (一泻汪洋: pours into the ocean)"]
+      - [汪洋, "wāngyáng", "vast ocean"]
+      - [潜, "qián", "hidden (潜龙: a dragon in the deep)"]
+      - [腾, "téng", "to leap"]
+      - [渊, "yuān", "deep water"]
+      - [鳞爪, "línzhǎo", "scales and claws"]
+      - [扬, "yáng", "to fly up"]
+      - [啸谷, "xiào gǔ", "roars in the valley"]
+      - [兽, "shòu", "beast"]
+      - [震, "zhèn", "to shake"]
+      - [惶, "huáng", "afraid"]
+      - [鹰, "yīng", "eagle"]
+      - [隼, "sǔn", "falcon"]
+      - [翼, "yì", "wing"]
+      - [尘翕, "chén xī", "dust (风尘翕张: wind and dust gather and spread)"]
+      - [奇, "qí", "rare, wonderful"]
+      - [胎, "tāi", "bud"]
+      - [矞矞皇皇, "yùyù huánghuáng", "splendid"]
+      - [硎, "xíng", "whetstone (干将发硎: the sword is newly sharpened)"]
+      - [作, "zuò", "to show"]
+      - [芒, "máng", "gleam"]
+      - [戴, "dài", "to carry on the head (天戴其苍: the sky is blue above)"]
+      - [苍, "cāng", "blue (of the sky)"]
+      - [履, "lǚ", "to tread on"]
+      - [纵, "zòng", "vertically (纵有千古: through all ages)"]
+      - [横, "héng", "across (横有八荒: across all lands)"]
+      - [荒, "huāng", "remote land"]
+      - [似, "sì", "like"]
+      - [方, "fāng", "just (来日方长: the future is long)"]
+      - [哉, "zāi", "(exclamation particle) how …!"]
+      - [疆, "jiāng", "border (无疆: boundless)"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What is the main argument of the extract?"}
+        options: ["China is not an old nation but a young one, and its future depends on its young people.", "China should go back to the ways of the past.", "Old people should be removed from government at once."]
+        answer: 0
+      - id: r1-q2
+        type: matching
+        prompt: {en: "Paragraph 2: match each description with old people (老年人) or young people (少年人)."}
+        pairs:
+          - ["常思既往", "old people: think of the past"]
+          - ["常思将来", "young people: think of the future"]
+          - ["惟保守也故永旧", "old people: conservative, so always old"]
+          - ["如朝阳", "young people: like the morning sun"]
+        checked: [既往, 惟, 保守, 故, 永, 旧, 朝阳]
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "「惟思将来也故生希望心」 What does the sentence say?"}
+        options: ["Because they think of the future, they are hopeful.", "Only the future can give them hope.", "They think of the future but have no hope."]
+        answer: 0
+        explanation: {en: "「惟⋯⋯也，故⋯⋯」: it is (only) because …, therefore …. 「惟」 here gives the reason; 「故」 gives the result."}
+        checked: [惟, 故, 生]
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "Why does 梁启超 tell the story of Mazzini (玛志尼)?"}
+        options: ["If one man could make old Italy 'young' again, China, which really is young, can certainly be renewed.", "Because Mazzini had visited China.", "To show that Italy was older than China."]
+        answer: 0
+        checked: [玛志尼]
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "「故今日之责任，不在他人，而全在我少年。」 Who is responsible for China's future?"}
+        options: ["the young", "other countries", "the old officials"]
+        answer: 0
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "「少年智则国智，少年富则国富」 What does 则 mean here?"}
+        options: ["then (if the young are wise, then the nation is wise)", "but", "also"]
+        answer: 0
+        checked: [智, 则]
+      - id: r1-q7
+        type: multiple_choice
+        prompt: {en: "「是语也，盖袭译欧西人之言也。」 What does 盖 signal here?"}
+        options: ["an explanation (probably, it is because …): the phrase was copied from Europeans", "a contrast", "a question"]
+        answer: 0
+        checked: [是语, 盖, 袭, 译, 欧西, 之, 言]
+      - id: r1-q8
+        type: true_false
+        statement: {en: "In the essay, 任公 is the name of another writer who disagrees with 梁启超."}
+        answer: false
+        explanation: {en: "The 导读 says 「任公」 is 梁启超's own 号 (style name): he speaks of himself in the third person."}
+
+  - id: r2
+    kind: essay
+    script: trad
+    layout: vertical
+    genre: "A speech in a vertical reprint (竖排, traditional characters)"
+    title: {zh: 就任北京大學校長之演說, en: "Address on becoming president of Peking University (Cai Yuanpei, 1917)"}
+    source: "蔡元培《就任北京大學校長之演說》, January 1917, first published in 《東方雜誌》 vol. 14 no. 4; public domain. Text from Chinese Wikisource; variant characters normalised (爲 → 為, 卽 → 即, 祗 → 只) and one misprint corrected (規行矩步)."
+    before: |
+      In January 1917 蔡元培 became president of Peking University and gave this address to the students. It
+      is shown here as it appears in many older books and some Taiwan publications: **vertically**, in
+      traditional characters. Read each column **from top to bottom**, and the columns **from right to
+      left**. Pinyin is hidden in vertical text; tap a word for its meaning, or switch the script to
+      simplified in the header.
+
+      The address has a clear structure: an opening, three requests to the students (「一曰⋯⋯二曰⋯⋯三曰⋯⋯」),
+      and two plans of his own. Find these five parts first, then read each one for its main point.
+    pre_exercises:
+      - id: r2-pre
+        type: multiple_choice
+        prompt: {en: "In vertical text, in which order do you read?"}
+        options: ["each column top to bottom, columns from right to left", "each column bottom to top, columns from left to right", "each row left to right, rows from top to bottom"]
+        answer: 0
+    lines:
+      - {zh: "就任北京大學校長之演說", heading: true}
+      - zh: "蔡元培（一九一七年一月）"
+      - zh: "五年前，嚴幾道先生為本校校長時，予擔任教授，開學日，曾有所貢獻於同校。諸君多自預科畢業而來，想必聞知，士別三日，刮目相見，況時閱數載，諸君較昔，當必為長足之進步矣。予今長斯校，請更以三事為諸君告。"
+      - zh: "一曰抱定宗旨。諸君來此求學，必有一定宗旨，欲求宗旨之正大與否，必先知大學之性質。今人肄習專門學校，學成任事，此固勢所必然，而在大學則不然。大學者，研究高深學問者也。外人每指摘本校之腐敗，以求學於此者，皆有做官發財思想，存於胸臆，故畢業預科者，多入法科，入文科者甚少，蓋以法科為干祿之終南捷徑。因做官心熱，對於教員，則不問其學問之淺深，惟問其官階之大小，官階大者，特別歡迎，蓋將來畢業，有人提攜也。現在我國精於政法者，多入政界，專任教授者甚少，故聘請教員，不得不聘請兼職之人，亦屬不得已之舉。究之外人指摘之當否，姑不具論，然弭謗莫如自修，人譏我腐敗，而我不腐敗，問心無愧，於我何傷？果欲達其做官發財之目的，則北京不少專門學校，入法科者儘可肄業法律學堂，習商科者亦可投考商業學校，又何必來此大學？所以諸君須抱定宗旨，為求學而來。入法科者，非為做官；入商科者，非為致富。宗旨既定，自趨正軌。諸君肄業於此，或三年，或四年，時間不為不多，苟能愛惜分陰，孜孜求學，則其造詣，容有底止。若徒志在做官發財，宗旨既乖，趨向自異。平時則放蕩冶遊，考試則熟讀講義，不思學問之有無，惟爭分數之優劣。試驗既終，書籍束之高閣，毫不過問，敷衍三四年，潦草塞責，文憑到手，即可藉此活動於社會，豈非與求學初衷大相背馳乎？光陰虛過，學問毫無，是自誤也。且辛亥之役，吾人之所以革命，因清廷官吏之腐敗；即在今日，吾人對於當軸多不滿意，亦以其道德淪喪。今諸君苟不於此時植其基，勤其學，則將來萬一因生計所迫，出而任事，擔任講席，則必貽誤學生，置身政界，則必貽誤國家，是誤人也！誤己誤人，又豈本心所願乎？亦由於宗旨不正耳。此余所希望於諸君者一也。"
+      - zh: "二曰砥礪德行。方今風俗日偷，道德淪喪，北京社會，尤為惡劣。敗德毀行之事，觸目皆是，非根基深固，鮮不為流俗所染。諸君肄業大學，當能束身自愛。然國家之興替，視風俗之厚薄，流俗如此，前途何堪設想！故必有卓絕之士，以身作則，力矯頹俗。諸君為大學學生，地位甚高，肩此重任，責無旁貸，故諸君不惟思所以感己，更必有以勵人。苟德之不修，學之不講，同乎流俗，合乎污世，己且為人輕侮，更何足以感人？然諸君終日伏首案前，芸芸攻苦，毫無娛樂之事，必感身體上之苦痛，為諸君計，莫如以正當之娛樂，易不正當之娛樂，庶於道德無虧，而身體有益。諸君入分科時，曾填寫願書，遵守本校規則，苟中道而違之，豈非與原始之意相反乎？此余所希望於諸君者二也。"
+      - zh: "三曰敬愛師友。教員口講指畫，職員供應職務，皆以圖諸君求學便利，自應以誠相待，敬禮有加。至於同學共處一堂，尤應互相親愛，庶可收切磋之效。不惟開誠布公，更宜道義相勗。蓋同處此校，毀譽共之，同學中苟道德有虧，行有不正，為社會所訾詈，己雖規行矩步，亦莫能辯，此所以必互相勸勉也。余在德國，每至店肆購買物品，店主殷勤款待，付價接物，互相稱謝，此雖小節，然亦交際所必需，常人如此，況堂堂大學生乎？此余所希望於諸君者三也。"
+      - zh: "余到校視事僅數日，校事多未詳悉，茲所計畫者二事：一曰改良講義。諸君既研究高深學問，自與中學、高等不同，不惟恃教員講授，尤賴一己潛修，以後講義，只列綱要，細微末節，以及精旨奧義，或講師口授，或自行參考，以期學有心得，能裨實用。二曰添購書籍。本校圖書館書籍雖多，新出者甚少，苟不廣為購辦，必不足供學生之參考，刻擬籌集款項，多購新書，將來典籍滿架，自可旁稽博採，無虞缺乏矣。今日所與諸君陳說者只此，以後會晤日長，隨時再為商榷可也。"
+    pinyin_overrides: {先生为: xiān sheng wéi, 必为: bì wéi, 科为: kē wéi, 不为不多: bù wéi bù duō, 鲜不为: xiǎn bù wéi, 诸君为: zhū jūn wéi, 为社会: wéi shè huì, 广为: guǎng wéi, 再为: zài wéi, 当否: dàng fǒu, 同处: tóng chǔ, 日长: rì cháng, 者只此: zhě zhǐ cǐ, 有心得: yǒu xīn dé}
+    glosses:
+      - [就任, "jiùrèn", "to take up (a post)"]
+      - [演說, "yǎnshuō", "speech"]
+      - [蔡, "Cài", "(蔡元培) Cai Yuanpei (1868–1940), educator"]
+      - [培, "péi", "(蔡元培) Cai Yuanpei"]
+      - [年前, "nián qián", "(五年前) five years ago"]
+      - [嚴, "Yán", "(嚴幾道) Yan Fu (1854–1921), translator; earlier president of the university"]
+      - [校, "xiào", "school, university (本校: this university)"]
+      - [予, "yú", "I (classical)"]
+      - [曾, "céng", "once"]
+      - [有所, "yǒu suǒ", "to have some (有所貢獻: to contribute something)"]
+      - [於, "yú", "to, at, in"]
+      - [同, "tóng", "(同校) the same university"]
+      - [諸君, "zhūjūn", "gentlemen, all of you"]
+      - [自, "zì", "from"]
+      - [預, "yù", "(預科) preparatory course"]
+      - [畢業, "bìyè", "to graduate"]
+      - [必, "bì", "surely, must"]
+      - [知, "zhī", "(聞知) to hear of"]
+      - [士, "shì", "scholar (士別三日，刮目相見: a scholar three days apart must be seen with new eyes)"]
+      - [刮, "guā", "(刮目) to rub one's eyes"]
+      - [目相, "mù xiāng", "(刮目相見) see with new eyes"]
+      - [況, "kuàng", "let alone, moreover"]
+      - [閱, "yuè", "to pass (時閱數載: time has passed several years)"]
+      - [載, "zǎi", "year"]
+      - [昔, "xī", "former times"]
+      - [長足, "chángzú", "rapid (長足之進步: great progress)"]
+      - [矣, "yǐ", "(classical particle) = 了"]
+      - [予今, "yú jīn", "I now"]
+      - [斯校, "sī xiào", "this university (斯 = 此)"]
+      - [以, "yǐ", "with"]
+      - [告, "gào", "to tell"]
+      - [曰, "yuē", "(一曰) first"]
+      - [抱, "bào", "to hold (抱定: to hold firmly)"]
+      - [定, "dìng", "firmly; fixed"]
+      - [宗旨, "zōngzhǐ", "aim, purpose"]
+      - [此, "cǐ", "here"]
+      - [求學, "qiúxué", "to study"]
+      - [欲, "yù", "to wish to"]
+      - [與否, "yǔfǒu", "whether or not"]
+      - [今, "jīn", "now"]
+      - [肄習, "yìxí", "to study"]
+      - [固勢, "gù shì", "(此固勢所必然) this is certainly inevitable"]
+      - [不然, "bùrán", "not so"]
+      - [研究, "yánjiū", "to study"]
+      - [摘, "zhāi", "(指摘) to criticise"]
+      - [腐敗, "fǔbài", "corruption"]
+      - [官, "guān", "official (做官: to become an official)"]
+      - [發財, "fācái", "to get rich"]
+      - [胸臆, "xiōngyì", "heart, mind"]
+      - [故, "gù", "therefore"]
+      - [入, "rù", "to enter"]
+      - [法, "fǎ", "law (法科: faculty of law)"]
+      - [文科, "wénkē", "faculty of arts"]
+      - [甚, "shèn", "very"]
+      - [祿, "lù", "official salary (干祿: to seek office)"]
+      - [終, "zhōng", "(終南捷徑) shortcut to office"]
+      - [捷徑, "jiéjìng", "shortcut"]
+      - [因, "yīn", "because"]
+      - [對於, "duìyú", "towards"]
+      - [淺, "qiǎn", "shallow"]
+      - [階, "jiē", "rank (官階: official rank)"]
+      - [攜, "xié", "(提攜) to help, to promote"]
+      - [精, "jīng", "skilled (精於: expert in)"]
+      - [政, "zhèng", "politics (政法: politics and law)"]
+      - [界, "jiè", "circles (政界: political circles)"]
+      - [專, "zhuān", "(專任) full-time"]
+      - [聘請, "pìnqǐng", "to employ, to engage"]
+      - [兼職, "jiānzhí", "part-time"]
+      - [不得已, "bùdéyǐ", "having no choice"]
+      - [究, "jiū", "(究之) in the end"]
+      - [之外, "zhī wài", "(外人) outsiders"]
+      - [否, "fǒu", "or not (當否: right or not)"]
+      - [姑, "gū", "for the moment"]
+      - [具論, "jùlùn", "to discuss in full"]
+      - [然弭謗莫, "rán mǐ bàng mò", "然 (but) + 弭謗莫如自修: the best way to stop slander is to improve oneself"]
+      - [如, "rú", "(莫如) nothing is better than"]
+      - [譏, "jī", "to mock"]
+      - [無, "wú", "without (問心無愧: to have a clear conscience)"]
+      - [愧, "kuì", "ashamed"]
+      - [何, "hé", "what (何傷: what harm?)"]
+      - [果欲, "guǒ yù", "if (you) really want to"]
+      - [儘, "jǐn", "(儘可) can perfectly well"]
+      - [可, "kě", "can"]
+      - [肄, "yì", "to study"]
+      - [業, "yè", "course of study (肄業: to study)"]
+      - [學堂, "xuétáng", "school"]
+      - [習商, "xí shāng", "to study commerce"]
+      - [投, "tóu", "(投考) to sit the entrance examination"]
+      - [何必, "hébì", "why must"]
+      - [非, "fēi", "not (非為: not for)"]
+      - [商, "shāng", "commerce"]
+      - [致富, "zhìfù", "to become rich"]
+      - [既, "jì", "once, since"]
+      - [趨, "qū", "to go towards (趨向: direction)"]
+      - [軌, "guǐ", "track (正軌: the right track)"]
+      - [諸君肄, "zhūjūn yì", "諸君 (you) + 肄業 (study)"]
+      - [苟, "gǒu", "if"]
+      - [愛惜, "àixī", "to value"]
+      - [孜孜, "zīzī", "diligently"]
+      - [詣, "yì", "(造詣) attainment"]
+      - [容, "róng", "(容有底止) how could there be a limit"]
+      - [底, "dǐ", "end (底止: limit)"]
+      - [止, "zhǐ", "to stop"]
+      - [徒志, "tú zhì", "merely aim (徒 = 只)"]
+      - [乖, "guāi", "wrong, contrary"]
+      - [異, "yì", "different"]
+      - [蕩冶, "dàng yě", "(放蕩冶遊) dissipated"]
+      - [義, "yì", "(講義) lecture notes"]
+      - [思, "sī", "to think about"]
+      - [優, "yōu", "good (優劣: good or bad)"]
+      - [劣, "liè", "bad"]
+      - [書籍, "shūjí", "books"]
+      - [閣, "gé", "(束之高閣) to put on the shelf and forget"]
+      - [毫不, "háo bù", "not at all"]
+      - [敷, "fū", "(敷衍) to muddle through"]
+      - [衍, "yǎn", "(敷衍) to muddle through"]
+      - [潦草, "liáocǎo", "careless"]
+      - [塞, "sè", "(塞責) to do the minimum"]
+      - [責, "zé", "duty"]
+      - [文憑, "wénpíng", "diploma"]
+      - [即可, "jí kě", "can then"]
+      - [豈, "qǐ", "(豈非⋯⋯乎) isn't it …?"]
+      - [初衷, "chūzhōng", "original intention"]
+      - [相, "xiāng", "(大相背馳) completely opposite"]
+      - [馳乎, "chí hū", "(背馳) to run counter + 乎 (question)"]
+      - [虛, "xū", "in vain"]
+      - [毫無, "háo wú", "not at all"]
+      - [誤, "wù", "to harm, to mislead (自誤: to harm oneself)"]
+      - [且, "qiě", "moreover"]
+      - [辛亥, "Xīnhài", "(辛亥之役) the 1911 Revolution"]
+      - [役, "yì", "campaign, war"]
+      - [之所以, "zhī suǒyǐ", "the reason why"]
+      - [清, "Qīng", "the Qing"]
+      - [廷, "tíng", "court (清廷: the Qing court)"]
+      - [官吏, "guānlì", "officials"]
+      - [今日, "jīnrì", "today"]
+      - [軸, "zhóu", "(當軸) those in power"]
+      - [意, "yì", "(滿意) satisfied"]
+      - [道德, "dàodé", "morality"]
+      - [淪喪, "lúnsàng", "to be lost"]
+      - [今諸君苟, "jīn zhūjūn gǒu", "now, if you …"]
+      - [此時, "cǐ shí", "now"]
+      - [植, "zhí", "to lay (植其基: to lay the foundation)"]
+      - [基, "jī", "foundation"]
+      - [勤, "qín", "to work hard at"]
+      - [萬一, "wànyī", "if by chance"]
+      - [計, "jì", "livelihood (生計)"]
+      - [迫, "pò", "to force"]
+      - [席, "xí", "(講席) teaching post"]
+      - [貽, "yí", "(貽誤) to mislead, to harm"]
+      - [置, "zhì", "to place (置身: to put oneself in)"]
+      - [身政, "shēn zhèng", "置身政界: to go into politics"]
+      - [己, "jǐ", "oneself (誤己誤人: to harm oneself and others)"]
+      - [願, "yuàn", "to wish"]
+      - [乎, "hū", "(question particle)"]
+      - [耳, "ěr", "(final particle) only, that's all"]
+      - [余, "yú", "I (classical)"]
+      - [砥礪, "dǐlì", "to sharpen, to cultivate"]
+      - [德, "dé", "virtue (德行: moral conduct)"]
+      - [方, "fāng", "now (方今: at present)"]
+      - [偷, "tōu", "(日偷) to grow worse daily"]
+      - [尤為, "yóuwéi", "especially"]
+      - [惡劣, "èliè", "bad"]
+      - [敗, "bài", "to ruin"]
+      - [觸目, "chùmù", "meeting the eye (觸目皆是: everywhere)"]
+      - [根基, "gēnjī", "foundation"]
+      - [固, "gù", "firm"]
+      - [鮮, "xiǎn", "rarely"]
+      - [俗, "sú", "custom (流俗: common customs)"]
+      - [染, "rǎn", "to stain"]
+      - [身, "shēn", "oneself (束身自愛: to keep oneself pure)"]
+      - [然, "rán", "but"]
+      - [興, "xīng", "rise (興替: rise and fall)"]
+      - [替, "tì", "decline"]
+      - [視, "shì", "to depend on"]
+      - [厚, "hòu", "thick, good"]
+      - [薄, "bó", "thin, poor"]
+      - [如此, "rúcǐ", "like this"]
+      - [前途, "qiántú", "future"]
+      - [何堪, "hé kān", "how could one bear (何堪設想: unthinkable)"]
+      - [卓, "zhuó", "outstanding"]
+      - [絕, "jué", "unsurpassed"]
+      - [以身作則, "yǐ shēn zuò zé", "to set an example"]
+      - [矯頹, "jiǎo tuí", "to correct decline (力矯頹俗: to correct bad customs)"]
+      - [肩, "jiān", "to shoulder"]
+      - [重任, "zhòngrèn", "heavy duty"]
+      - [旁, "páng", "others (責無旁貸: a duty one cannot shirk)"]
+      - [貸, "dài", "to shift"]
+      - [感, "gǎn", "to move, to influence"]
+      - [勵, "lì", "to encourage"]
+      - [合乎, "héhū", "to conform to"]
+      - [污世, "wū shì", "corrupt world"]
+      - [為人, "wéi rén", "by others (為人輕侮: to be despised by others)"]
+      - [侮, "wǔ", "to insult"]
+      - [足以, "zúyǐ", "enough to"]
+      - [感人, "gǎnrén", "to influence others"]
+      - [然諸君終, "rán zhūjūn zhōng", "然 (but) + 諸君 (you) + 終日 (all day)"]
+      - [伏, "fú", "to bend over"]
+      - [首, "shǒu", "head"]
+      - [案, "àn", "desk"]
+      - [芸芸, "yúnyún", "many, busily"]
+      - [攻, "gōng", "to study hard"]
+      - [苦, "kǔ", "bitter, hard"]
+      - [娛樂, "yúlè", "entertainment"]
+      - [莫, "mò", "nothing (莫如: nothing is better than)"]
+      - [正當, "zhèngdàng", "proper"]
+      - [易, "yì", "to exchange"]
+      - [庶, "shù", "so that"]
+      - [虧, "kuī", "loss"]
+      - [有益, "yǒuyì", "beneficial"]
+      - [填寫, "tiánxiě", "to fill in"]
+      - [規則, "guīzé", "rules"]
+      - [違, "wéi", "to break"]
+      - [原始, "yuánshǐ", "original"]
+      - [敬愛, "jìng'ài", "to respect and love"]
+      - [師友, "shīyǒu", "teachers and friends"]
+      - [職員, "zhíyuán", "staff"]
+      - [誠相, "chéng xiāng", "以誠相待: to treat with sincerity"]
+      - [待, "dài", "to treat"]
+      - [敬禮, "jìnglǐ", "respect"]
+      - [至於, "zhìyú", "as for"]
+      - [共, "gòng", "together"]
+      - [處, "chǔ", "to be (共處: to live together)"]
+      - [堂, "táng", "hall"]
+      - [尤, "yóu", "especially"]
+      - [親愛, "qīn'ài", "to love"]
+      - [切, "qiē", "(切磋) to learn from each other"]
+      - [磋, "cuō", "(切磋) to learn from each other"]
+      - [效, "xiào", "effect"]
+      - [誠, "chéng", "sincere (開誠佈公: frank and open)"]
+      - [公, "gōng", "open"]
+      - [宜, "yí", "should"]
+      - [義相勗, "yì xiāng xù", "道義相勗: to encourage each other in virtue"]
+      - [譽, "yù", "praise (譭譽: blame and praise)"]
+      - [訾詈, "zǐlì", "to revile"]
+      - [雖, "suī", "although"]
+      - [規, "guī", "(規行矩步) to behave properly"]
+      - [矩, "jǔ", "(規行矩步) to behave properly"]
+      - [辯, "biàn", "to defend oneself"]
+      - [勸, "quàn", "to urge"]
+      - [勉, "miǎn", "to encourage"]
+      - [至, "zhì", "to go to"]
+      - [肆, "sì", "shop (店肆)"]
+      - [購買, "gòumǎi", "to buy"]
+      - [物品, "wùpǐn", "goods"]
+      - [主, "zhǔ", "(店主) shopkeeper"]
+      - [殷勤, "yīnqín", "attentive"]
+      - [價, "jià", "price (付價: to pay)"]
+      - [物, "wù", "goods"]
+      - [謝, "xiè", "to thank"]
+      - [必需, "bìxū", "necessary"]
+      - [常人, "chángrén", "ordinary people"]
+      - [校視, "xiào shì", "到校視事: to arrive and take up duties"]
+      - [未, "wèi", "not yet"]
+      - [詳悉, "xiángxī", "to know in detail"]
+      - [茲, "zī", "now"]
+      - [改良, "gǎiliáng", "to improve"]
+      - [高等, "gāoděng", "higher school"]
+      - [恃, "shì", "to rely on"]
+      - [授, "shòu", "to teach"]
+      - [賴, "lài", "to rely on"]
+      - [己潛, "jǐ qián", "一己潛修: one's own private study"]
+      - [列, "liè", "to list"]
+      - [綱要, "gāngyào", "outline"]
+      - [細微, "xìwēi", "small"]
+      - [末, "mò", "minor (末節: details)"]
+      - [旨奧義, "zhǐ ào yì", "精旨奧義: profound meanings"]
+      - [師, "shī", "teacher"]
+      - [自行, "zìxíng", "by oneself"]
+      - [心得, "xīndé", "what one has learnt"]
+      - [裨, "bì", "to benefit"]
+      - [實用, "shíyòng", "practical use"]
+      - [添, "tiān", "to add"]
+      - [購, "gòu", "to buy"]
+      - [廣, "guǎng", "widely"]
+      - [供, "gōng", "to supply"]
+      - [擬, "nǐ", "to plan"]
+      - [籌集, "chóují", "to raise (money)"]
+      - [款項, "kuǎnxiàng", "funds"]
+      - [典籍, "diǎnjí", "books, classics"]
+      - [稽博, "jī bó", "旁稽博採: to consult widely"]
+      - [採, "cǎi", "to gather"]
+      - [虞, "yú", "to worry about"]
+      - [缺乏, "quēfá", "to lack"]
+      - [諸君陳, "zhūjūn chén", "諸君 (you) + 陳說 (to tell)"]
+      - [會晤, "huìwù", "to meet"]
+      - [商榷, "shāngquè", "to discuss"]
+    exercises:
+      - id: r2-q1
+        type: matching
+        prompt: {en: "Match the three requests with their meaning."}
+        pairs:
+          - ["一曰抱定宗旨", "hold to a clear purpose: come to study, not to become an official"]
+          - ["二曰砥礪德行", "improve your moral conduct and set an example"]
+          - ["三曰敬愛師友", "respect your teachers and care for your fellow students"]
+        checked: [曰, 抱, 宗旨, 砥砺, 德行, 敬爱, 师友, 砥礪, 敬, 愛師友]
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "What did outsiders criticise the university for?"}
+        options: ["Its students came to become officials and get rich, not to study.", "It had too few students.", "Its teachers were too young."]
+        answer: 0
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "「大學者，研究高深學問者也。」 What does the sentence say?"}
+        options: ["A university is a place for the study of advanced learning.", "University students are great scholars.", "Great scholars study at university."]
+        answer: 0
+        explanation: {en: "「A者，B者也」: A is B. The first 「者」 marks the topic (大學); the second makes 「研究高深學問」 into a noun: (a place) that studies advanced learning."}
+        checked: [者, 高深, 学问]
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "「若徒志在做官發財，宗旨既乖，趨向自異。」 What does 若 mean here?"}
+        options: ["if", "like", "you"]
+        answer: 0
+        checked: [若, 徒, 志, 发财, 宗旨, 既, 乖, 趋向, 异]
+      - id: r2-q5
+        type: matching
+        prompt: {en: "What are 蔡元培's two plans?"}
+        pairs:
+          - ["改良講義", "improve the lecture notes: give outlines and leave students to study on their own"]
+          - ["添購書籍", "buy more books, especially new ones, for the library"]
+        checked: [改良, 讲义, 添, 购, 书籍, 講義, 購書籍]
+      - id: r2-q6
+        type: true_false
+        statement: {en: "蔡元培 gives an example from his time in Germany."}
+        answer: true
+        explanation: {en: "「余在德國，每至店肆購買物品⋯⋯」: in Germany, shopkeepers and customers thanked each other."}
+
+  - id: r3
+    kind: essay
+    genre: "A lecture for the vernacular, in the vernacular (1927)"
+    title: {zh: 无声的中国, en: "Voiceless China (Lu Xun, 1927)"}
+    source: "鲁迅《无声的中国》, a lecture given at the YMCA in Hong Kong on 16 February 1927, collected in 《三闲集》; public domain. Text from Chinese Wikisource, converted to simplified characters; abridged (⋯⋯ marks omissions). The introduction (导读) is written for the course and quotes 胡适's 《文学改良刍议》 (1917)."
+    before: |
+      Ten years after the "literary revolution" began, 鲁迅 gave a lecture in Hong Kong on why China needed
+      the vernacular. The lecture is itself in 1920s 白话, close to modern Chinese but with older forms:
+      「那」 for 「哪」 (which), 「罢」 for 「吧」, 「么」 for 「吗」, 「的」 where modern Chinese has 「地」.
+
+      As you read, note the **objections** to 白话 that 鲁迅 reports and how he answers each one.
+    lines:
+      - zh: "导读：1917年1月，胡适在《新青年》上发表《文学改良刍议》，提出写文章的“八事”：“一曰，须言之有物。二曰，不摹仿古人。三曰，须讲求文法。四曰，不作无病之呻吟。五曰，务去烂调套语。六曰，不用典。七曰，不讲对仗。八曰，不避俗字俗语。”这篇文章被看作“文学革命”的开始。十年以后，1927年2月，鲁迅在香港青年会作了一次演讲，题目是《无声的中国》。他认为，大多数中国人不会用古文写文章，也就说不出自己的话，所以中国是“无声”的。下面是这次演讲的节选。"
+      - {zh: "无声的中国（节选）", heading: true}
+      - zh: "鲁迅（1927年2月16日在香港青年会讲）"
+      - zh: "发表自己的思想，感情给大家知道的是要用文章的，然而拿文章来达意，现在一般的中国人还做不到。这也怪不得我们；因为那文字，先就是我们的祖先留传给我们的可怕的遗产。人们费了多年的工夫，还是难于运用。因为难，许多人便不理它了，甚至于连自己的姓也写不清是张还是章，或者简直不会写，或者说道：Chang。虽然能说话，而只有几个人听到，远处的人们便不知道，结果也等于无声。又因为难，有些人便当作宝贝，像玩把戏似的，之乎者也，只有几个人懂，——其实是不知道可真懂，而大多数的人们却不懂得，结果也等于无声。"
+      - zh: "文明人和野蛮人的分别，其一，是文明人有文字，能够把他们的思想、感情，借此传给大众，传给将来。中国虽然有文字，现在却已经和大家不相干，用的是难懂的古文，讲的是陈旧的古意思，所有的声音，都是过去的，都就是只等于零的。所以，大家不能互相了解，正像一大盘散沙。"
+      - zh: "⋯⋯"
+      - zh: "首先来尝试这工作的是“五四运动”前一年，胡适之先生所提倡的“文学革命”。“革命”这两个字，在这里不知道可害怕，有些地方是一听到就害怕的。但这和文学两字连起来的“革命”，却没有法国革命的“革命”那么可怕，不过是革新，改换一个字，就很平和了，我们就称为“文学革新”罢，中国文字上，这样的花样是很多的。那大意也并不可怕，不过说：我们不必再去费尽心机，学说古代的死人的话，要说现代的活人的话；不要将文章看作古董，要做容易懂得的白话的文章。然而，单是文学革新是不够的，因为腐败思想，能用古文做，也能用白话做。所以后来就有人提倡思想革新。思想革新的结果，是发生社会革新运动。这运动一发生，自然一面就发生反动，于是便酿成战斗……。"
+      - zh: "⋯⋯"
+      - zh: "其实，文言和白话的优劣的讨论，本该早已过去了，但中国是总不肯早早解决的，到现在还有许多无谓的议论。例如，有的说：古文各省人都能懂，白话就各处不同，反而不能互相了解了。殊不知这只要教育普及和交通发达就好，那时就人人都能懂较为易解的白话文；至于古文，何尝各省人都能懂，便是一省里，也没有许多人懂得的。有的说：如果都用白话文，人们便不能看古书，中国的文化就灭亡了。其实呢，现在的人们大可以不必看古书，即使古书里真有好东西，也可以用白话来译出的，用不着那么心惊胆战。⋯⋯"
+      - zh: "我们要说现代的，自己的话；用活着的白话，将自己的思想，感情直白地说出来。但是，这也要受前辈先生非笑的。他们说白话文卑鄙，没有价值；他们说年青人作品幼稚，贻笑大方。我们中国能做文言的有多少呢，其余的都只能说白话，难道这许多中国人，就都是卑鄙，没有价值的么？至于幼稚，尤其没有什么可羞，正如孩子对于老人，毫没有什么可羞一样。幼稚是会生长，会成熟的，只不要衰老、腐败就好。倘说待到纯熟了才可以动手，那是虽是村妇也不至于这样蠢。她的孩子学走路，即使跌倒了，她决不至于叫孩子从此躺在床上，待到学会了走法再下地面来的。"
+      - zh: "青年们先可以将中国变成一个有声的中国。大胆地说话，勇敢地进行，忘掉了一切利害，推开了古人，将自己的真心的话发表出来。——真，自然是不容易的。譬如态度，就不容易真，讲演时候就不是我的真态度，因为我对朋友，孩子说话时候的态度是不这样的。——但总可以说些较真的话，发些较真的声音。只有真的声音，才能感动中国的人和世界的人；必须有了真的声音，才能和世界的人同在世界上生活。"
+      - zh: "我们试想现在没有声音的民族是那几种民族。我们可听到埃及人的声音？可听到安南、朝鲜的声音？印度除了泰戈尔，别的声音可还有？"
+      - zh: "我们此后实在只有两条路：一是抱着古文而死掉，一是舍掉古文而生存。"
+    pinyin_overrides: {那几种: nǎ jǐ zhǒng}
+    glosses:
+      - [导, "dǎo", "(导读) introduction, reader's guide"]
+      - [胡适, "Hú Shì", "Hu Shi (1891–1962), scholar and leader of the vernacular movement"]
+      - [改良, "gǎiliáng", "to improve, to reform"]
+      - [刍, "chú", "(刍议) humble proposal"]
+      - [议, "yì", "proposal; discussion"]
+      - [曰, "yuē", "(一曰⋯⋯) first …"]
+      - [言, "yán", "words (言之有物: to have something to say)"]
+      - [物, "wù", "substance"]
+      - [摹, "mó", "(摹仿) to imitate"]
+      - [仿, "fǎng", "(摹仿) to imitate"]
+      - [古人, "gǔrén", "the ancients"]
+      - [文, "wén", "(文法) grammar"]
+      - [法, "fǎ", "(文法) grammar"]
+      - [作, "zuò", "to write, to make"]
+      - [无, "wú", "without (无病之呻吟: groaning without being ill)"]
+      - [呻吟, "shēnyín", "to groan"]
+      - [务, "wù", "must (务去: must get rid of)"]
+      - [烂, "làn", "worn-out (烂调套语: clichés)"]
+      - [语, "yǔ", "words, phrases"]
+      - [典, "diǎn", "literary allusion"]
+      - [仗, "zhàng", "(对仗) parallel couplets"]
+      - [避, "bì", "to avoid"]
+      - [俗, "sú", "common, colloquial"]
+      - [俗语, "súyǔ", "colloquial expression"]
+      - [看作, "kànzuò", "to regard as"]
+      - [鲁迅, "Lǔ Xùn", "Lu Xun (1881–1936), writer"]
+      - [演讲, "yǎnjiǎng", "lecture, speech"]
+      - [声, "shēng", "voice, sound"]
+      - [出自, "chūzì", "to come from"]
+      - [己, "jǐ", "oneself"]
+      - [意, "yì", "meaning (达意: to express meaning)"]
+      - [怪不得, "guàibude", "it's not surprising; one can't blame"]
+      - [祖先, "zǔxiān", "ancestors"]
+      - [多年, "duō nián", "many years"]
+      - [于, "yú", "in (难于运用: hard to use)"]
+      - [便, "biàn", "then (= 就)"]
+      - [不理, "bù lǐ", "to ignore"]
+      - [甚至于, "shènzhìyú", "even"]
+      - [清, "qīng", "clearly"]
+      - [章, "Zhāng", "Zhang, a surname (张 or 章: two surnames)"]
+      - [说道, "shuōdào", "to say"]
+      - [远处, "yuǎnchù", "far away"]
+      - [不知, "bù zhī", "not know"]
+      - [宝贝, "bǎobèi", "treasure"]
+      - [玩, "wán", "to play"]
+      - [戏, "xì", "(把戏) trick"]
+      - [似的, "shìde", "as if"]
+      - [乎, "hū", "(之乎者也) classical particles"]
+      - [可, "kě", "(question) really?"]
+      - [却, "què", "but, yet"]
+      - [野蛮, "yěmán", "uncivilised"]
+      - [此, "cǐ", "this (藉此: by this means)"]
+      - [大众, "dàzhòng", "the masses"]
+      - [相, "xiāng", "(不相干) to have nothing to do with"]
+      - [陈旧, "chénjiù", "outdated"]
+      - [了解, "liǎojiě", "to understand"]
+      - [盘, "pán", "plate"]
+      - [散, "sǎn", "loose"]
+      - [沙, "shā", "sand (一盘散沙: a plate of loose sand)"]
+      - [尝试, "chángshì", "to try"]
+      - [平和, "pínghé", "mild"]
+      - [罢, "ba", "(older form of 吧)"]
+      - [花样, "huāyàng", "trick, variety"]
+      - [大意, "dàyì", "main idea"]
+      - [尽, "jìn", "to use up (费尽心机: to rack one's brains)"]
+      - [机, "jī", "(心机) scheming"]
+      - [学说, "xué shuō", "to learn to speak"]
+      - [古董, "gǔdǒng", "antique"]
+      - [单, "dān", "only, merely"]
+      - [腐败, "fǔbài", "corrupt"]
+      - [一面, "yímiàn", "at the same time"]
+      - [反, "fǎn", "(反动) reaction"]
+      - [于是, "yúshì", "so, thereupon"]
+      - [酿, "niàng", "to brew, to lead to"]
+      - [优, "yōu", "(优劣) merits"]
+      - [劣, "liè", "(优劣) demerits"]
+      - [不肯, "bù kěn", "unwilling"]
+      - [谓, "wèi", "(无谓) pointless"]
+      - [议论, "yìlùn", "talk, argument"]
+      - [处, "chù", "place (各处: everywhere)"]
+      - [殊, "shū", "(殊不知) little do they know"]
+      - [易, "yì", "easy"]
+      - [解, "jiě", "to understand"]
+      - [至于, "zhìyú", "as for"]
+      - [何, "hé", "(何尝) how could it be that …"]
+      - [尝, "cháng", "(何尝) when ever?"]
+      - [便是, "biàn shì", "even"]
+      - [灭亡, "mièwáng", "to perish"]
+      - [译, "yì", "to translate"]
+      - [用不着, "yòngbuzháo", "no need to"]
+      - [惊, "jīng", "frightened (心惊胆战: terrified)"]
+      - [胆, "dǎn", "courage"]
+      - [战, "zhàn", "to tremble"]
+      - [前辈, "qiánbèi", "elders, seniors"]
+      - [非, "fēi", "(非笑) to mock"]
+      - [卑鄙, "bēibǐ", "vulgar, base"]
+      - [青, "qīng", "(年青) young"]
+      - [幼稚, "yòuzhì", "childish"]
+      - [贻, "yí", "(贻笑大方) to make experts laugh"]
+      - [大方, "dàfāng", "experts"]
+      - [其余, "qíyú", "the rest"]
+      - [么, "me", "(older form of 吗)"]
+      - [尤其, "yóuqí", "especially"]
+      - [羞, "xiū", "to be ashamed"]
+      - [正如, "zhèngrú", "just as"]
+      - [对于, "duìyú", "towards"]
+      - [毫, "háo", "(毫没有) not in the least"]
+      - [衰老, "shuāilǎo", "old and declining"]
+      - [倘, "tǎng", "if"]
+      - [待, "dài", "to wait"]
+      - [纯, "chún", "(纯熟) skilful"]
+      - [动手, "dòngshǒu", "to start"]
+      - [虽, "suī", "although (虽是: even)"]
+      - [妇, "fù", "(村妇) village woman"]
+      - [不至于, "búzhìyú", "not go so far as to"]
+      - [蠢, "chǔn", "stupid"]
+      - [决不, "jué bù", "never"]
+      - [从此, "cóngcǐ", "from then on"]
+      - [躺, "tǎng", "to lie"]
+      - [学会, "xuéhuì", "to learn"]
+      - [地面, "dìmiàn", "the ground"]
+      - [大胆, "dàdǎn", "boldly"]
+      - [勇敢, "yǒnggǎn", "bravely"]
+      - [忘掉, "wàngdiào", "to forget"]
+      - [利害, "lìhài", "gains and losses"]
+      - [真心, "zhēnxīn", "sincere"]
+      - [不容, "bù róng", "not easy"]
+      - [譬如, "pìrú", "for example"]
+      - [些, "xiē", "a little (较真: more sincere)"]
+      - [同, "tóng", "together"]
+      - [埃, "Āi", "(埃及) Egypt"]
+      - [安, "Ān", "(安南) Annam (Vietnam)"]
+      - [鲜, "xiǎn", "(朝鲜) Korea"]
+      - [印, "Yìn", "(印度) India"]
+      - [泰戈, "Tàigē", "(泰戈尔) Tagore"]
+      - [抱, "bào", "to hold on to"]
+      - [舍, "shě", "to give up"]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "Why, according to 鲁迅, is China 'voiceless' (无声)?"}
+        options: ["Classical Chinese is too hard, so most people cannot write down what they think and feel.", "Chinese people do not like to speak in public.", "The government does not allow newspapers."]
+        answer: 0
+      - id: r3-q2
+        type: matching
+        prompt: {en: "胡适's 'eight points' (八事): match each with its meaning."}
+        pairs:
+          - ["须言之有物", "have something to say"]
+          - ["不摹仿古人", "do not imitate the ancients"]
+          - ["不用典", "do not use literary allusions"]
+          - ["不避俗字俗语", "do not avoid colloquial words"]
+        checked: [须, 言, 之, 摹仿, 古人, 典, 避, 俗]
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "Why does 鲁迅 suggest calling the 'literary revolution' a 'literary reform' (文学革新)?"}
+        options: ["The word 革命 frightens some people; 革新 sounds milder.", "The movement had failed.", "Hu Shi preferred the word 革新."]
+        answer: 0
+      - id: r3-q4
+        type: matching
+        prompt: {en: "Match each objection to 白话 with 鲁迅's answer."}
+        pairs:
+          - ["People in different provinces can all read classical Chinese.", "Not true: few people in any province can; with schooling everyone can read 白话."]
+          - ["Without classical Chinese people cannot read old books.", "Most people need not read them, and good ones can be translated into 白话."]
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "「我们试想现在没有声音的民族是那几种民族。」 What does 那 mean here?"}
+        options: ["which (modern 哪)", "that", "there"]
+        answer: 0
+      - id: r3-q6
+        type: true_false
+        statement: {en: "鲁迅 says young people should wait until their writing is mature before they publish."}
+        answer: false
+        explanation: {en: "He compares them to a child learning to walk: a mother does not keep the child in bed until it can walk. Being 'childish' (幼稚) is nothing to be ashamed of."}
+      - id: r3-q7
+        type: multiple_choice
+        prompt: {en: "「一是抱着古文而死掉，一是舍掉古文而生存」 What are the two roads?"}
+        options: ["hold on to classical Chinese and die, or give it up and live", "study classical Chinese or study foreign languages", "write poetry or write essays"]
+        answer: 0

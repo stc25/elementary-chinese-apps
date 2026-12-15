@@ -1,0 +1,136 @@
+points:
+  - code: 五14
+    title: {zh: 依照, en: "依照: 'according to; in accordance with'"}
+    structure: 依照 + 法律 / 规定 / 计划 + verb phrase
+    explanation: |
+      「依照」 means "in accordance with" and introduces the rule, law or plan on which an action is based.
+      It is more formal than 「按照」 and is typical of laws, notices and official news:
+
+      「加装电梯要依照规定，由业主投票决定。」
+      「依照宪法，全国人大每年召开一次会议。」
+
+      The related adverb 「依法」 is short for 「依照法律」: 「政府应该依法办事。」 In everyday speech,
+      「按照」 or 「根据」 are more usual.
+    examples:
+      - {zh: 依照规定，这件事要由大家投票决定。, en: "According to the rules, this must be decided by a vote."}
+      - {zh: 依照法律，每个人都有这个权利。, en: "Under the law, everyone has this right."}
+      - {zh: 我们会依照计划，明年开始建。, en: "In line with the plan, building will start next year."}
+    exercises:
+      - id: g-五14-p1
+        type: word_order
+        prompt: {zh: 把词语排成句子。}
+        tokens: [依照, 新的规定, 居民, 投票, 决定]
+        translation: {en: "Residents decide by vote, in accordance with the new rules."}
+      - id: g-五14-p2
+        type: multiple_choice
+        prompt: {zh: 哪一句最正式？}
+        options: [依照法律，政府会对这个问题加以解决。, 按照法律，政府会管这件事的。, 政府说会管这件事。]
+        answer: 0
+
+  - code: 六51
+    title: {zh: 凡是⋯⋯，都⋯⋯, en: "凡是⋯⋯都⋯⋯: 'all…, every…without exception'"}
+    structure: 凡是 + noun phrase / clause，（主语）+ 都 + verb phrase
+    explanation: |
+      「凡是」 picks out a whole group, and 「都」 says that what follows applies to every member of it,
+      without exception: "anyone who…", "everything that…". It is common in rules and official texts:
+
+      「凡是年满十八岁的公民，都有选举权。」
+      「凡是2000年以前建成的老小区，都可以申请改造。」
+
+      「凡是」 always stands at the beginning, and 「都」 is needed in the second part.
+    examples:
+      - {zh: 凡是住在这里的人，都可以参加讨论。, en: "Everyone who lives on this estate can take part in the discussion."}
+      - {zh: 凡是重要的决策，都要先听听民意。, en: "All important decisions must first take account of public opinion."}
+      - {zh: 凡是他答应过的事，他都能做到。, en: "Whatever he promises, he always does."}
+    exercises:
+      - id: g-六51-p1
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "{1}年满十八岁的人，{2}有投票的权利。"
+        answers: {1: [凡是], 2: [都]}
+        word_bank: [凡是, 都, 依照]
+      - id: g-六51-p2
+        type: multiple_choice
+        prompt: {zh: 哪个句子是对的？}
+        options: [凡是同意的人，都请举手。, 凡是同意的人，请举手了。, 同意的人凡是，都请举手。]
+        answer: 0
+
+  - code: 五33
+    title: {zh: 多项状语, en: "Several adverbials before the verb"}
+    structure: 主语 + 时间 + 语气/范围 + 依据 + 处所 + 方式 + 动词
+    explanation: |
+      Official Chinese often stacks several adverbials before the main verb. They follow a fairly fixed
+      order:
+
+      1. time: 「近日」, 「今年」
+      2. attitude or scope: 「已经」, 「都」, 「进一步」
+      3. basis: 「依照有关规定」, 「根据⋯⋯」
+      4. place: 「在全市范围内」
+      5. manner: 「正式」, 「认真地」
+
+      「市政府 **近日** **依照有关规定** **在全市** **正式** 出台了新的政策。」
+
+      To read such a sentence, find the subject and the verb first (「市政府出台了政策」), then add the
+      adverbials one by one.
+    examples:
+      - {zh: 市政府最近在全市正式实施了新的停车规定。, en: "The city government recently brought new parking rules into force across the city."}
+      - {zh: 居民们昨天在社区会议室认真地讨论了这个计划。, en: "Yesterday the residents discussed the plan carefully in the community meeting room."}
+      - {zh: 我们明年要进一步依法加强管理。, en: "Next year we will further strengthen management in line with the law."}
+    exercises:
+      - id: g-五33-p1
+        type: word_order
+        prompt: {zh: 把词语排成句子。}
+        tokens: [居委会, 去年, 在社区里, 组织了, 一次讨论]
+        translation: {en: "Last year the residents' committee organised a discussion in the community."}
+      - id: g-五33-p2
+        type: multiple_choice
+        prompt: {zh: 这句话最重要的部分是什么？“政府今年依照新的规定在全市正式实施了这个计划。”}
+        options: [政府实施了计划, 今年依照规定, 在全市正式]
+        answer: 0
+
+  - beyond: abbreviations and official set phrases
+    id: g-gf
+    title: {zh: 简称和固定说法, en: "Abbreviations and official set phrases"}
+    structure: |
+      简称：取每个词的一个字（北京大学 → 北大）或者用数字（两会、十四五）
+      固定说法：进一步 / 全面 / 坚持 + 加强 / 推动 / 深化 / 落实 + 两字名词
+    explanation: |
+      **Abbreviations.** Long names are shortened by taking one character, usually the first, from each
+      word: 「北京大学」 → 「北大」, 「人民代表大会」 → 「人大」, 「政治协商会议」 → 「政协」.
+      Numbers sum up lists: 「两会」 (the two meetings), 「三农」 (agriculture, villages, farmers),
+      「十四五」 (the 14th five-year plan).
+
+      **Set phrases.** Official texts like two-character verbs followed by two-character nouns, often with
+      an adverb in front:
+
+      - **加强** to strengthen: 「加强管理」, 「加强监督」
+      - **推动** to push forward: 「推动发展」, 「推动改革」
+      - **深化 / 落实** to deepen / to put into practice: 「深化改革」, 「落实政策」
+      - **进一步** further, **坚持** to uphold, keep to: 「进一步加强」, 「坚持依法治国」
+
+      These phrases sound abstract but usually say something simple: 「进一步加强基层建设」 means "do
+      the local work better".
+    examples:
+      - {zh: 我们要进一步加强社区的管理。, en: "We need to strengthen the management of the community further."}
+      - {zh: 政府要推动城市和农村一起发展。, en: "The government should promote the development of town and country together."}
+      - {zh: 每年三月，北京召开两会。, en: "Every March the Two Sessions meet in Beijing."}
+    exercises:
+      - id: g-gf-p1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[人大, "National People's Congress"], [政协, CPPCC], [两会, "the Two Sessions"], [北大, "Peking University"]]
+      - id: g-gf-p2
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "政府要{1}加强监督，{2}落实新的政策。"
+        answers: {1: [进一步], 2: [认真]}
+        word_bank: [进一步, 认真, 凡是]
+reviews:
+  - code: 四36
+    note: |
+      Several attributives before a noun usually follow this order: possessor (「我们社区的」), number +
+      measure word (「一个」), phrase with 「的」 (「关于加装电梯的」), adjective (「新」), noun.
+      「我们社区的一个关于加装电梯的新方案」. Official texts can make such phrases very long: read from
+      the noun backwards.
+    examples:
+      - {zh: 这是我们学校的一个很重要的新规定。, en: "This is an important new rule at our school."}

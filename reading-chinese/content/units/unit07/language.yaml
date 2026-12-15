@@ -1,0 +1,203 @@
+points:
+  - code: 四43
+    title: {zh: 不是⋯⋯，而是⋯⋯, en: "Not … but …: 不是⋯⋯，而是⋯⋯"}
+    structure: 不是A，而是B
+    checked: [不再, 却, 不是, 而是, 而, 想去, 没时间, 书, 错, 放弃, 学习, 盲目, 追求, 学历, 拒绝, 工作, 本身, 不合理, 方式, 合理, 努力, 内卷, 一回事]
+    explanation: |
+      「不是A，而是B」 rejects one explanation (A) and gives the right one (B). In arguments it is the
+      most common way of **correcting** a view: the writer's point is always B.
+
+      The pattern often does the work of a thesis: 「躺平的人并不是不愿意工作，而是不愿意为没有意义的
+      竞争付出健康和时间」. Variants: 「并不是A，而是B」 (stronger), 「不在于A，而在于B」 (the issue
+      lies not in A but in B).
+    examples:
+      - {zh: 我不是不想去，而是没时间。, en: "It's not that I don't want to go; I don't have time."}
+      - {zh: 很多人放弃考研，不是放弃学习，而是不再盲目地追求学历。, en: "Many people who give up the postgraduate exam aren't giving up learning; they're no longer blindly chasing degrees."}
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "「他们拒绝的不是工作本身，而是不合理的工作方式。」 What do they reject?"}
+        options: ["unreasonable ways of working", "work itself", "both"]
+        answer: 0
+      - id: l1-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "问题{1}在学生，{2}在评价的方式。"
+        answers: {1: [不], 2: [而]}
+        word_bank: [不, 而, 却]
+        checked: [评价, 方式]
+
+  - code: 四49
+    title: {zh: 然而, en: "However: 然而"}
+    structure: A，然而B
+    checked: [然而, 但是, 可是, 不过, 却, 中文, 有用, 太难, 部, 电影, 有意思, 随着, 硕士, 毕业生, 优势, 求职, 明显, 越来越, 学位, 不像, 以前]
+    explanation: |
+      「然而」 is the written "however". It turns the argument: what comes after it goes against what
+      came before, and is usually the more important part.
+
+      It is stronger and more formal than 「但是」 or 「可是」, and often starts a new sentence or
+      paragraph. In commentaries it often comes right after the view the writer is about to reject.
+    examples:
+      - {zh: 我知道中文很有用，然而中文也太难了。, en: "I know Chinese is useful; however, it is also very hard."}
+      - {zh: 过去，很多人认为学历越高越好。然而，随着硕士毕业生越来越多，学位的优势已经不像以前那么明显。, en: "In the past many people thought the higher the degree the better. However, as master's graduates become more numerous, the advantage of a degree is not as clear as before."}
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "「大家都说这是一份好工作，然而他并不快乐。」 What is the main point?"}
+        options: ["He is not happy.", "It is a good job.", "Everyone talks about it."]
+        answer: 0
+      - id: l2-q2
+        type: select_word
+        prompt: {en: "Which word turns the argument?"}
+        tokens: [补课, 让分数, 提高了，, 然而, 考上好大学的人数, 并没有变]
+        answer: 3
+        checked: [分数, 人数]
+
+  - code: 四56
+    title: {zh: 可见, en: "Which shows that: 可见, 由此可见"}
+    structure: A，可见B; 由此可见，B
+    checked: [法院, 法律, 可见, 由此可见, 由此, 水平, 留学, 期间, 多么, 困难, 一直, 帮助, 朋友, 内卷, 感受, 制度, 原因, 只是, 不只是, 报名, 人数, 越来越少, 想法, 变]
+    explanation: |
+      「可见」 draws a **conclusion** from what has just been said: "this shows that", "so". 「由此可见」
+      ("from this it can be seen") is the more formal version, often at the start of a paragraph or of
+      the conclusion.
+
+      When you see 「可见」, check the logic: does the conclusion really follow from the facts before it?
+      This is where weak arguments often show.
+    examples:
+      - {zh: 他的中文水平很高，可见他在留学期间学习是多么努力。, en: "His Chinese is excellent, which shows how hard he studied while abroad."}
+      - {zh: 法院明确指出“996”违反了法律。可见，内卷不只是一种感受，也有它的制度原因。, en: "The court made clear that '996' breaks the law. So involution is not just a feeling; it also has institutional causes."}
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {en: "「一个人躺平了，竞争并不会消失。由此可见，躺平无法让竞争变得更合理。」 What does 由此可见 introduce?"}
+        options: ["a conclusion", "an example", "a concession"]
+        answer: 0
+        checked: [消失, 无法, 合理]
+      - id: l3-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gap."}
+        text: "这么多人报名考公，{1}大家都很看重工作的稳定。"
+        answers: {1: [可见]}
+        word_bank: [可见, 然而, 否则]
+        checked: [看重, 稳定, 报名]
+
+  - beyond: "与其⋯⋯，不如⋯⋯"
+    title: {zh: 与其⋯⋯，不如⋯⋯, en: "Rather than … better to …: 与其⋯⋯，不如⋯⋯"}
+    checked: [与其, 不如, 花, 准备, 一场, 把握, 考试, 先, 工作, 指责, 不努力, 认真, 想一想, 躺平, 站起来, 后悔, 读, 两年, 拿, 健康, 换, 体面, 简单, 而, 生活]
+    explanation: |
+      「与其A，不如B」 compares two options and **rejects A in favour of B**: "rather than A, it would be
+      better to B". It is the commentator's favourite way of making a proposal:
+
+      - 「与其指责年轻人“不努力”，不如认真想一想⋯⋯」
+      - 「与其躺平，不如站起来」
+
+      The recommended option is always the one after 「不如」.
+    examples:
+      - {zh: 与其花两三年时间准备一场没有把握的考试，不如先工作。, en: "Rather than spend two or three years preparing for an exam you may not pass, it's better to work first."}
+      - {zh: 与其拿健康去换一份体面的工作，不如过一种简单而健康的生活。, en: "Rather than trade your health for a respectable job, it's better to live a simple, healthy life."}
+    exercises:
+      - id: l4-q1
+        type: multiple_choice
+        prompt: {en: "「与其在家里焦虑，不如去实习看看。」 What does the writer recommend?"}
+        options: ["doing an internship", "worrying at home", "neither"]
+        answer: 0
+        checked: [实习]
+      - id: l4-q2
+        type: word_order
+        prompt: {en: "\"Rather than criticise young people, it's better to listen to them.\""}
+        tokens: [与其, 批评年轻人，, 不如, 听听他们的声音]
+        checked: [批评, 声音]
+
+  - code: 五31
+    title: {zh: 在⋯⋯看来, en: "In someone's view: 在⋯⋯看来"}
+    structure: 在 + person + 看来，…
+    checked: [在, 看来, 中文, 考试, 实在, 太难, 很多人, 事情, 简单, 老师, 每一个, 学生, 自己, 优点, 自已, 这些, 家长, 升学, 还在, 竞争, 停止, 只要, 成功, 只有, 一种, 样子]
+    explanation: |
+      「在A看来」 says that what follows is **A's view**, not necessarily a fact or the writer's own
+      opinion. It is one of the most useful signals for "whose opinion is this?".
+
+      - 「在我看来」 = in my view;
+      - 「在很多人看来」 = in many people's view (often a view the writer is about to question);
+      - 「在这些家长看来」 = as these parents see it.
+    examples:
+      - {zh: 在很多人看来，这件事没有那么简单。, en: "In many people's view, this isn't so simple."}
+      - {zh: 在他们看来，成功不只有一种样子。, en: "As they see it, success doesn't come in only one form."}
+    exercises:
+      - id: l5-q1
+        type: multiple_choice
+        prompt: {en: "「在一些家长看来，补课越多越好。」 Does the writer necessarily agree?"}
+        options: ["No: it reports some parents' view.", "Yes: it is a fact.", "Yes: it is the writer's thesis."]
+        answer: 0
+      - id: l5-q2
+        type: word_order
+        prompt: {en: "\"In my view, both choices are reasonable.\""}
+        tokens: [在, 我, 看来，, 两种选择, 都很合理]
+        checked: [选择, 合理]
+
+  - code: 四63
+    title: {zh: 用反问句表示强调, en: "Rhetorical questions for emphasis"}
+    structure: 难道⋯⋯吗？ 谁不⋯⋯？ 哪儿⋯⋯？ 怎么会⋯⋯呢？
+    checked: [不知, 难道, 吗, 谁, 哪儿, 怎么会, 呢, 这么, 有名, 知道, 啊, 作业, 时间, 出去玩儿, 玩儿, 儿, 去哪儿, 很正常, 选择, 不再, 参加, 场, 比赛, 发现, 自己, 每天, 加班, 深夜, 换来, 领导, 一句, 大家, 都, 这样, 当, 一个人]
+    explanation: |
+      A rhetorical question (反问句) is not a real question: it makes a **strong statement**, and its
+      meaning is the **opposite** of its form.
+
+      | Question | Meaning |
+      |---|---|
+      | 「他这么有名，谁不知道啊？」 | Everyone knows him. |
+      | 「作业这么多，我哪儿有时间出去玩儿？」 | I have no time to go out. |
+      | 「难道不是很正常的吗？」 | It is perfectly normal. |
+      | 「这怎么能说是躺平呢？」 | This can't be called lying flat. |
+
+      Commentators use them to make their view sound obvious. When you take notes, turn the question
+      into a statement: that is the writer's claim.
+    examples:
+      - {zh: 他这么有名，谁不知道啊？, en: "He's so famous; who doesn't know him?"}
+      - {zh: 他选择不再参加这场比赛，难道不是很正常的吗？, en: "Isn't it perfectly normal that he chooses not to take part in this race any more?"}
+    exercises:
+      - id: l6-q1
+        type: multiple_choice
+        prompt: {en: "「学历高就一定能力强吗？」 What does the writer mean?"}
+        options: ["A high degree doesn't necessarily mean high ability.", "A high degree always means high ability.",
+                  "The writer doesn't know."]
+        answer: 0
+      - id: l6-q2
+        type: multiple_choice
+        prompt: {en: "「难道读研是唯一的出路吗？」 What does the writer mean?"}
+        options: ["A master's is not the only way forward.", "A master's is the only way forward.", "The writer is asking for advice."]
+        answer: 0
+        checked: [唯一, 出路, 读研]
+
+  - code: 四64
+    title: {zh: 用双重否定表示强调, en: "Double negatives for emphasis"}
+    structure: 没有⋯⋯不⋯⋯; 不可能不⋯⋯; 不会不⋯⋯; 不得不⋯⋯
+    checked: [没有, 不, 不可能, 不会, 不得不, 非⋯⋯不可, 孩子, 喜欢, 玩儿, 儿, 重要, 活动, 参加, 老师, 答应, 请求, 家, 唱歌, 资源, 有限, 情况, 付出, 越来越多, 努力, 不可否认, 否认, 不能不, 家长, 关心]
+    explanation: |
+      Two negatives make a **strong positive**:
+
+      | Double negative | Meaning |
+      |---|---|
+      | 「没有孩子不喜欢玩儿」 | every child likes to play |
+      | 「我不可能不参加」 | I will certainly take part |
+      | 「老师不会不答应」 | the teacher will surely agree |
+      | 「大家不得不付出更多努力」 | everyone has no choice but to work harder |
+      | 「不可否认」 | it cannot be denied = it is true |
+
+      Read carefully: one 不 more or less turns the meaning around. Count the negatives, then restate
+      the sentence positively.
+    examples:
+      - {zh: 没有孩子不喜欢玩儿。, en: "There isn't a child who doesn't like to play."}
+      - {zh: 在资源有限的情况下，大家不得不付出越来越多的努力。, en: "With limited resources, everyone has to put in more and more effort."}
+    exercises:
+      - id: l7-q1
+        type: multiple_choice
+        prompt: {en: "「这么重要的考试，他不可能不紧张。」 What does it mean?"}
+        options: ["He is certainly nervous.", "He is not nervous at all.", "He may be nervous."]
+        answer: 0
+      - id: l7-q2
+        type: multiple_choice
+        prompt: {en: "「没有一个家长不关心孩子的前途。」 What does it mean?"}
+        options: ["Every parent cares about their child's future.", "No parent cares.", "Some parents care."]
+        answer: 0
+        checked: [前途]

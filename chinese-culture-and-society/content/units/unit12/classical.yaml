@@ -1,0 +1,59 @@
+items:
+  - id: cl1
+    zh: 一个巴掌拍不响。
+    source: {zh: 俗语, en: "Proverb"}
+    modern: {zh: 只用一只手，拍不出声音来。, en: "One hand alone can't clap. (It takes two to quarrel.)"}
+    note: |
+      A common saying, used when two people argue and each blames the other: both sides must share the
+      blame. It can also mean, more positively, that nothing can be done without cooperation, which is why
+      film people like to quote it about the work of director, actors and crew.
+
+      「巴掌」 is the palm of the hand; 「拍」 is "to clap, to slap"; 「响」 is "to make a sound".
+    words:
+      - [巴掌, bāzhang, "palm (of the hand)"]
+      - [拍, pāi, "to clap"]
+      - [响, xiǎng, "to make a sound"]
+  - id: cl2
+    zh: 人生如戏，戏如人生。
+    source: {zh: 俗语, en: "Saying"}
+    modern: {zh: 人的一生就像一场戏，戏里演的也就是人的一生。, en: "Life is like a play, and a play is like life."}
+    note: |
+      A saying often quoted by actors and opera lovers, and the theme of Chen Kaige's *Farewell My
+      Concubine*, whose hero cannot tell the stage from life. 「如」 is classical for 「像」: the two halves
+      mirror each other, a favourite device in Chinese sayings.
+    words:
+      - [人生, rénshēng, "life"]
+      - [如, rú, "to be like"]
+      - [戏, xì, "play; opera"]
+  - id: cl3
+    zh: 其曲弥高，其和弥寡。
+    source: {zh: 宋玉《对楚王问》, en: "Song Yu, 'Reply to the King of Chu' (3rd century BC)"}
+    modern: {zh: 歌曲越高深，能跟着一起唱的人就越少。, en: "The loftier the song, the fewer can join in."}
+    note: |
+      The poet Song Yu tells the king that when a singer in the capital sang popular songs, thousands joined
+      in; when he sang the most refined songs, only a few dozen could follow. The idea survives in the
+      chengyu 「曲高和寡」 (qǔ gāo hè guǎ), used of art or ideas too sophisticated to be popular, and is
+      still part of every debate about art films and blockbusters.
+
+      「其」 "its"; 「曲」 "song, tune"; 「弥」 "the more"; 「和」 (hè) "to join in singing"; 「寡」 "few".
+    words:
+      - [其, qí, "its; his"]
+      - [曲, qǔ, "song; tune"]
+      - [弥, mí, "the more"]
+      - [和, hè, "to join in (singing)"]
+      - [寡, guǎ, "few"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {zh: 两个人吵架，别人说“一个巴掌拍不响”，是什么意思？}
+    options: [两个人都有错, 只有一个人有错, 他们应该一起拍手]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {zh: “曲高和寡”可以说什么样的电影？}
+    options: [艺术性很高，可是看的人不多的电影, 票房很高的大片, 很便宜的电影]
+    answer: 0
+  - id: cl-q3
+    type: true_false
+    statement: {zh: “人生如戏”里的“如”，意思是“像”。}
+    answer: true

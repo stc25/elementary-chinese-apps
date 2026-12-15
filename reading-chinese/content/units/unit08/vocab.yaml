@@ -1,0 +1,311 @@
+# Unit 8 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+# From this unit the review cards also show the traditional form.
+
+sets:
+  - id: v1
+    title: {zh: 两岸三地, en: "The mainland, Taiwan and Hong Kong"}
+    words:
+      - {word: 大陆, pinyin: dàlù, pos: n., en: "mainland (China); continent",
+         example: {zh: 他是从大陆来台湾读书的学生。, en: "He is a student from the mainland studying in Taiwan."}}
+      - {word: 内地, pinyin: nèidì, pos: n., en: "the mainland (term used in Hong Kong and Macao); inland",
+         example: {zh: 很多香港人周末去内地买东西。, en: "Many Hong Kong people go shopping on the mainland at weekends."}}
+      - {word: 两岸, pinyin: liǎng'àn, pos: n., en: "both sides (of the Taiwan Strait); both banks",
+         example: {zh: 两岸的学生常常一起参加比赛。, en: "Students from both sides often take part in competitions together."}}
+      - {word: 本地, pinyin: běndì, pos: n., en: "local, this place",
+         example: {zh: 这家餐厅很受本地人欢迎。, en: "This restaurant is popular with locals."}, checked: [餐厅]}
+      - {word: 海外, pinyin: hǎiwài, pos: n., en: "overseas",
+         example: {zh: 她在海外生活了二十年。, en: "She lived overseas for twenty years."}}
+      - {word: 华语, pinyin: Huáyǔ, pos: n., en: "Chinese (the language, esp. outside China)",
+         example: {zh: 新加坡人也说华语。, en: "Singaporeans also speak Chinese."}, checked: [新加坡]}
+      - {word: 同胞, pinyin: tóngbāo, pos: n., en: "compatriot, fellow countryman",
+         example: {zh: 很多海外同胞回来过春节。, en: "Many overseas compatriots come back for the Spring Festival."}}
+      - {word: 方言, pinyin: fāngyán, pos: n., en: "dialect, regional language",
+         example: {zh: 香港人的方言是粤语。, en: "The local language of Hong Kong is Cantonese."}}
+      - {word: 往来, pinyin: wǎnglái, pos: "v./n.", en: "to come and go; contact, exchanges",
+         example: {zh: 两个城市之间的往来越来越多。, en: "There are more and more exchanges between the two cities."}, checked: [之间]}
+      - {word: 都市, pinyin: dūshì, pos: n., en: "city, metropolis",
+         example: {zh: 香港是一个国际大都市。, en: "Hong Kong is an international metropolis."}, checked: [大都]}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [大陆, "the mainland"]
+          - [两岸, "both sides (of the Strait)"]
+          - [海外, "overseas"]
+          - [华语, "Chinese (language)"]
+          - [方言, "dialect"]
+          - [都市, "metropolis"]
+      - id: v1-q2
+        type: multiple_choice
+        prompt: {en: "Which word for the mainland is typical of Hong Kong usage?"}
+        options: [内地, 大陆, 海外]
+        answer: 0
+
+  - id: v2
+    title: {zh: 文字, en: "Writing systems"}
+    words:
+      - {word: 传统, pinyin: chuántǒng, pos: "n./adj.", en: "tradition; traditional",
+         example: {zh: 这是一个很传统的节日。, en: "This is a very traditional festival."}}
+      - {word: 识字, pinyin: shízì, pos: v., en: "to be literate, to learn to read",
+         example: {zh: 孩子在小学里学习识字。, en: "Children learn to read at primary school."}}
+      - {word: 印刷, pinyin: yìnshuā, pos: "v./n.", en: "to print; printing",
+         example: {zh: 这本书是在香港印刷的。, en: "This book was printed in Hong Kong."}}
+      - {word: 字母, pinyin: zìmǔ, pos: n., en: "letter (of an alphabet)",
+         example: {zh: 英文有二十六个字母。, en: "English has twenty-six letters."}}
+      - {word: 用法, pinyin: yòngfǎ, pos: n., en: "usage, how something is used",
+         example: {zh: 这个词在台湾的用法不一样。, en: "This word is used differently in Taiwan."}}
+      - {word: 地道, pinyin: dìdao, pos: adj., en: "authentic, genuine",
+         example: {zh: 他的中文说得很地道。, en: "His Chinese is very idiomatic."}}
+      - {word: 统一, pinyin: tǒngyī, pos: "v./adj.", en: "to unify, to standardise; unified",
+         example: {zh: 秦朝统一了文字。, en: "The Qin dynasty standardised the script."}}
+      - {word: 正规, pinyin: zhèngguī, pos: adj., en: "regular, standard, formal",
+         example: {zh: 这是一所正规的大学。, en: "This is a properly accredited university."}}
+      - {word: 通用, pinyin: tōngyòng, pos: adj., en: "in general use, common",
+         example: {zh: 简体字在大陆和新加坡通用。, en: "Simplified characters are used in the mainland and Singapore."}, checked: [新加坡]}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [识字, "to be literate"]
+          - [印刷, "printing"]
+          - [字母, "letter of an alphabet"]
+          - [用法, "usage"]
+          - [地道, "authentic"]
+          - [通用, "in general use"]
+
+  - id: v3
+    title: {zh: 比较和转换, en: "Comparing and converting"}
+    words:
+      - {word: 转换, pinyin: zhuǎnhuàn, pos: v., en: "to convert, to switch",
+         example: {zh: 这个软件可以把简体字转换成繁体字。, en: "This software can convert simplified characters to traditional."}}
+      - {word: 区分, pinyin: qūfēn, pos: v., en: "to distinguish, to differentiate",
+         example: {zh: 你能区分这两个字吗？, en: "Can you tell these two characters apart?"}}
+      - {word: 对应, pinyin: duìyìng, pos: v., en: "to correspond (to)",
+         example: {zh: 一个简体字有时对应两个繁体字。, en: "One simplified character sometimes corresponds to two traditional ones."}}
+      - {word: 相应, pinyin: xiāngyìng, pos: adj., en: "corresponding, relevant",
+         example: {zh: 规定变了，做法也要相应地改变。, en: "The rules have changed, so practice must change accordingly."}, checked: [规定, 做法]}
+      - {word: 一致, pinyin: yízhì, pos: adj., en: "identical, consistent, in agreement",
+         example: {zh: 两个版本的内容基本一致。, en: "The two versions are basically the same in content."}, checked: [版本, 内容, 基本]}
+      - {word: 差别, pinyin: chābié, pos: n., en: "difference",
+         example: {zh: 两岸的用法有一些差别。, en: "Usage on the two sides differs a little."}}
+      - {word: 混乱, pinyin: hùnluàn, pos: "adj./n.", en: "confused, chaotic; confusion",
+         example: {zh: 转换的时候，有些字会出现混乱。, en: "Some characters get mixed up in conversion."}}
+      - {word: 误解, pinyin: wùjiě, pos: "v./n.", en: "to misunderstand; misunderstanding",
+         example: {zh: 同一个词，意思不同，容易引起误解。, en: "The same word with different meanings easily causes misunderstandings."}, checked: [同一]}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [转换, "to convert"]
+          - [区分, "to distinguish"]
+          - [对应, "to correspond"]
+          - [一致, "consistent"]
+          - [差别, "difference"]
+          - [误解, "misunderstanding"]
+
+  - id: v4
+    title: {zh: 城市生活和节日, en: "City life and festivals"}
+    words:
+      - {word: 便利, pinyin: biànlì, pos: adj., en: "convenient",
+         example: {zh: 这里交通很便利。, en: "Transport here is very convenient."}}
+      - {word: 街头, pinyin: jiētóu, pos: n., en: "street, street corner",
+         example: {zh: 街头有很多卖小吃的。, en: "There are lots of snack sellers in the street."}}
+      - {word: 夜间, pinyin: yèjiān, pos: n., en: "at night, night-time",
+         example: {zh: 地铁夜间不开。, en: "The underground doesn't run at night."}}
+      - {word: 观光, pinyin: guānguāng, pos: v., en: "to go sightseeing, tourism",
+         example: {zh: 很多游客来台北观光。, en: "Many tourists come to Taipei to sightsee."}}
+      - {word: 游人, pinyin: yóurén, pos: n., en: "visitors, sightseers",
+         example: {zh: 周末公园里游人很多。, en: "The park is full of visitors at weekends."}}
+      - {word: 小吃, pinyin: xiǎochī, pos: n., en: "snack, local street food",
+         example: {zh: 台湾的小吃很有名。, en: "Taiwan's street food is famous."}}
+      - {word: 餐饮, pinyin: cānyǐn, pos: n., en: "food and drink, catering",
+         example: {zh: 他在一家餐饮公司工作。, en: "He works for a catering company."}}
+      - {word: 节假日, pinyin: jiéjiàrì, pos: n., en: "public holidays",
+         example: {zh: 节假日的时候，景点人特别多。, en: "Sights are especially crowded on public holidays."}}
+      - {word: 元旦, pinyin: Yuándàn, pos: n., en: "New Year's Day",
+         example: {zh: 元旦是一月一日。, en: "New Year's Day is 1 January."}}
+      - {word: 除夕, pinyin: chúxī, pos: n., en: "New Year's Eve (lunar)",
+         example: {zh: 除夕晚上，一家人一起吃年夜饭。, en: "On New Year's Eve, the family eats the reunion dinner together."}, checked: [年夜饭, 一家人]}
+      - {word: 端午节, pinyin: Duānwǔ Jié, pos: n., en: "the Dragon Boat Festival",
+         example: {zh: 端午节要吃粽子。, en: "People eat zongzi at the Dragon Boat Festival."}, checked: [粽子]}
+      - {word: 中秋节, pinyin: Zhōngqiū Jié, pos: n., en: "the Mid-Autumn Festival",
+         example: {zh: 中秋节晚上大家一起看月亮。, en: "On the night of the Mid-Autumn Festival people look at the moon together."}}
+      - {word: 风俗, pinyin: fēngsú, pos: n., en: "custom",
+         example: {zh: 每个地方的风俗都不太一样。, en: "Every place has slightly different customs."}}
+      - {word: 教堂, pinyin: jiàotáng, pos: n., en: "church",
+         example: {zh: 这座教堂已经有一百多年了。, en: "This church is more than a hundred years old."}, checked: [多年]}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [便利, "convenient"]
+          - [观光, "sightseeing"]
+          - [小吃, "street food"]
+          - [节假日, "public holidays"]
+          - [除夕, "New Year's Eve"]
+          - [风俗, "custom"]
+      - id: v4-q2
+        type: sentence_order
+        prompt: {en: "Put the festivals in calendar order, from the start of the year."}
+        sentences: [元旦, 端午节, 中秋节]
+
+  - id: v5
+    title: {zh: 上大学, en: "Going to university"}
+    words:
+      - {word: 教育部, pinyin: Jiàoyùbù, pos: n., en: "Ministry of Education",
+         example: {zh: 教育部发布了新的规定。, en: "The Ministry of Education has issued new rules."}, checked: [发布, 规定]}
+      - {word: 招生, pinyin: zhāoshēng, pos: v., en: "to enrol students, to recruit (students); admissions",
+         example: {zh: 这所大学今年招生三千人。, en: "The university is admitting three thousand students this year."}}
+      - {word: 报考, pinyin: bàokǎo, pos: v., en: "to apply (to sit an entrance exam)",
+         example: {zh: 她报考了台湾的大学。, en: "She applied to universities in Taiwan."}}
+      - {word: 入学, pinyin: rùxué, pos: v., en: "to enter a school, to enrol",
+         example: {zh: 新生九月入学。, en: "New students start in September."}, checked: [新生]}
+      - {word: 毕业生, pinyin: bìyèshēng, pos: n., en: "graduate",
+         example: {zh: 今年的毕业生比去年多。, en: "There are more graduates this year than last."}}
+      - {word: 研究生, pinyin: yánjiūshēng, pos: n., en: "postgraduate student",
+         example: {zh: 他是历史系的研究生。, en: "He is a postgraduate in the history department."}, checked: [历史]}
+      - {word: 研究所, pinyin: yánjiūsuǒ, pos: n., en: "research institute; (in Taiwan) graduate school",
+         example: {zh: 在台湾，“读研究所”就是读研究生。, en: "In Taiwan, 'studying at a 研究所' means doing a postgraduate degree."}}
+      - {word: 学分, pinyin: xuéfēn, pos: n., en: "(course) credit",
+         example: {zh: 这门课有三个学分。, en: "This course is worth three credits."}, checked: [门]}
+      - {word: 必修, pinyin: bìxiū, pos: adj., en: "compulsory (course)",
+         example: {zh: 这是一门必修课。, en: "This is a compulsory course."}, checked: [门]}
+      - {word: 选修, pinyin: xuǎnxiū, pos: v., en: "to take as an elective",
+         example: {zh: 我选修了一门日语课。, en: "I took a Japanese course as an elective."}, checked: [门, 日语]}
+      - {word: 宿舍, pinyin: sùshè, pos: n., en: "dormitory, hall of residence",
+         example: {zh: 学校的宿舍不够，很多学生在外面租房。, en: "There aren't enough rooms in halls, so many students rent outside."}, checked: [租房]}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [招生, "admissions"]
+          - [报考, "to apply (for an exam)"]
+          - [学分, "credit"]
+          - [必修, "compulsory"]
+          - [选修, "to take as an elective"]
+          - [宿舍, "hall of residence"]
+      - id: v5-q2
+        type: multiple_choice
+        prompt: {en: "In a Taiwan text, 「她在讀研究所」 means …"}
+        options: ["she is a postgraduate student", "she works in a research institute", "she is visiting a lab"]
+        answer: 0
+        checked: [讀]
+
+  - id: v6
+    title: {zh: 社会, en: "Society"}
+    words:
+      - {word: 选举, pinyin: xuǎnjǔ, pos: "v./n.", en: "to elect; election",
+         example: {zh: 学生会每年选举一次。, en: "The students' union holds elections every year."}, checked: [学生会]}
+      - {word: 投票, pinyin: tóupiào, pos: v., en: "to vote",
+         example: {zh: 大家投票决定去哪儿旅游。, en: "Everyone voted on where to go for the trip."}}
+      - {word: 政党, pinyin: zhèngdǎng, pos: n., en: "political party",
+         example: {zh: 英国有好几个大的政党。, en: "Britain has several large political parties."}}
+      - {word: 恢复, pinyin: huīfù, pos: v., en: "to recover, to restore, to resume",
+         example: {zh: 台风过去以后，地铁恢复了运行。, en: "After the typhoon passed, the metro resumed running."}, checked: [台风, 运行]}
+      - {word: 分裂, pinyin: fēnliè, pos: v., en: "to split, to divide",
+         example: {zh: 细胞通过分裂变成两个。, en: "A cell becomes two by dividing."}, checked: [通过]}
+    exercises:
+      - id: v6-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [选举, "election"]
+          - [投票, "to vote"]
+          - [政党, "political party"]
+          - [恢复, "to resume"]
+          - [分裂, "to split"]
+
+theme:
+  - {word: 繁体字, pinyin: fántǐzì, en: "traditional characters"}
+  - {word: 简体字, pinyin: jiǎntǐzì, en: "simplified characters"}
+  - {word: 正体字, pinyin: zhèngtǐzì, en: "standard (traditional) characters (Taiwan term)"}
+  - {word: 简化字, pinyin: jiǎnhuàzì, en: "simplified characters (official term)"}
+  - {word: 部首, pinyin: bùshǒu, en: "radical (for dictionary look-up)"}
+  - {word: 偏旁, pinyin: piānpáng, en: "character component"}
+  - {word: 笔画, pinyin: bǐhuà, en: "stroke (of a character)"}
+  - {word: 字形, pinyin: zìxíng, en: "character form"}
+  - {word: 异体字, pinyin: yìtǐzì, en: "variant character"}
+  - {word: 字体, pinyin: zìtǐ, en: "script, typeface"}
+  - {word: 资讯, pinyin: zīxùn, en: "information (Taiwan, Hong Kong)", text: r4}
+  - {word: 影音, pinyin: yǐngyīn, en: "audio-visual; video (Taiwan)", text: r4}
+  - {word: 网路, pinyin: wǎnglù, en: "internet (Taiwan)", text: r4}
+  - {word: 软体, pinyin: ruǎntǐ, en: "software (Taiwan)", text: r4}
+  - {word: 硬体, pinyin: yìngtǐ, en: "hardware (Taiwan)", text: r1}
+  - {word: 捷运, pinyin: jiéyùn, en: "metro (Taiwan)", text: r1}
+  - {word: 机车, pinyin: jīchē, en: "motor scooter (Taiwan)", text: r1}
+  - {word: 计程车, pinyin: jìchéngchē, en: "taxi (Taiwan)", text: r1}
+  - {word: 便利商店, pinyin: biànlì shāngdiàn, en: "convenience store (Taiwan)", text: r1}
+  - {word: 便当, pinyin: biàndāng, en: "lunch box (Taiwan)", text: r1}
+  - {word: 国语, pinyin: Guóyǔ, en: "Mandarin (Taiwan term)", text: r1}
+  - {word: 港铁, pinyin: Gǎngtiě, en: "MTR (Hong Kong metro)", text: r2}
+  - {word: 的士, pinyin: díshì, en: "taxi (Hong Kong)", text: r2}
+  - {word: 粤语, pinyin: Yuèyǔ, en: "Cantonese", text: e2}
+  - {word: 夜市, pinyin: yèshì, en: "night market", text: e1}
+  - {word: 华人, pinyin: Huárén, en: "ethnic Chinese (people)"}
+  - {word: 闽南语, pinyin: Mǐnnányǔ, en: "Southern Min (Taiwanese)"}
+  - {word: 注音, pinyin: zhùyīn, en: "phonetic notation (Zhuyin, used in Taiwan)"}
+  - {word: 发音, pinyin: fāyīn, en: "pronunciation"}
+  - {word: 两岸三地, pinyin: liǎng'àn sāndì, en: "mainland China, Taiwan and Hong Kong"}
+
+word_building:
+  intro: |
+    Three characters are at the heart of modern technology words, and each has a different traditional
+    form: 「机」 (機), 「网」 (網) and 「电」 (電). Taiwan, Hong Kong and the mainland sometimes build
+    different words from them.
+  morphemes:
+    - morpheme: 机
+      pinyin: jī
+      meaning: "machine; opportunity (traditional 機)"
+      explanation: |
+        「机」 (機) is a machine: 「手机」 (手機), 「飞机」 (飛機), 「电脑」 is also 「计算机」. In Taiwan
+        「机车」 (機車) is a motor scooter, not a locomotive.
+      examples:
+        - [手机, shǒujī, "mobile phone (手機)"]
+        - [机场, jīchǎng, "airport (機場)"]
+        - [机器, jīqì, "machine (機器)"]
+        - [机车, jīchē, "motor scooter in Taiwan (機車)"]
+        - [机会, jīhuì, "opportunity (機會)"]
+    - morpheme: 网
+      pinyin: wǎng
+      meaning: "net, network, the internet (traditional 網)"
+      explanation: |
+        「网」 (網) is a net or network, and so the internet: 「上网」 (上網). The mainland says 「网络」,
+        Taiwan 「網路」, Hong Kong 「網絡」.
+      examples:
+        - [上网, shàngwǎng, "to go online (上網)"]
+        - [网站, wǎngzhàn, "website (網站)"]
+        - [网友, wǎngyǒu, "internet user (網友)"]
+        - [网购, wǎnggòu, "online shopping (網購)"]
+        - [网路, wǎnglù, "the internet, in Taiwan (網路)"]
+    - morpheme: 电
+      pinyin: diàn
+      meaning: "electricity, electric (traditional 電)"
+      explanation: |
+        「电」 (電) is electricity: 「电脑」 (電腦), 「电话」 (電話), 「电影」 (電影). Its simplified form
+        just drops the rain radical 「雨」 from the top.
+      examples:
+        - [电脑, diànnǎo, "computer (電腦)"]
+        - [电影, diànyǐng, "film (電影)"]
+        - [电子, diànzǐ, "electronic (電子)"]
+        - [电梯, diàntī, "lift (電梯)"]
+        - [电池, diànchí, "battery (電池)"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "What is 「電視」 in simplified characters?"}
+      options: [电视, 电话, 电脑]
+      answer: 0
+    - id: wb-q2
+      type: matching
+      prompt: {en: "Match the traditional words with their meanings."}
+      pairs:
+        - [網站, "website"]
+        - [機場, "airport"]
+        - [電腦, "computer"]
+        - [機會, "opportunity"]
+      checked: [網站, 機場, 電腦, 機會]

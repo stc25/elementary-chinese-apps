@@ -1,0 +1,110 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 饭桌上, en: "At the dinner table"}
+    lines:
+      - {speaker: chen, zh: 来来来，菜都上齐了，大家别客气！莫老师，你尝尝这个东坡肉，这是杭州的名菜。}
+      - {speaker: alex, zh: 谢谢陈老师。嗯，真好吃！一点儿也不腻。}
+      - {speaker: linxiao, zh: 东坡肉跟苏东坡有关系。听说他在杭州做官的时候，老百姓送他猪肉，他就做成了这个菜。}
+      - {speaker: xiaozhang, zh: 我不吃肉，不过这个香菇豆腐也特别好吃。}
+      - {speaker: chen, zh: 小张，素菜不够的话，再点一个。今天不管点什么，都是我请客。}
+      - {speaker: chen, zh: 我来敬大家一杯。这一个月大家辛苦了！也祝贺莫老师的访谈做得这么顺利！}
+      - {speaker: alex, zh: 谢谢陈老师！其实都是大家帮的忙，特别是林晓。我也敬陈老师一杯，我喝茶，您随意。}
+      - {speaker: chen, zh: 好好好！莫老师，你的中文进步真快，连杭州话都听得懂一点了吧？}
+      - {speaker: alex, zh: 不敢当，杭州话我一句也听不懂！}
+      - {speaker: xiaozhang, zh: 莫老师太谦虚了。上次周大爷说了半个小时，您都听懂了。}
+      - {speaker: chen, zh: 对了，莫老师，中秋节的时候你刚来，我们都没陪你过节。春节你一定要来我家吃团圆饭。}
+      - {speaker: alex, zh: 那太好了！不过春节我可能要回英国。}
+      - {speaker: chen, zh: 没关系，无论你什么时候回来，我们家都欢迎你。}
+    glosses:
+      - [齐, qí, all (served)]
+      - [名菜, míngcài, famous dish]
+      - [腻, nì, greasy; too rich]
+      - [关系, guānxi, connection]
+      - [做官, zuò guān, to serve as an official]
+      - [老百姓, lǎobǎixìng, ordinary people]
+      - [猪肉, zhūròu, pork]
+      - [香菇, xiānggū, shiitake mushroom]
+      - [敬, jìng, to toast (someone)]
+      - [辛苦, xīnkǔ, to work hard]
+      - [顺利, shùnlì, smooth; successful]
+      - [进步, jìnbù, progress]
+      - [杭州话, Hángzhōuhuà, Hangzhou dialect]
+    checked: [嗯]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "What does Alex say about the Dongpo pork?"}
+        options: [很好吃，一点儿也不腻, 太咸了, 有点辣]
+        answer: 0
+      - id: l1-q2
+        type: true_false
+        statement: {zh: 小张不吃肉。}
+        answer: true
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "What is Prof. Chen's toast for?"}
+        options: [感谢大家的辛苦，祝贺访谈顺利, 祝大家中秋节快乐, 欢迎小张参加课题组]
+        answer: 0
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "What does Alex drink when she toasts Prof. Chen?"}
+        options: [茶, 白酒, 葡萄酒]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "How does Alex respond to the compliment on her Chinese?"}
+        options: [她说不敢当, 她说谢谢, 她说她会说杭州话]
+        answer: 0
+      - id: l1-q6
+        type: true_false
+        statement: {zh: Alex一定会去陈教授家过春节。}
+        answer: false
+        explanation: {en: "She may go back to Britain for Spring Festival (春节我可能要回英国)."}
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 谁买单？, en: "Who pays?"}
+    lines:
+      - {speaker: lena, zh: 听说昨天陈老师请你们吃饭了？怎么样？}
+      - {speaker: alex, zh: 菜特别好吃！不过我做错了一件事：吃完饭我去买单，结果陈老师早就付过了。}
+      - {speaker: lena, zh: 哈哈，在中国，一般谁请客谁买单。人家陈老师是主人，你去买单，他多没面子啊！}
+      - {speaker: alex, zh: 那下次我想请大家吃饭，怎么办？}
+      - {speaker: lena, zh: 你可以先说好，是为了感谢大家，这次你请客。跟同学一起的时候，也可以AA制，现在很多年轻人都AA制。}
+      - {speaker: alex, zh: 还有，林晓说周六想请我去爬山，可是我要写报告，不知道怎么拒绝。}
+      - {speaker: lena, zh: 别直接说“不去”。先谢谢他，说明原因，再建议别的时间。比如：“谢谢你想着我！可是这个周六我恐怕去不了，下个周末怎么样？”}
+      - {speaker: alex, zh: 明白了。中国人说“不”的时候真讲究！}
+      - {speaker: lena, zh: 其实英国人不也一样吗？}
+    glosses:
+      - [结果, jiéguǒ, as it turned out]
+      - [主人, zhǔrén, host]
+      - [爬山, páshān, to go hiking; climb a hill]
+      - [原因, yuányīn, reason]
+      - [想着, xiǎngzhe, to think of]
+    checked: [哈哈, 多年]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "What did Alex do wrong?"}
+        options: [她想去买单, 她喝了白酒, 她没有敬酒]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 莉娜说，在中国，一般谁请客谁买单。}
+        answer: true
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "How can Alex treat everyone next time, according to Lena?"}
+        options: [先说好这次是她请客, 吃完饭马上去买单, 请陈老师先付钱]
+        answer: 0
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "Why does Alex want to decline Lin Xiao's invitation?"}
+        options: [她要写报告, 她不喜欢爬山, 她要回英国]
+        answer: 0
+      - id: l2-q5
+        type: sentence_order
+        prompt: {en: "Put Lena's advice for declining in order."}
+        sentences: [先谢谢他, 说明原因, 建议别的时间]

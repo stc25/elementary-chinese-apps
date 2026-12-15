@@ -1,0 +1,269 @@
+# Story cast and fixed TTS voices.
+#
+# Each character keeps the same voice in every unit. Audio is generated in advance with the separate
+# ZH_reader utility (edge-tts) and committed as MP3s. Recordings may replace it later.
+#
+# edge-tts has only 2 standard Mainland female voices and 4 male ones (one of them a child's voice,
+# 云夏, which we don't use). So some voices are shared by characters who rarely appear together,
+# and are told apart with `pitch` and `rate`.
+#   rate:  percent, e.g. -10 (ZH_reader supports this already)
+#   pitch: Hz, e.g. -8 (edge-tts supports it; ZH_reader needs a small extension to pass it on)
+# The `avoid_with` lists name characters a shared voice must never appear alongside in one recording.
+# The audio build script will check this.
+
+characters:
+  alex:
+    name_zh: 莫安
+    pinyin: Mò Ān
+    name_en: Dr Alex Morgan
+    role: Cambridge postdoc in urban studies; the protagonist
+    gender: female
+    age: early 30s
+    register: polite, improving over the course
+    voice: zh-CN-XiaoyiNeural
+    avoid_with: [feng]
+
+  chen:
+    name_zh: 陈立华
+    pinyin: Chén Lìhuá
+    name_en: Prof. Chen Lihua
+    role: Host professor, urban planning, Grand Canal University (运河大学)
+    gender: male
+    age: late 50s
+    register: formal, supportive
+    voice: zh-CN-YunyangNeural
+    rate: -5
+    avoid_with: [ma, guide]
+
+  linxiao:
+    name_zh: 林晓
+    pinyin: Lín Xiǎo
+    name_en: Lin Xiao
+    role: PhD student on the project; Alex's friend and guide
+    gender: male
+    age: late 20s
+    register: informal, friendly
+    voice: zh-CN-YunxiNeural
+    avoid_with: [xiaoyang, zheng]
+
+  lena:
+    name_zh: 莉娜
+    pinyin: Lìnà
+    name_en: Dr Lena Hoffmann
+    role: German postdoc at the same institute
+    gender: female
+    age: early 30s
+    register: informal; fluent non-native speaker
+    voice: zh-CN-XiaoxiaoNeural
+    avoid_with: [zhao, wang, xiaozhang, he, fang]
+
+  zhou:
+    name_zh: 周大爷
+    pinyin: Zhōu dàye
+    name_en: Old Mr Zhou
+    role: Retired resident of 运北小区 for 40 years
+    gender: male
+    age: mid 70s
+    register: colloquial, warm; a little Hangzhou flavour (in the text, not the accent)
+    voice: zh-CN-YunjianNeural
+    rate: -15
+    pitch: -10
+    avoid_with: [liu, clerk, driver, doctor]
+
+  liu:
+    name_zh: 刘科长
+    pinyin: Liú kēzhǎng
+    name_en: Section Chief Liu
+    role: District housing and planning officer
+    gender: male
+    age: mid 40s
+    register: official, measured
+    voice: zh-CN-YunjianNeural
+    avoid_with: [zhou, clerk, driver, doctor]
+
+  sun:
+    name_zh: 孙先生
+    pinyin: Sūn xiānsheng
+    name_en: Mr Sun
+    role: Alex's landlord
+    gender: male
+    age: 50s
+    register: colloquial, businesslike
+    voice: zh-CN-YunyangNeural
+    rate: +5
+    pitch: -6
+    avoid_with: [chen, ma, guide]
+
+  zhao:
+    name_zh: 赵老师
+    pinyin: Zhào lǎoshī
+    name_en: Ms Zhao
+    role: International office administrator
+    gender: female
+    age: 40s
+    register: polite, procedural
+    voice: zh-CN-XiaoxiaoNeural
+    rate: -5
+    pitch: -6
+    avoid_with: [lena, wang, xiaozhang, he, fang]
+
+  clerk:
+    name_zh: 工作人员
+    pinyin: gōngzuò rényuán
+    name_en: Bank clerk
+    role: Counter clerk at a bank near the university (minor character)
+    gender: male
+    age: 30s
+    register: polite, standard service language (您)
+    voice: zh-CN-YunjianNeural
+    rate: +5
+    pitch: +4
+    avoid_with: [zhou, liu, driver, doctor]
+
+  wang:
+    name_zh: 王阿姨
+    pinyin: Wáng āyí
+    name_en: Auntie Wang
+    role: Alex's next-door neighbour, a retired primary-school teacher (minor character)
+    gender: female
+    age: 60s
+    register: colloquial, chatty, kind
+    voice: zh-CN-XiaoxiaoNeural
+    rate: -10
+    pitch: -12
+    avoid_with: [lena, zhao, xiaozhang, he, fang]
+
+  xiaozhang:
+    name_zh: 小张
+    pinyin: Xiǎo Zhāng
+    name_en: Xiao Zhang
+    role: Master's student on the project; handles the survey data (minor character, from Unit 5)
+    gender: female
+    age: early 20s
+    register: polite to the professor, quick and a little shy
+    voice: zh-CN-XiaoxiaoNeural
+    rate: +8
+    pitch: +8
+    avoid_with: [lena, zhao, wang, he, fang]
+
+  driver:
+    name_zh: 司机师傅
+    pinyin: sījī shīfu
+    name_en: Ride-hailing driver
+    role: Driver of a ride-hailing car, born and raised in Hangzhou (minor character, from Unit 6)
+    gender: male
+    age: late 40s
+    register: colloquial, chatty, proud of his city
+    voice: zh-CN-YunjianNeural
+    rate: +5
+    pitch: -4
+    avoid_with: [zhou, liu, clerk, doctor]
+
+  he:
+    name_zh: 何主任
+    pinyin: Hé zhǔrèn
+    name_en: Director He
+    role: Director of the 运北 residents' committee (居委会主任), in her fifties (minor character, from Unit 7)
+    gender: female
+    age: mid 50s
+    register: warm, brisk, practical; used to dealing with officials and residents
+    voice: zh-CN-XiaoxiaoNeural
+    rate: +5
+    pitch: -3
+    avoid_with: [lena, zhao, wang, xiaozhang, fang]
+
+  doctor:
+    name_zh: 医生
+    pinyin: yīshēng
+    name_en: Doctor
+    role: Doctor in the outpatient internal medicine department of a Hangzhou hospital (minor character, from Unit 9)
+    gender: male
+    age: 40s
+    register: calm, quick, professional; short questions
+    voice: zh-CN-YunjianNeural
+    rate: -5
+    pitch: +8
+    avoid_with: [zhou, liu, clerk, driver]
+
+  ma:
+    name_zh: 马师傅
+    pinyin: Mǎ shīfu
+    name_en: Master Ma
+    role: Ground-floor resident of Building 3, Yunbei estate; retired bus driver, opposes the lift plan (minor character, Unit 10)
+    gender: male
+    age: mid 60s
+    register: blunt, plain-spoken, a bit gruff but fair
+    voice: zh-CN-YunyangNeural
+    rate: +3
+    pitch: -10
+    avoid_with: [chen, sun, guide]
+
+  feng:
+    name_zh: 冯阿姨
+    pinyin: Féng āyí
+    name_en: Auntie Feng
+    role: First-floor (二楼) resident of Building 3, Yunbei estate; worried about cost and fairness (minor character, Unit 10)
+    gender: female
+    age: about 60
+    register: careful, polite, worried about money
+    voice: zh-CN-XiaoyiNeural
+    rate: -5
+    pitch: -10
+    avoid_with: [alex]
+
+  xiaoyang:
+    name_zh: 小杨
+    pinyin: Xiǎo Yáng
+    name_en: Xiao Yang
+    role: Young tenant on the sixth floor of Building 3, Yunbei estate (minor character, Unit 10)
+    gender: male
+    age: late 20s
+    register: quick, informal, practical
+    voice: zh-CN-YunxiNeural
+    rate: +8
+    pitch: +4
+    avoid_with: [linxiao, zheng]
+
+  guide:
+    name_zh: 导游
+    pinyin: dǎoyóu
+    name_en: Tour guide
+    role: Tour guide in Wuzhen (minor character, Unit 11)
+    gender: male
+    age: 30s
+    register: lively, practised, a little theatrical; tells stories
+    voice: zh-CN-YunyangNeural
+    rate: +5
+    pitch: +6
+    avoid_with: [chen, sun, ma]
+
+  zheng:
+    name_zh: 郑局长
+    pinyin: Zhèng júzhǎng
+    name_en: Director Zheng
+    role: Director of the Canal District Housing and Urban-Rural Development Bureau (minor character, Unit 13)
+    gender: male
+    age: mid 50s
+    register: senior, unhurried, courteous; speaks in general terms and makes the final decisions
+    voice: zh-CN-YunxiNeural
+    rate: -8
+    pitch: -10
+    avoid_with: [linxiao, xiaoyang]
+
+  fang:
+    name_zh: 方工
+    pinyin: Fāng gōng
+    name_en: Engineer Fang
+    role: Urban planner at a Hangzhou planning and design institute, adviser to the district (minor character, Unit 13)
+    gender: female
+    age: late 30s
+    register: friendly, practical, professional
+    voice: zh-CN-XiaoxiaoNeural
+    rate: +3
+    pitch: +3
+    avoid_with: [lena, zhao, wang, xiaozhang, he]
+
+  narrator:
+    role: Story narration and task instructions read aloud
+    voice: zh-CN-XiaoxiaoNeural
+    rate: -10

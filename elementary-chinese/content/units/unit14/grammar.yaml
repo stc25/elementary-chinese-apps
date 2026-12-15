@@ -1,0 +1,310 @@
+points:
+  - code: 五49
+    title: {zh: 除非……，否则/不然……, en: "除非……，否则……: unless …, otherwise …"}
+    structure: 除非 + the only condition，否则 / 不然 + what happens if it isn't met
+    explanation: |
+      「除非」 gives the **only condition** that will avoid a (usually bad) result. The second clause, with
+      「否则」 or 「不然」, says what happens **if the condition is not met**:
+
+      - 「除非大家都按时完成，否则四月底交不了。」 (Unless everyone finishes on time, we won't make the
+        end of April.)
+      - 「除非发表一篇第一作者的论文，否则毕不了业。」
+
+      「不然」 is more colloquial than 「否则」.
+    examples:
+      - {zh: 除非大家都按时完成，否则四月底交不了。, en: "Unless everyone finishes on time, we won't make the end of April."}
+      - {zh: 除非数据都检查过，不然不能投稿。, en: "We can't submit unless all the data has been checked."}
+    exercises:
+      - id: g-五49-p1
+        type: gap_fill
+        text: "{1}大家都按时完成，{2}四月底交不了。"
+        answers: {1: [除非], 2: [否则, 不然]}
+        word_bank: [除非, 否则, 一旦, 以便]
+      - id: g-五49-p2
+        type: multiple_choice
+        prompt: {en: "What does 除非你明天交，否则就来不及了 mean?"}
+        options: ["If you don't hand it in tomorrow, it'll be too late.", "Even if you hand it in tomorrow, it'll be too late.", "You don't need to hand it in tomorrow."]
+        answer: 0
+
+  - code: 五48
+    title: {zh: 除非……，才……, en: "除非……，才……: only if …"}
+    structure: 除非 + condition，(subject) 才 + result
+    explanation: |
+      With 「才」, 「除非」 says what is **needed for** a result: *only if … will …*.
+
+      - 「除非审稿人同意，论文才能发表。」 (Only if the reviewers agree can the paper be published.)
+
+      It means the same as 「只有……才……」 but sounds more emphatic. Compare 五49: 「除非……否则」 says what
+      happens if the condition is **not** met; 「除非……才」 says what happens if it **is** met.
+    examples:
+      - {zh: 除非审稿人同意，论文才能发表。, en: "Only if the reviewers agree can the paper be published."}
+      - {zh: 除非你亲自去说，林晓才会明白。, en: "Lin Xiao will only understand if you go and tell him yourself."}
+    exercises:
+      - id: g-五48-p1
+        type: gap_fill
+        text: "{1}两位审稿人都同意，论文{2}能发表。"
+        answers: {1: [除非, 只有], 2: [才]}
+        word_bank: [除非, 才, 否则, 就]
+      - id: g-五48-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence has the same meaning as 除非你去，他才会来?"}
+        options: [只有你去，他才会来。, 你去了，他也不来。, 不管你去不去，他都来。]
+        answer: 0
+
+  - code: 四50
+    title: {zh: ……，否则……, en: "……，否则……: otherwise"}
+    structure: what must be done，否则 + consequence
+    explanation: |
+      「否则」 on its own means *otherwise, or else*. The first clause says what **must** be done; the
+      second gives the consequence if it isn't:
+
+      - 「今天一定要把数据检查完，否则明天不能投稿。」
+
+      The first clause often contains 「要」, 「得」, 「必须」 or 「最好」. 「不然」 is the colloquial equivalent.
+    examples:
+      - {zh: 今天一定要把数据检查完，否则明天不能投稿。, en: "We must finish checking the data today; otherwise we can't submit tomorrow."}
+      - {zh: 文件要每天备份，否则丢了就麻烦了。, en: "Files must be backed up every day; otherwise it's a real mess if they're lost."}
+    exercises:
+      - id: g-四50-p1
+        type: gap_fill
+        text: "引用别人的观点要写清楚来源，{1}就是违规。"
+        answers: {1: [否则, 不然]}
+        word_bank: [否则, 以便, 因而]
+      - id: g-四50-p2
+        type: word_order
+        tokens: [我们, 得, 快点儿, 写, 否则, 来不及了]
+        translation: {en: "We need to write faster, or we won't make it."}
+
+  - code: 五53
+    title: {zh: ……，以便……, en: "……，以便……: so that"}
+    structure: action，以便 + purpose (making something easier)
+    explanation: |
+      「以便」 means *so that, in order to make it easier to*. It follows an action and gives a purpose,
+      usually a **practical** one:
+
+      - 「请先把大纲发给大家，以便提前准备。」
+
+      It is formal and common in emails, instructions and reports. Compare 「为的是」 (Unit 12), which is
+      more spoken, and 「以免」 (below), which means *so as not to*.
+    examples:
+      - {zh: 请先把大纲发给大家，以便提前准备。, en: "Please send everyone the outline first, so that they can prepare."}
+      - {zh: 每部分写好以后马上发给我，以便我及时修改。, en: "Send me each section as soon as it's written, so that I can revise it promptly."}
+    exercises:
+      - id: g-五53-p1
+        type: gap_fill
+        text: "请四月二十号以前把论文发给我，{1}我有时间修改。"
+        answers: {1: [以便]}
+        word_bank: [以便, 以免, 否则]
+      - id: g-五53-p2
+        type: multiple_choice
+        prompt: {en: "Where would 以便 be most natural?"}
+        options: ["in a work email", "in a joke to a friend", "in a text message saying hi"]
+        answer: 0
+
+  - beyond: ……，以免……
+    title: {zh: ……，以免……, en: "……，以免……: so as to avoid"}
+    structure: precaution，以免 + what you want to avoid
+    explanation: |
+      「以免」 means *so as not to, to avoid*. It follows a precaution and names the **bad result** you want
+      to avoid. It pairs naturally with 「以便」:
+
+      - 「文件要每天备份，以免数据丢失。」 (Back up files every day to avoid losing data.)
+      - 「有问题最好不要在大家面前说，以免对方没面子。」
+
+      It is formal; in speech you might say 「免得」 or 「省得」.
+    examples:
+      - {zh: 文件要每天备份，以免数据丢失。, en: "Back up your files every day to avoid losing data."}
+      - {zh: 有问题最好不要在大家面前说，以免对方没面子。, en: "It's best not to raise problems in front of everyone, so the other person doesn't lose face."}
+    exercises:
+      - id: g-ym-p1
+        type: gap_fill
+        text: "投稿以前要再检查一遍，{1}出错。"
+        answers: {1: [以免]}
+        word_bank: [以免, 以便, 从而]
+      - id: g-ym-p2
+        type: multiple_choice
+        prompt: {en: "Choose the right word: 请提前到，____会议开始时找不到地方。"}
+        options: [以免, 以便, 因而]
+        answer: 0
+
+  - code: 五50
+    title: {zh: ……，因而……, en: "……，因而……: thus, as a result"}
+    structure: cause，因而 + result / conclusion
+    explanation: |
+      「因而」 introduces a **result or conclusion** that follows from what has been said: *thus, and so*.
+      It is formal and typical of academic writing:
+
+      - 「数据只来自一个小区，因而结论未必能代表全区。」
+
+      It is similar to 「因此」 and 「所以」 but sounds more written. It cannot be used for commands or
+      suggestions.
+    examples:
+      - {zh: 数据只来自一个小区，因而结论未必能代表全区。, en: "The data comes from only one estate, so the conclusions may not represent the whole district."}
+      - {zh: 租房的居民很少参加议事会，因而他们的意见常常没有人听到。, en: "Tenants rarely attend council meetings, and so their views often go unheard."}
+    exercises:
+      - id: g-五50-p1
+        type: gap_fill
+        text: "样本不大，{1}结论还需要进一步证实。"
+        answers: {1: [因而, 因此, 所以]}
+        word_bank: [因而, 以便, 一旦]
+
+  - code: 五15
+    title: {zh: 从而、加上、一旦, en: "从而, 加上, 一旦: thereby; on top of that; once"}
+    structure: means，从而 + result ｜ reason 1，加上 + reason 2，… ｜ 一旦 + event
+    explanation: |
+      Three linking words for longer arguments:
+
+      - 「从而」 *thereby, thus*: the second action is the **result** of the first, often a goal. 「用微信群
+        公开信息，从而让更多的居民参与。」 It is formal.
+      - 「加上」 *on top of that, plus*: adds **another reason** to one already given. 「林晓很忙，加上试点
+        刚开始，所以没写完。」 It is common in speech too.
+      - 「一旦」 *once, if ever*: a decisive event; see the next point.
+    examples:
+      - {zh: 用微信群公开信息，从而让更多的居民参与。, en: "Share information in WeChat groups, thereby getting more residents to take part."}
+      - {zh: 林晓本来就很忙，加上试点刚开始，所以没写完。, en: "Lin Xiao was busy anyway, and on top of that the pilot had just started, so he didn't finish."}
+    exercises:
+      - id: g-五15-p1
+        type: gap_fill
+        text: "晚上开议事会，{1}让更多上班的居民能参加。"
+        answers: {1: [从而]}
+        word_bank: [从而, 加上, 否则]
+      - id: g-五15-p2
+        type: gap_fill
+        text: "她发烧了，{1}数据也出了问题，计划只好推迟。"
+        answers: {1: [加上]}
+        word_bank: [加上, 从而, 以免]
+
+  - code: 五46
+    title: {zh: 一旦……，就……, en: "一旦……，就……: once …, then …"}
+    structure: 一旦 + (decisive or unlikely) event，就 + consequence
+    explanation: |
+      「一旦」 means *once, if ever*. It introduces an event that changes things **decisively**, often with
+      serious consequences, followed by 「就」:
+
+      - 「一旦投稿，就不能再改了。」 (Once it's submitted, you can't change it.)
+      - 「数据一旦丢失，就很难修复。」
+
+      It can stand before or after the subject. Compare 「万一」 (Unit 9), which is only for unlikely, bad
+      events.
+    examples:
+      - {zh: 一旦投稿，就不能再改了。, en: "Once it's submitted, you can't change it any more."}
+      - {zh: 合作一旦有了分歧，最好马上谈一谈。, en: "Once disagreements arise in a collaboration, it's best to talk them through straight away."}
+    exercises:
+      - id: g-五46-p1
+        type: gap_fill
+        text: "论文{1}发表了，{2}很难再修改。"
+        answers: {1: [一旦], 2: [就]}
+        word_bank: [一旦, 就, 除非, 才]
+      - id: g-五46-p2
+        type: word_order
+        tokens: [数据, 一旦, 丢了, 就, 很难, 修复]
+        translation: {en: "Once data is lost, it's very hard to recover."}
+
+  - code: 四35
+    title: {zh: 受事主语, en: "Object as topic: 这个问题我们讨论过了"}
+    structure: object (as topic) + subject + verb ｜ object + verb + complement
+    explanation: |
+      Chinese often moves the **object to the front** as the topic, especially when it is already known or
+      being contrasted:
+
+      - 「这个问题我们讨论过了。」 (We've already discussed this question.)
+      - 「文献部分林晓写，数据分析我写。」 (Lin Xiao will write the literature part; I'll do the data
+        analysis.)
+      - 「论文写好了。」 (The paper's written.)
+
+      There is no 「被」 and no change in the verb. Fronting is very useful for **dividing up tasks** and
+      for answering questions about things already mentioned.
+    examples:
+      - {zh: 文献部分林晓写，数据分析我写。, en: "Lin Xiao will write the literature part; I'll do the data analysis."}
+      - {zh: 这个问题我们上次讨论过了。, en: "We discussed this question last time."}
+      - {zh: 参考文献小张已经整理好了。, en: "Xiao Zhang has already put the references together."}
+    exercises:
+      - id: g-四35-p1
+        type: word_order
+        tokens: [参考文献, 小张, 已经, 整理好了]
+        translation: {en: "Xiao Zhang has already put the references in order."}
+      - id: g-四35-p2
+        type: multiple_choice
+        prompt: {en: "You are dividing up tasks. Which sentence is most natural?"}
+        options: [摘要我写，图表你做。, 我写摘要被，你做图表被。, 被摘要我写。]
+        answer: 0
+
+  - code: 五33
+    title: {zh: 多项状语, en: "Several adverbials in a row: the usual order"}
+    structure: subject + time + (都 / 也 / 已经…) + place + with/to whom + manner + verb
+    explanation: |
+      When several adverbials come before a verb, they usually follow this order:
+
+      **time → adverbs such as 都, 也, 已经 → place → 跟/对/给 + person → manner (…地) → verb**
+
+      - 「我们下周一都在会议室跟陈教授详细地讨论一下。」 (We'll all discuss it in detail with Prof. Chen
+        in the meeting room next Monday.)
+
+      Time can also go before the subject: 「下周一我们都……」. The manner phrase with 「地」 sits closest to
+      the verb.
+    examples:
+      - {zh: 我们下周一都在会议室跟陈教授详细地讨论一下。, en: "Next Monday we'll all discuss it in detail with Professor Chen in the meeting room."}
+      - {zh: Alex第二天在办公室真诚地向林晓说了对不起。, en: "The next day Alex sincerely said sorry to Lin Xiao in the office."}
+    exercises:
+      - id: g-五33-p1
+        type: word_order
+        tokens: [我们, 明天, 在办公室, 跟陈教授, 讨论]
+        translation: {en: "We'll discuss it with Professor Chen in the office tomorrow."}
+      - id: g-五33-p2
+        type: multiple_choice
+        prompt: {en: "Which word order is correct?"}
+        options: [她昨天在家认真地改了论文。, 她认真地在家昨天改了论文。, 她在家认真地昨天改了论文。]
+        answer: 0
+
+  - beyond: 宁可……也不……
+    title: {zh: 宁可……也不……, en: "宁可……也不……: would rather … than …"}
+    structure: 宁可 + the less bad choice，也不 + the choice you reject
+    explanation: |
+      「宁可」 means *would rather*: of two unattractive options, you **accept the first** in order to
+      **avoid the second**:
+
+      - 「宁可晚一点投稿，也不交一篇没写好的论文。」 (I'd rather submit a bit later than send in a
+        poor paper.)
+
+      The pattern expresses a firm choice or principle. A variant is 「宁可……也要……」 (would rather … in
+      order to …): 「宁可少睡一点，也要按时完成。」
+    examples:
+      - {zh: 宁可晚一点投稿，也不交一篇没写好的论文。, en: "I'd rather submit a bit later than send in a poor paper."}
+      - {zh: 宁可少睡一点，也要按时完成。, en: "I'd rather sleep less, as long as it's finished on time."}
+    exercises:
+      - id: g-nk-p1
+        type: gap_fill
+        text: "我{1}自己多做一点，{2}让大家都那么累。"
+        answers: {1: [宁可], 2: [也不]}
+        word_bank: [宁可, 也不, 除非, 才]
+      - id: g-nk-p2
+        type: multiple_choice
+        prompt: {en: "What does 我宁可走路，也不坐他的车 mean?"}
+        options: ["I'd rather walk than take his car.", "I'd like to walk and also take his car.", "I can't walk, so I'll take his car."]
+        answer: 0
+
+  - beyond: 非……不可
+    title: {zh: 非……不可, en: "非……不可: simply must"}
+    structure: 非 + verb phrase + 不可
+    explanation: |
+      The double negative 「非……不可」 (literally *if not …, it won't do*) means something **must** happen or
+      someone is **determined** to do it:
+
+      - 「这个机会非抓住不可。」 (We absolutely must seize this chance.)
+      - 「这个问题非解决不可。」
+
+      It is stronger than 「一定要」 or 「必须」. In speech, 「不可」 is sometimes replaced with 「不行」.
+    examples:
+      - {zh: 这个机会非抓住不可。, en: "We absolutely have to seize this chance."}
+      - {zh: 审稿人说，第三部分非改不可。, en: "The reviewers say the third section has to be revised."}
+    exercises:
+      - id: g-fbk-p1
+        type: gap_fill
+        text: "这个问题{1}解决{2}，否则论文发表不了。"
+        answers: {1: [非], 2: [不可, 不行]}
+        word_bank: [非, 不可, 除非, 才]
+      - id: g-fbk-p2
+        type: multiple_choice
+        prompt: {en: "What does 这个会我非去不可 mean?"}
+        options: ["I absolutely have to go to this meeting.", "I'm not going to this meeting.", "I don't have to go to this meeting."]
+        answer: 0

@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, feedback_panel, privacy_note %}
+{% block title %}Unit {{ n }} conversation{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/llm.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Conversation</span> Chat in Chinese</h1>
+<p class="lead">Chat by text with a character from the story. Try to reach all your goals, then ask for
+  feedback. The character won't correct you during the chat.</p>
+
+{% for rp in roleplays %}
+{% set who = cast[rp.character] %}
+{% set done = progress.get(rp.id) %}
+<section class="unit-section" id="{{ rp.id }}" aria-labelledby="{{ rp.id }}-title"
+         data-chat data-reply-url="{{ url_for('main.chat_reply', n=n, rp_id=rp.id) }}"
+         data-feedback-url="{{ url_for('main.chat_feedback', n=n, rp_id=rp.id) }}"
+         data-store-key="ec-chat-{{ n }}-{{ rp.id }}" data-pinyin-url="{{ url_for('main.pinyin') }}" data-max-turns="{{ rp.max_turns or 12 }}"
+         data-opening="{{ rp.opening_line.zh }}" data-character="{{ who.name_zh }}">
+  <h2 id="{{ rp.id }}-title">{{ rp.title.en }}
+    {% if done and done.score is not none %}<span class="tag tag--done">Best: {{ (done.score * 100) | round | int }}%</span>{% endif %}</h2>
+  <div class="chat-layout">
+    <div class="card chat-brief">
+      <div class="chat-brief__situation">{{ rp.situation | bilingual }}</div>
+      <p><strong>Your role.</strong> {{ rp.learner_role.en }}</p>
+      <h3>Your goals</h3>
+      <ul class="goal-list">{% for g in rp.goals %}<li>{{ g.en }}</li>{% endfor %}</ul>
+      {% if rp.target_language %}
+      <p class="small">Try to use:</p>
+      <ul class="chips" lang="zh-Hans">{% for t in rp.target_language %}<li>{{ t }}</li>{% endfor %}</ul>
+      {% endif %}
+    </div>
+
+    <div class="chat">
+      <ol class="chat__log" data-log role="log" aria-label="Conversation with {{ who.name_en }}">
+        <li class="msg msg--character"><span class="msg__who">{{ who.name_zh | zh }}</span>
+          <span class="msg__text">{{ rp.opening_line.zh | zh }}</span></li>
+      </ol>
+      <form class="chat__form" data-chat-form>
+        <label for="{{ rp.id }}-input" class="visually-hidden">Your message</label>
+        <textarea id="{{ rp.id }}-input" class="chat__input" lang="zh-Hans" rows="2" maxlength="{{ max_message }}"
+                  data-input placeholder="用中文写…" spellcheck="false"></textarea>
+        <button type="submit" class="button" data-send>Send</button>
+      </form>
+      <p class="small chat__turns" data-turns></p>
+      <p class="llm-status" data-status role="status"></p>
+      <div class="exercise__actions">
+        <button type="button" class="button button--secondary" data-finish>Finish and get feedback</button>
+        <button type="button" class="button button--secondary" data-restart>Start again</button>
+      </div>
+      {{ privacy_note() }}
+    </div>
+  </div>
+  {{ feedback_panel(rp.id ~ "-feedback") }}
+</section>
+{% endfor %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

@@ -1,0 +1,44 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "有了电梯，周大爷{1}不用爬五楼了。"
+    answers: {1: [再也]}
+    word_bank: [再也, 再次, 偶尔]
+  - id: s-q2
+    type: gap_fill
+    text: "工作{1}忙，{2}要注意身体。"
+    answers: {1: [再], 2: [也]}
+    word_bank: [再, 也, 就, 才]
+  - id: s-q3
+    type: gap_fill
+    text: "{1}大家的支持，{2}没有这个项目的成功。"
+    answers: {1: [没有], 2: [就]}
+    word_bank: [没有, 就, 除非, 才]
+  - id: s-q4
+    type: word_order
+    tokens: [请, 替, 我, 向, 陈教授, 问好]
+    translation: {en: "Please give my regards to Professor Chen."}
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "What does 在杭州也好，在剑桥也好，我们都要保持联系 mean?"}
+    options: ["Whether in Hangzhou or Cambridge, let's keep in touch.", "Hangzhou and Cambridge are both good places.", "We'll keep in touch only in Hangzhou."]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [舍不得, "to hate to part with"]
+      - [珍惜, "to treasure"]
+      - [回顾, "to look back on"]
+      - [感激, "grateful"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "A colleague is flying home tomorrow. What do you say?"}
+    options: [一路平安，多保重！, 一路顺风，送你一个钟！, 再也不见！]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "At your farewell dinner, the host has just toasted you. What should you do?"}
+    options: ["thank everyone, say what you've learned, and toast them in return", "drink quietly and say nothing", "leave early so as not to trouble anyone"]
+    answer: 0

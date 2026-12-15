@@ -1,0 +1,113 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 看房子, en: "Viewing the flat"}
+    lines:
+      - {speaker: sun, zh: 来，请进。这就是我的房子，两室一厅，七十平方。}
+      - {speaker: alex, zh: 客厅真宽！光线也格外好。}
+      - {speaker: sun, zh: 房子朝南嘛，冬天也暖和。去年刚装修过，家具、冰箱、洗衣机都是新的。}
+      - {speaker: linxiao, zh: 孙先生，卧室在哪边？}
+      - {speaker: sun, zh: 这边。大的这间做卧室，小的那间可以放一张书桌，做书房。}
+      - {speaker: alex, zh: 厨房能用煤气吗？}
+      - {speaker: sun, zh: 能，煤气、热水器都有。阳台也不小，可以晒衣服。}
+      - {speaker: alex, zh: 小区里安静吗？我晚上常常要工作。}
+      - {speaker: sun, zh: 安静极了。楼下有很多棵大树，门口二十四小时都有保安。}
+      - {speaker: linxiao, zh: 房租是多少？}
+      - {speaker: sun, zh: 每个月四千五，水电费你们自己付。押一付三。}
+      - {speaker: alex, zh: 跟我们看的别的房子相比，这套有点贵。能不能便宜一点？}
+      - {speaker: sun, zh: 现在房租一年比一年贵，四千五已经很实惠了。}
+      - {speaker: linxiao, zh: 要是签一年的合同，四千二可以吗？}
+      - {speaker: sun, zh: 嗯……签一年的话，四千二就四千二吧。不过房租得三个月一付。}
+      - {speaker: alex, zh: 没问题。那我们什么时候签合同？}
+      - {speaker: sun, zh: 明天下午怎么样？你带上护照。}
+    glosses:
+      - [嘛, ma, (particle: it's obvious)]
+      - [洗衣机, xǐyījī, washing machine]
+      - [书房, shūfáng, study (room)]
+      - [押一付三, yā yī fù sān, "one month's deposit, three months' rent in advance"]
+    pinyin_overrides: {得三个月: děi sān ge yuè}
+    checked: [嗯]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "Why is the flat warm in winter?"}
+        options: [房子朝南, 房子有暖气, 房子刚装修过]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "What does Mr Sun suggest using the smaller room for?"}
+        options: [做书房, 做卧室, 放衣服]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 小区门口二十四小时都有保安。}
+        answer: true
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "What rent do they agree on?"}
+        options: [每个月四千二, 每个月四千五, 每个月三千八]
+        answer: 0
+      - id: l1-q5
+        type: true_false
+        statement: {zh: 房租每个月付一次。}
+        answer: false
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {en: "What does Alex need to bring when they sign the contract?"}
+        options: [护照, 照片, 工作证明]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 在电梯里, en: "In the lift"}
+    lines:
+      - {speaker: wang, zh: 哎，小莫，回来了？}
+      - {speaker: alex, zh: 王阿姨好！您这是去哪儿？}
+      - {speaker: wang, zh: 我下楼扔垃圾，再去超市买一袋米。你住得怎么样？习惯吗？}
+      - {speaker: alex, zh: 挺好的，房子很舒适。不过这几天有点问题：热水器坏了，厨房的水管也漏水。}
+      - {speaker: wang, zh: 哎呀，那你得赶快告诉房东。孙先生人不错，就是有点忙。}
+      - {speaker: alex, zh: 我昨天给他打了电话，他说这个周末才有时间。}
+      - {speaker: wang, zh: 周末太晚了！你可以先给物业打电话。物业有维修师傅，一般当天就能来。}
+      - {speaker: alex, zh: 物业在哪儿？}
+      - {speaker: wang, zh: 就在小区门口，保安室旁边。电话在电梯里也有，你看，就这儿。}
+      - {speaker: alex, zh: 太好了，谢谢您！我记住了。}
+      - {speaker: wang, zh: 不客气。对了，下个月隔壁要搬来一家新邻居，听说也是你们大学的老师。}
+      - {speaker: alex, zh: 是吗？那太好了。}
+      - {speaker: wang, zh: 好了，一楼到了。有空来我家吃饭啊！}
+    glosses:
+      - [阿姨, āyí, auntie (polite term for an older woman)]
+      - [扔, rēng, to throw away]
+      - [水管, shuǐguǎn, water pipe]
+      - [赶快, gǎnkuài, quickly; at once]
+      - [师傅, shīfu, (skilled) worker; master]
+      - [当天, dàngtiān, the same day]
+      - [保安室, bǎo'ānshì, security office]
+    pinyin_overrides: {当天: dàng tiān}
+    checked: [哎, 呀, 下楼, 下个月]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "Where is Auntie Wang going?"}
+        options: [扔垃圾，再去超市, 去物业, 去小莫家吃饭]
+        answer: 0
+      - id: l2-q2
+        type: true_false
+        statement: {zh: 孙先生说这个周末才有时间。}
+        answer: true
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "What does Auntie Wang advise Alex to do?"}
+        options: [先给物业打电话, 等孙先生周末来, 自己修热水器]
+        answer: 0
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "Where is the property management office?"}
+        options: [小区门口，保安室旁边, 一楼电梯旁边, 王阿姨家隔壁]
+        answer: 0
+      - id: l2-q5
+        type: true_false
+        statement: {zh: 要搬来的新邻居是一位医生。}
+        answer: false
+        explanation: {en: "Auntie Wang heard the new neighbour is a teacher at Alex's university."}

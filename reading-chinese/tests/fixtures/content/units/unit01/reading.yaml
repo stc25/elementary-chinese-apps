@@ -1,0 +1,58 @@
+texts:
+  - id: r1
+    kind: notice
+    genre: "University notice"
+    title: {zh: 图书馆通知, en: "A library notice"}
+    before: "Look at the heading and the last line. Who wrote the notice?"
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "What kind of text is this?"}
+        options: ["a notice", "a news story", "a poem"]
+        answer: 0
+    lines:
+      - {zh: 图书馆开放时间调整通知, heading: true}
+      - zh: 因设备维修，图书馆将于五月一日至五月三日暂停开放。
+      - zh: 请读者提前借书。不便之处，敬请谅解。
+      - zh: 运河大学图书馆
+    glosses:
+      - [敬请谅解, jìng qǐng liàngjiě, "we ask for your understanding"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "Why will the library be closed?"}
+        options: ["Equipment repairs", "A holiday", "A new building"]
+        answer: 0
+        explanation: {en: "因设备维修: because of equipment repairs."}
+      - id: r1-q2
+        type: true_false
+        statement: {en: "The library will be closed for three days."}
+        answer: true
+      - id: r1-q3
+        type: select_word
+        prompt: {en: "Select the main verb of the sentence."}
+        tokens: [图书馆, 将, 于, 五月一日至五月三日, 暂停, 开放]
+        answer: 4
+  - id: r2
+    kind: banner
+    title: {zh: 街头标语, en: "Street banners"}
+    lines:
+      - zh: 垃圾分类，从我做起
+      - {who: 校园横幅, zh: 文明出行，安全第一}
+      - figure:
+          type: bar
+          title: 图1　学生人数
+          unit: 人
+          x: [2025年, 2026年]
+          values: [120, 150.5]
+          source: 学校
+      - figure:
+          type: table
+          title: 表1　时间
+          columns: [日期, 时间]
+          rows: [[星期一, "8:00"]]
+    exercises:
+      - id: r2-q1
+        type: true_false
+        statement: {en: "The first banner is about waste sorting."}
+        answer: true

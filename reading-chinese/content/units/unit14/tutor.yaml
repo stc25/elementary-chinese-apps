@@ -1,0 +1,23 @@
+sessions:
+  - id: tu1
+    title: {en: "The general and the minister: a story from the Records"}
+    text: e2
+    focus: {en: "Following a story retold from the Records; the chengyu it gave the language; comparing the classical lines with the retelling."}
+    opening:
+      en: "Let's read 将相和 together. Start with the beginning: what did the King of Qin offer the King of Zhao, and why was it a difficult offer?"
+    questions:
+      - "What did the King of Qin offer, and why was the King of Zhao worried?"
+      - "How did Lin Xiangru get the jade back from the King of Qin?"
+      - "What happened at the meeting at Mianchi?"
+      - "Why was Lian Po angry, and how did Lin Xiangru respond?"
+      - "How did the two men become friends? What does 负荆请罪 mean today?"
+      - "Compare 「以先国家之急而后私仇也」 with the retelling. Which words match?"
+    goals:
+      - {id: g1, en: "Qin offered fifteen cities for the jade; if Zhao sent it Qin might keep it and give nothing, if not Qin might use the refusal as an excuse to attack."}
+      - {id: g2, en: "He saw the King would not give the cities, got the jade back by saying it had a flaw, threatened to smash it, demanded five days of fasting and a ceremony, and meanwhile sent it secretly back to Zhao: 完璧归赵."}
+      - {id: g3, en: "At Mianchi the King of Qin humiliated the King of Zhao by making him play the se; Lin Xiangru forced the King of Qin to play the fou, so Qin gained no advantage."}
+      - {id: g4, en: "Lian Po resented that Lin, a man of low birth who 'only used his tongue', ranked above him; Lin avoided him because two tigers fighting would harm Zhao: the state's danger comes before private quarrels."}
+      - {id: g5, en: "Lian Po, ashamed, bared his back, carried thorny sticks and went to apologise; they became friends who would die for each other; 负荆请罪 now means to make a sincere apology and admit one's fault."}
+      - {id: g6, en: "以 = because/in order that; 先国家之急 = 把国家的危难放在前面; 后私仇 = 把个人的恩怨放在后面."}
+    rubric: tutor
+    max_turns: 10

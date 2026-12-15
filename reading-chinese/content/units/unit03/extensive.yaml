@@ -1,0 +1,152 @@
+texts:
+  - id: e1
+    kind: report
+    genre: "Course text: a data report with a table and a chart"
+    title: {zh: 人口流向哪里？, en: "Where are people moving to?"}
+    source: "Written for the course. The national census figure is real; the table and the survey figures are invented for teaching."
+    checked: [都会, 另, 从中, 多年, 年前, 有机]
+    lines:
+      - {zh: 人口流向哪里？——城市人口流动报告, heading: true}
+      - zh: 每年春节前后，中国都会出现世界上规模最大的人口流动：几十亿人次在城市和家乡之间来回。但春运只是一个短期现象。更重要的是长期的人口流动：越来越多的人离开家乡，到另一个城市工作和生活。
+      - zh: 根据第七次全国人口普查，2020年中国的流动人口约为3.76亿人，比2010年增长了近70%。也就是说，大约每四个中国人中，就有一个不住在自己户籍所在的地方。
+      - {zh: 一、从地图上看, heading: true}
+      - zh: 如果把各省的人口变化画在地图上，可以看到一个很清楚的趋势：人口总体上从中西部流向东部沿海，从北方流向南方，从农村和小城市流向大城市。东部的广东、浙江等省份常住人口不断增加，而东北和部分中西部省份的常住人口则有所减少。
+      - zh: 不过，近几年也出现了一些新的变化。一方面，成都、武汉、西安等中西部的省会城市发展很快，吸引了大量年轻人；另一方面，一部分在大城市工作多年的人，选择回到家乡附近的城市发展。
+      - {zh: 二、从表格上看, heading: true}
+      - figure:
+          type: table
+          title: 表1　流动人口选择的城市类型（2026年）
+          columns: [城市类型, 占比（%）, 比2016年变化（百分点）]
+          rows:
+            - [一线城市, 24.5, "-6.2"]
+            - [新一线城市, 31.8, "+9.4"]
+            - [其他省会城市, 18.3, "+2.1"]
+            - [三四线城市, 17.6, "-3.0"]
+            - [县城及以下, 7.8, "-2.3"]
+          source: 某机构调查
+          note: “一线城市”一般指北京、上海、广州、深圳；“新一线城市”指杭州、成都、武汉等发展较快的大城市。
+      - zh: 从表1可以看出，选择新一线城市的流动人口占比最高，十年来提高了9.4个百分点；而选择一线城市的人占比下降了6.2个百分点。调查显示，一线城市房价和生活成本太高，是很多人离开或者不去的主要原因。在受访者中，月收入的中位数为7800元，但一线城市一套普通住宅的价格往往是这个数字的几百倍。
+      - zh: 怎么知道一个城市吸引了多少外来人口？一个简单的办法是对比常住人口和户籍人口。常住人口包括在这个城市住了半年以上的所有人，户籍人口只包括户口在这里的人。如果常住人口大于户籍人口，说明来的人比走的人多；反过来，就说明人口在流出。比如临江市2026年末常住人口1036.5万人，户籍人口862.0万人，两者相差约175万人。也就是说，每六个常住居民中，大约就有一个是从外地来的。
+      - {zh: 三、人们为什么流动？, heading: true}
+      - zh: 调查发现，找工作和提高收入仍然是人们流动的第一原因，占比达58%；其次是孩子的教育（16%）和家庭原因（12%）（见图1）。有意思的是，和十年前相比，选择“生活环境好、生活节奏慢”的人多了不少。一位从上海搬到杭州的工程师说：“收入少了一点，但房租便宜了一半，每天上下班的时间也短了。生活质量反而提高了。”
+      - figure:
+          type: bar
+          title: 图1　人们流动的主要原因（2026年）
+          unit: "%"
+          x: [工作和收入, 孩子教育, 家庭原因, 生活环境, 其他]
+          values: [58, 16, 12, 9, 5]
+          source: 某机构调查
+      - zh: 对于城市来说，人口就是活力。为了吸引人才，很多城市降低了落户的门槛，并提供住房补贴。一个中部城市的常住人口十五年来翻了一番，已经超过了1000万人。但也有专家提醒，人口流动太快，也会给城市的交通、教育和医疗带来压力，而人口流出的地区则面临劳动力不足、老龄化加快等问题。
+      - zh: 人口流向哪里，往往说明了哪里有机会。未来，城市之间对人口的竞争可能会越来越激烈。
+    glosses:
+      - [流向, liúxiàng, "to flow towards; direction of flow"]
+      - [流动, liúdòng, "to move, to flow; movement"]
+      - [之间, zhījiān, "between"]
+      - [而, ér, "whereas, but (written)"]
+      - [看出, kànchū, "to see, to tell (from)"]
+      - [对于, duìyú, "for, as for"]
+      - [提醒, tíxǐng, "to warn, to remind"]
+      - [外来, wàilái, "from outside"]
+      - [包括, bāokuò, "to include"]
+      - [户口, hùkǒu, "household registration"]
+      - [反过来, fǎn guòlái, "conversely"]
+      - [两者, liǎngzhě, "the two"]
+      - [相差, xiāngchà, "to differ by"]
+      - [外地, wàidì, "elsewhere, another part of the country"]
+      - [年末, niánmò, "end of the year"]
+      - [前后, qiánhòu, "around (a time)"]
+      - [家乡, jiāxiāng, "hometown"]
+      - [来回, láihuí, "back and forth"]
+      - [短期, duǎnqī, "short-term"]
+      - [现象, xiànxiàng, phenomenon]
+      - [长期, chángqī, "long-term"]
+      - [根据, gēnjù, "according to"]
+      - [第七次, dì-qī cì, "the seventh"]
+      - [也就是说, yě jiù shì shuō, "in other words"]
+      - [户籍所在的地方, hùjí suǒzài de dìfang, "the place where one is registered"]
+      - [省, shěng, province]
+      - [画, huà, "to draw"]
+      - [中西部, zhōng-xībù, "central and western regions"]
+      - [沿海, yánhǎi, "coastal (areas)"]
+      - [农村, nóngcūn, "the countryside"]
+      - [省份, shěngfèn, province]
+      - [不断, búduàn, "continuously"]
+      - [东北, Dōngběi, "the Northeast"]
+      - [则, zé, "whereas, on the other hand (written)"]
+      - [有所减少, yǒusuǒ jiǎnshǎo, "to decrease somewhat"]
+      - [成都, Chéngdū, Chengdu]
+      - [武汉, Wǔhàn, Wuhan]
+      - [西安, Xī'ān, "Xi'an"]
+      - [省会, shěnghuì, "provincial capital"]
+      - [吸引, xīyǐn, "to attract"]
+      - [大量, dàliàng, "a large number of"]
+      - [选择, xuǎnzé, "to choose"]
+      - [附近, fùjìn, nearby]
+      - [表格, biǎogé, table]
+      - [某机构, mǒu jīgòu, "an organisation"]
+      - [调查, diàochá, "survey"]
+      - [类型, lèixíng, type]
+      - [一线城市, yīxiàn chéngshì, "first-tier city"]
+      - [县城, xiànchéng, "county town"]
+      - [变化, biànhuà, change]
+      - [教育, jiàoyù, education]
+      - [注, zhù, "note"]
+      - [指, zhǐ, "to refer to"]
+      - [显示, xiǎnshì, "to show"]
+      - [成本, chéngběn, cost]
+      - [主要, zhǔyào, main]
+      - [受访者, shòufǎngzhě, "respondent (person interviewed)"]
+      - [月收入, yuè shōurù, "monthly income"]
+      - [套, tào, "(measure word for flats)"]
+      - [普通, pǔtōng, "ordinary"]
+      - [往往, wǎngwǎng, "often, usually"]
+      - [仍然, réngrán, "still"]
+      - [其次, qícì, "second, next"]
+      - [环境, huánjìng, environment]
+      - [节奏, jiézòu, "pace, rhythm"]
+      - [搬, bān, "to move (house)"]
+      - [工程师, gōngchéngshī, engineer]
+      - [房租, fángzū, rent]
+      - [生活质量, shēnghuó zhìliàng, "quality of life"]
+      - [反而, fǎn'ér, "on the contrary, instead"]
+      - [活力, huólì, "vitality, energy"]
+      - [人才, réncái, "talented people, skilled workers"]
+      - [落户, luòhù, "to register as a resident (get local hukou)"]
+      - [门槛, ménkǎn, "threshold, requirements"]
+      - [提供, tígōng, "to provide"]
+      - [中部, zhōngbù, "central (region)"]
+      - [超过, chāoguò, "to exceed"]
+      - [压力, yālì, pressure]
+      - [流出, liúchū, "to flow out"]
+      - [面临, miànlín, "to face"]
+      - [加快, jiākuài, "to speed up"]
+      - [机会, jīhuì, opportunity]
+      - [未来, wèilái, "in the future"]
+      - [竞争, jìngzhēng, competition]
+      - [激烈, jīliè, "fierce"]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "What is the main point of the report?"}
+        options: ["People keep moving to the big cities of the east, but fast-growing 'new first-tier' cities are now the most popular choice.",
+                  "Most people now move back to the countryside.", "The Spring Festival travel rush is getting bigger every year."]
+        answer: 0
+      - id: e1-q2
+        type: multiple_choice
+        prompt: {en: "How large was China's floating population in 2020?"}
+        options: ["about 376 million", "about 3.76 million", "about 37.6 million"]
+        answer: 0
+      - id: e1-q3
+        type: true_false
+        statement: {en: "According to Table 1, first-tier cities are still the most popular choice."}
+        answer: false
+        explanation: {en: "New first-tier cities: 31.8%; first-tier cities: 24.5%."}
+      - id: e1-q4
+        type: multiple_choice
+        prompt: {en: "What is the most common reason for moving?"}
+        options: ["work and income (58%)", "children's education (16%)", "family (12%)"]
+        answer: 0
+      - id: e1-q5
+        type: true_false
+        statement: {en: "The engineer who moved to Hangzhou feels his quality of life is better."}
+        answer: true

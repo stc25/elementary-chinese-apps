@@ -1,0 +1,44 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "您说得对，{1}这只是一个案例研究。"
+    answers: {1: [毕竟]}
+    word_bank: [毕竟, 几乎, 哪怕]
+  - id: s-q2
+    type: gap_fill
+    text: "一个小区的情况，{1}能代表全区。"
+    answers: {1: [未必, 不一定]}
+    word_bank: [未必, 说不定, 似乎]
+  - id: s-q3
+    type: gap_fill
+    text: "{1}只有一个人反对，{2}要听听他的意见。"
+    answers: {1: [哪怕, 即使], 2: [也]}
+    word_bank: [哪怕, 也, 至于, 就]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "An official says 至于具体怎么做，我们还要研究. What does this most likely mean?"}
+    options: ["The details will be decided later, by them.", "They want you to explain the details now.", "They have rejected the proposal."]
+    answer: 0
+  - id: s-q5
+    type: word_order
+    tokens: [依据, 调查的结果, 我们, 提出了, 四条建议]
+    translation: {en: "On the basis of the survey results, we made four recommendations."}
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [试点, "pilot scheme"]
+      - [政策, "policy"]
+      - [评估, "to evaluate"]
+      - [顾问, "adviser"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "An official challenges your sample size. Which reply is best?"}
+    options: [您说得有道理，毕竟样本还不多。说不定试点的时候可以多调查几个小区。, 我们的样本没有问题。, 这个问题我不想回答。]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "Which is the clearest sign that officials are really interested in your proposal?"}
+    options: ["They ask for a written proposal by a set date.", "They say 我们回去研究研究.", "They praise your Chinese."]
+    answer: 0

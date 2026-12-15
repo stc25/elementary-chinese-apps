@@ -1,0 +1,273 @@
+sets:
+  - id: v1
+    title: {zh: 诗和读诗, en: "Poems and reading them"}
+    words:
+      - word: 诗人
+        pinyin: shīrén
+        pos: n.
+        en: poet
+        example: {zh: 李白是中国最有名的诗人之一。, en: "Li Bai is one of China's most famous poets."}
+      - word: 诗歌
+        pinyin: shīgē
+        pos: n.
+        en: "poetry; poems"
+        example: {zh: 唐朝是中国诗歌最繁荣的时代。, en: "The Tang was the most flourishing age of Chinese poetry."}
+      - word: 朗读
+        pinyin: lǎngdú
+        pos: v.
+        en: "to read aloud"
+        example: {zh: 读诗的时候，最好大声朗读出来。, en: "When you read a poem, it's best to read it aloud."}
+      - word: 节奏
+        pinyin: jiézòu
+        pos: n.
+        en: rhythm
+        example: {zh: 五个字的诗句，节奏一般是“二、三”。, en: "A five-character line usually has a two-three rhythm."}
+      - word: 感想
+        pinyin: gǎnxiǎng
+        pos: n.
+        en: "thoughts; impressions"
+        example: {zh: 读完这首诗，请说说你的感想。, en: "After reading this poem, please share your thoughts."}
+      - word: 意味着
+        pinyin: yìwèizhe
+        pos: v.
+        en: "to mean; to signify"
+        example: {zh: 在中国诗里，月亮常常意味着思念。, en: "In Chinese poetry the moon often signifies longing."}
+      - word: 如此
+        pinyin: rúcǐ
+        pos: pron.
+        en: "so; like this; such"
+        example: {zh: 只有二十个字，却写得如此动人。, en: "Twenty characters, and it can be so moving."}
+      - word: 彼此
+        pinyin: bǐcǐ
+        pos: pron.
+        en: "each other; one another"
+        example: {zh: 两个诗人彼此欣赏，成了好朋友。, en: "The two poets admired each other and became good friends."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[朗读, "to read aloud"], [节奏, rhythm], [感想, thoughts], [彼此, "each other"], [意味着, "to mean"]]
+
+  - id: v2
+    title: {zh: 景色, en: "Scenery"}
+    words:
+      - word: 风光
+        pinyin: fēngguāng
+        pos: n.
+        en: "scenery; view"
+        example: {zh: 杭州的风光非常美。, en: "Hangzhou's scenery is very beautiful."}
+      - word: 景象
+        pinyin: jǐngxiàng
+        pos: n.
+        en: "scene; sight"
+        example: {zh: 春天到了，到处是一片美丽的景象。, en: "Spring has come and everywhere is a beautiful scene."}
+      - word: 情景
+        pinyin: qíngjǐng
+        pos: n.
+        en: "scene; circumstances"
+        example: {zh: 我还记得第一次看到大海的情景。, en: "I still remember the first time I saw the sea."}
+      - word: 山峰
+        pinyin: shānfēng
+        pos: n.
+        en: "mountain peak"
+        example: {zh: 远处的山峰在白云里，看不太清楚。, en: "The distant peaks are hidden in white clouds."}
+      - word: 桃花
+        pinyin: táohuā
+        pos: n.
+        en: "peach blossom"
+        example: {zh: 三月，山上的桃花都开了。, en: "In March the peach blossom on the hills is all out."}
+      - word: 梅花
+        pinyin: méihuā
+        pos: n.
+        en: "plum blossom"
+        example: {zh: 梅花在冬天开放，象征坚强。, en: "Plum blossom flowers in winter and symbolises resilience."}
+      - word: 竹子
+        pinyin: zhúzi
+        pos: n.
+        en: bamboo
+        example: {zh: 古代的文人很喜欢画竹子。, en: "Scholars in ancient times loved to paint bamboo."}
+      - word: 秋季
+        pinyin: qiūjì
+        pos: n.
+        en: "autumn (season)"
+        example: {zh: 秋季的月亮特别明亮。, en: "The moon is especially bright in autumn."}
+      - word: 乌云
+        pinyin: wūyún
+        pos: n.
+        en: "dark clouds"
+        example: {zh: 天上突然来了一片乌云，月亮没有了。, en: "Suddenly dark clouds came over and the moon disappeared."}
+      - word: 光线
+        pinyin: guāngxiàn
+        pos: n.
+        en: "light; rays of light"
+        example: {zh: 月亮的光线照在地上，像一层白霜。, en: "The moonlight on the ground looks like a layer of white frost."}
+      - word: 明亮
+        pinyin: míngliàng
+        pos: adj.
+        en: bright
+        example: {zh: 今天晚上的月亮特别明亮。, en: "Tonight the moon is especially bright."}
+      - word: 晴朗
+        pinyin: qínglǎng
+        pos: adj.
+        en: "sunny; clear"
+        example: {zh: 晴朗的晚上，可以看到很多星星。, en: "On a clear night you can see many stars."}
+      - word: 迷人
+        pinyin: mírén
+        pos: adj.
+        en: "charming; enchanting"
+        example: {zh: 月光下的西湖非常迷人。, en: "The West Lake by moonlight is enchanting."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[风光, scenery], [乌云, "dark clouds"], [明亮, bright], [晴朗, clear], [迷人, enchanting]]
+
+  - id: v3
+    title: {zh: 时间和地方, en: "Times and places"}
+    words:
+      - word: 时光
+        pinyin: shíguāng
+        pos: n.
+        en: "time; days (literary)"
+        example: {zh: 大学的时光过得很快。, en: "University days pass quickly."}
+      - word: 清晨
+        pinyin: qīngchén
+        pos: n.
+        en: "early morning"
+        example: {zh: 清晨的湖边非常安静。, en: "The lakeside is very quiet in the early morning."}
+      - word: 傍晚
+        pinyin: bàngwǎn
+        pos: n.
+        en: "dusk; evening"
+        example: {zh: 傍晚，太阳慢慢地到山后面去了。, en: "At dusk the sun slowly sank behind the hills."}
+      - word: 黑夜
+        pinyin: hēiyè
+        pos: n.
+        en: "night; darkness"
+        example: {zh: 在黑夜里，只有月亮和他在一起。, en: "In the dark night only the moon kept him company."}
+      - word: 乡
+        pinyin: xiāng
+        pos: n.
+        en: "home village; native place; countryside"
+        example: {zh: 他离开家乡已经二十年了，常常想回乡看看。, en: "He left home twenty years ago and often wants to go back."}
+      - word: 远方
+        pinyin: yuǎnfāng
+        pos: n.
+        en: "distant place; far away"
+        example: {zh: 他望着远方，想念家里的人。, en: "He gazed into the distance, missing his family."}
+      - word: 远处
+        pinyin: yuǎnchù
+        pos: n.
+        en: "distant place; in the distance"
+        example: {zh: 远处有人在唱歌。, en: "Someone is singing in the distance."}
+      - word: 深处
+        pinyin: shēnchù
+        pos: n.
+        en: "depths; deep inside"
+        example: {zh: 这首诗说出了我心灵深处的感受。, en: "This poem expresses what I feel deep inside."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[清晨, "early morning"], [傍晚, dusk], [远方, "far away"], [深处, "deep inside"], [时光, "time; days"]]
+
+  - id: v4
+    title: {zh: 感情和动作, en: "Feelings and gestures"}
+    words:
+      - word: 想念
+        pinyin: xiǎngniàn
+        pos: v.
+        en: "to miss (someone)"
+        example: {zh: 每到过年，我都特别想念家人。, en: "Every New Year I miss my family especially."}
+      - word: 梦
+        pinyin: mèng
+        pos: n./v.
+        en: "dream; to dream"
+        example: {zh: 昨天晚上我做了一个梦，梦里我回到了小时候。, en: "Last night I had a dream: I was a child again."}
+      - word: 醉
+        pinyin: zuì
+        pos: v./adj.
+        en: drunk
+        example: {zh: 李白喜欢喝酒，常常喝醉。, en: "Li Bai loved wine and often got drunk."}
+      - word: 泪水
+        pinyin: lèishuǐ
+        pos: n.
+        en: tears
+        example: {zh: 读到最后一句，她流下了泪水。, en: "When she read the last line, tears ran down her face."}
+      - word: 悲伤
+        pinyin: bēishāng
+        pos: adj.
+        en: "sad; sorrowful"
+        example: {zh: 这首诗写得很悲伤。, en: "This poem is very sad."}
+      - word: 愁
+        pinyin: chóu
+        pos: v./n.
+        en: "to worry; sorrow; melancholy"
+        example: {zh: 秋天常常让诗人感到愁。, en: "Autumn often makes poets feel melancholy."}
+      - word: 浪漫
+        pinyin: làngmàn
+        pos: adj.
+        en: romantic
+        example: {zh: 李白的诗充满了浪漫的想象。, en: "Li Bai's poems are full of romantic imagination."}
+      - word: 目光
+        pinyin: mùguāng
+        pos: n.
+        en: "gaze; look"
+        example: {zh: 他的目光一直看着天上的月亮。, en: "His gaze stayed on the moon in the sky."}
+      - word: 抬头
+        pinyin: táitóu
+        pos: v.
+        en: "to raise one's head; to look up"
+        example: {zh: 他抬头看了看天上的月亮。, en: "He looked up at the moon in the sky."}
+      - word: 低头
+        pinyin: dītóu
+        pos: v.
+        en: "to lower one's head"
+        example: {zh: 她低头不说话，好像在想什么。, en: "She lowered her head and said nothing, as if thinking."}
+      - word: 仰
+        pinyin: yǎng
+        pos: v.
+        en: "to look up; to face upwards"
+        example: {zh: 他仰起头，大笑了起来。, en: "He threw his head back and burst out laughing."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[想念, "to miss"], [泪水, tears], [悲伤, sad], [浪漫, romantic], [低头, "to lower one's head"]]
+
+recognition:
+  - {word: 诗仙, pinyin: shīxiān, en: "'immortal of poetry' (Li Bai)", text: r1}
+  - {word: 古诗, pinyin: gǔshī, en: "classical poem", text: r1}
+  - {word: 绝句, pinyin: juéjù, en: "quatrain (four-line poem)", text: r1}
+  - {word: 诗句, pinyin: shījù, en: "line of poetry", text: r1}
+  - {word: 霜, pinyin: shuāng, en: "frost", text: r1}
+  - {word: 明月, pinyin: míngyuè, en: "bright moon", text: r1}
+  - {word: 思乡, pinyin: sīxiāng, en: "to be homesick", text: r1}
+  - {word: 寂寞, pinyin: jìmò, en: "lonely", text: r1}
+  - {word: 意象, pinyin: yìxiàng, en: "image; imagery", text: r1}
+  - {word: 诗圣, pinyin: shīshèng, en: "'sage of poetry' (Du Fu)", text: r2}
+  - {word: 律诗, pinyin: lǜshī, en: "regulated verse (eight-line poem)", text: r2}
+  - {word: 押韵, pinyin: yāyùn, en: "to rhyme", text: r2}
+  - {word: 平仄, pinyin: píngzè, en: "level and oblique tones (in verse)", text: r2}
+  - {word: 对仗, pinyin: duìzhàng, en: "parallelism (in verse)", text: r2}
+  - {word: 山河, pinyin: shānhé, en: "mountains and rivers; the land", text: r2}
+  - {word: 烽火, pinyin: fēnghuǒ, en: "beacon fire; war", text: r2}
+  - {word: 家书, pinyin: jiāshū, en: "letter from home", text: r2}
+  - {word: 宋词, pinyin: Sòng cí, en: "Song ci (lyrics)", text: r3}
+  - {word: 词牌, pinyin: cípái, en: "tune title (of a ci poem)", text: r3}
+  - {word: 诗词, pinyin: shīcí, en: "classical poetry (shi and ci)", text: r3}
+  - {word: 嫦娥, pinyin: Cháng'é, en: "Chang'e (the moon goddess)", text: r3}
+  - {word: 思念, pinyin: sīniàn, en: "to long for; to miss", text: r3}
+  - {word: 离别, pinyin: líbié, en: "to part; parting", text: r3}
+  - {word: 悲欢离合, pinyin: bēi huān lí hé, en: "sorrow and joy, parting and reunion", text: r3}
+  - {word: 阴晴圆缺, pinyin: yīn qíng yuán quē, en: "dark and bright, waxing and waning (of the moon)", text: r3}
+  - {word: 惆怅, pinyin: chóuchàng, en: "melancholy; wistful", text: r3}
+  - {word: 唐诗, pinyin: Táng shī, en: "Tang poetry", text: x1}
+  - {word: 背诵, pinyin: bèisòng, en: "to recite from memory", text: x1}
+  - {word: 朗诵, pinyin: lǎngsòng, en: "to recite (with expression)", text: x1}
+  - {word: 吟诵, pinyin: yínsòng, en: "to chant (poetry)", text: x1}
+  - {word: 抒情, pinyin: shūqíng, en: "to express feelings; lyrical", text: x1}
+  - {word: 送别, pinyin: sòngbié, en: "to see someone off", text: x1}
+  - {word: 对联, pinyin: duìlián, en: "couplet (on scrolls)", text: x1}
+  - {word: 怀旧, pinyin: huáijiù, en: "nostalgic; to look back fondly", text: x1}
+  - {word: 朦胧, pinyin: ménglóng, en: "hazy; misty ('Misty' poetry)", text: x1}

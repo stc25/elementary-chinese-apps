@@ -1,0 +1,301 @@
+texts:
+  - id: r1
+    kind: article
+    genre: "Health advice (健康科普)"
+    title: {zh: 每天吃多少糖才算健康？, en: "How much sugar a day is healthy?"}
+    source: "Written for the course. The WHO guideline and the sugar content of a can of cola are real figures."
+    before: |
+      Health-advice articles usually go: a problem, the expert recommendation, the reasons, then practical
+      advice. Find the recommendation first: look for 「建议」.
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Scan the article for 「建议」. Who makes the first recommendation?"}
+        options: ["the World Health Organization", "a doctor", "the government"]
+        answer: 0
+    lines:
+      - {zh: 每天吃多少糖才算健康？, heading: true}
+      - zh: 糖是人体能量的重要来源，但吃得太多，就会给健康带来问题。世界卫生组织建议，成年人每天摄入的“游离糖”最好不超过50克，如果能控制在25克以下，对健康更有好处。所谓游离糖，是指在加工食品或做饭时加进去的糖，以及蜂蜜和果汁中的糖；水果和牛奶中天然含有的糖则不算在内。
+      - zh: 25克糖是多少呢？一罐330毫升的可乐，含糖约35克。也就是说，喝一罐可乐，就已经超过了一天的建议量。
+      - zh: 由于糖分高的食品热量也高，长期吃得太多，容易导致肥胖。研究表明，摄入过多的糖还会增加患糖尿病、心脏疾病等慢性疾病的风险，并且会影响牙齿健康。喝含糖饮料以后，血糖会很快上升，过一会儿又很快下降，因此人会觉得又累又饿，从而吃得更多。
+      - zh: 除了糖以外，盐和脂肪也要注意：盐吃得太多会使血压升高，动物脂肪吃得太多会使胆固醇升高。一般来说，多吃蔬菜、水果和含蛋白质的食物，少吃加工食品，是比较健康的饮食方式。
+      - zh: 那么，怎样才能少吃糖呢？专家建议，买东西时先看看包装上的“配料表”。配料表中的成分按含量从多到少排列，如果糖排在前面，就说明这种食品含糖较多。此外，多喝白开水，少喝甜饮料，也是减少糖分摄入的好办法。
+    glosses:
+      - [来源, láiyuán, source]
+      - [人体, réntǐ, "the human body"]
+      - [一般来说, yìbān lái shuō, "generally speaking"]
+      - [含, hán, "to contain"]
+      - [世界卫生组织, Shìjiè Wèishēng Zǔzhī, "the World Health Organization (WHO)"]
+      - [建议, jiànyì, "to recommend; recommendation"]
+      - [成年人, chéngniánrén, adult]
+      - [摄入, shèrù, "to take in, intake"]
+      - [游离糖, yóulí táng, "free sugars"]
+      - [超过, chāoguò, "to exceed"]
+      - [克, kè, gram]
+      - [控制, kòngzhì, "to control, to keep (below)"]
+      - [加工, jiāgōng, "to process"]
+      - [食品, shípǐn, "food (product)"]
+      - [以及, yǐjí, "and, as well as"]
+      - [蜂蜜, fēngmì, honey]
+      - [果汁, guǒzhī, "fruit juice"]
+      - [含有, hányǒu, "to contain"]
+      - [则, zé, "however, on the other hand (written)"]
+      - [不算在内, bú suàn zài nèi, "not counted"]
+      - [罐, guàn, "can, tin"]
+      - [毫升, háoshēng, millilitre]
+      - [可乐, kělè, cola]
+      - [含糖, hán táng, "to contain sugar"]
+      - [约, yuē, about]
+      - [也就是说, yě jiù shì shuō, "in other words"]
+      - [建议量, jiànyì liàng, "recommended amount"]
+      - [由于, yóuyú, "because, since"]
+      - [长期, chángqī, "over a long time"]
+      - [患, huàn, "to suffer from, to get (a disease)"]
+      - [糖尿病, tángniàobìng, diabetes]
+      - [风险, fēngxiǎn, risk]
+      - [牙齿, yáchǐ, teeth]
+      - [饮料, yǐnliào, drink]
+      - [上升, shàngshēng, "to rise"]
+      - [从而, cóng'ér, "thus, thereby"]
+      - [盐, yán, salt]
+      - [升高, shēnggāo, "to rise"]
+      - [动物, dòngwù, animal]
+      - [蔬菜, shūcài, vegetables]
+      - [食物, shíwù, food]
+      - [饮食, yǐnshí, "diet, eating"]
+      - [方式, fāngshì, "way, pattern"]
+      - [专家, zhuānjiā, expert]
+      - [包装, bāozhuāng, packaging]
+      - [配料表, pèiliàobiǎo, "ingredients list"]
+      - [含量, hánliàng, "content, amount contained"]
+      - [排列, páiliè, "to arrange, to list"]
+      - [排, pái, "to be placed, to rank"]
+      - [此外, cǐwài, "in addition"]
+      - [白开水, báikāishuǐ, "plain boiled water"]
+      - [减少, jiǎnshǎo, "to reduce"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What does the WHO recommend for adults?"}
+        options: ["no more than 50 g of free sugars a day, ideally under 25 g",
+                  "no more than 25 g of sugar of any kind", "no sugar at all"]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {en: "The sugar naturally found in fruit counts as free sugar."}
+        answer: false
+        explanation: {en: "「水果和牛奶中天然含有的糖则不算在内」: it is not counted."}
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "Why does the article mention a can of cola?"}
+        options: ["One can already contains more than the lower daily limit.",
+                  "Cola contains no sugar.", "Cola is the main source of sugar in China."]
+        answer: 0
+      - id: r1-q4
+        type: sentence_order
+        prompt: {en: "Put the chain of causes in order, as the article describes it."}
+        sentences: ["You have a sugary drink.", "Your blood sugar rises quickly.", "It falls again quickly.",
+                    "You feel tired and hungry.", "You eat more."]
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "How can an ingredients list tell you a product has a lot of sugar?"}
+        options: ["Sugar appears near the top.", "Sugar appears at the end.", "The word 糖 is in red."]
+        answer: 0
+      - id: r1-q6
+        type: select_word
+        prompt: {en: "「所谓游离糖，是指在加工食品或做饭时加进去的糖」 Which word introduces the definition?"}
+        tokens: [所谓, 游离糖，, 是指, 在加工食品或做饭时, 加进去的糖]
+        answer: 2
+
+  - id: r2
+    kind: article
+    genre: "Popular-science article"
+    title: {zh: PM2.5是什么？, en: "What is PM2.5?"}
+    source: "Written for the course from general sources; no single study is reported."
+    before: |
+      This text defines a term, explains where it comes from and why it is harmful, then turns to what
+      has changed and what to do. Read the first sentence of each paragraph before you read the rest.
+    lines:
+      - {zh: PM2.5是什么？, heading: true}
+      - zh: 冬天的时候，有些城市会出现雾霾天气：天空灰蒙蒙的，远处的楼看不清楚。雾霾中对健康影响最大的，是一种叫作PM2.5的颗粒物。
+      - zh: PM2.5是指直径小于或等于2.5微米的颗粒物，大约只有头发直径的二十分之一。这些颗粒物主要来自汽车尾气、工厂排放和烧煤等。由于体积很小，PM2.5可以随着呼吸进入肺的深处，有的甚至能进入血液。
+      - zh: 大量研究证实，长期生活在PM2.5浓度较高的环境中，会增加患心脏疾病和肺部疾病的风险。PM2.5还会影响人体的免疫功能，使人更容易受到病毒和细菌的感染。
+      - zh: 好消息是，空气质量是可以改善的。2013年以来，中国很多城市减少用煤，改用天然气和电力，并严格控制汽车和工厂的排放，因而PM2.5浓度明显下降，雾霾天数也大大减少了。不过，与世界卫生组织的建议标准相比，很多地方仍然有一定的差距。
+      - zh: 专家提醒，空气污染严重的时候，最好减少户外运动；出门时可以戴口罩，以减少对呼吸系统的伤害。
+    glosses:
+      - [灰蒙蒙, huīméngméng, "grey and hazy"]
+      - [研究, yánjiū, research]
+      - [人体, réntǐ, "the human body"]
+      - [远处, yuǎnchù, "in the distance"]
+      - [影响, yǐngxiǎng, "effect; to affect"]
+      - [叫作, jiàozuò, "to be called"]
+      - [直径, zhíjìng, diameter]
+      - [等于, děngyú, "to equal"]
+      - [微米, wēimǐ, "micrometre, micron"]
+      - [二十分之一, èrshí fēn zhī yī, "one twentieth"]
+      - [主要, zhǔyào, mainly]
+      - [来自, láizì, "to come from"]
+      - [汽车尾气, qìchē wěiqì, "car exhaust"]
+      - [工厂, gōngchǎng, factory]
+      - [烧, shāo, "to burn"]
+      - [由于, yóuyú, "because, since"]
+      - [随着, suízhe, "along with"]
+      - [肺, fèi, lung]
+      - [深处, shēnchù, "the depths"]
+      - [甚至, shènzhì, even]
+      - [大量, dàliàng, "a large number of"]
+      - [长期, chángqī, "for a long time"]
+      - [浓度, nóngdù, concentration]
+      - [环境, huánjìng, environment]
+      - [患, huàn, "to get (a disease)"]
+      - [肺部, fèibù, "lungs"]
+      - [风险, fēngxiǎn, risk]
+      - [功能, gōngnéng, function]
+      - [受到, shòudào, "to suffer, to receive"]
+      - [消息, xiāoxi, news]
+      - [质量, zhìliàng, quality]
+      - [以来, yǐlái, since]
+      - [减少, jiǎnshǎo, "to reduce"]
+      - [改用, gǎiyòng, "to switch to"]
+      - [严格, yángé, strictly]
+      - [控制, kòngzhì, "to control"]
+      - [因而, yīn'ér, "therefore, as a result"]
+      - [明显, míngxiǎn, "clearly, markedly"]
+      - [天数, tiānshù, "number of days"]
+      - [世界卫生组织, Shìjiè Wèishēng Zǔzhī, "the World Health Organization (WHO)"]
+      - [建议, jiànyì, "recommended"]
+      - [标准, biāozhǔn, standard]
+      - [仍然, réngrán, still]
+      - [一定的, yídìng de, "a certain, some"]
+      - [专家, zhuānjiā, expert]
+      - [提醒, tíxǐng, "to warn, to remind"]
+      - [严重, yánzhòng, serious]
+      - [户外, hùwài, outdoor]
+      - [戴, dài, "to wear"]
+      - [口罩, kǒuzhào, "face mask"]
+      - [以, yǐ, "so as to"]
+      - [系统, xìtǒng, system]
+      - [伤害, shānghài, harm]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What is PM2.5?"}
+        options: ["particles 2.5 micrometres across or smaller", "a gas found in smog", "a measure of air temperature"]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "Why can PM2.5 reach deep into the lungs?"}
+        options: ["because the particles are so small", "because it is a gas", "because it comes from cars"]
+        answer: 0
+        explanation: {en: "「由于体积很小，PM2.5可以随着呼吸进入肺的深处」."}
+      - id: r2-q3
+        type: true_false
+        statement: {en: "According to the text, PM2.5 can make people more likely to catch infections."}
+        answer: true
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "What does the fourth paragraph say about air quality in China?"}
+        options: ["It has improved a lot since 2013, but many places are still above the WHO guideline.",
+                  "It has reached the WHO guideline everywhere.", "It has got worse since 2013."]
+        answer: 0
+      - id: r2-q5
+        type: select_word
+        prompt: {en: "「……并严格控制汽车和工厂的排放，因而PM2.5浓度明显下降」 Which word introduces the result?"}
+        tokens: [并, 严格控制, 汽车和工厂的排放，, 因而, PM2.5浓度, 明显下降]
+        answer: 3
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {en: "What do experts advise on badly polluted days?"}
+        options: ["Exercise less outdoors and wear a mask outside.", "Stay at home all day.", "Open the windows."]
+        answer: 0
+
+  - id: r3
+    kind: notice
+    genre: "Museum panels"
+    title: {zh: 气候变化：地球在变暖, en: "Climate change: the Earth is warming"}
+    checked: [年前]          # 2030年前 is split as 2030 + 年前
+    source: "Written for the course in the style of science-museum panels; figures from the IPCC Sixth Assessment Report."
+    before: |
+      Museum panels are short and each one answers one question. Read the four headings first: together
+      they give you the structure of the whole exhibition.
+    lines:
+      - {zh: 气候变化：地球在变暖, heading: true}
+      - {zh: 一、地球变暖了多少？, heading: true}
+      - zh: 与19世纪后期相比，全球平均气温已经上升了约1.1°C。大气中二氧化碳的浓度，比工业革命以前高了约50%。
+      - {zh: 二、为什么会变暖？, heading: true}
+      - zh: 所谓温室气体，是指二氧化碳等能把热量留在大气中的气体。人类大量使用煤、石油和天然气等化石燃料，排放了大量温室气体，从而使地球像一个温室一样，越来越热。
+      - {zh: 三、带来了什么影响？, heading: true}
+      - zh: 气候变暖导致冰川变小，海水受热后体积变大，因此海平面不断上升：20世纪初以来，全球海平面已经上升了约20厘米。高温、大雨等极端天气越来越多，一些动物和植物物种也因生活环境改变而面临危险，生态受到影响。
+      - {zh: 四、我们能做什么？, heading: true}
+      - zh: 减少排放的关键，是发展太阳能、风能等可再生能源，并在生活中节能。中国提出，力争2030年前二氧化碳排放达到最高点，2060年前实现碳中和。碳中和即排放的二氧化碳和通过植树等方式吸收的二氧化碳相等。
+    glosses:
+      - [世纪, shìjì, century]
+      - [海水, hǎishuǐ, "sea water"]
+      - [后期, hòuqī, "later period, late"]
+      - [全球, quánqiú, "global, worldwide"]
+      - [平均气温, píngjūn qìwēn, "average temperature"]
+      - [上升, shàngshēng, "to rise"]
+      - [°C, shèshìdù, "degrees Celsius (摄氏度)"]
+      - [大气, dàqì, atmosphere]
+      - [浓度, nóngdù, concentration]
+      - [工业革命, gōngyè gémìng, "the Industrial Revolution"]
+      - [留, liú, "to keep, to trap"]
+      - [人类, rénlèi, humankind]
+      - [大量, dàliàng, "in large quantities"]
+      - [石油, shíyóu, oil]
+      - [从而, cóng'ér, "thus, thereby"]
+      - [温室, wēnshì, greenhouse]
+      - [影响, yǐngxiǎng, effect]
+      - [受热, shòurè, "to be heated"]
+      - [不断, búduàn, "continuously"]
+      - [以来, yǐlái, since]
+      - [厘米, límǐ, centimetre]
+      - [大雨, dàyǔ, "heavy rain"]
+      - [因, yīn, "because of (written)"]
+      - [环境, huánjìng, environment]
+      - [改变, gǎibiàn, "to change"]
+      - [而, ér, "and so (written)"]
+      - [面临, miànlín, "to face"]
+      - [危险, wēixiǎn, danger]
+      - [受到, shòudào, "to be (affected)"]
+      - [减少, jiǎnshǎo, "to reduce"]
+      - [关键, guānjiàn, "the key"]
+      - [风能, fēngnéng, "wind power"]
+      - [提出, tíchū, "to put forward"]
+      - [力争, lìzhēng, "to strive to"]
+      - [达到, dádào, "to reach"]
+      - [最高点, zuìgāodiǎn, "peak, highest point"]
+      - [实现, shíxiàn, "to achieve"]
+      - [即, jí, "that is, namely"]
+      - [植树, zhíshù, "to plant trees"]
+      - [方式, fāngshì, way]
+    exercises:
+      - id: r3-q1
+        type: matching
+        prompt: {en: "Which panel answers which question?"}
+        pairs:
+          - [一, "How much warmer is it?"]
+          - [二, "Why is it getting warmer?"]
+          - [三, "What are the effects?"]
+          - [四, "What can be done?"]
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "By how much has the global average temperature risen since the late 19th century?"}
+        options: ["about 1.1 °C", "about 11 °C", "about 50%"]
+        answer: 0
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "Panel 3 gives two reasons why sea levels are rising. What are they?"}
+        options: ["Glaciers are shrinking, and sea water expands when it warms.",
+                  "There is more rain, and rivers are bigger.", "There are more extreme storms, and more ships."]
+        answer: 0
+      - id: r3-q4
+        type: true_false
+        statement: {en: "Carbon neutrality means emitting no carbon dioxide at all."}
+        answer: false
+        explanation: {en: "「碳中和即排放的二氧化碳和……吸收的二氧化碳相等」: emissions and removals are equal."}
+      - id: r3-q5
+        type: select_word
+        prompt: {en: "「一些动物和植物物种也因生活环境改变而面临危险」 Which word introduces the cause?"}
+        tokens: [一些动物和植物物种, 也, 因, 生活环境改变, 而, 面临危险]
+        answer: 2

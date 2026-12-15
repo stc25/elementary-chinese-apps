@@ -1,0 +1,18 @@
+tasks:
+  - id: w1
+    title: {en: "Message to Lin Xiao: what's still to do"}
+    situation: {en: "It is the evening of your third day in Hangzhou. Some things are done, but the bank account isn't open yet and Ms Zhao has found a mistake on your form (Listening 2)."}
+    task:
+      en: >-
+        Write a WeChat message to Lin Xiao. Thank him for his help, say what you have already done (for
+        example the SIM card and registration), explain what is still to do and why, and ask whether he can
+        come to the bank with you again, suggesting a time.
+      zh: 给林晓发一条微信：感谢他的帮助，说说你已经办好了哪些手续，还有什么没办、为什么，再问他能不能再陪你去一次银行，并建议一个时间。
+    length: {min: 80, max: 150}
+    rubric: email
+    target_language: [既然……就……, 得（děi）, 根据, 把……, 被……, 还没……]
+    model_answer:
+      zh: |-
+        林晓，谢谢你这两天帮了我这么多忙！
+        手机卡已经办好了，住宿登记国际处也帮我办了。可是银行的账户还没开，因为根据规定，外国人开户得有工作证明。赵老师说工作证明已经开好了，不过我的登记表上有一个小失误，护照号码少写了一位，我得明天上午去国际处改正。
+        既然明天上午要去国际处，下午我们就一起去银行吧？两点怎么样？假如你没时间，我自己去也可以。

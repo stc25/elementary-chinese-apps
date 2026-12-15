@@ -1,0 +1,265 @@
+texts:
+  - id: r1
+    kind: email
+    title: {zh: 国际处的邮件, en: "An email from the international office"}
+    lines:
+      - zh: 主题：关于您四月访问的安排
+      - zh: 莫老师：
+      - zh: 您好！欢迎您再次来运河大学访问。作为国际处的联系人，我把您这次访问的安排说明一下。
+      - zh: 一、住宿：您住在学校的学术交流中心，房间已经订好了，时间是4月10日到24日。交流中心离城市规划学院走路只要十分钟。
+      - zh: 二、住宿登记：根据规定，外国人入境以后，必须在二十四小时以内办住宿登记。交流中心会替您办，不过您得把护照交给前台复印一下。
+      - zh: 三、校园卡：既然您只来两个星期，就不用办新的校园卡了，我们给您准备了一张临时卡，可以在食堂吃饭、在图书馆借书。请您到了以后尽快来国际处拿。
+      - zh: 四、讲座：陈教授希望您4月18日下午给研究生做一个讲座，题目是“英国的社区参与”。如果时间不合适，请告诉我，我们再商量。
+      - zh: 如果您有什么问题，可以随时给我发微信或者打电话。祝您一路平安！
+      - zh: 赵敏　运河大学国际处　2028年4月2日
+    glosses:
+      - [学术交流中心, xuéshù jiāoliú zhōngxīn, academic exchange centre]
+      - [住宿, zhùsù, accommodation]
+      - [住宿登记, zhùsù dēngjì, accommodation registration]
+      - [研究生, yánjiūshēng, postgraduate students]
+      - [订, dìng, to book]
+      - [学院, xuéyuàn, school (of a university)]
+      - [入境, rùjìng, to enter the country]
+      - [前台, qiántái, "front desk, reception"]
+      - [复印, fùyìn, to photocopy]
+      - [校园卡, xiàoyuánkǎ, campus card]
+      - [临时, línshí, temporary]
+      - [食堂, shítáng, canteen]
+      - [讲座, jiǎngzuò, lecture]
+      - [题目, tímù, "title, topic"]
+      - [随时, suíshí, at any time]
+      - [一路平安, yí lù píng'ān, have a safe journey]
+      - [赵敏, Zhào Mǐn, Zhao Min]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "How long will Alex stay at the academic exchange centre?"}
+        options: [两个星期, 一个月, 十天]
+        answer: 0
+        units: [2, 3]
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "What does Alex need to do for her registration?"}
+        options: [把护照交给前台复印, 自己去派出所, 交两张照片]
+        answer: 0
+        units: [3]
+        grammar: [四38, 四01]
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 莫老师这次要办一张新的校园卡。}
+        answer: false
+        units: [3, 4]
+        grammar: [四55]
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "When should Alex collect the temporary card?"}
+        options: [到了以后尽快去拿, 4月18日以后, 离开以前]
+        answer: 0
+        units: [2]
+        grammar: [四07]
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "What should Alex do if the time of the lecture doesn't suit her?"}
+        options: [告诉赵老师，再商量, 直接取消讲座, 给陈教授写邮件]
+        answer: 0
+        units: [1, 5]
+
+  - id: r2
+    kind: notice
+    title: {zh: 运北小区的通知, en: "A notice at the Yunbei estate"}
+    lines:
+      - zh: 运北小区3号楼加装电梯投入使用的通知
+      - zh: 各位居民：
+      - zh: 经过半年的施工，3号楼加装的电梯已经通过检查，将在4月15日正式投入使用。在这里，居委会向大家表示感谢：没有大家的支持和耐心，就没有今天的电梯。
+      - zh: 一、电梯的使用：电梯每天早上六点到晚上十一点运行。请爱护电梯，不要让孩子一个人坐电梯。搬家具或者装修材料时，请提前两天告诉楼长，以免影响别的居民。
+      - zh: 二、费用：电梯的电费和维修费由3号楼居民共同承担。根据业主大会的决定，一楼的住户不用交费，二楼以上的住户按楼层交费，楼层越高，交得越多。具体的标准请看楼下的公告栏。
+      - zh: 三、居民议事会：4月20日（星期四）晚上七点在居委会开居民议事会，讨论4号楼和5号楼加装电梯的问题。不管您是业主还是租户，都欢迎参加。不能来的居民，也可以在微信群里留言。
+      - zh: 运北社区居委会　2028年4月8日
+    glosses:
+      - [投入使用, tóurù shǐyòng, to be put into use]
+      - [施工, shīgōng, construction work]
+      - [正式, zhèngshì, officially]
+      - [运行, yùnxíng, "to run, to operate"]
+      - [爱护, àihù, to take good care of]
+      - [家具, jiājù, furniture]
+      - [搬家具, bān jiājù, to move furniture]
+      - [材料, cáiliào, materials]
+      - [提前, tíqián, in advance]
+      - [楼长, lóuzhǎng, building representative]
+      - [维修费, wéixiūfèi, maintenance costs]
+      - [承担, chéngdān, to bear (costs)]
+      - [业主大会, yèzhǔ dàhuì, general meeting of owners]
+      - [住户, zhùhù, household]
+      - [租户, zūhù, tenant]
+      - [楼层, lóucéng, "floor, storey"]
+      - [标准, biāozhǔn, standard; rate]
+      - [公告栏, gōnggàolán, notice board]
+      - [社区, shèqū, community]
+      - [留言, liúyán, to leave a message]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "When will the lift start operating officially?"}
+        options: [4月15日, 4月8日, 4月20日]
+        answer: 0
+        units: [10]
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 小孩子可以自己坐电梯。}
+        answer: false
+        units: [7]
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Why should residents tell the building representative before moving furniture?"}
+        options: [以免影响别的居民, 因为电梯要关两天, 为了交维修费]
+        answer: 0
+        units: [14, 4]
+        grammar: [五11]
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "Who pays the most for the lift?"}
+        options: [住得最高的住户, 一楼的住户, 所有住户交得一样多]
+        answer: 0
+        units: [10]
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "Who is invited to the residents' meeting on 20 April?"}
+        options: [业主和租户都可以参加, 只有业主, 只有4号楼和5号楼的居民]
+        answer: 0
+        units: [7, 8, 10]
+        grammar: [四53]
+
+  - id: r3
+    kind: article
+    title: {zh: 试点一年：居民参与明显增加, en: "One year into the pilot: more residents taking part"}
+    lines:
+      - zh: 本报讯（记者　王丽）运河区运北小区的社区更新试点已经进行了一年多。记者从区住建局了解到，自试点开始以来，居民参与改造的情况有了明显的变化。
+      - zh: 试点是由运河区住建局、运北社区居委会和运河大学的研究团队共同组成的。研究团队2026年的调查发现，七成以上的居民愿意参与小区改造，但是参加过议事会的只有22%，租房的居民更少，只有6%。
+      - zh: 依据研究团队的建议，居委会做了三件事：首先，把议事会改到晚上和周末；其次，通过微信群公开会议的内容和改造的费用；此外，每栋楼选一位楼长，负责收集居民的意见。
+      - zh: 随着这些措施的推行，参加议事会的居民从22%增加到了41%，租房居民的比例也提高到了19%，是原来的三倍多。尽管有些老人还不太会用微信，但是楼长会上门把信息告诉他们。
+      - zh: 跟2026年相比，居民对改造的满意度也提高了不少。可见，只要让居民真正参与进来，改造工作就能做得更好。3号楼的周大爷说：“以前觉得改造是政府的事，现在我们自己也能说上话了。”
+      - zh: 区住建局的郑局长表示，今年下半年将把这个做法推广到区里另外两个小区。不过他也提醒，每个小区的情况不同，别的小区未必能完全照搬运北的经验。
+    glosses:
+      - [本报讯, běn bào xùn, (newspaper) staff report]
+      - [记者, jìzhě, reporter]
+      - [了解, liǎojiě, to find out]
+      - [王丽, Wáng Lì, Wang Li]
+      - [社区更新, shèqū gēngxīn, community renewal]
+      - [团队, tuánduì, team]
+      - [栋, dòng, (measure word for buildings)]
+      - [楼长, lóuzhǎng, building representative]
+      - [收集, shōují, to collect]
+      - [措施, cuòshī, measures]
+      - [推行, tuīxíng, to put into practice]
+      - [比例, bǐlì, proportion]
+      - [上门, shàngmén, to call at someone's home]
+      - [满意度, mǎnyìdù, (degree of) satisfaction]
+      - [说上话, shuō shàng huà, to have a say]
+      - [政府, zhèngfǔ, government]
+      - [表示, biǎoshì, to state]
+      - [推广, tuīguǎng, "to extend, to roll out"]
+      - [照搬, zhàobān, to copy mechanically]
+      - [经验, jīngyàn, experience]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "Which three parties make up the pilot?"}
+        options: [区住建局、居委会和大学的研究团队, 区住建局、建筑公司和居民, 居委会、物业公司和业主]
+        answer: 0
+        units: [5, 13]
+        grammar: [四31]
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "Which of these was NOT one of the residents' committee's measures?"}
+        options: [给参加会议的居民发钱, 把议事会改到晚上和周末, 每栋楼选一位楼长]
+        answer: 0
+        units: [12, 10]
+        grammar: [四45, 四20, 五13]
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "What percentage of residents now attend the council meetings?"}
+        options: [41%, 22%, 19%]
+        answer: 0
+        units: [6, 12]
+        grammar: [四62, 五09]
+      - id: r3-q4
+        type: true_false
+        statement: {zh: 不会用微信的老人就不能知道会议的信息了。}
+        answer: false
+        units: [10, 12]
+        grammar: [五45]
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "What conclusion does the article draw?"}
+        options: [让居民真正参与，改造能做得更好, 微信群比议事会更重要, 改造应该由政府来决定]
+        answer: 0
+        units: [12, 14]
+        grammar: [四56, 五43]
+      - id: r3-q6
+        type: multiple_choice
+        prompt: {en: "What is Director Zheng's reservation?"}
+        options: [别的小区未必能完全照搬运北的经验, 试点的费用太高, 居民的满意度还不够高]
+        answer: 0
+        units: [13]
+        grammar: [四10]
+
+  - id: r4
+    kind: message
+    title: {zh: 朋友们的微信, en: "Messages from friends"}
+    lines:
+      - zh: 林晓：欢迎回杭州！我在剑桥一切都好，就是这里的天气太让人受不了了，四月了还这么冷，昨天竟然还下了冰雹！
+      - zh: 林晓：给你几个建议：交流中心旁边新开了一家面馆，片儿川特别地道，不吃白不吃。还有，周大爷听说你要回来，高兴得不得了，已经说了好几遍要请你去他家吃饭，你千万别空着手去。
+      - zh: 林晓：对了，替我向陈老师问好。我的英文论文差点儿没赶上截稿时间，总算昨天晚上交了！
+      - zh: 莉娜：Alex！听说你回来了！周末有空吗？我们一起去龙井村喝茶吧，现在正是喝新茶的时候。我请客，你上次请过我了，这次别跟我抢着买单。
+      - zh: 莉娜：还有一个好消息：我五月要结婚了！婚礼在德国，不过回杭州以后，我们还要请朋友们吃一顿。你要是那时候还在中国，一定要来哦。
+    glosses:
+      - [受不了, shòubuliǎo, unbearable]
+      - [冰雹, bīngbáo, hail]
+      - [面馆, miànguǎn, noodle shop]
+      - [片儿川, piànrchuān, pianerchuan (Hangzhou noodle soup)]
+      - [地道, dìdao, authentic]
+      - [遍, biàn, times]
+      - [空着手, kōngzhe shǒu, empty-handed]
+      - [截稿, jiégǎo, deadline (for submissions)]
+      - [新茶, xīn chá, new season's tea]
+      - [抢着, qiǎngzhe, to rush to (do something)]
+      - [婚礼, hūnlǐ, wedding]
+      - [哦, o, (particle: friendly reminder)]
+    exercises:
+      - id: r4-q1
+        type: multiple_choice
+        prompt: {en: "What surprised Lin Xiao about the weather in Cambridge?"}
+        options: [四月了竟然还下冰雹, 天天都是晴天, 下了很多雪]
+        answer: 0
+        units: [9, 11]
+        grammar: [四12]
+      - id: r4-q2
+        type: multiple_choice
+        prompt: {en: "What does Lin Xiao mean by 不吃白不吃?"}
+        options: [这个机会一定不要错过, 不要吃得太多, 这家面馆不太好吃]
+        answer: 0
+        units: [8]
+        grammar: [四67]
+      - id: r4-q3
+        type: multiple_choice
+        prompt: {en: "What advice does Lin Xiao give about visiting Mr Zhou?"}
+        options: [别空着手去，要带点儿礼物, 不要去他家吃饭, 早点儿去]
+        answer: 0
+        units: [8, 7]
+      - id: r4-q4
+        type: true_false
+        statement: {zh: 林晓的英文论文没有赶上截稿时间。}
+        answer: false
+        units: [9, 14]
+        grammar: [五08]
+      - id: r4-q5
+        type: multiple_choice
+        prompt: {en: "Why does Lena want to pay this time?"}
+        options: [因为上次是Alex请客, 因为她要结婚了, 因为Alex没有钱]
+        answer: 0
+        units: [8, 11]
+      - id: r4-q6
+        type: true_false
+        statement: {zh: 莉娜要在杭州举行婚礼。}
+        answer: false
+        units: [15]

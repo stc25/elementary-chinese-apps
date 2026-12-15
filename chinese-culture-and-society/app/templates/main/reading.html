@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, text_lines, glossary, exercise %}
+{% block title %}Unit {{ n }} reading{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/exercises.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Reading</span> Read and answer</h1>
+<p class="lead">Read each text, then answer the questions. Words you haven't met are explained below each text, and you can tap any word to see its meaning.</p>
+
+{% for text in texts %}
+<section class="unit-section" id="{{ text.id }}" aria-labelledby="{{ text.id }}-title">
+  <h2 id="{{ text.id }}-title"><span lang="zh-Hans">{{ text.title.zh | script }}</span> · {{ text.title.en }}</h2>
+  <article class="card text-card text-card--{{ text.kind }}">
+    {{ text_lines(text, cast, url_for('main.gloss', n=n)) }}
+    {{ glossary(text.glosses) }}
+  </article>
+  <h3>Questions</h3>
+  {% for ex in text.exercises %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+</section>
+{% endfor %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

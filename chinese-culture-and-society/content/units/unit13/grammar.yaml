@@ -1,0 +1,130 @@
+points:
+  - code: 五50
+    title: {zh: ⋯⋯，因而⋯⋯, en: "⋯⋯，因而⋯⋯: 'and therefore…'"}
+    structure: cause，（主语）+ 因而 + result
+    explanation: |
+      「因而」 introduces a result, like 「所以」 or 「因此」, but it is more formal and belongs to written
+      Chinese, reports and lectures. It comes at the start of the second clause, before or after the
+      subject:
+
+      「好的岗位竞争非常激烈，不少年轻人因而选择报考公务员。」
+
+      It often pairs with 「由于」 in the first clause: 「由于成本低，因而价格也比较便宜。」
+    examples:
+      - {zh: 这家公司的东西又好又便宜，因而很受消费者欢迎。, en: "This company's goods are good and cheap, and are therefore popular with consumers."}
+      - {zh: 网上卖东西成本比较低，利润因而比较高。, en: "Selling online costs less, so profits are higher."}
+      - {zh: 房子太贵，不少年轻人因而不敢买。, en: "Homes are too expensive, so many young people don't dare to buy."}
+    exercises:
+      - id: g-五50-p1
+        type: word_order
+        prompt: {zh: 把词语排成句子。}
+        tokens: [网上的成本比较低, 因而, 价格, 也, 比较便宜]
+        translation: {en: "Costs online are lower, so prices are lower too."}
+      - id: g-五50-p2
+        type: multiple_choice
+        prompt: {zh: 哪个句子最正式（most formal）？}
+        options: [经济发展慢了，好的岗位因而越来越少。, 经济发展慢了，所以好工作就少了啊。, 经济慢了，好工作少了。]
+        answer: 0
+
+  - code: 五15
+    title: {zh: 从而、加上, en: "从而 'thereby' and 加上 'on top of that'"}
+    structure: |
+      action / measure，从而 + result
+      reason 1，加上 + reason 2，result
+    explanation: |
+      Two formal linking words that help to build an argument:
+
+      - **从而** "thereby, thus": the second clause is the result that the action in the first clause
+        brings about. It is common in policy texts and reports: 「增加居民收入，从而提高消费。」
+      - **加上** "added to this, plus": adds a second reason, usually leading to a result:
+        「经济增速放慢，加上一些行业在调整，好的岗位竞争非常激烈。」 You can also say 「再加上」.
+
+      Compare: 「因而」 simply states a consequence; 「从而」 stresses that something was done to achieve it.
+    examples:
+      - {zh: 他们一起在网上销售，从而提高了大家的收入。, en: "They sell together online, which has raised everyone's incomes."}
+      - {zh: 深圳离香港很近，加上吸引了很多外资，发展得非常快。, en: "Shenzhen is close to Hong Kong and attracted a lot of foreign investment, so it developed very fast."}
+      - {zh: 房子贵，再加上工作压力大，不少年轻人不想结婚。, en: "With high house prices on top of work pressure, many young people don't want to marry."}
+    exercises:
+      - id: g-五15-p1
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "物价上涨，{1}收入没有增加，大家都不敢花钱了。国家希望增加社会福利，{2}让大家敢花钱。"
+        answers: {1: [加上, 再加上], 2: [从而]}
+        word_bank: [加上, 从而, 因为]
+      - id: g-五15-p2
+        type: multiple_choice
+        prompt: {zh: “修了公路，从而方便了交通”里的“从而”是什么意思？}
+        options: [因此（是前面的做法带来的结果）, 但是, 另外]
+        answer: 0
+
+  - code: 六02
+    title: {zh: -化、-式、-型、-性, en: "The suffixes -化, -式, -型, -性"}
+    structure: noun / adjective + 化 / 式 / 型 / 性
+    explanation: |
+      Four suffixes turn words into new terms, much like English *-ise*, *-style*, *-type* and *-ity*.
+      They are very productive in economic and academic Chinese:
+
+      - **-化** "-ise, -isation": a change of state. 现代化 modernisation, 老龄化 ageing, 城市化
+        urbanisation, 空心化 hollowing out.
+      - **-式** "-style, by way of": 渐进式 gradual, 中国式 Chinese-style, 开放式 open-plan.
+      - **-型** "-type, -model": 大型 large-scale, 新型 new type, 服务型 service-oriented.
+      - **-性** "-ity, -ness": a quality. 积极性 motivation, 重要性 importance, 不确定性 uncertainty.
+
+      Once you know them, you can often guess new words: 「数字化」 digitalisation, 「全球化」 globalisation.
+    examples:
+      - {zh: 中国正在面对人口老龄化的问题。, en: "China is facing the problem of an ageing population."}
+      - {zh: 这是一家中国式的老饭馆。, en: "This is an old Chinese-style restaurant."}
+      - {zh: 很多人都知道学中文的重要性。, en: "Many people know how important it is to learn Chinese."}
+      - {zh: 计划经济的问题是大家缺少积极性。, en: "The problem with the planned economy was lack of motivation."}
+    exercises:
+      - id: g-六02-p1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[城市化, urbanisation], [中国式, Chinese-style], [现代化, modernisation], [重要性, importance]]
+      - id: g-六02-p2
+        type: gap_fill
+        prompt: {zh: 用下面的词完成句子。}
+        text: "农村的年轻人越来越少，出现了“空心{1}”的问题；新的工作让很多人更有积极{2}。"
+        answers: {1: [化], 2: [性]}
+        word_bank: [化, 性, 式]
+
+  - code: 四29
+    title: {zh: 一+量词+比+一+量词, en: "一年比一年: 'more and more with each…'"}
+    structure: 一 + measure word + 比 + 一 + measure word + adjective / verb phrase
+    explanation: |
+      Repeating 「一 + measure word」 around 「比」 describes a steady trend: each one more than the one
+      before. It is especially common with time words:
+
+      「票房一年比一年高。」 Box office takes rise year after year.
+      「私营企业一年比一年多。」
+
+      Other measure words work too: 「一个比一个好」 "each better than the last", 「一天比一天冷」.
+    examples:
+      - {zh: 网购的人一年比一年多。, en: "Every year more people shop online."}
+      - {zh: 她的直播间，看的人一天比一天多。, en: "More people watch her live stream every day."}
+      - {zh: 这几家公司的东西，一家比一家便宜。, en: "Each of these companies' goods is cheaper than the last."}
+    exercises:
+      - id: g-四29-p1
+        type: word_order
+        prompt: {zh: 把词语排成句子。}
+        tokens: [快递, 一年, 比, 一年, 多]
+        translation: {en: "There are more parcels every year."}
+      - id: g-四29-p2
+        type: multiple_choice
+        prompt: {zh: 哪个句子是对的？}
+        options: [房价一年比一年高。, 房价一年比年高。, 房价比一年一年高。]
+        answer: 0
+reviews:
+  - code: 三71
+    note: |
+      「（由于）⋯⋯，所以 / 因此⋯⋯」 states a cause and its result. 「由于」 is more formal than
+      「因为」; 「因此」 is more formal than 「所以」. In reports, 「由于⋯⋯，因此⋯⋯」 and
+      「由于⋯⋯，因而⋯⋯」 are very common.
+    examples:
+      - {zh: 由于香港的收入比较高，因此不少年轻人去了香港。, en: "Because incomes were higher in Hong Kong, many young people went there."}
+  - code: 三25
+    note: |
+      「由于」 and 「因为」 both mean "because". 「由于」 is more formal and usually stands in the first clause;
+      「因为」 can also come second: 「他没去，因为太忙了。」 (but not ~~他没去，由于太忙了。~~).
+    examples:
+      - {zh: 由于这家公司在杭州，不少年轻人来到了杭州。, en: "Because this company is in Hangzhou, many young people have come to the city."}

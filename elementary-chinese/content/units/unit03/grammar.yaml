@@ -1,0 +1,230 @@
+points:
+  - code: 四38
+    title: {zh: “把”字句（2）, en: "把 sentences (2): doing something to something, briefly"}
+    structure: subject + 把 + object + verb + (一 / 了) + verb
+    explanation: |
+      You know the 「把」 sentence for saying what happens to an object: 「把护照给我」. One pattern you
+      will hear all the time in offices and at home **repeats the verb**, which makes the request sound
+      lighter, like "just do it quickly":
+
+      - 「请把这张表填一填。」 (Please just fill in this form.)
+      - 「你把地址再检查检查。」 (Have another quick look at the address.)
+
+      One-syllable verbs repeat as V一V or VV (「看一看」, 「看看」); two-syllable verbs repeat as ABAB
+      (「检查检查」, 「确认确认」). After 「把」, the verb can't stand alone: it needs something after it,
+      and the repetition is one way to provide this.
+    examples:
+      - {zh: 请先把这张表填一填。, en: "Please fill in this form first."}
+      - {zh: 你把护照号码再确认确认。, en: "Just check your passport number again."}
+      - {zh: 我把房间收拾收拾，你们等一下。, en: "Let me tidy the room up a bit; wait a moment."}
+    exercises:
+      - id: g-四38-p1
+        type: word_order
+        tokens: [请, 把, 这张表, 填, 一, 填]
+        translation: {en: "Please fill in this form."}
+      - id: g-四38-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [你把地址再检查检查。, 你把地址再检查。, 你再检查检查把地址。]
+        answer: 0
+        explanation: {en: "After 把 + object, the verb needs something after it, here the repeated verb."}
+      - id: g-四38-p3
+        type: gap_fill
+        text: "你先把房间收拾{1}，我们马上就到。"
+        answers: {1: [收拾, 一下]}
+
+  - code: 四39
+    title: {zh: 被动句（2）, en: "被 passives (2): subject + 被 + verb + result"}
+    structure: subject + 被 (+ doer) + verb + result / complement
+    explanation: |
+      In a 「被」 sentence the subject is the thing that something happens **to**. The doer can follow
+      「被」 or be left out. As with 「把」, the verb needs something after it: a result, a direction or
+      「了」.
+
+      - 「我的申请被退回来了。」 (My application was sent back.)
+      - 「那个号码已经被别人注册了。」 (That number has already been registered by someone else.)
+
+      「被」 sentences often describe something unwelcome: things lost, refused, broken or taken. For
+      neutral facts Chinese usually prefers an active sentence or no marker at all: 「表已经填好了」, not
+      「表已经被填好了」.
+    examples:
+      - {zh: 我的手机被人拿走了。, en: "My phone has been taken by someone."}
+      - {zh: 这个用户名已经被别人注册了。, en: "This username has already been registered by someone else."}
+      - {zh: 她的护照暂时被国际处拿去办居留许可了。, en: "Her passport has been taken by the international office for the time being to apply for her residence permit."}
+    exercises:
+      - id: g-四39-p1
+        type: word_order
+        tokens: [我的, 申请, 被, 退, 回来, 了]
+        translation: {en: "My application has been sent back."}
+      - id: g-四39-p2
+        type: gap_fill
+        text: "这个用户名已经{1}别人注册了。"
+        answers: {1: [被, 让, 叫]}
+        word_bank: [被, 把, 给]
+      - id: g-四39-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence sounds most natural?"}
+        options: [表已经填好了。, 表已经被填好。, 表被填。]
+        answer: 0
+        explanation: {en: "For a neutral result, Chinese simply says 表已经填好了. 被 usually needs a complement and often suggests something unwelcome."}
+
+  - code: 四01
+    title: {zh: 得（děi）, en: "得 (děi): must, have to"}
+    pinyin_overrides: {得: děi, 说得很好: shuō de hěn hǎo}
+    structure: subject + 得 (děi) + verb phrase
+    explanation: |
+      「得」 pronounced **děi** means *must* or *have to*. It is very common in speech, a little more
+      informal than 「必须」 or 「需要」.
+
+      - 「外国人开户得带护照。」 (Foreigners have to bring their passport to open an account.)
+      - 「时间不早了，我得走了。」 (It's getting late; I have to go.)
+
+      The negative is **not** 「不得」: say 「不用」 or 「不必」 (don't need to): 「你不用带照片」.
+      Don't confuse it with 「得」 **de**, which links a verb to a comment on it: 「他说得很好」.
+    examples:
+      - {zh: 办手机卡得用护照。, en: "You need your passport to get a SIM card."}
+      - {zh: 今天来不及了，我们得明天再来。, en: "There isn't time today; we'll have to come back tomorrow."}
+      - {zh: 你不用带照片，复印件就可以了。, en: "You don't need to bring photos; a photocopy will do."}
+    exercises:
+      - id: g-四01-p1
+        type: multiple_choice
+        prompt: {en: "What is the negative of 我得去银行 (I have to go to the bank)?"}
+        options: [我不用去银行。, 我不得去银行。, 我得不去银行。]
+        answer: 0
+      - id: g-四01-p2
+        type: word_order
+        tokens: [我们, 得, 明天, 再, 来]
+        translation: {en: "We'll have to come back tomorrow."}
+
+  - code: 四17
+    title: {zh: 根据, en: "根据: according to, on the basis of"}
+    structure: 根据 + source / rule，sentence
+    explanation: |
+      「根据」 introduces the basis of an action or statement: a rule, information, results. The
+      「根据」 phrase usually comes at the start of the sentence, followed by a comma. It is common in
+      notices and official language.
+
+      - 「根据规定，外国人入境以后要办住宿登记。」 (According to the regulations, …)
+      - 「我们根据你的护照信息填了这张表。」 (We filled in this form on the basis of your passport details.)
+
+      「根据」 is also a noun, *basis* or *grounds*: 「你这么说有什么根据？」 (What grounds do you have
+      for saying that?)
+    examples:
+      - {zh: 根据学校的规定，宿舍里不能做饭。, en: "According to university regulations, you can't cook in the accommodation."}
+      - {zh: 根据表上的要求，写上你的姓名和护照号码。, en: "As the form requires, write your name and passport number."}
+      - {zh: 学校根据大家的意见，改了食堂的营业时间。, en: "On the basis of people's feedback, the university changed the canteen's opening hours."}
+    exercises:
+      - id: g-四17-p1
+        type: gap_fill
+        text: "{1}规定，外国人到了以后，二十四小时以内得去登记。"
+        answers: {1: [根据]}
+        word_bank: [根据, 关于, 对于]
+      - id: g-四17-p2
+        type: word_order
+        tokens: [我们, 根据, 你的, 护照信息, 填了, 这张表]
+        translation: {en: "We filled in this form on the basis of your passport details."}
+
+  - code: 四55
+    title: {zh: 既然……，就……, en: "既然……，就……: since, now that"}
+    structure: 既然 + known fact，(subject) + 就 + conclusion / suggestion
+    explanation: |
+      「既然」 introduces something both speakers already know or accept, and the second clause draws a
+      conclusion or makes a suggestion from it, usually with 「就」.
+
+      - 「既然今天来不及了，我们就明天再来吧。」 (Since there isn't time today, let's come back tomorrow.)
+      - 「既然你已经到了，我们就开始吧。」
+
+      Compare 「因为」: 「因为」 gives a reason that may be new information; 「既然」 starts from a fact
+      that is already clear, and the second part is often a suggestion with 「吧」 or a question.
+    examples:
+      - {zh: 既然银行五点关门，我们就快一点吧。, en: "Since the bank closes at five, let's hurry up."}
+      - {zh: 既然你已经有了中国手机号，就可以去银行开户了。, en: "Now that you have a Chinese phone number, you can go and open a bank account."}
+      - {zh: 既然居留许可还没办好，就先别安排出国旅行。, en: "Since your residence permit isn't ready yet, don't plan any trips abroad for now."}
+    exercises:
+      - id: g-四55-p1
+        type: gap_fill
+        text: "{1}今天来不及了，我们{2}明天再来吧。"
+        answers: {1: [既然], 2: [就]}
+        word_bank: [既然, 就, 虽然, 才]
+      - id: g-四55-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence best continues 既然你已经填好了表，……"}
+        options: [就交给我吧。, 但是我没有时间。, 因为银行关门了。]
+        answer: 0
+
+  - code: 四06
+    title: {zh: 共, en: "共: altogether, in all (formal)"}
+    structure: 共 + (verb) + number ｜ 共有 / 共计 + number
+    explanation: |
+      「共」 adds things up, like 「一共」 but more formal and concise. You see it on forms, bills, notices
+      and documents. It goes before a verb or directly before a number.
+
+      - 「这份表共三页。」 (This form has three pages in all.)
+      - 「共有二十位访问学者参加了会议。」 (Twenty visiting scholars in all attended the meeting.)
+
+      In speech, people usually say 「一共」 or 「总共」: 「一共多少钱？」. 「共计」 is even more formal and is
+      typical of receipts and bills.
+    examples:
+      - {zh: 申请居留许可共需要十五天。, en: "Applying for a residence permit takes fifteen days in total."}
+      - {zh: 这个套餐每个月共一百元。, en: "This plan costs a hundred yuan a month in all."}
+      - {zh: 今年共有三十位外国学者来我们学校访问。, en: "Thirty foreign scholars in all have visited our university this year."}
+    exercises:
+      - id: g-四06-p1
+        type: multiple_choice
+        prompt: {en: "Where would you most expect to see 共?"}
+        options: [在银行的表上, 跟朋友打电话的时候, 在给妈妈的微信里]
+        answer: 0
+      - id: g-四06-p2
+        type: gap_fill
+        text: "这份申请表{1}三页，请每页都签字。"
+        answers: {1: [共, 一共, 总共]}
+        word_bank: [共, 都, 才]
+
+  - code: 四71
+    title: {zh: X也得X，不X也得X, en: "X也得X，不X也得X: whether you like it or not"}
+    pinyin_overrides: {得: děi}
+    structure: verb + 也得 (děi) + verb，不 + verb + 也得 + verb
+    explanation: |
+      This spoken pattern repeats a verb to say that something **has to be done anyway**, whether you want
+      to or not: *like it or not, you've got to …*. 「得」 is pronounced **děi** here.
+
+      - 「这个手续你办也得办，不办也得办。」 (Like it or not, you have to do this paperwork.)
+      - 「体检去也得去，不去也得去。」
+
+      It is informal and often a little humorous or resigned, so use it with friends, not in formal
+      situations.
+    examples:
+      - {zh: 登记手续办也得办，不办也得办。, en: "Like it or not, you have to go through the registration."}
+      - {zh: 这些表填也得填，不填也得填。, en: "You've got to fill in these forms, whether you want to or not."}
+    exercises:
+      - id: g-四71-p1
+        type: gap_fill
+        text: "这些手续，你办也得{1}，不办也得{2}。"
+        answers: {1: [办], 2: [办]}
+      - id: g-四71-p2
+        type: multiple_choice
+        prompt: {en: "Lin Xiao says 这个表你填也得填，不填也得填。 What does he mean?"}
+        options: ["You have to fill in this form anyway.", "You can fill in the form if you like.", "You don't need to fill in the form."]
+        answer: 0
+
+reviews:
+  - code: 三38
+    note: |
+      「除了……（以外），……还 / 也 / 都……」: with 「还 / 也」 it *adds* (besides…, also…); with 「都」 it
+      *excludes* (except…, all…).
+    examples:
+      - {zh: 除了护照，还得带两张照片。, en: "Besides your passport, you also need to bring two photos."}
+      - {zh: 除了周末以外，国际处每天都办事。, en: "The international office is open every day except at weekends."}
+  - code: 二67
+    note: |
+      「只要……，就……」: *as long as …, then …*. The condition is enough for the result.
+    examples:
+      - {zh: 只要有护照，就可以办手机卡。, en: "As long as you have a passport, you can get a SIM card."}
+      - {zh: 只要扫码，就能付钱。, en: "You can pay just by scanning the code."}
+  - code: 三27
+    note: |
+      「把」, 「被」, 「叫」 and 「让」: 「把」 puts the object before the verb (what is done *to* it);
+      「被」, and in speech 「叫」 and 「让」, mark the doer in a passive sentence.
+    examples:
+      - {zh: 林晓把箱子放进了车里。, en: "Lin Xiao put the suitcases into the car."}
+      - {zh: 我的手机让我弄坏了。, en: "I've broken my phone."}

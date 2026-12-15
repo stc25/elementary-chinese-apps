@@ -1,0 +1,22 @@
+sessions:
+  - id: tu1
+    title: {en: "The Hangzhou entry: how an entry is built"}
+    text: r1
+    focus: {en: "How the entry is organised, and the written verbs of its first sentence."}
+    opening:
+      en: "Let's look at the entry on Hangzhou in Text 1. Start with the first sentence: what three or four facts does it give you about the city?"
+    questions:
+      - "What facts does the first sentence give? Which words introduce them? (简称, 是……省会, 位于, 以……著称, 被誉为)"
+      - "What is the information box for, and which facts in it are not in the text?"
+      - "What are the four sections of the entry, and in what order do they come?"
+      - "How does the history section show the order of time? (秦朝时, 隋朝时, 随后, 五代时期, 南宋时)"
+      - "What are Hangzhou's three World Heritage sites, and which word shows they were listed at different times? (先后)"
+      - "In 「东部为平原」, what does 为 mean, and how is it pronounced?"
+    goals:
+      - {id: g1, en: "First sentence: short name 杭, capital of Zhejiang, location (south-east coast, lower Qiantang, southern end of the Grand Canal), known for West Lake (以……著称), hailed as 'paradise on earth' (被誉为)."}
+      - {id: g2, en: "The information box gathers key facts (area, population, other names) for quick reference."}
+      - {id: g3, en: "Sections: geography, history, culture, the present day; history in order of time, marked by dynasty names and 随后."}
+      - {id: g4, en: "Three heritage sites: West Lake, the Grand Canal, Liangzhu; 先后 = one after another."}
+      - {id: g5, en: "为 (wéi) = 是: 'the east is plain'."}
+    rubric: tutor
+    max_turns: 10

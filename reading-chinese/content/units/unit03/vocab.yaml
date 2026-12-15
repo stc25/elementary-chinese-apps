@@ -1,0 +1,321 @@
+# Unit 3 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 统计和数据, en: "Statistics and data"}
+    words:
+      - {word: 统计, pinyin: tǒngjì, pos: "n./v.", en: "statistics; to count, to compile figures",
+         example: {zh: 据统计，本市有三百万居民。, en: "According to statistics, the city has three million residents."}}
+      - {word: 数据, pinyin: shùjù, pos: n., en: "data",
+         example: {zh: 这些数据来自统计局。, en: "These data come from the statistics bureau."}}
+      - {word: 指数, pinyin: zhǐshù, pos: n., en: "index (e.g. price index)",
+         example: {zh: 今年的房价指数比去年低。, en: "This year's house price index is lower than last year's."}}
+      - {word: 指标, pinyin: zhǐbiāo, pos: n., en: "indicator, target",
+         example: {zh: 收入是一个重要的指标。, en: "Income is an important indicator."}}
+      - {word: 总数, pinyin: zǒngshù, pos: n., en: "total (number)",
+         example: {zh: 学生总数是三千人。, en: "The total number of students is 3,000."}}
+      - {word: 总量, pinyin: zǒngliàng, pos: n., en: "total amount, total volume",
+         example: {zh: 全市的用水总量下降了。, en: "The city's total water use has fallen."}}
+      - {word: 总体, pinyin: zǒngtǐ, pos: "n./adj.", en: "overall; as a whole",
+         example: {zh: 总体来看，今年的情况比去年好。, en: "Overall, things are better this year than last."}}
+      - {word: 共计, pinyin: gòngjì, pos: v., en: "to total, to add up to",
+         example: {zh: 三天来，共计有两万人参观。, en: "In three days, 20,000 people visited in total."}}
+      - {word: 数目, pinyin: shùmù, pos: n., en: "number, amount",
+         example: {zh: 这不是一个小数目。, en: "That's not a small amount."}}
+      - {word: 平均, pinyin: píngjūn, pos: "adj./v.", en: "average; to average",
+         example: {zh: 这里的平均气温是十六度。, en: "The average temperature here is 16 degrees."}}
+      - {word: 比重, pinyin: bǐzhòng, pos: n., en: "proportion, share",
+         example: {zh: 老人在人口中的比重越来越大。, en: "Older people make up a growing share of the population."}}
+      - {word: 百分点, pinyin: bǎifēndiǎn, pos: n., en: "percentage point",
+         example: {zh: 城镇人口的比重提高了一个百分点。, en: "The urban share of the population rose by one percentage point."}}
+      - {word: 倍, pinyin: bèi, pos: m., en: "times, -fold",
+         example: {zh: 今年的乘客是去年的两倍。, en: "There are twice as many passengers this year as last year."}}
+      - {word: 成, pinyin: chéng, pos: m., en: "tenth, 10% (三成 = 30%)",
+         example: {zh: 七成的居民支持这个计划。, en: "70% of residents support the plan."}}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [统计, "statistics"]
+          - [平均, "average"]
+          - [比重, "proportion, share"]
+          - [总数, "total"]
+          - [指标, "indicator"]
+          - [倍, "times, -fold"]
+      - id: v1-q2
+        type: multiple_choice
+        prompt: {en: "「三成的学生」 How many students is that?"}
+        options: ["30%", "3%", "a third"]
+        answer: 0
+
+  - id: v2
+    title: {zh: 变化, en: "Change"}
+    words:
+      - {word: 下降, pinyin: xiàjiàng, pos: v., en: "to fall, to decline",
+         example: {zh: 这几年出生人口不断下降。, en: "The number of births has kept falling in recent years."}}
+      - {word: 降低, pinyin: jiàngdī, pos: v., en: "to lower, to reduce",
+         example: {zh: 这个措施降低了老人的看病费用。, en: "This measure has reduced older people's medical costs."}}
+      - {word: 上涨, pinyin: shàngzhǎng, pos: v., en: "(of prices, water) to rise",
+         example: {zh: 今年水果价格上涨了不少。, en: "Fruit prices have risen quite a lot this year."}}
+      - {word: 涨, pinyin: zhǎng, pos: v., en: "to rise, to go up (prices, wages)",
+         example: {zh: 房租又涨了。, en: "The rent has gone up again."}}
+      - {word: 跌, pinyin: diē, pos: v., en: "to fall, to drop (prices)",
+         example: {zh: 这个月房价跌了一点。, en: "House prices fell a little this month."}}
+      - {word: 波动, pinyin: bōdòng, pos: "v./n.", en: "to fluctuate; fluctuation",
+         example: {zh: 去年的数据波动很大。, en: "Last year's figures fluctuated a lot."}}
+      - {word: 幅度, pinyin: fúdù, pos: n., en: "extent, range (of a change)",
+         example: {zh: 价格上涨的幅度不大。, en: "Prices did not rise by much."}}
+      - {word: 增多, pinyin: zēngduō, pos: v., en: "to increase (in number)",
+         example: {zh: 来这里旅游的人一年比一年增多。, en: "The number of tourists here grows every year."}}
+      - {word: 增大, pinyin: zēngdà, pos: v., en: "to grow, to become larger",
+         example: {zh: 城乡的差距增大了。, en: "The gap between town and country has grown."}}
+      - {word: 增强, pinyin: zēngqiáng, pos: v., en: "to strengthen",
+         example: {zh: 运动可以增强身体。, en: "Exercise can make you stronger."}}
+      - {word: 超出, pinyin: chāochū, pos: v., en: "to exceed, to go beyond",
+         example: {zh: 这次的费用超出了计划。, en: "The cost this time went over the budget."}}
+      - {word: 不足, pinyin: bùzú, pos: "adj./v.", en: "less than, under (a number); insufficient",
+         example: {zh: 来参加的人不足一百。, en: "Fewer than a hundred people came."}}
+      - {word: 显著, pinyin: xiǎnzhù, pos: adj., en: "marked, significant",
+         example: {zh: 这个措施的效果很显著。, en: "This measure has had a marked effect."}}
+      - {word: 平稳, pinyin: píngwěn, pos: adj., en: "steady, stable",
+         example: {zh: 今年的房价总体平稳。, en: "House prices have been stable overall this year."}}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [下降, "to fall"]
+          - [上涨, "to rise (prices)"]
+          - [波动, "to fluctuate"]
+          - [幅度, "extent (of a change)"]
+          - [不足, "less than"]
+          - [平稳, "steady"]
+      - id: v2-q2
+        type: multiple_choice
+        prompt: {en: "「参加人数不足50人」 How many people took part?"}
+        options: ["fewer than 50", "more than 50", "exactly 50"]
+        answer: 0
+
+  - id: v3
+    title: {zh: 比较, en: "Comparison"}
+    words:
+      - {word: 高于, pinyin: gāoyú, pos: v., en: "higher than (written)",
+         example: {zh: 城市的收入高于乡村。, en: "Incomes in the cities are higher than in the countryside."}}
+      - {word: 低于, pinyin: dīyú, pos: v., en: "lower than (written)",
+         example: {zh: 今年的出生率低于去年。, en: "This year's birth rate is lower than last year's."}}
+      - {word: 大于, pinyin: dàyú, pos: v., en: "greater than",
+         example: {zh: 支出大于收入。, en: "Spending is greater than income."}}
+      - {word: 小于, pinyin: xiǎoyú, pos: v., en: "less than, smaller than",
+         example: {zh: 这个数小于十。, en: "This number is less than ten."}}
+      - {word: 相等, pinyin: xiāngděng, pos: v., en: "to be equal",
+         example: {zh: 两个班的人数相等。, en: "The two classes have the same number of students."}}
+      - {word: 对比, pinyin: duìbǐ, pos: "v./n.", en: "to compare, to contrast; comparison",
+         example: {zh: 和十年以前对比，变化很大。, en: "Compared with ten years ago, the change is great."}}
+      - {word: 差距, pinyin: chājù, pos: n., en: "gap, disparity",
+         example: {zh: 城乡收入的差距正在变小。, en: "The income gap between town and country is narrowing."}}
+      - {word: 差异, pinyin: chāyì, pos: n., en: "difference",
+         example: {zh: 南方和北方的差异很大。, en: "The south and the north differ a great deal."}}
+      - {word: 大致, pinyin: dàzhì, pos: "adv./adj.", en: "roughly, approximately",
+         example: {zh: 两个城市的人口大致相等。, en: "The two cities have roughly the same population."}}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the written forms with their meanings."}
+        pairs:
+          - [高于, "higher than"]
+          - [低于, "lower than"]
+          - [大于, "greater than"]
+          - [相等, "equal"]
+          - [差距, "gap"]
+      - id: v3-q2
+        type: true_false
+        statement: {zh: 「支出大于收入」的意思是花的钱比收入多。}
+        answer: true
+
+  - id: v4
+    title: {zh: 时间和趋势, en: "Periods and trends"}
+    words:
+      - {word: 趋势, pinyin: qūshì, pos: n., en: "trend",
+         example: {zh: 人口老龄化是一个长期趋势。, en: "Population ageing is a long-term trend."}}
+      - {word: 年度, pinyin: niándù, pos: n., en: "year (for reports, budgets)",
+         example: {zh: 统计局发布了年度报告。, en: "The statistics bureau has published its annual report."}}
+      - {word: 季度, pinyin: jìdù, pos: n., en: "quarter (of a year)",
+         example: {zh: 第三季度的数据比较好。, en: "The figures for the third quarter are fairly good."}}
+      - {word: 预测, pinyin: yùcè, pos: "v./n.", en: "to forecast; forecast",
+         example: {zh: 专家预测，明年的人口会继续下降。, en: "Experts forecast that the population will keep falling next year."}}
+      - {word: 估计, pinyin: gūjì, pos: "v./n.", en: "to estimate; estimate",
+         example: {zh: 我估计有三百多人参加。, en: "I estimate that over 300 people will take part."}}
+      - {word: 高峰, pinyin: gāofēng, pos: n., en: "peak",
+         example: {zh: 早上八点是地铁的高峰时间。, en: "8 a.m. is the underground's peak time."}}
+      - {word: 规模, pinyin: guīmó, pos: n., en: "scale, size",
+         example: {zh: 这所大学的规模不大。, en: "This university is not large."}}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [趋势, "trend"]
+          - [季度, "quarter"]
+          - [预测, "forecast"]
+          - [高峰, "peak"]
+          - [规模, "scale"]
+
+  - id: v5
+    title: {zh: 人口和社会, en: "Population and society"}
+    words:
+      - {word: 年龄, pinyin: niánlíng, pos: n., en: "age",
+         example: {zh: 这个班学生的平均年龄是二十岁。, en: "The average age of the students in this class is 20."}}
+      - {word: 生育, pinyin: shēngyù, pos: v., en: "to give birth to, to have children",
+         example: {zh: 现在城市里的女人一般三十岁以后才生育。, en: "In the cities, women now usually have children after 30."}}
+      - {word: 劳动, pinyin: láodòng, pos: "n./v.", en: "work, labour; to work",
+         example: {zh: 劳动节放假三天。, en: "There are three days off for Labour Day."}}
+      - {word: 就业, pinyin: jiùyè, pos: v., en: "to be employed, to get a job",
+         example: {zh: 大学生就业是一个重要的问题。, en: "Graduate employment is an important issue."}}
+      - {word: 失业, pinyin: shīyè, pos: v., en: "to be unemployed",
+         example: {zh: 他失业了三个月。, en: "He was out of work for three months."}}
+      - {word: 城镇, pinyin: chéngzhèn, pos: n., en: "cities and towns, urban areas",
+         example: {zh: 越来越多的人住在城镇。, en: "More and more people live in urban areas."}}
+      - {word: 乡村, pinyin: xiāngcūn, pos: n., en: "the countryside, rural areas",
+         example: {zh: 他在乡村长大。, en: "He grew up in the countryside."}}
+      - {word: 城乡, pinyin: chéngxiāng, pos: n., en: "town and country, urban and rural",
+         example: {zh: 城乡居民的生活都有了很大变化。, en: "Life has changed a great deal for both urban and rural residents."}}
+      - {word: 区域, pinyin: qūyù, pos: n., en: "region, area",
+         example: {zh: 东部区域的人口比较多。, en: "The eastern region is more populous."}}
+      - {word: 分布, pinyin: fēnbù, pos: "v./n.", en: "to be distributed; distribution",
+         example: {zh: 中国的人口分布很不平均。, en: "China's population is very unevenly distributed."}, checked: [不平]}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [生育, "to have children"]
+          - [就业, "employment"]
+          - [失业, "unemployment"]
+          - [城镇, "urban areas"]
+          - [乡村, "rural areas"]
+          - [分布, "distribution"]
+
+  - id: v6
+    title: {zh: 经济, en: "The economy"}
+    words:
+      - {word: 消费, pinyin: xiāofèi, pos: "v./n.", en: "to consume, to spend; consumption",
+         example: {zh: 年轻人在网上的消费越来越多。, en: "Young people spend more and more online."}}
+      - {word: 支出, pinyin: zhīchū, pos: "n./v.", en: "expenditure, spending; to spend",
+         example: {zh: 家庭支出中，住房占的比重最大。, en: "Housing makes up the largest share of household spending."}}
+      - {word: 产量, pinyin: chǎnliàng, pos: n., en: "output, yield",
+         example: {zh: 今年的水果产量比去年高。, en: "This year's fruit output is higher than last year's."}}
+      - {word: 产业, pinyin: chǎnyè, pos: n., en: "industry, sector",
+         example: {zh: 这个城市的主要产业是旅游。, en: "The city's main industry is tourism."}}
+    exercises:
+      - id: v6-q1
+        type: multiple_choice
+        prompt: {en: "「消费支出」 What is this?"}
+        options: ["consumer spending", "income", "production"]
+        answer: 0
+
+theme:
+  - {word: 统计局, pinyin: tǒngjìjú, en: "statistics bureau", text: r1}
+  - {word: 公报, pinyin: gōngbào, en: "communiqué, bulletin", text: r1}
+  - {word: 常住人口, pinyin: chángzhù rénkǒu, en: "resident population", text: r1}
+  - {word: 户籍, pinyin: hùjí, en: "household registration (hukou)", text: r1}
+  - {word: 出生率, pinyin: chūshēnglǜ, en: "birth rate", text: r1}
+  - {word: 死亡率, pinyin: sǐwánglǜ, en: "death rate", text: r1}
+  - {word: 城镇化, pinyin: chéngzhènhuà, en: "urbanisation", text: r1}
+  - {word: 老龄化, pinyin: lǎolínghuà, en: "population ageing", text: r1}
+  - {word: 同比, pinyin: tóngbǐ, en: "compared with the same period last year, year on year", text: r1}
+  - {word: 增幅, pinyin: zēngfú, en: "rate of increase", text: r1}
+  - {word: 人均, pinyin: rénjūn, en: "per person, per capita", text: r1}
+  - {word: 可支配收入, pinyin: kě zhīpèi shōurù, en: "disposable income", text: r1}
+  - {word: 国内生产总值, pinyin: guónèi shēngchǎn zǒngzhí, en: "gross domestic product (GDP)", text: r1}
+  - {word: 亿元, pinyin: yìyuán, en: "hundred million yuan", text: r1}
+  - {word: 万元, pinyin: wànyuán, en: "ten thousand yuan", text: r1}
+  - {word: 毛入学率, pinyin: máo rùxuélǜ, en: "gross enrolment rate", text: r1}
+  - {word: 环比, pinyin: huánbǐ, en: "compared with the previous period (month, quarter)", text: r2}
+  - {word: 图表, pinyin: túbiǎo, en: "chart, graph", text: r2}
+  - {word: 柱状图, pinyin: zhùzhuàngtú, en: "bar chart", text: r2}
+  - {word: 折线图, pinyin: zhéxiàntú, en: "line chart", text: r2}
+  - {word: 饼图, pinyin: bǐngtú, en: "pie chart", text: r2}
+  - {word: 横轴, pinyin: héngzhóu, en: "horizontal axis", text: r2}
+  - {word: 纵轴, pinyin: zòngzhóu, en: "vertical axis", text: r2}
+  - {word: 降幅, pinyin: jiàngfú, en: "rate of decrease", text: r2}
+  - {word: 生育率, pinyin: shēngyùlǜ, en: "fertility rate", text: r3}
+  - {word: 抚养, pinyin: fǔyǎng, en: "to bring up (children)", text: r3}
+  - {word: 劳动力, pinyin: láodònglì, en: "labour force, workforce", text: r3}
+  - {word: 人口普查, pinyin: rénkǒu pǔchá, en: "census", text: r3}
+  - {word: 翻番, pinyin: fānfān, en: "to double", text: e1}
+  - {word: 流动人口, pinyin: liúdòng rénkǒu, en: "floating (migrant) population", text: e1}
+  - {word: 占比, pinyin: zhànbǐ, en: "proportion, share", text: e1}
+  - {word: 中位数, pinyin: zhōngwèishù, en: "median", text: e1}
+  - {word: 人次, pinyin: réncì, en: "person-times, trips (one person counted per trip)", text: e1}
+
+word_building:
+  intro: |
+    Four characters build most of the vocabulary of statistics. Learn them and you can read the
+    headings of almost any table.
+  morphemes:
+    - morpheme: 率
+      pinyin: lǜ
+      meaning: "rate, ratio"
+      explanation: |
+        「率」 after a noun or verb makes a rate: 「出生」 (birth) + 「率」 = birth rate. Note the reading
+        lǜ; in 「率领」 (to lead) the same character is read shuài.
+      examples:
+        - [出生率, chūshēnglǜ, "birth rate"]
+        - [死亡率, sǐwánglǜ, "death rate"]
+        - [失业率, shīyèlǜ, "unemployment rate"]
+        - [增长率, zēngzhǎnglǜ, "growth rate"]
+        - [城镇化率, chéngzhènhuàlǜ, "urbanisation rate"]
+    - morpheme: 量
+      pinyin: liàng
+      meaning: "amount, quantity"
+      explanation: |
+        「量」 after a verb or noun gives the amount: 「产」 (to produce) + 「量」 = output.
+      examples:
+        - [产量, chǎnliàng, "output"]
+        - [总量, zǒngliàng, "total amount"]
+        - [数量, shùliàng, "quantity, number"]
+        - [销量, xiāoliàng, "sales (volume)"]
+        - [用水量, yòngshuǐliàng, "water consumption"]
+    - morpheme: 数
+      pinyin: shù
+      meaning: "number"
+      explanation: |
+        「数」 names a number or count: 「人数」 (number of people), 「次数」 (number of times).
+      examples:
+        - [人数, rénshù, "number of people"]
+        - [总数, zǒngshù, "total"]
+        - [指数, zhǐshù, "index"]
+        - [平均数, píngjūnshù, "mean, average"]
+        - [中位数, zhōngwèishù, "median"]
+    - morpheme: 比
+      pinyin: bǐ
+      meaning: "to compare; ratio"
+      explanation: |
+        「比」 is in many words for comparison and proportion: 「同比」 (compared with the same period),
+        「占比」 (share), 「比例」 (proportion).
+      examples:
+        - [同比, tóngbǐ, "year on year"]
+        - [环比, huánbǐ, "on the previous period"]
+        - [占比, zhànbǐ, "share"]
+        - [比例, bǐlì, "proportion, ratio"]
+        - [比重, bǐzhòng, "proportion, share"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "What is a 就业率?"}
+      options: ["employment rate", "number of jobs", "average wage"]
+      answer: 0
+    - id: wb-q2
+      type: multiple_choice
+      prompt: {en: "What does 销量 measure?"}
+      options: ["how much is sold", "how much is produced", "how much it costs"]
+      answer: 0
+    - id: wb-q3
+      type: matching
+      prompt: {en: "Match the words with their meanings."}
+      pairs:
+        - [人数, "number of people"]
+        - [死亡率, "death rate"]
+        - [比例, "proportion"]
+        - [用水量, "water consumption"]

@@ -1,0 +1,276 @@
+texts:
+  - id: r1
+    kind: sign
+    genre: "Signs in public places"
+    title: {zh: 公共场所的标志和告示, en: "Signs in public places"}
+    before: |
+      Signs are read at a glance. Before you read them closely, look only at the first two characters
+      of each sign. How many of them begin with a word that tells you **not** to do something?
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Look quickly at the signs. What do most of them do?"}
+        options: ["Tell people what not to do", "Advertise shops", "Give directions to places"]
+        answer: 0
+    lines:
+      - {who: 图书馆门口, zh: 馆内请勿吸烟、饮食}
+      - {who: 实验楼, zh: 实验重地　闲人免进}
+      - {who: 景区, zh: 游客止步}
+      - {who: 商场卫生间, zh: 小心地滑}
+      - {who: 地铁站, zh: 禁止携带宠物进站}
+      - {who: 工地, zh: 施工重地　严禁入内}
+      - {who: 宿舍楼, zh: 消防通道　禁止停放自行车}
+      - {who: 电梯旁, zh: 发生火灾时　请勿乘坐电梯}
+      - {who: 学校大门, zh: 外来人员须登记，外来车辆一律不得入内}
+      - {who: 博物馆入口, zh: 无障碍通道}
+      - {who: 公园草地, zh: 爱护花草　请勿践踏}
+      - {who: 公园, zh: 禁烟区　违者罚款二百元}
+      - {who: 银行, zh: 请在一米线外等候}
+      - {who: 教学楼, zh: 考试期间　请保持安静}
+      - {who: 自行车棚, zh: 车辆停放处}
+      - {who: 商场, zh: 安全出口}
+    glosses:
+      - [馆内, guǎnnèi, "inside (the library, museum…)"]
+      - [饮食, yǐnshí, "to eat and drink (written)"]
+      - [电梯, diàntī, lift]
+      - [重地, zhòngdì, "restricted area (where important work goes on)"]
+      - [闲人, xiánrén, "people with no business there"]
+      - [止步, zhǐbù, "to stop (walking); no entry"]
+      - [携带, xiédài, "to carry, to take along"]
+      - [入内, rùnèi, "to go inside (written)"]
+      - [停放, tíngfàng, "to park, to leave (a vehicle)"]
+      - [乘坐, chéngzuò, "to ride, to take (a lift, a bus)"]
+      - [外来, wàilái, "from outside; not belonging here"]
+      - [车辆, chēliàng, "vehicles"]
+      - [不得, bùdé, "may not, must not (written)"]
+      - [践踏, jiàntà, "to trample"]
+      - [违者, wéizhě, "offenders, those who break the rule"]
+      - [景区, jǐngqū, "scenic area, tourist site"]
+      - [实验, shíyàn, "experiment, laboratory work"]
+      - [博物馆, bówùguǎn, museum]
+      - [一米线, yì mǐ xiàn, "one-metre line (wait behind it)"]
+      - [等候, děnghòu, "to wait (written)"]
+      - [保持, bǎochí, "to keep, to maintain"]
+      - [教学楼, jiàoxuélóu, "teaching building"]
+      - [自行车棚, zìxíngchē péng, "bicycle shed"]
+      - [停放处, tíngfàngchù, "parking place"]
+    exercises:
+      - id: r1-q1
+        type: matching
+        prompt: {en: "Match the signs with their meanings."}
+        pairs:
+          - [游客止步, "No visitors beyond this point"]
+          - [小心地滑, "Caution: slippery floor"]
+          - [闲人免进, "Staff only"]
+          - [无障碍通道, "Accessible entrance"]
+          - [禁烟区, "No-smoking area"]
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "There is a fire in the building. What does the sign by the lift tell you?"}
+        options: ["Don't take the lift.", "Take the lift to the ground floor.", "Call the lift attendant."]
+        answer: 0
+        explanation: {en: "「发生火灾时，请勿乘坐电梯」: when a fire breaks out, please do not take the lift."}
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "You arrive at the university gate by car as a visitor. What does the sign say?"}
+        options: ["You must sign in, and your car may not come in.",
+                  "You must sign in, and then you may drive in.",
+                  "Visitors are not allowed in at all."]
+        answer: 0
+        explanation: {en: "外来人员须登记 (visitors must sign in); 外来车辆一律不得入内 (outside vehicles may not enter, without exception)."}
+      - id: r1-q4
+        type: true_false
+        statement: {en: "You may leave your bicycle in the passage of the dormitory if it is locked."}
+        answer: false
+        explanation: {en: "「消防通道，禁止停放自行车」: it is a fire lane; leaving bicycles there is prohibited."}
+      - id: r1-q5
+        type: true_false
+        statement: {en: "Smoking in the no-smoking area of the park can cost you 200 yuan."}
+        answer: true
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "Which sign is the strongest prohibition?"}
+        options: [施工重地　严禁入内, 爱护花草　请勿践踏, 馆内请勿吸烟、饮食]
+        answer: 0
+        explanation: {en: "「严禁」 (strictly prohibited) is stronger than the polite 「请勿」 (please do not)."}
+
+  - id: r2
+    kind: notice
+    genre: "University notice"
+    title: {zh: 图书馆寒假开放时间通知, en: "Library opening hours in the winter vacation"}
+    before: |
+      You only need a few facts from this notice: when the library is open, and what happens to the
+      books you have borrowed. Read the heading and the numbered points first. Don't read every word.
+    pre_exercises:
+      - id: r2-pre
+        type: multiple_choice
+        prompt: {en: "Read only the heading. What is the notice about?"}
+        options: ["Changes to the library's opening hours in the winter vacation",
+                  "New rules for borrowing books", "The library's new building"]
+        answer: 0
+    lines:
+      - {zh: 关于寒假期间图书馆开放时间调整的通知, heading: true}
+      - zh: 各位读者：
+      - zh: 根据学校寒假安排，现将寒假期间（2027年1月16日至2月20日）图书馆开放时间调整如下：
+      - zh: 一、1月16日至2月5日，一楼、二楼正常开放，开放时间为9:00—17:00；三楼以上暂停开放。
+      - zh: 二、2月6日至2月12日（春节期间），图书馆闭馆。
+      - zh: 三、2月13日起，恢复正常开放时间（8:00—22:00）。
+      - {zh: 注意事项, heading: true}
+      - zh: 1. 寒假期间，借书、还书照常办理。寒假前所借图书的还书日期一律延长至3月1日。
+      - zh: 2. 1月20日至1月24日，自助借还机维修，暂停使用，请到一楼服务台办理借还手续。
+      - zh: 3. 闭馆期间，读者可以通过图书馆网站使用电子资源。
+      - zh: 4. 馆内请勿吸烟、饮食。损坏图书、设施的，须按规定赔偿。
+      - zh: 温馨提示：寒假期间馆内人少，请保管好个人物品。如有问题，请联系图书馆办公室，电话：8820 1234。
+      - zh: 给您带来的不便，敬请谅解。
+      - zh: 图书馆
+      - zh: 2027年1月8日
+    glosses:
+      - [关于, guānyú, "about, concerning"]
+      - [寒假, hánjià, winter vacation]
+      - [图书, túshū, "books (written)"]
+      - [馆内, guǎnnèi, "inside the library"]
+      - [饮食, yǐnshí, "to eat and drink (written)"]
+      - [如有, rúyǒu, "if there is/are (written)"]
+      - [调整, tiáozhěng, "to adjust; adjustment"]
+      - [读者, dúzhě, "reader (library user)"]
+      - [根据, gēnjù, "according to, on the basis of"]
+      - [安排, ānpái, "arrangement, schedule"]
+      - [现将, xiàn jiāng, "we hereby (+ verb; formal)"]
+      - [如下, rúxià, "as follows"]
+      - [闭馆, bìguǎn, "(of a library or museum) to be closed"]
+      - [恢复, huīfù, "to resume, to restore"]
+      - [照常, zhàocháng, "as usual"]
+      - [办理, bànlǐ, "to handle, to deal with (formalities)"]
+      - [所借图书, suǒ jiè túshū, "the books borrowed"]
+      - [延长, yáncháng, "to extend"]
+      - [至, zhì, "to, until (written)"]
+      - [自助借还机, zìzhù jièhuán jī, "self-service borrowing and returning machine"]
+      - [手续, shǒuxù, "formalities, procedure"]
+      - [电子资源, diànzǐ zīyuán, electronic resources]
+      - [保管, bǎoguǎn, "to look after, to keep safe"]
+      - [个人物品, gèrén wùpǐn, personal belongings]
+      - [不便, búbiàn, inconvenience]
+      - [敬请谅解, jìng qǐng liàngjiě, "we ask for your understanding"]
+      - [服务台, fúwùtái, "service desk"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "When is the library closed completely?"}
+        options: ["6–12 February", "16 January – 5 February", "13–20 February"]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "You want to work on the fourth floor on 25 January. Can you?"}
+        options: ["No: only the first and second floors are open until 5 February.",
+                  "Yes, from 9:00 to 17:00.", "Yes, from 8:00 to 22:00."]
+        answer: 0
+        explanation: {en: "「三楼以上暂停开放」: the third floor and above are closed."}
+      - id: r2-q3
+        type: true_false
+        statement: {en: "Books you borrowed before the vacation now have to be returned by 1 March."}
+        answer: true
+        explanation: {en: "「还书日期一律延长至3月1日」: return dates are all extended to 1 March."}
+      - id: r2-q4
+        type: true_false
+        statement: {en: "On 22 January you cannot use the self-service machines."}
+        answer: true
+      - id: r2-q5
+        type: true_false
+        statement: {en: "While the library is closed, you can order printed books online and collect them later."}
+        answer: not_mentioned
+        explanation: {en: "The notice only says you can use the electronic resources (电子资源) through the website."}
+      - id: r2-q6
+        type: select_word
+        prompt: {en: "「寒假前所借图书的还书日期一律延长至3月1日。」 Select the main verb of this sentence."}
+        tokens: [寒假前, 所借图书的, 还书日期, 一律, 延长, 至3月1日]
+        answer: 4
+        explanation: {en: "The subject is long: 寒假前所借图书的还书日期 (the return date of books borrowed before the vacation). The verb is 延长 (to extend); 至3月1日 says until when."}
+      - id: r2-q7
+        type: select_word
+        prompt: {en: "「损坏图书、设施的，须按规定赔偿。」 Which word tells you what you must do?"}
+        tokens: [损坏, 图书、设施, 的，, 须, 按规定, 赔偿]
+        answer: 5
+        explanation: {en: "「损坏图书、设施的」 = those who damage books or facilities; 「须」 = must; 「按规定」 = according to the rules; 「赔偿」 = pay for it."}
+
+  - id: r3
+    kind: banner
+    genre: "Slogan banners (标语、横幅)"
+    title: {zh: 街头和校园的标语, en: "Slogans in the street and on campus"}
+    before: |
+      Read the short paragraph first: it explains what slogans are for. Then read the banners. For each,
+      ask: who is being asked to do what?
+    pre_exercises:
+      - id: r3-pre
+        type: multiple_choice
+        prompt: {en: "Look at the banners without reading closely. What do most of them have in common?"}
+        options: ["They are made of short phrases of four characters.", "They are questions.", "They give prices."]
+        answer: 0
+    lines:
+      - zh: 在中国的城市里，街上、校园里和工地上常常能看到红色的横幅，墙上也常常有标语。标语一般很短，常常由两个四个字的短语组成。它们提倡一种做法，或者号召市民一起做一件事。政府、学校、社区和公司都用标语来宣传自己的要求和价值观。这种宣传方式在中国已经有很长的历史了。
+      - {who: 路口, zh: 文明出行，礼让行人}
+      - {who: 地铁站, zh: 自觉排队，维护秩序}
+      - {who: 社区, zh: 垃圾分类，从我做起}
+      - {who: 社区, zh: 共建文明社区，共享美好生活}
+      - {who: 工地, zh: 安全生产，人人有责}
+      - {who: 城市广场, zh: 创建全国文明城市，人人参与，人人受益}
+      - {who: 校园, zh: 诚信考试，公平竞争}
+      - {who: 校园, zh: 弘扬社会主义核心价值观}
+      - {who: 公交车站, zh: 践行社会主义核心价值观，做文明市民}
+      - {who: 社区墙上, zh: 社会主义核心价值观：富强　民主　文明　和谐　自由　平等　公正　法治　爱国　敬业　诚信　友善}
+    glosses:
+      - [组成, zǔchéng, "to make up; 由……组成: to be made up of"]
+      - [工地, gōngdì, building site]
+      - [历史, lìshǐ, history]
+      - [共建, gòngjiàn, "to build together"]
+      - [参与, cānyù, "to take part"]
+      - [短语, duǎnyǔ, phrase]
+      - [做法, zuòfǎ, "way of doing things, practice"]
+      - [政府, zhèngfǔ, government]
+      - [宣传, xuānchuán, "to publicise, to promote; publicity, propaganda"]
+      - [方式, fāngshì, "way, method"]
+      - [礼让, lǐràng, "to give way (politely)"]
+      - [行人, xíngrén, pedestrians]
+      - [自觉, zìjué, "of one's own accord, conscientiously"]
+      - [排队, páiduì, "to queue"]
+      - [受益, shòuyì, "to benefit"]
+      - [竞争, jìngzhēng, "competition; to compete"]
+      - [平等, píngděng, equality]
+      - [全国, quánguó, "national, nationwide"]
+    exercises:
+      - id: r3-q1
+        type: matching
+        prompt: {en: "Match the banners with what they ask people to do."}
+        pairs:
+          - [文明出行，礼让行人, "Give way to pedestrians"]
+          - [自觉排队，维护秩序, "Queue and keep order"]
+          - [垃圾分类，从我做起, "Sort your rubbish"]
+          - [诚信考试，公平竞争, "Don't cheat in exams"]
+          - [安全生产，人人有责, "Everyone should work safely"]
+      - id: r3-q2
+        type: true_false
+        statement: {en: "According to the first paragraph, only the government puts up slogans."}
+        answer: false
+        explanation: {en: "「政府、学校、社区和公司都用标语」: the government, schools, neighbourhoods and companies all use slogans."}
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "In 「共建文明社区，共享美好生活」, what does 共 add to each half?"}
+        options: ["together, jointly", "publicly", "again"]
+        answer: 0
+        explanation: {en: "「共建」 = build together; 「共享」 = share (enjoy) together. The pattern 共建……，共享…… is common in slogans."}
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "How many values make up the 社会主义核心价值观 on the last banner?"}
+        options: ["12", "24", "4"]
+        answer: 0
+        explanation: {en: "Twelve values of two characters each: 24 characters in all."}
+      - id: r3-q5
+        type: select_word
+        prompt: {en: "「创建全国文明城市」 Select the verb."}
+        tokens: [创建, 全国, 文明, 城市]
+        answer: 0
+        explanation: {en: "「创建」 (to build up, to work towards) + object 「全国文明城市」 (a national 'civilised city')."}
+      - id: r3-q6
+        type: multiple_choice
+        prompt: {en: "Which banner would you most expect to see at an examination hall?"}
+        options: [诚信考试，公平竞争, 安全生产，人人有责, 自觉排队，维护秩序]
+        answer: 0

@@ -1,0 +1,136 @@
+points:
+  - title: {zh: 读新闻标题, en: "Reading headlines"}
+    checked: [气温, 零下, 遭, 袭击, 致, 拟, 获, 超, 引, 渝, 川, 鄂, 苏, 港, 澳, 网约车, 赛, 夺冠, 中国队, 涨, 明起, 冠军, 上涨, 未]
+    explanation: |
+      Chinese headlines save space in the same ways as English ones, and a few more:
+
+      - **Small words go.** 「了」, 「的」, measure words and subjects are dropped: 「京：明起大幅降温」
+        (Beijing: (it will get) much colder from tomorrow).
+      - **Two parts, one space.** Many headlines have two short parts separated by a space (or a
+        comma): the event, then a detail. Read the first part first.
+      - **Colon for place or source.** 「京：……」 (in Beijing …), 「警方通报：……」 (the police announce: …).
+      - **Short headline verbs.** 「遭」 (to suffer), 「获」 (to receive, to win), 「致」 (to cause),
+        「引」 (to cause, to attract), 「拟」 (to plan to), 「超」 (more than).
+      - **Abbreviations.** Provinces and big cities have one-character names, and common terms are
+        shortened to two characters:
+
+      | Short | Full form | Meaning |
+      |---|---|---|
+      | 「京」 | 北京 | Beijing |
+      | 「沪」 | 上海 | Shanghai |
+      | 「粤」 | 广东 | Guangdong |
+      | 「浙」 | 浙江 | Zhejiang |
+      | 「苏」 | 江苏 | Jiangsu |
+      | 「川」 | 四川 | Sichuan |
+      | 「港」 / 「澳」 | 香港 / 澳门 | Hong Kong / Macao |
+      | 「高铁」 | 高速铁路 | high-speed rail |
+      | 「两会」 | 全国人大和全国政协的会议 | the Two Sessions |
+      | 「网约车」 | 网络预约出租汽车 | ride-hailing car |
+
+      **How to read a headline:** find the place (often first), then the main verb, then what or who
+      the verb is about. Fill in the missing small words in your head.
+    examples:
+      - {zh: 中国队获世界杯冠军, en: "China's team wins the World Cup."}
+      - {zh: 沪：明起地铁票价上涨, en: "Shanghai: underground fares rise from tomorrow."}
+      - {zh: 粤一工厂发生火灾　未造成人员伤亡, en: "Fire at a factory in Guangdong; no casualties."}
+    exercises:
+      - id: sk-q1
+        type: multiple_choice
+        prompt: {en: "「沪：明起地铁票价上涨」 Where is this happening?"}
+        options: ["Shanghai", "Beijing", "Guangdong"]
+        answer: 0
+      - id: sk-q2
+        type: matching
+        prompt: {en: "Match the headline verbs with their meanings."}
+        pairs:
+          - [遭, "to suffer, to be hit by"]
+          - [获, "to receive, to win"]
+          - [致, "to cause, to result in"]
+          - [拟, "to plan to"]
+      - id: sk-q3
+        type: multiple_choice
+        prompt: {en: "「川一地发生地震　暂无人员伤亡」 What happened?"}
+        options: ["An earthquake in Sichuan; no casualties so far.", "Floods in Sichuan; many injured.", "An earthquake in Shanghai; many dead."]
+        answer: 0
+        checked: [一地]
+
+  - title: {zh: 读导语, en: "Who, what, when, where: the first sentence"}
+    checked: [记者, 王芳, 本市, 第一, 住宅, 区, 食堂]
+    explanation: |
+      A short news item (消息) puts the most important facts in its first sentence, the **lead** (导语).
+      The rest of the item adds detail, sources and background. If you only need the main facts, read the
+      lead and stop.
+
+      A typical lead:
+
+      | Part | Example |
+      |---|---|
+      | Source | 「本报讯（记者 王芳）」 (from our own correspondent Wang Fang) |
+      | When | 「12月20日上午」, 「日前」 (a few days ago), 「近日」 (recently) |
+      | Who / what | 「连接本市与临江市的高铁新线路」 |
+      | Where | 「本市」, 「在……」 |
+      | What happened | 「正式开通」 |
+
+      Leads often have a long subject: a noun with a long description in front of it, ending in 「的」.
+      Find the main verb first (often near the end), then go back and read the subject.
+
+      Time words in news: 「今天」, 「昨天」, 「日前」 and 「近日」 (recently), 「此前」 (before this),
+      「截至」 (as of), 「于」 + date (on …).
+    examples:
+      - {zh: 日前，本市第一个老年食堂在东湖社区开业。, en: "A few days ago the city's first canteen for older people opened in Donghu neighbourhood."}
+    exercises:
+      - id: sk-q4
+        type: select_word
+        prompt: {en: "「日前，本市第一个老年食堂在东湖社区开业。」 Select the word that says what happened."}
+        tokens: [日前，, 本市, 第一个, 老年食堂, 在东湖社区, 开业。]
+        answer: 5
+        checked: [东湖, 开业, 食堂]
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "Where in a news item do you usually find the most important facts?"}
+        options: ["in the first sentence", "in the last sentence", "in the quotation from an official"]
+        answer: 0
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "A report begins 「本报讯（记者 王芳）」. What does this part tell you?"}
+        options: ["who wrote the report, for this newspaper", "where the event happened", "who was interviewed"]
+        answer: 0
+
+  - title: {zh: 声旁, en: "Phonetic components: guessing the sound"}
+    checked: [清, 情, 晴, 睛, 访, 房, 防, 放, 抱, 饱, 泡, 跑, 妈, 码, 骂, 江, 红, 功, 较, 郊, 饺, 校, 胞, 炮, 仿, 纺, 蜻, 箐, 啊, 青, 包, 交]
+    explanation: |
+      About eight in ten characters combine a radical (meaning) with a **phonetic component** (声旁)
+      that hints at the sound. If you know the phonetic, you can often guess how a new character is
+      pronounced, at least roughly: the same syllable, maybe with a different tone or initial.
+
+      | Phonetic | Characters with it |
+      |---|---|
+      | 「青」 qīng | 「清」 qīng, 「情」 qíng, 「请」 qǐng, 「晴」 qíng |
+      | 「方」 fāng | 「访」 fǎng, 「房」 fáng, 「放」 fàng, 「防」 fáng |
+      | 「包」 bāo | 「抱」 bào, 「饱」 bǎo, 「泡」 pào, 「跑」 pǎo |
+      | 「马」 mǎ | 「妈」 mā, 「吗」 ma, 「码」 mǎ, 「骂」 mà |
+      | 「工」 gōng | 「功」 gōng, 「红」 hóng, 「江」 jiāng, 「空」 kōng |
+      | 「交」 jiāo | 「较」 jiào, 「郊」 jiāo, 「饺」 jiǎo, 「校」 xiào |
+
+      The guess is not always right (「江」 jiāng has 「工」), and sounds have changed over three thousand
+      years. But together with the radical it often lets you recognise a word you have heard but never
+      read, and it helps you look characters up.
+    examples:
+      - {zh: 采访, en: "「访」 = 讠 (speech, for the meaning) + 方 (fāng, for the sound): 采访 cǎifǎng, to interview."}
+    exercises:
+      - id: sk-q7
+        type: multiple_choice
+        prompt: {en: "「蜻」 has the phonetic 青 (qīng). How is it probably pronounced?"}
+        options: [qīng, bāo, fāng]
+        answer: 0
+      - id: sk-q8
+        type: multiple_choice
+        prompt: {en: "「胞」 has the phonetic 包 (bāo). How is it probably pronounced?"}
+        options: [bāo, mǎ, jiāo]
+        answer: 0
+      - id: sk-q9
+        type: multiple_choice
+        prompt: {en: "「纺」 has the silk radical 纟 and the phonetic 方. What is it probably about, and how is it said?"}
+        options: ["thread or cloth, fǎng", "speech, qǐng", "water, jiāng"]
+        answer: 0
+        explanation: {en: "「纺」 fǎng: to spin (thread)."}

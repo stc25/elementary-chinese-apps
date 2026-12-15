@@ -1,0 +1,43 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: sentence_order
+    prompt: {en: "Put the parts of the presentation in order."}
+    sentences: [尊敬的各位领导，大家好！, 首先，介绍一下研究的背景。, 其次，展示主要的发现。, 最后，提出几点建议。, 总之，居民是改造的主体。, 请各位领导批评指正。]
+  - id: s-q2
+    type: gap_fill
+    text: "只有百分之六的租房居民参加过议事会，{1}他们的参与很少。"
+    answers: {1: [可见]}
+    word_bank: [可见, 即使, 此外]
+  - id: s-q3
+    type: gap_fill
+    text: "{1}时间不够，{2}要把主要的发现讲清楚。"
+    answers: {1: [即使], 2: [也]}
+    word_bank: [即使, 也, 尽管, 就]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "Which sentence is correct?"}
+    options: [我们对问卷进行了分析。, 我们进行了分析问卷。, 我们进行问卷分析了数据。]
+    answer: 0
+  - id: s-q5
+    type: word_order
+    tokens: [他们, 之所以, 不参加, 是因为, 时间, 不合适]
+    translation: {en: "The reason they don't attend is that the time isn't convenient."}
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [比例, "proportion"]
+      - [上升, "to rise"]
+      - [差距, "gap"]
+      - [反馈, "feedback"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "Which is the most tactful way to tell district officials that residents feel ignored?"}
+    options: [居民希望有更多表达意见的机会。, 区里不重视居民的意见。, 居民的意见没有人听。]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "What does 请各位领导批评指正 at the end of a talk usually signal?"}
+    options: ["a polite closing formula", "a request for detailed written criticism", "that the speaker expects the talk to be rejected"]
+    answer: 0

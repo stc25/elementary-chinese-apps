@@ -1,0 +1,88 @@
+texts:
+  - id: r1
+    kind: email
+    title: {zh: 陈教授的邮件, en: "An email from Prof. Chen"}
+    lines:
+      - zh: 尊敬的Alex博士：
+      - zh: 您好！我是运河大学建筑学院的陈立华。很高兴通知您，我们关于“老旧小区改造中的居民参与”的合作项目已经获得了资助。
+      - zh: 作为项目的中方负责人，我非常期待和您一起工作。我们课题组对居民参与这个问题一直很感兴趣，在城市规划方面也做过一些研究。
+      - zh: 附件是项目的计划，请您看一下。另外，我的博士生林晓会负责联络工作，他下周会跟您联系。
+      - zh: 期待您的回复！
+      - zh: 此致
+      - zh: 敬礼
+      - zh: 陈立华
+    glosses:
+      - [学院, xuéyuàn, school; faculty (of a university)]
+      - [居民参与, jūmín cānyù, resident participation]
+      - [中方, zhōngfāng, the Chinese side (of a partnership)]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "Why is Prof. Chen writing to Alex?"}
+        options: [项目获得了资助, 他要去剑桥, 他想请Alex去杭州开会]
+        answer: 0
+        explanation: {en: "The first paragraph says the project 已经获得了资助 (has received funding)."}
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 林晓会负责项目的联络工作。}
+        answer: true
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 陈教授以前去过剑桥。}
+        answer: not_mentioned
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "What is attached to the email?"}
+        options: [林晓的简历, 项目的计划, 一篇论文]
+        answer: 1
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "What has Prof. Chen's research group already done?"}
+        options: [在城市规划方面做过一些研究, 去过运河边的小区, 写过一本关于剑桥的书]
+        answer: 0
+
+  - id: r2
+    kind: notice
+    title: {zh: 项目简介, en: "Project summary"}
+    lines:
+      - zh: 项目名称：老旧小区改造中的居民参与
+      - zh: 合作机构：剑桥大学、运河大学
+      - zh: 项目负责人：陈立华教授（运河大学）、Alex Morgan博士（剑桥大学）
+      - zh: 项目时间：两年
+      - zh: 研究背景：杭州有很多上个世纪八十年代建的老旧小区。这些小区的房子比较旧，住在里面的主要是老人。最近几年，杭州开始改造这些小区。
+      - zh: 研究主题：在改造中，居民的意见重要吗？居民怎样参与改造？关于这个问题的研究还不多。
+      - zh: 研究方法：课题组会在运河边的一个老旧小区做调查，跟居民交流，听听他们的想法。
+      - zh: 项目经费：由一家英国基金和运河大学一起资助。
+    glosses:
+      - [居民, jūmín, resident]
+      - [参与, cānyù, to participate (in)]
+      - [世纪, shìjì, century]
+      - [调查, diàochá, to survey; survey]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "How long does the project last?"}
+        options: [一年, 两年, 三年]
+        answer: 1
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 这些老旧小区里住的主要是年轻人。}
+        answer: false
+        explanation: {en: "The summary says 住在里面的主要是老人: the residents are mainly elderly people."}
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 关于居民参与老旧小区改造的研究已经很多了。}
+        answer: false
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "How will the research group collect information?"}
+        options: [在网上找资料, 跟小区的居民交流, 请居民写论文]
+        answer: 1
+      - id: r2-q5
+        type: matching
+        prompt: {en: "Match each heading with its content."}
+        pairs:
+          - [合作机构, 剑桥大学、运河大学]
+          - [研究主题, 居民怎样参与改造]
+          - [研究方法, 做调查，跟居民交流]
+          - [项目经费, 英国基金和运河大学]

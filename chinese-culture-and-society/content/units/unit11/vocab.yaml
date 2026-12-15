@@ -1,0 +1,272 @@
+sets:
+  - id: v1
+    title: {zh: 政治和革命, en: "Politics and revolution"}
+    words:
+      - word: 政权
+        pinyin: zhèngquán
+        pos: n.
+        en: "political power; regime"
+        example: {zh: 清朝的政权在1912年结束了。, en: "Qing rule came to an end in 1912."}
+      - word: 政党
+        pinyin: zhèngdǎng
+        pos: n.
+        en: "political party"
+        example: {zh: 英国有好几个大的政党。, en: "Britain has several large political parties."}
+      - word: 民主
+        pinyin: mínzhǔ
+        pos: n./adj.
+        en: "democracy; democratic"
+        example: {zh: 那时候，不少年轻人希望中国走向民主。, en: "At the time, many young people hoped China would become a democracy."}
+      - word: 解放
+        pinyin: jiěfàng
+        pos: v.
+        en: "to liberate; liberation"
+        example: {zh: 在中国，人们常说1949年以前是“解放前”。, en: "In mainland China, people often call the time before 1949 'before Liberation'."}
+      - word: 领袖
+        pinyin: lǐngxiù
+        pos: n.
+        en: leader
+        example: {zh: 他是这次运动的领袖之一。, en: "He was one of the leaders of this movement."}
+      - word: 群众
+        pinyin: qúnzhòng
+        pos: n.
+        en: "the masses; the public"
+        example: {zh: 很多群众来到广场上，听他讲话。, en: "Crowds of people came to the square to hear him speak."}
+      - word: 先锋
+        pinyin: xiānfēng
+        pos: n.
+        en: "vanguard; pioneer"
+        example: {zh: 在这次运动中，学生是先锋。, en: "Students were the vanguard of this movement."}
+      - word: 号召
+        pinyin: hàozhào
+        pos: v./n.
+        en: "to call on; appeal"
+        example: {zh: 他号召年轻人用白话写文章。, en: "He called on young people to write in the vernacular."}
+      - word: 动员
+        pinyin: dòngyuán
+        pos: v.
+        en: "to mobilise"
+        example: {zh: 学校动员了很多学生来帮忙。, en: "The school mobilised many students to help."}
+      - word: 确立
+        pinyin: quèlì
+        pos: v.
+        en: "to establish (firmly)"
+        example: {zh: 这次会议确立了新的方向。, en: "This meeting established a new direction."}
+      - word: 推行
+        pinyin: tuīxíng
+        pos: v.
+        en: "to carry out; to put into practice (a policy)"
+        example: {zh: 国家在全国推行普通话。, en: "The state promoted Putonghua across the country."}
+
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[政权, "political power"], [民主, democracy], [领袖, leader], [群众, "the masses"], [推行, "to carry out"]]
+  - id: v2
+    title: {zh: 冲突和抗争, en: "Conflict and protest"}
+    words:
+      - word: 爆发
+        pinyin: bàofā
+        pos: v.
+        en: "to break out"
+        example: {zh: 1937年7月，战争爆发了。, en: "The war broke out in July 1937."}
+      - word: 斗争
+        pinyin: dòuzhēng
+        pos: v./n.
+        en: "to struggle; struggle"
+        example: {zh: 为了自己的自由，他们斗争了二十年。, en: "They struggled for their freedom for twenty years."}
+      - word: 牺牲
+        pinyin: xīshēng
+        pos: v.
+        en: "to sacrifice; to die (for a cause)"
+        example: {zh: 在那次战争中，不少年轻人牺牲了。, en: "Many young people lost their lives in the war."}
+      - word: 罢工
+        pinyin: bàgōng
+        pos: v.
+        en: "to go on strike"
+        example: {zh: 工人们罢工了，工厂只好停了下来。, en: "The workers went on strike, and the factory had to stop."}
+      - word: 游行
+        pinyin: yóuxíng
+        pos: v./n.
+        en: "to march; demonstration; parade"
+        example: {zh: 广场上，几千个学生正在游行。, en: "Several thousand students were marching in the square."}
+      - word: 抗议
+        pinyin: kàngyì
+        pos: v.
+        en: "to protest"
+        example: {zh: 很多学生给校长写信，抗议学校的决定。, en: "Many students wrote to the head to protest against the school's decision."}
+      - word: 侵犯
+        pinyin: qīnfàn
+        pos: v.
+        en: "to violate; to infringe"
+        example: {zh: 任何国家都不应该侵犯别的国家。, en: "No country should violate another country's territory."}
+      - word: 反抗
+        pinyin: fǎnkàng
+        pos: v.
+        en: "to resist; to rebel"
+        example: {zh: 老百姓生活太苦，只好起来反抗。, en: "Life was so hard for ordinary people that they had no choice but to rise up."}
+      - word: 抵抗
+        pinyin: dǐkàng
+        pos: v.
+        en: "to resist (an attack)"
+        example: {zh: 这个城市的人们抵抗了三个月。, en: "The people of this city held out for three months."}
+      - word: 伤亡
+        pinyin: shāngwáng
+        pos: n.
+        en: "casualties (killed and wounded)"
+        example: {zh: 这次战争的伤亡非常大。, en: "The casualties in this war were very heavy."}
+
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[爆发, "to break out"], [牺牲, "to sacrifice"], [罢工, "to go on strike"], [游行, "to march"], [抵抗, "to resist"]]
+  - id: v3
+    title: {zh: 困难和变化, en: "Hardship and change"}
+    words:
+      - word: 灾难
+        pinyin: zāinàn
+        pos: n.
+        en: "disaster; catastrophe"
+        example: {zh: 战争给老百姓带来了很大的灾难。, en: "The war brought great suffering to ordinary people."}
+      - word: 危机
+        pinyin: wēijī
+        pos: n.
+        en: crisis
+        example: {zh: 那时候，国家陷入了很大的危机。, en: "At that time, the country fell into a great crisis."}
+      - word: 混乱
+        pinyin: hùnluàn
+        pos: adj./n.
+        en: "chaotic; chaos"
+        example: {zh: 皇帝走了以后，社会有一段时间非常混乱。, en: "After the emperor was gone, society was for a time in chaos."}
+      - word: 陷入
+        pinyin: xiànrù
+        pos: v.
+        en: "to fall into; to sink into"
+        example: {zh: 他的公司陷入了困难。, en: "His company ran into difficulties."}
+      - word: 遭受
+        pinyin: zāoshòu
+        pos: v.
+        en: "to suffer (losses, attacks)"
+        example: {zh: 这个地区遭受了很大的灾难。, en: "This region suffered a great disaster."}
+      - word: 艰苦
+        pinyin: jiānkǔ
+        pos: adj.
+        en: "hard; tough (of conditions)"
+        example: {zh: 那时候农村的生活条件非常艰苦。, en: "Living conditions in the countryside were very hard at the time."}
+      - word: 艰难
+        pinyin: jiānnán
+        pos: adj.
+        en: "difficult; hard (of a process)"
+        example: {zh: 他们经历了一段艰难的日子。, en: "They went through a difficult period."}
+      - word: 贫困
+        pinyin: pínkùn
+        pos: adj./n.
+        en: "poor; poverty"
+        example: {zh: 很多人通过努力，走出了贫困。, en: "Through hard work, many people escaped poverty."}
+      - word: 恢复
+        pinyin: huīfù
+        pos: v.
+        en: "to restore; to recover"
+        example: {zh: 1977年，高考恢复了。, en: "In 1977 the national university entrance exam was restored."}
+      - word: 转向
+        pinyin: zhuǎnxiàng
+        pos: v.
+        en: "to turn to; to shift towards"
+        example: {zh: 从那以后，国家的工作转向了经济建设。, en: "From then on, the country's focus shifted to economic development."}
+
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[灾难, disaster], [危机, crisis], [混乱, chaotic], [贫困, poverty], [恢复, "to restore"]]
+  - id: v4
+    title: {zh: 生活和记忆, en: "Life and memory"}
+    words:
+      - word: 回忆
+        pinyin: huíyì
+        pos: v./n.
+        en: "to recall; memories"
+        example: {zh: 爷爷常常回忆他年轻时候的事。, en: "Grandpa often recalls things from his youth."}
+      - word: 回顾
+        pinyin: huígù
+        pos: v.
+        en: "to look back on; to review"
+        example: {zh: 回顾过去一百年，中国的变化非常大。, en: "Looking back over the past century, China has changed enormously."}
+      - word: 记忆
+        pinyin: jìyì
+        pos: n.
+        en: "memory"
+        example: {zh: 那个冬天的事，一直留在我的记忆里。, en: "What happened that winter has stayed in my memory."}
+      - word: 此后
+        pinyin: cǐhòu
+        pos: n.
+        en: "after this; thereafter"
+        example: {zh: 他1950年离开了家乡，此后一直没有回去过。, en: "He left his home town in 1950 and never went back after that."}
+      - word: 一代
+        pinyin: yídài
+        pos: n.
+        en: "a generation"
+        example: {zh: 每一代人都有自己的记忆。, en: "Every generation has its own memories."}
+      - word: 穷人
+        pinyin: qióngrén
+        pos: n.
+        en: "poor people"
+        example: {zh: 那时候，穷人的孩子上学的机会很少。, en: "At that time, poor people's children rarely had a chance to go to school."}
+      - word: 富人
+        pinyin: fùrén
+        pos: n.
+        en: "rich people"
+        example: {zh: 城市里富人和穷人的生活很不一样。, en: "In the city, the lives of the rich and the poor were very different."}
+      - word: 劳动
+        pinyin: láodòng
+        pos: v./n.
+        en: "to work (physically); labour"
+        example: {zh: 年轻人白天在地里劳动，晚上学习。, en: "The young people worked in the fields by day and studied in the evening."}
+      - word: 物价
+        pinyin: wùjià
+        pos: n.
+        en: "prices (of goods)"
+        example: {zh: 这几年物价越来越高。, en: "Prices have been going up in the last few years."}
+
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[回忆, "to recall"], [记忆, memory], [一代, "a generation"], [劳动, "to work"], [物价, prices]]
+recognition:
+  - {word: 革命, pinyin: gémìng, en: "revolution", text: r1}
+  - {word: 辛亥革命, pinyin: Xīnhài Gémìng, en: "the 1911 Revolution", text: r1}
+  - {word: 推翻, pinyin: tuīfān, en: "to overthrow", text: r1}
+  - {word: 封建, pinyin: fēngjiàn, en: "feudal", text: r1}
+  - {word: 帝制, pinyin: dìzhì, en: "monarchy; imperial system", text: r1}
+  - {word: 共和, pinyin: gònghé, en: "republic; republicanism", text: r1}
+  - {word: 起义, pinyin: qǐyì, en: "uprising", text: r1}
+  - {word: 军阀, pinyin: jūnfá, en: "warlord", text: r1}
+  - {word: 殖民, pinyin: zhímín, en: "colonial; to colonise", text: r1}
+  - {word: 租界, pinyin: zūjiè, en: "foreign concession", text: r1}
+  - {word: 五四运动, pinyin: Wǔsì Yùndòng, en: "the May Fourth Movement (1919)", text: r2}
+  - {word: 新文化运动, pinyin: Xīn Wénhuà Yùndòng, en: "the New Culture Movement", text: r2}
+  - {word: 白话, pinyin: báihuà, en: "vernacular Chinese", text: r2}
+  - {word: 文言, pinyin: wényán, en: "classical Chinese", text: r2}
+  - {word: 白话文, pinyin: báihuàwén, en: "writing in the vernacular", text: r2}
+  - {word: 文盲, pinyin: wénmáng, en: "illiterate person", text: r2}
+  - {word: 改革开放, pinyin: gǎigé kāifàng, en: "reform and opening (from 1978)", text: r3}
+  - {word: 计划经济, pinyin: jìhuà jīngjì, en: "planned economy", text: r3}
+  - {word: 人民公社, pinyin: rénmín gōngshè, en: "people's commune", text: r3}
+  - {word: 大跃进, pinyin: Dà Yuèjìn, en: "the Great Leap Forward (1958–60)", text: r3}
+  - {word: 文化大革命, pinyin: Wénhuà Dà Gémìng, en: "the Cultural Revolution (1966–76)", text: r3}
+  - {word: 文革, pinyin: Wéngé, en: "the Cultural Revolution (short form)", text: r3}
+  - {word: 变迁, pinyin: biànqiān, en: "changes (over time)", text: x1}
+  - {word: 口述历史, pinyin: kǒushù lìshǐ, en: "oral history", text: x1}
+  - {word: 抗日战争, pinyin: Kàng Rì Zhànzhēng, en: "the War of Resistance against Japan (1937–45)", text: x1}
+  - {word: 侵略, pinyin: qīnlüè, en: "to invade; aggression", text: x1}
+  - {word: 内战, pinyin: nèizhàn, en: "civil war", text: x1}
+  - {word: 粮票, pinyin: liángpiào, en: "grain ration coupon", text: x1}
+  - {word: 票证, pinyin: piàozhèng, en: "ration coupons", text: x1}
+  - {word: 饥荒, pinyin: jīhuang, en: "famine", text: r3}
+  - {word: 红卫兵, pinyin: Hóngwèibīng, en: "the Red Guards", text: x1}
+  - {word: 上山下乡, pinyin: shàng shān xià xiāng, en: "sending urban youth to the countryside", text: x1}
+  - {word: 知青, pinyin: zhīqīng, en: "'educated youth' sent to the countryside", text: x1}
+  - {word: 抗战, pinyin: kàngzhàn, en: "war of resistance (esp. against Japan)", text: x1}

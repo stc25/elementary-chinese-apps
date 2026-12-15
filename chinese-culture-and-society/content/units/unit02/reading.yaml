@@ -1,0 +1,147 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 从四世同堂到小家庭, en: "From four generations under one roof to small families"}
+    lines:
+      - zh: 老舍有一部很有名的小说，叫《四世同堂》。“四世同堂”的意思是四辈人住在一起：祖父、祖母、儿女，还有孙子、孙女。在传统的中国社会里，这样的大家族被认为是最理想的家庭。同一个宗族的人常常住在一个村子里，有自己的祠堂和族谱。人们重视传宗接代，希望孩子以后能光宗耀祖。一家人一起吃饭、一起做家务，长辈受到尊敬，年轻人讲究孝道，老人也依靠儿女养老。
+      - zh: 可是，随着社会的发展，中国的家庭逐渐变小了。原因主要有三个。首先，越来越多的年轻人离开农村，到城市去工作，并在那里成家。其次，城市里的房子比较小，几代人很难住在一起。第三，从1980年左右开始，中国实行计划生育政策，城市里的很多家庭只能生一个孩子。今天，“核心家庭”，也就是父母和孩子组成的小家庭，已经成了最常见的家庭。
+      - zh: 小家庭带来了新的问题。很多独生子女结婚以后，要照顾双方的四位老人，负担很重。同时，中国人越来越长寿，出生率却越来越低，社会的老龄化越来越快。2016年，政府开始让每个家庭生两个孩子，2021年又提出了“三孩政策”。尽管如此，很多年轻人还是不想多生，因为养孩子要花很多钱，工作压力也太大。
+      - zh: 虽然大家族少了，但家人之间的关系并没有变淡。很多老人每天帮儿女接孩子、做饭，周末全家人常常一起吃饭。过年过节，亲戚们还是要互相看望。有人说，中国人的家现在虽小，心却还是连在一起的。
+    glosses:
+      - [小说, xiǎoshuō, "novel"]
+      - [传统, chuántǒng, "traditional; tradition"]
+      - [理想, lǐxiǎng, "ideal"]
+      - [成家, chéngjiā, "to marry and set up a home"]
+      - [实行, shíxíng, "to put into practice; to carry out"]
+      - [政策, zhèngcè, "policy"]
+      - [组成, zǔchéng, "to form; to make up"]
+      - [双方, shuāngfāng, "both sides"]
+      - [政府, zhèngfǔ, "government"]
+      - [提出, tíchū, "to put forward"]
+      - [尽管如此, jǐnguǎn rúcǐ, "even so; despite this"]
+      - [压力, yālì, "pressure"]
+      - [重视, zhòngshì, "to attach importance to"]
+    checked: [很多, 年轻人, 一家人, 之间, 大家族, 同一个, 过年过节]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What is the text mainly about?"}
+        options: [中国家庭怎么从大变小，以及带来了什么变化, 老舍的小说讲了一个什么故事, 年轻人应该怎么照顾孩子]
+        answer: 0
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "Which of these is NOT given in the text as a reason why families became smaller?"}
+        options: [老人不愿意跟儿女住在一起, 年轻人到城市去工作, 城市里的房子比较小]
+        answer: 0
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 今天在中国，最常见的是父母和孩子组成的小家庭。}
+        answer: true
+      - id: r1-q4
+        type: true_false
+        statement: {zh: 有了“三孩政策”以后，大多数年轻人都想多生孩子。}
+        answer: false
+      - id: r1-q5
+        type: true_false
+        statement: {zh: 两个独生子女结婚以后，可能要照顾四位老人。}
+        answer: true
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "In 「负担很重」, what does 负担 mean here?"}
+        options: [要做的事和要花的钱很多, 收入很高, 房子很大]
+        answer: 0
+
+  - id: r2
+    kind: article
+    title: {zh: 公园里的相亲角, en: "The matchmaking corner in the park"}
+    lines:
+      - zh: 每个星期六上午，杭州一个公园的小路两边都挤满了人。不过，他们不是来散步的，而是来给孩子找对象的。这里就是有名的“相亲角”。地上、树上放着很多张纸，上面写着年轻人的情况：年龄、身高、学历、工作、收入，有的还写着“有房有车”。
+      - zh: 来这里的大多是五六十岁的父母，孩子们自己很少来。张女士的女儿今年三十二岁，在一家银行工作，还是单身。“她工作太忙了，没时间约会，”张女士说，“我们着急，只好自己来帮她找。”她拿着女儿的照片，跟别的父母一个一个地聊。
+      - zh: 父母们挑选的时候很讲究“门当户对”，也就是两家人的条件要差不多。一位姓刘的先生说，他想找一个本地的女婿，“最好也是独生子女，这样以后两家人照顾老人比较方便。”也有一些父母关心彩礼、嫁妆和房子的问题。
+      - zh: 年轻人怎么看相亲角呢？记者问了几个路过的年轻人。一个女孩笑着说：“我觉得有点儿像买东西，把人的条件都写在纸上。”一个男孩却说：“尽管我自己不会来，但是我理解父母。他们是心疼我们，怕我们一个人太孤独。”有人认为，随着单身的年轻人越来越多，相亲角也许还会存在很长时间，但是婚姻最后还是要靠两个人自己的感情。
+    glosses:
+      - [挤满, jǐmǎn, "to be packed with"]
+      - [对象, duìxiàng, "partner (boyfriend or girlfriend, for marriage)"]
+      - [学历, xuélì, "education (level reached)"]
+      - [收入, shōurù, "income"]
+      - [女士, nǚshì, "Ms; madam"]
+      - [挑选, tiāoxuǎn, "to choose; to pick"]
+      - [条件, tiáojiàn, "conditions; circumstances (job, income, family)"]
+      - [本地, běndì, "local"]
+      - [记者, jìzhě, "journalist; reporter"]
+      - [路过, lùguò, "to pass by"]
+      - [理解, lǐjiě, "to understand"]
+      - [存在, cúnzài, "to exist"]
+      - [感情, gǎnqíng, "feelings; affection"]
+    checked: [女孩, 男孩, 两边, 小路, 大多, 孩子们, 有房有车, 着急, 而是, 聊, 身高]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What happens at the matchmaking corner?"}
+        options: [父母给孩子找结婚的对象, 年轻人在那里约会, 老人在那里散步聊天]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 在相亲角，年轻人比父母多。}
+        answer: false
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Why does Ms Zhang go to the matchmaking corner?"}
+        options: [女儿工作太忙，没时间约会, 女儿不想结婚, 她想认识新朋友]
+        answer: 0
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "Why does Mr Liu hope for a son-in-law who is an only child?"}
+        options: [以后两家人照顾老人比较方便, 独生子女的收入比较高, 他自己的女儿不是独生子女]
+        answer: 0
+      - id: r2-q5
+        type: true_false
+        statement: {zh: 相亲角在星期天下午人最多。}
+        answer: false
+      - id: r2-q6
+        type: true_false
+        statement: {zh: 文章最后说，相亲角很快就会没有了。}
+        answer: false
+
+  - id: r3
+    kind: message
+    title: {zh: 论坛：父母催婚，你们怎么办？, en: "Forum: What do you do when your parents push you to marry?"}
+    lines:
+      - zh: 【小雨】我今年二十八岁，在上海工作。每个星期给家里打电话，我妈说不了几句就开始催婚：“你同学的孩子都上幼儿园了！”今年春节我都不太想回家了。大家是怎么跟父母沟通的？
+      - zh: 【大海】我也一样！不过，尽管我有时候也会抱怨，但我知道他们是为我好。我的办法是常常跟他们聊我的工作和生活，让他们知道我过得很好，一个人也不孤独。慢慢地，他们催得少了。
+      - zh: 【一只猫】我觉得结不结婚是自己的选择。我身边单身的朋友越来越多。有人把三十岁还没结婚的女性叫做“剩女”，我觉得这个说法很不公平。还有结了婚的朋友选择当“丁克”，不要孩子。父母的期望我理解，可是我不能为了让他们有面子，就随便找个人结婚。
+      - zh: 【老李爸爸】我是一个父亲，女儿三十岁了。说几句我们父母的想法吧。我们这一辈人从小就听说“养儿防老”，总觉得孩子结了婚、有了家，我们才能放心。我们老了，最怕的是孩子一辈子一个人。不过，看了你们的话，我也明白，时代变了，我们不能把自己的想法强加给孩子。
+      - zh: 【小雨】谢谢大家！看来这不只是我一个人的问题，而是两代人之间的“代沟”。今年春节我还是回家，好好跟爸妈聊一聊。
+    glosses:
+      - [论坛, lùntán, "(online) forum"]
+      - [幼儿园, yòu'éryuán, "kindergarten"]
+      - [选择, xuǎnzé, "choice; to choose"]
+      - [随便, suíbiàn, "casually; just anyone"]
+      - [时代, shídài, "era; times"]
+      - [强加, qiángjiā, "to force (on someone)"]
+      - [女性, nǚxìng, "woman; female"]
+      - [公平, gōngpíng, "fair"]
+    checked: [聊, 说法, 结了婚, 之间, 催, 我妈, 爸妈, 结婚, 结不结婚, 看来, 而是, 聊一聊, 小李]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "Why did Xiaoyu start this thread?"}
+        options: [她想知道怎么跟催婚的父母沟通, 她想找一个男朋友, 她想在上海换一个工作]
+        answer: 0
+      - id: r3-q2
+        type: matching
+        prompt: {en: "Match each person with their view."}
+        pairs: [[大海, "talks to his parents often, so they worry less"], [一只猫, "marrying or not is a personal choice"], [老李爸爸, "explains why parents worry"]]
+      - id: r3-q3
+        type: true_false
+        statement: {zh: “一只猫”身边的朋友都结婚了。}
+        answer: false
+      - id: r3-q4
+        type: true_false
+        statement: {zh: 老李觉得应该由父母决定孩子跟谁结婚。}
+        answer: false
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "What does Xiaoyu decide to do in the end?"}
+        options: [春节回家，跟父母好好聊一聊, 春节不回家了, 马上去公园相亲]
+        answer: 0

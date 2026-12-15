@@ -1,0 +1,116 @@
+points:
+  - title: {zh: 读文白夹杂的文章, en: "Reading mixed classical-vernacular prose (文白夹杂)"}
+    checked: [文白夹杂, 之, 其, 者, 也, 曰, 矣, 乎, 耶, 惟, 故, 则, 欲, 言, 国, 老少, 请, 先, 人之, 梁启超, 吾, 盖]
+    explanation: |
+      Texts of 1900–1930 mix classical and vernacular Chinese in different proportions. 梁启超's prose is
+      mostly classical; 鲁迅's is mostly vernacular with classical phrases. You do not need to learn
+      Classical Chinese to read them, but you need a small set of classical words and patterns:
+
+      | Classical | Modern | Example |
+      |---|---|---|
+      | 之 | 的; 他, 它 (object) | 国之老少 (国家的老少) |
+      | 其 | 他的, 它的; 他, 它 | 其道大光 (它的道路) |
+      | 者 | ⋯⋯的人, ⋯⋯的东西; topic marker | 大学者，研究高深学问者也 |
+      | 也 | 是 (at the end of a judgement) | ⋯⋯者也 (⋯⋯是⋯⋯) |
+      | 曰 | 说; 叫作 | 一曰⋯⋯ (第一叫作⋯⋯) |
+      | 矣, 乎, 耶 | 了; 吗, 呢 | 其果老大矣乎？ (真的老了吗？) |
+      | 吾, 余 | 我 | 吾心目中 |
+      | 欲 | 想, 要 | 欲言国之老少 |
+
+      A good strategy:
+
+      1. **Find the structure first.** Classical prose is built from parallel clauses (「老年人如⋯⋯，少年人如⋯⋯」)
+         and numbered points (「一曰⋯⋯二曰⋯⋯」). The structure shows you the argument before you know every word.
+      2. **Find the nouns and verbs that carry the meaning**, and read the small words as signposts:
+         「故」 (therefore), 「则」 (then), 「惟」 (only; because), 「盖」 (for, because), 「然」 (but).
+      3. **Paraphrase into modern Chinese or English** clause by clause, and check against the glosses.
+      4. **Skip ornament.** Allusions and lists of images (「潜龙腾渊，鳞爪飞扬」) add force, not new points:
+         get their general meaning and move on.
+    examples:
+      - {zh: 欲言国之老少，请先言人之老少。, en: "If you want to talk about whether a nation is old or young, first talk about whether people are old or young. (= 想说国家的老少，请先说人的老少。)"}
+    exercises:
+      - id: sk-q1
+        type: matching
+        prompt: {en: "Match the classical words with their modern equivalents."}
+        pairs:
+          - [之, 的]
+          - [吾, 我]
+          - [欲, 想]
+          - [曰, 说]
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "「我中国其果老大矣乎？」 What kind of sentence is this?"}
+        options: ["a question: is our China really old?", "a statement: our China is old.", "a command: make China young."]
+        answer: 0
+        checked: [其, 果, 老大, 矣, 乎]
+
+  - title: {zh: 排比和对仗, en: "Parallelism: finding the meaning in the pattern"}
+    checked: [排比, 对仗, 惟, 故, 保守, 进取, 永, 旧, 日新, 夕照, 朝阳, 智, 则, 少年, 老年人, 如]
+    explanation: |
+      Early modern prose, like classical prose, loves **parallelism**. 「排比」 is a series of three or more
+      clauses with the same structure; 「对仗」 is a pair of lines that match word for word. In argument
+      they are not decoration only: the pattern tells you which words are being compared.
+
+      In 《少年中国说》 every pair sets old against young:
+
+      | 老年人 | 少年人 |
+      |---|---|
+      | 常思既往 (thinks of the past) | 常思将来 (thinks of the future) |
+      | 惟保守也故永旧 | 惟进取也故日新 |
+      | 如夕照 (the evening sun) | 如朝阳 (the morning sun) |
+
+      Once you know one pair, the rest follow: if you know 「夕照」 is the setting sun, you can guess that
+      「朝阳」 is the rising one. A chain like 「少年智则国智，少年富则国富⋯⋯」 repeats one idea: whatever the
+      young are, the nation will be.
+
+      In 白话 essays, 鲁迅 uses the same device more lightly: 「大胆地说话，勇敢地进行，忘掉了一切利害，推开了古人」.
+    examples:
+      - {zh: 老年人如夕照，少年人如朝阳。, en: "Old people are like the setting sun, young people like the rising sun."}
+    exercises:
+      - id: sk-q3
+        type: multiple_choice
+        prompt: {en: "「老年人如秋后之柳，少年人如春前之草。」 If 秋后之柳 is a willow after autumn, what is the point of the comparison?"}
+        options: ["Old people are fading; young people are about to grow.", "Old people like willows; young people like grass.", "Both old and young people are weak."]
+        answer: 0
+        checked: [秋后, 之, 柳, 春前, 草]
+      - id: sk-q4
+        type: multiple_choice
+        prompt: {en: "「少年强则国强，少年独立则国独立」 What is the single idea repeated in this chain?"}
+        options: ["The nation will be whatever its young people are.", "The young must be strong and independent.", "The nation is stronger than its young people."]
+        answer: 0
+        checked: [则, 独立]
+
+  - title: {zh: 注释本和工具书, en: "Annotated editions and reference tools"}
+    checked: [鲁迅全集, 注释, 异体字, 汉语大词典, 维基文库, 古籍, 爲, 為, 卽, 即, 竖排, 繁体, 此, 文, 最初, 于, 卷]
+    explanation: |
+      For texts of this period, use the tools that Chinese readers use:
+
+      - **Annotated editions** (「注释本」). The 1981 and 2005 editions of 《鲁迅全集》 have notes on names,
+        events and old words; school textbooks annotate the best-known texts (《故乡》, 《少年中国说》).
+      - **Dictionaries.** A modern dictionary often lacks older meanings. 《汉语大词典》 (also online) gives
+        historical meanings with dated examples. CC-CEDICT, which this course uses for tap-to-gloss, has
+        many classical words.
+      - **Digital texts.** Collections such as 维基文库 (Chinese Wikisource) and library databases give
+        searchable texts of public-domain works, often with a scan of the original page. Check the edition:
+        digital texts are often converted between scripts and may contain errors.
+      - **Variant characters** (「异体字」). Older printings use forms such as 「爲」 for 「為」, 「卽」 for 「即」,
+        「喫」 for 「吃」. A text converted to simplified characters may keep some of them. If a character is
+        not in your dictionary, look it up as a variant.
+
+      Always note **when** a text was written and **where** it was first published (newspaper, magazine,
+      book): an early modern text is part of a debate, and its date tells you which one.
+    examples:
+      - {zh: 此文最初发表于1921年5月《新青年》第九卷第一号。, en: "This piece was first published in New Youth, vol. 9 no. 1, May 1921."}
+    exercises:
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "You find 「爲」 in an old book and it is not in your dictionary. What is it most likely to be?"}
+        options: ["a variant form of 為 (为)", "a rare word with a different meaning", "a printing error"]
+        answer: 0
+        checked: [爲, 為]
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "Why does it matter that 《无声的中国》 was given in 1927, ten years after 胡适's 1917 article?"}
+        options: ["鲁迅 is looking back on the vernacular movement and answering objections that were still being raised.", "鲁迅 was starting the vernacular movement.", "It does not matter."]
+        answer: 0
+        checked: [鲁迅, 鲁迅]

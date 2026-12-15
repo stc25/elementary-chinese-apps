@@ -1,0 +1,23 @@
+sessions:
+  - id: tu1
+    title: {en: "Why does Taiwan have so many earthquakes?"}
+    text: e1
+    focus: {en: "Following an explanation in traditional characters: causes, terms, and advice."}
+    opening:
+      en: "Let's talk about the long article on earthquakes in Taiwan. To start with: according to the first section, why does Taiwan have so many earthquakes?"
+    questions:
+      - "Why does Taiwan have so many earthquakes? Which two plates are involved?"
+      - "What do Taiwan's mountains and its earthquakes have in common?"
+      - "What is the difference between 規模 and 震度? Which one has only one value per earthquake?"
+      - "What lessons were learnt from the 1999 earthquake, and what changed afterwards?"
+      - "How can a phone warn people before the strong shaking arrives? Why doesn't it always work?"
+      - "What does the damper in Taipei 101 do, and what can't it do?"
+      - "Can earthquakes be predicted? What can scientists do instead?"
+    goals:
+      - {id: g1, en: "Taiwan lies where the Philippine Sea plate pushes against the Eurasian plate (7–8 cm a year); the pressure builds up and is released as earthquakes."}
+      - {id: g2, en: "The same pushing raised the island and its mountains, which are still rising; mountains and earthquakes have one cause."}
+      - {id: g3, en: "規模 (magnitude) = energy released, one value per earthquake, each step about 32 times more energy; 震度 (intensity) = how strongly a place shakes, usually stronger near the epicentre; Taiwan's scale has 10 levels."}
+      - {id: g4, en: "In 1999 many buildings collapsed because of poor construction or design; building rules were tightened and schools and hospitals strengthened, and later earthquakes caused far fewer deaths."}
+      - {id: g5, en: "The early warning detects the faster, weaker wave and sends an alert before the slower, stronger wave; near the epicentre there is no time. The damper swings against the building's motion and reduces it, but doesn't stop it. Earthquakes can't be predicted, only their long-term probability estimated."}
+    rubric: tutor
+    max_turns: 10

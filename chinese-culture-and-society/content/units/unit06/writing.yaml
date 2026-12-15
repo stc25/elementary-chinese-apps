@@ -1,0 +1,21 @@
+tasks:
+  - id: w1
+    title: {en: "Explain a Confucian or Daoist idea", zh: 介绍一个儒家或道家的观点}
+    situation:
+      en: >-
+        A Chinese student society at your university is collecting short pieces for its magazine on the
+        theme 「古老的智慧，今天还有用吗？」 ("Is ancient wisdom still useful today?").
+      zh: 你们大学的中国学生会正在为杂志收集短文，主题是“古老的智慧，今天还有用吗？”。
+    task:
+      en: >-
+        Choose one idea from this unit (for example 仁, 孝, 中庸, 无为, 上善若水 or 己所不欲，勿施于人).
+        Explain what it means in simple terms, give an example, and say whether it means anything to you
+        today and why. Use at least one way of defining a term (所谓⋯⋯就是⋯⋯, 即, 也就是说).
+      zh: 选一个这个单元学过的观点（比如“仁”“孝”“中庸”“无为”“上善若水”或者“己所不欲，勿施于人”），用简单的话解释它的意思，举一个例子，再说说它今天对你有没有意义，为什么。至少用一次“所谓⋯⋯就是⋯⋯”“即”或“也就是说”。
+    length: {min: 120, max: 200}
+    rubric: response
+    target_language: [所谓, 即, 也就是说, 据我所知, 之一, 其中, 智慧, 原则, 尊重, 含义]
+    model_answer:
+      zh: |-
+        我想介绍老子的“无为”。所谓“无为”，并不是什么都不做，而是顺其自然，不要违背事物的规律。老子用水来比喻：水从来不跟别人争，却能穿过坚硬的石头。
+        我觉得这个观点今天仍然很有意义。比如学中文的时候，我以前每天逼自己背一百个生词，结果很快就忘了，压力也很大。后来我换了一个方法，每天读一点儿自己喜欢的文章，慢慢地，生词自然就记住了。也就是说，有时候放松一点儿，反而能做得更好。当然，“无为”不等于懒，该努力的时候还是要努力。

@@ -1,0 +1,51 @@
+items:
+  - id: cl1
+    zh: 耳听为虚，眼见为实。
+    source: {zh: 民间谚语, en: "Proverb"}
+    modern: {zh: 听别人说的不一定是真的，自己看到的才可靠。, en: "What you hear may be false; what you see with your own eyes is real."}
+    note: |
+      A common proverb, used when people want to check something for themselves before believing it. In
+      the age of edited photos and fake videos, people sometimes add that even 「眼见」 is no longer always
+      「实」.
+
+      The structure is classical: two parallel phrases, each with 「为」 (wéi), "to be" (as in 「民以食为天」
+      and 「百善孝为先」). 「虚」 means empty, false; 「实」 means solid, real.
+    words:
+      - [耳听, ěr tīng, "heard with the ears"]
+      - [为, wéi, "to be"]
+      - [虚, xū, "empty; false"]
+      - [眼见, yǎn jiàn, "seen with the eyes"]
+      - [实, shí, "real; true"]
+  - id: cl2
+    zh: 夫市之无虎明矣，然而三人言而成虎。
+    source: {zh: 《战国策·魏策二》, en: "Strategies of the Warring States, 'Wei'"}
+    modern: {zh: 大家都知道市场上没有老虎，可是三个人都说有，大家就相信有老虎了。, en: "It is clear there is no tiger in the market, yet when three people say there is, the tiger becomes real."}
+    note: |
+      A minister, Pang Cong, was about to leave the state of Wei. He asked the king: if one person told you
+      there was a tiger in the market, would you believe it? No. Two people? Perhaps. Three people? Then I
+      would believe it. Pang Cong warned that people at court would slander him while he was away, and
+      that the king should not believe a story just because many repeated it. He was right: the king
+      listened to the rumours, and Pang Cong was never trusted again.
+
+      The story gave rise to the four-character idiom 「三人成虎」: a rumour repeated often enough is
+      believed. It is often quoted about rumours online.
+    words:
+      - [夫, fú, "(opening particle) now; well"]
+      - [市, shì, "market"]
+      - [之, zhī, "(links subject and verb)"]
+      - [虎, hǔ, "tiger"]
+      - [明, míng, "clear"]
+      - [然而, rán'ér, "however"]
+      - [言, yán, "to say"]
+      - [成, chéng, "to become"]
+exercises:
+  - id: cl-q1
+    type: multiple_choice
+    prompt: {en: "What does 耳听为虚，眼见为实 advise?"}
+    options: [自己看到了再相信, 多听别人的意见, 不要相信自己的眼睛]
+    answer: 0
+  - id: cl-q2
+    type: multiple_choice
+    prompt: {en: "What does the idiom 三人成虎 describe?"}
+    options: [说的人多了，假的消息也会被相信, 三个人可以打一只老虎, 市场上的老虎很多]
+    answer: 0

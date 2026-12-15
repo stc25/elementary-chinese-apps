@@ -1,0 +1,19 @@
+tasks:
+  - id: w1
+    title: {en: "A dish from home for a Chinese food blog"}
+    situation:
+      en: >-
+        A Chinese food blog, like the one in Reading 2, runs a series called 「外国的家常菜」 ("home cooking
+        from abroad"). Readers in China want to know what people in other countries really eat at home.
+    task:
+      en: >-
+        Write a short post about a dish from your own country or region. Say what it is made of and how it
+        is cooked, describe its taste, and say when people eat it. Compare it with a Chinese dish you know
+        or have read about.
+      zh: 给中文美食博客写一篇短文，介绍你们国家或者地区的一道菜：用什么原料，怎么做，味道怎么样，人们什么时候吃。再跟一道你知道的中国菜比较一下。
+    length: {min: 80, max: 120}
+    rubric: response
+    target_language: [首先⋯⋯其次⋯⋯, 然后, 跟⋯⋯相比, 格外 / 极其, 口味, 原料, 讲究, 地道]
+    model_answer:
+      zh: |-
+        我想给大家介绍一道英国菜：烤牛肉。它的原料很简单，首先要有一块好牛肉，其次要有土豆和蔬菜。做的时候，先在肉上放一点儿盐，然后放进烤箱烤两个小时。烤牛肉的味道不咸也不辣，非常香。英国人常常在星期天中午和家人一起吃。跟东坡肉相比，烤牛肉的做法简单得多，可是一家人一起吃的时候，觉得格外温暖。

@@ -1,0 +1,370 @@
+texts:
+  - id: e1
+    kind: article
+    genre: "Humanities track: a report on archaeology and inscriptions (course-written)"
+    title: {zh: 运河边的石碑, en: "Humanities: the stone tablets by the canal"}
+    source: "Written for the course. The excavation, the site and the people are fictional."
+    before: |
+      **Humanities track.** A longer text in the style of a museum or university research report: an
+      archaeological find in Linjiang, and what historians, epigraphers and calligraphers each learn from it.
+      Read for the main points; use the glosses only when you are stuck.
+    lines:
+      - {zh: 运河边的石碑：一次考古发现与三种解读, heading: true}
+      - zh: 2025年秋天，临江市在改造运河边的一段老街时，工人在一座旧仓库的地基下面发现了三块石碑。市文物部门立即停止了施工，请运河大学考古系的研究人员到现场进行发掘。经过两个月的工作，考古人员一共清理出石碑五块，以及大量瓦片、瓷片和铜钱。根据碑文中的年号和出土的铜钱判断，这些石碑大多刻于清代中期，最早的一块可以追溯到明代末年。
+      - zh: 这次发现引起了不同学科学者的兴趣。正如一位参加发掘的研究人员所说：“同一块石碑，历史学家、文字学家和书法家看到的东西是不一样的。”
+      - {zh: 历史学家：一本“石头上的账本”, heading: true}
+      - zh: 对历史学家来说，这些石碑最大的价值在于碑文的内容。其中三块是商人捐款修桥、修码头的记录，碑上不仅刻着捐款人的姓名和金额，还写明了每个人的籍贯和行业。研究人员发现，捐款人中有不少来自安徽、江西和福建，从事的行业以茶叶、木材和丝绸为主。这说明，当时这段运河是一个相当繁忙的商业中心，外地商人在这里积累了大量财富，也愿意出钱参与公共工程的建设。另一块石碑则记录了一次关于码头使用的纠纷：两个商人团体都要求使用同一个码头，最后由地方官员出面调解，规定双方轮流使用，并把协议刻在石碑上，“永远遵守”。历史学家认为，这类碑文是研究清代地方社会如何处理公共事务的第一手材料，它们记录的是普通商人和居民的声音，而这些声音在正式的历史文献中往往很少出现。当然，碑文也有它的局限：能够刻在石碑上的，大多是有钱有地位的人愿意让后人看到的内容，那些没有能力捐款的普通工人和船夫，依然很难在碑文中找到。
+      - {zh: 文字学家：读懂每一个字, heading: true}
+      - zh: 然而，要利用这些材料，首先要把碑文读准确。由于石碑在地下埋了两三百年，有些字已经模糊不清。文字学家采用了多种方法：先用清水清洗碑面，再用传统的“拓片”方法把文字拓印在纸上；对于特别模糊的部分，还利用三维扫描技术生成碑面的数字模型，在电脑中调整光线的角度来辨认字形。碑文中还有不少异体字和当时的俗字，需要与同一时期的其他文献进行比较。经过反复校对，研究人员最终释读了碑文的百分之九十以上，并出版了一份附有拓片照片和现代汉语注释的报告。
+      - {zh: 书法家：碑上的风格, heading: true}
+      - zh: 书法研究者则更关心碑文的书写风格。五块石碑中，有两块的书法水平相当高，字体端正有力，明显受到唐代楷书的影响；而其他几块的字写得比较随意，大小也不太统一。研究者推测，前两块可能是请当地有名的读书人书写，再由专门的工匠刻成的；后几块则可能由商人自己或普通工匠直接书写。这种差别本身就是一种历史信息：它反映了不同捐款人的经济能力和文化水平，也说明在当时的城市里，书法不仅是文人的艺术，也是日常商业生活的一部分。
+      - {zh: 石碑的未来, heading: true}
+      - zh: 发掘结束后，石碑应该放在哪里？这个问题引起了社区居民的热烈讨论。有人主张把石碑送进博物馆，以便更好地保护；也有不少老居民希望石碑能留在原来的地方，成为老街历史的见证。经过多次社区会议，有关部门最终采取了折中的方案：两块保存最好的石碑送到市博物馆展出，其他三块经过加固处理后，放在老街新建的一个小型展示厅里，旁边还设置了二维码，游客用手机一扫就能看到碑文的全文和译文。参与讨论的一位居民说：“这些石碑讲的是我们这条街的故事，让大家都能看到，比什么都重要。”
+    pinyin_overrides: {差别: chā bié}
+    glosses:
+      - [石, "shí", "stone"]
+      - [碑, "bēi", "stone tablet, stele"]
+      - [解读, "jiědú", "interpretation"]
+      - [仓库, "cāngkù", "warehouse"]
+      - [基, "jī", "(地基) foundation"]
+      - [立即, "lìjí", "immediately"]
+      - [研究, "yánjiū", "research"]
+      - [发掘, "fājué", "excavation"]
+      - [瓦, "wǎ", "tile"]
+      - [瓷, "cí", "porcelain"]
+      - [铜, "tóng", "copper (铜钱: copper coin)"]
+      - [根据, "gēnjù", "on the basis of"]
+      - [文, "wén", "(碑文) inscription"]
+      - [出土, "chūtǔ", "excavated"]
+      - [大多, "dàduō", "mostly"]
+      - [清, "Qīng", "the Qing dynasty"]
+      - [中期, "zhōngqī", "middle period"]
+      - [追溯, "zhuīsù", "to trace back"]
+      - [明, "Míng", "the Ming dynasty"]
+      - [末, "mò", "end (末年: last years)"]
+      - [兴趣, "xìngqù", "interest"]
+      - [正如, "zhèngrú", "just as"]
+      - [同一, "tóngyī", "the same"]
+      - [账, "zhàng", "account (账本: account book)"]
+      - [捐款, "juānkuǎn", "to donate money"]
+      - [码头, "mǎtou", "quay"]
+      - [安, "Ān", "(安徽) Anhui province"]
+      - [徽, "huī", "(安徽) Anhui"]
+      - [茶叶, "cháyè", "tea"]
+      - [木材, "mùcái", "timber"]
+      - [丝绸, "sīchóu", "silk"]
+      - [为主, "wéi zhǔ", "mainly"]
+      - [繁忙, "fánmáng", "busy"]
+      - [积累, "jīlěi", "to accumulate"]
+      - [另, "lìng", "another"]
+      - [关于, "guānyú", "about"]
+      - [官员, "guānyuán", "official"]
+      - [出面, "chūmiàn", "to step in"]
+      - [调解, "tiáojiě", "to mediate"]
+      - [轮流, "lúnliú", "to take turns"]
+      - [事务, "shìwù", "affairs"]
+      - [第一手, "dìyīshǒu", "first-hand"]
+      - [材料, "cáiliào", "material"]
+      - [后人, "hòurén", "later generations"]
+      - [夫, "fū", "(船夫) boatman"]
+      - [地下, "dìxià", "underground"]
+      - [埋, "mái", "to bury"]
+      - [模糊, "móhu", "blurred"]
+      - [多种, "duō zhǒng", "many kinds of"]
+      - [清洗, "qīngxǐ", "to wash"]
+      - [面, "miàn", "surface"]
+      - [拓, "tà", "to take a rubbing (拓片: rubbing)"]
+      - [印, "yìn", "to print"]
+      - [对于, "duìyú", "for"]
+      - [三维, "sānwéi", "three-dimensional"]
+      - [扫描, "sǎomiáo", "to scan"]
+      - [光线, "guāngxiàn", "light"]
+      - [辨认, "biànrèn", "to make out"]
+      - [俗, "sú", "popular, vulgar (俗字: popular character forms)"]
+      - [最终, "zuìzhōng", "in the end"]
+      - [释, "shì", "to interpret (释读: to decipher)"]
+      - [附, "fù", "attached"]
+      - [书写, "shūxiě", "to write"]
+      - [端正, "duānzhèng", "upright, neat"]
+      - [有力, "yǒulì", "forceful"]
+      - [唐, "Táng", "the Tang dynasty"]
+      - [楷, "kǎi", "(楷书) regular script"]
+      - [随意, "suíyì", "casual"]
+      - [推测, "tuīcè", "to conjecture"]
+      - [工匠, "gōngjiàng", "craftsman"]
+      - [反映, "fǎnyìng", "to reflect"]
+      - [文人, "wénrén", "scholar, literatus"]
+      - [未来, "wèilái", "future"]
+      - [以便, "yǐbiàn", "so that"]
+      - [见证, "jiànzhèng", "witness"]
+      - [多次, "duō cì", "many times"]
+      - [折, "zhé", "(折中) compromise"]
+      - [展出, "zhǎnchū", "to exhibit"]
+      - [固, "gù", "(加固) to reinforce"]
+      - [小型, "xiǎoxíng", "small"]
+      - [展示, "zhǎnshì", "display"]
+      - [厅, "tīng", "hall"]
+      - [设置, "shèzhì", "to set up"]
+      - [二维码, "èrwéimǎ", "QR code"]
+      - [扫, "sǎo", "to scan"]
+      - [全文, "quánwén", "full text"]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "Why do historians call the tablets a 'stone account book'?"}
+        options: ["They record donors' names, amounts, home towns and trades, and a dispute over a quay.", "They list the prices of goods.", "They were used by a bank."]
+        answer: 0
+        checked: [账本]
+      - id: e1-q2
+        type: matching
+        prompt: {en: "Match each discipline with what it learns from the tablets."}
+        pairs:
+          - [历史学家, "how local society handled public affairs; merchants' voices"]
+          - [文字学家, "reading every character accurately"]
+          - [书法家, "differences in style and who wrote the inscriptions"]
+        checked: [历史学家, 文字学家, 书法家]
+      - id: e1-q3
+        type: multiple_choice
+        prompt: {en: "How did the epigraphers read the blurred characters?"}
+        options: ["rubbings, a 3D scan with adjustable lighting, and comparison with other texts of the time", "by guessing from the context only", "by asking local residents"]
+        answer: 0
+      - id: e1-q4
+        type: multiple_choice
+        prompt: {en: "How was the question of where to keep the tablets settled?"}
+        options: ["a compromise after community meetings: two to the museum, three in a small hall on the old street", "all five went to the museum", "they were reburied"]
+        answer: 0
+
+  - id: e2
+    kind: article
+    genre: "Social sciences track: a methods article for general readers (course-written)"
+    title: {zh: 怎样读一份民意调查, en: "Social sciences: how to read an opinion poll"}
+    source: "Written for the course. The poll and its figures are fictional."
+    before: |
+      **Social sciences track.** A methods article of the kind written for journalists and students: how to
+      judge an opinion poll. It reviews the vocabulary of surveys from Unit 9 and adds the terms of
+      sampling and bias. Read for the main points; use the glosses only when you are stuck.
+    lines:
+      - {zh: 怎样读一份民意调查：给非专业读者的六个问题, heading: true}
+      - zh: 在新闻报道和政策讨论中，我们经常看到这样的句子：“调查显示，百分之七十的市民支持⋯⋯”。数字看起来很有说服力，但一份民意调查是否可信，往往取决于数字背后的许多细节。社会学和政治学的研究者在阅读调查报告时，通常会提出以下几个问题。
+      - {zh: 第一，谁做的调查？谁出的钱？, heading: true}
+      - zh: 调查的组织者和资助者会不会影响结果？这并不是说由企业或政府资助的调查一定不可信，而是读者应当知道这些信息，并在判断时加以考虑。一份规范的报告会写明调查机构、资助来源和调查时间。
+      - {zh: 第二，问的是谁？, heading: true}
+      - zh: 研究者首先要明确调查的总体，即调查想要了解的人群，例如“临江市18岁以上的常住居民”，然后从中抽取样本。如果样本不能代表总体，结果就会出现偏差。例如，只在网上进行的调查很难覆盖不常上网的老年人；只在白天打电话，接电话的多半是退休人员和在家工作的人。这种由抽样方法造成的偏差，叫作“抽样偏差”。
+      - {zh: 第三，样本量有多大？, heading: true}
+      - zh: 样本量越大，结果通常越稳定，但样本量并不是越大越好。一个设计良好、样本量为一千人的随机抽样调查，往往比一个有十万人参加、但参加者自己选择是否回答的网上投票更可靠。报告中通常会给出“误差范围”，例如“正负三个百分点”。如果两个选项的支持率只相差两个百分点，而误差范围是三个百分点，那么我们就不能说哪一个选项更受支持。
+      - {zh: 第四，问题是怎么问的？, heading: true}
+      - zh: 问题的措辞对回答有很大的影响。比较下面两个问题：“您是否支持政府投入资金改善老旧小区的环境？”和“您是否支持用纳税人的钱改造老旧小区？”两个问题说的是同一件事，但第二种说法强调了成本，支持率很可能会更低。研究者还要注意问题的顺序：如果前面先问了几个关于交通拥堵的问题，后面关于修路的问题就可能得到更多支持。这种影响叫作“顺序效应”。
+      - {zh: 第五，有多少人没有回答？, heading: true}
+      - zh: 如果在被抽中的人中，只有一小部分人愿意接受调查，那么回答的人可能与不回答的人有系统性的差别。例如，对某个议题特别关心或特别不满的人，往往更愿意回答。因此，回答率也是判断调查质量的重要指标。
+      - {zh: 第六，数字是怎么报道的？, heading: true}
+      - zh: 最后，还要看媒体如何使用调查结果。“七成市民支持”可能是“七成回答者支持”，而回答者只占被调查者的一半；“大多数人反对”可能只是“反对的人比支持的人多”，而最多的回答其实是“不知道”。阅读时，最好找到原始报告，看看完整的问题和数据。
+      - {zh: 一个例子, heading: true}
+      - zh: 下面用一个虚构的例子把这六个问题放在一起看。某报纸报道：“调查显示，八成市民反对在运河边修建停车场。”读者找到原始报告后发现：这次调查由一个保护运河的民间团体组织，通过该团体的网站和社交媒体进行，共有两千三百人参加，没有说明是如何抽样的；问题的原文是“您是否同意为了修建停车场而破坏运河边的绿地？”。由此可见，这个结果至少有三个问题：参加者是自己选择回答的，很可能本来就特别关心运河保护；问题的措辞已经包含了“破坏”这样带有判断的词语；报道中的“市民”实际上只是“回答者”。这并不意味着结论一定是错的，市民也许确实反对修建停车场，但仅凭这份调查还不能得出这个结论。
+      - zh: 民意调查是了解社会的重要工具，但它不是“民意”本身。学会提出这六个问题，读者就不会被一个简单的百分比牵着走，也能更深入地看清公共讨论中关于“民意”的各种话语。
+    pinyin_overrides: {更深入: gèng shēn rù}
+    glosses:
+      - [非, "fēi", "non- (非专业: non-specialist)"]
+      - [说服, "shuōfú", "persuasive (说服力)"]
+      - [是否, "shìfǒu", "whether"]
+      - [可信, "kěxìn", "credible"]
+      - [取决于, "qǔjué yú", "to depend on"]
+      - [细节, "xìjié", "detail"]
+      - [研究, "yánjiū", "research"]
+      - [阅读, "yuèdú", "to read"]
+      - [组织, "zǔzhī", "to organise"]
+      - [而是, "ér shì", "but rather"]
+      - [考虑, "kǎolǜ", "to consider"]
+      - [明, "míng", "(写明) to state clearly"]
+      - [了解, "liǎojiě", "to find out about"]
+      - [从中, "cóngzhōng", "from among them"]
+      - [抽, "chōu", "to draw (抽样: to sample)"]
+      - [覆盖, "fùgài", "to cover"]
+      - [多半, "duōbàn", "mostly"]
+      - [样, "yàng", "sample (样本)"]
+      - [良好, "liánghǎo", "good"]
+      - [随机, "suíjī", "random"]
+      - [选择, "xuǎnzé", "to choose"]
+      - [误差, "wùchā", "error (误差范围: margin of error)"]
+      - [负, "fù", "minus (正负: plus or minus)"]
+      - [选项, "xuǎnxiàng", "option"]
+      - [率, "lǜ", "rate (支持率: level of support)"]
+      - [相差, "xiāngchà", "to differ"]
+      - [措, "cuò", "(措辞) wording"]
+      - [辞, "cí", "words"]
+      - [纳税人, "nàshuìrén", "taxpayer"]
+      - [同一, "tóngyī", "the same"]
+      - [顺序, "shùnxù", "order"]
+      - [关于, "guānyú", "about"]
+      - [拥, "yōng", "(拥堵) congestion"]
+      - [堵, "dǔ", "blocked"]
+      - [修路, "xiū lù", "to build roads"]
+      - [效应, "xiàoyìng", "effect"]
+      - [议题, "yìtí", "issue"]
+      - [质量, "zhìliàng", "quality"]
+      - [不知, "bù zhī", "not know"]
+      - [原始, "yuánshǐ", "original"]
+      - [虚构, "xūgòu", "fictional"]
+      - [社交, "shèjiāo", "social (社交媒体: social media)"]
+      - [绿地, "lǜdì", "green space"]
+      - [包含, "bāohán", "to contain"]
+      - [带有, "dàiyǒu", "to carry"]
+      - [凭, "píng", "to rely on"]
+      - [学会, "xuéhuì", "to learn"]
+      - [百分比, "bǎifēnbǐ", "percentage"]
+      - [牵, "qiān", "to lead (牵着走: to lead by the nose)"]
+      - [清, "qīng", "(看清) to see clearly"]
+    exercises:
+      - id: e2-q1
+        type: multiple_choice
+        prompt: {en: "What is 抽样偏差?"}
+        options: ["bias caused by a sample that does not represent the population", "an error in counting the answers", "bias in how the question is worded"]
+        answer: 0
+        checked: [抽样偏差]
+      - id: e2-q2
+        type: true_false
+        statement: {en: "According to the article, an online vote with 100,000 self-selected participants is always more reliable than a random sample of 1,000."}
+        answer: false
+      - id: e2-q3
+        type: multiple_choice
+        prompt: {en: "Option A has 46% support and option B 44%, with a margin of error of ±3 points. What can you conclude?"}
+        options: ["We cannot say which option has more support.", "A is clearly more popular.", "B is more popular."]
+        answer: 0
+      - id: e2-q4
+        type: matching
+        prompt: {en: "Match the problems with the examples."}
+        pairs:
+          - ["wording (措辞)", "'taxpayers' money' instead of 'government funding'"]
+          - ["order effect (顺序效应)", "questions on traffic jams before a question on new roads"]
+          - ["low response rate (回答率)", "only people who care strongly reply"]
+        checked: [措辞, 顺序效应, 回答率]
+
+  - id: e3
+    kind: article
+    genre: "Sciences track: popular science (course-written)"
+    title: {zh: 从太空看城市, en: "Sciences: looking at cities from space"}
+    source: "Written for the course. The Linjiang study and its figures are fictional; the general facts about satellites and urban heat islands are standard."
+    before: |
+      **Sciences track.** A popular-science article on how satellites and ground instruments are used to
+      study urban heat islands. Read for the main points; use the glosses only when you are stuck.
+    lines:
+      - {zh: 从太空看城市：卫星遥感与城市热岛, heading: true}
+      - zh: 夏天的晚上，如果你从城市中心开车到郊外，可能会感觉到温度明显下降。这并不是错觉。科学家早在十九世纪就注意到，城市的气温往往比周围的乡村高，这种现象被称为“城市热岛效应”。今天，研究城市热岛最重要的工具之一，就是在太空中运行的卫星。
+      - {zh: 卫星怎样“看到”温度？, heading: true}
+      - zh: 地球表面的任何物体都在发出看不见的红外线，温度越高，发出的红外线越强。安装在卫星上的热红外仪器可以接收这些红外线，再通过一系列公式把信号换算成地面的温度，叫作“地表温度”。一颗卫星每隔一段时间就会经过同一个地区的上空，因此科学家可以比较不同年份、不同季节的变化。自从二十世纪七十年代第一批对地观测卫星被火箭送上太空以来，人们已经积累了五十年的数据。
+      - zh: 当然，卫星测量的是地面的温度，而不是人们感受到的空气温度。两者之间有密切的关系，但并不完全相同。因此，研究者通常还要在城市各处安装地面观测装置，测量空气的温度、湿度和风速，用来检验和补充卫星数据。近年来，一些城市还请市民参与，在自家阳台上安装小型温度传感器，组成覆盖整个城市的观测网络。
+      - {zh: 热岛是怎样形成的？, heading: true}
+      - zh: 城市之所以比乡村热，主要有几个原因。第一，城市里大量使用水泥、沥青和砖石等材料，这些材料白天吸收大量热量，晚上再慢慢释放出来，所以城市的夜晚降温特别慢。第二，城市里绿地和水面较少，植物和水通过蒸发带走热量的作用减弱了。第三，高楼密集的街道像一条条“峡谷”，风吹不进来，热量也散不出去。第四，汽车、空调和工厂本身也会排放热量。材料科学的研究表明，选择颜色较浅、反射率较高的屋顶和路面材料，可以在一定程度上减少热量的吸收。
+      - {zh: 临江的发现, heading: true}
+      - zh: 运河大学的一个跨学科团队利用过去二十年的卫星数据，对临江的城市热岛进行了研究。结果显示，夏季夜间，老城区最热的地方比郊区高出约四摄氏度。不过，运河两岸和几个大公园附近却明显凉快，形成了一条条“冷廊”。研究还发现，在过去十年进行了屋顶绿化和增加行道树的几个社区，地表温度的上升速度比其他社区慢。研究团队把这些结果做成了一张城市热地图，分享给了城市规划部门和社区居民，作为确定改造重点的参考。
+      - {zh: 数据的局限, heading: true}
+      - zh: 不过，研究团队也提醒，卫星数据有它的局限。第一，云层会挡住红外线，阴雨天的数据往往无法使用，而江南地区的夏季多雨，有效的观测日因此大大减少。第二，卫星图像的每一个像素代表地面上几十米甚至上百米的范围，一条窄窄的小巷和旁边的屋顶被算在同一个像素里，很难分辨。第三，卫星经过的时间是固定的，有的卫星只能在上午或晚上的某个时刻观测，不能反映一天中温度的完整变化。正因为如此，团队在论文中强调，卫星数据必须和地面观测结合起来使用，对结果的解释也应当谨慎。他们计划下一步与医学院合作，把热地图和医院的就诊数据联系起来，研究高温对不同社区居民健康的影响。
+      - zh: 城市热岛不仅关系到人们是否感到舒适，也关系到健康。在高温天气里，老年人和慢性病患者更容易出现健康问题。因此，越来越多的城市把降低热岛效应列入城市更新的目标。从太空中的卫星到阳台上的小装置，科学技术正在帮助我们更好地了解自己生活的城市，也让居民有更多机会参与到城市的改善之中。
+    glosses:
+      - [遥, "yáo", "remote (遥感: remote sensing)"]
+      - [感, "gǎn", "sensing"]
+      - [郊外, "jiāowài", "outskirts"]
+      - [错觉, "cuòjué", "illusion"]
+      - [效应, "xiàoyìng", "effect"]
+      - [研究, "yánjiū", "to study"]
+      - [之一, "zhī yī", "one of"]
+      - [物体, "wùtǐ", "object"]
+      - [不见, "bú jiàn", "(看不见) invisible"]
+      - [接收, "jiēshōu", "to receive"]
+      - [一系列, "yíxìliè", "a series of"]
+      - [地面, "dìmiàn", "ground"]
+      - [颗, "kē", "(measure word for satellites)"]
+      - [隔, "gé", "(每隔) at intervals of"]
+      - [同一, "tóngyī", "the same"]
+      - [上空, "shàngkōng", "in the sky above"]
+      - [季节, "jìjié", "season"]
+      - [批, "pī", "batch"]
+      - [观测, "guāncè", "observation"]
+      - [积累, "jīlěi", "to accumulate"]
+      - [之间, "zhījiān", "between"]
+      - [密切, "mìqiè", "close"]
+      - [处, "chù", "place (各处: everywhere)"]
+      - [湿度, "shīdù", "humidity"]
+      - [速, "sù", "speed (风速: wind speed)"]
+      - [近年来, "jìn nián lái", "in recent years"]
+      - [自, "zì", "own (自家: one's own home)"]
+      - [阳台, "yángtái", "balcony"]
+      - [小型, "xiǎoxíng", "small"]
+      - [器, "qì", "device (传感器: sensor)"]
+      - [覆盖, "fùgài", "to cover"]
+      - [之所以, "zhī suǒ yǐ", "the reason why"]
+      - [水泥, "shuǐní", "cement"]
+      - [沥, "lì", "(沥青) asphalt"]
+      - [青, "qīng", "(沥青) asphalt"]
+      - [砖, "zhuān", "brick"]
+      - [石, "shí", "stone"]
+      - [材料, "cáiliào", "material"]
+      - [释放, "shìfàng", "to release"]
+      - [夜晚, "yèwǎn", "night"]
+      - [绿地, "lǜdì", "green space"]
+      - [水面, "shuǐmiàn", "water surface"]
+      - [蒸, "zhēng", "(蒸发) evaporation"]
+      - [减弱, "jiǎnruò", "to weaken"]
+      - [密集, "mìjí", "dense"]
+      - [街道, "jiēdào", "street"]
+      - [峡谷, "xiágǔ", "canyon"]
+      - [散, "sàn", "to disperse"]
+      - [选择, "xuǎnzé", "to choose"]
+      - [浅, "qiǎn", "light (colour)"]
+      - [反, "fǎn", "(反射) to reflect"]
+      - [射, "shè", "(反射率) reflectivity"]
+      - [率, "lǜ", "rate"]
+      - [屋顶, "wūdǐng", "roof"]
+      - [路面, "lùmiàn", "road surface"]
+      - [减少, "jiǎnshǎo", "to reduce"]
+      - [团队, "tuánduì", "team"]
+      - [夏季, "xiàjì", "summer"]
+      - [郊区, "jiāoqū", "suburbs"]
+      - [摄氏度, "shèshìdù", "degrees Celsius"]
+      - [附近, "fùjìn", "nearby"]
+      - [却, "què", "but"]
+      - [廊, "láng", "corridor"]
+      - [分享, "fēnxiǎng", "to share"]
+      - [作为, "zuòwéi", "as"]
+      - [提醒, "tíxǐng", "to remind"]
+      - [挡, "dǎng", "to block"]
+      - [无法, "wúfǎ", "cannot"]
+      - [图像, "túxiàng", "image"]
+      - [素, "sù", "(像素) pixel"]
+      - [窄, "zhǎi", "narrow"]
+      - [巷, "xiàng", "lane"]
+      - [分辨, "fēnbiàn", "to distinguish"]
+      - [固定, "gùdìng", "fixed"]
+      - [反映, "fǎnyìng", "to reflect"]
+      - [如此, "rúcǐ", "so"]
+      - [解释, "jiěshì", "interpretation"]
+      - [谨慎, "jǐnshèn", "cautious"]
+      - [就诊, "jiùzhěn", "to see a doctor"]
+      - [是否, "shìfǒu", "whether"]
+      - [舒适, "shūshì", "comfortable"]
+      - [了解, "liǎojiě", "to understand"]
+      - [之中, "zhī zhōng", "in"]
+    exercises:
+      - id: e3-q1
+        type: multiple_choice
+        prompt: {en: "How do satellites measure temperature?"}
+        options: ["Thermal infrared instruments receive infrared radiation from the surface, which formulas convert into land-surface temperature.", "They measure the air temperature directly.", "They photograph thermometers."]
+        answer: 0
+      - id: e3-q2
+        type: true_false
+        statement: {en: "Land-surface temperature from satellites is exactly the same as the air temperature people feel."}
+        answer: false
+      - id: e3-q3
+        type: matching
+        prompt: {en: "Match the causes of the heat island with their explanations."}
+        pairs:
+          - ["materials (水泥、沥青)", "absorb heat by day and release it slowly at night"]
+          - ["less green space and water", "less cooling by evaporation"]
+          - ["tall, dense buildings", "streets like canyons trap the heat"]
+          - ["cars, air conditioners, factories", "give off heat themselves"]
+        checked: [水泥, 沥青]
+      - id: e3-q4
+        type: multiple_choice
+        prompt: {en: "What did the Linjiang study find about the canal and parks?"}
+        options: ["They form cooler corridors (冷廊).", "They are the hottest places at night.", "They make no difference."]
+        answer: 0
+        checked: [冷廊]

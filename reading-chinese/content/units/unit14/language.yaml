@@ -1,0 +1,210 @@
+points:
+  - beyond: "classical function words in modern prose"
+    pinyin_overrides: {为: wéi}
+    focus: 之、其、于、以、为、所、者、而、则、乃、也、矣
+    title: {zh: 现代书面语中的文言虚词, en: "Classical function words in modern written Chinese (review)"}
+    checked: [之, 其, 于, 以, 为, 所, 者, 而, 则, 乃, 也, 矣, 前者, 后者, 之所以, 由此可见, 可见, 不足之处, 所谓, 不以为然, 学而不思则罔, 罔, 重于, 泰山, 生于, 忧患, 意义, 在于, 是因为, 适用, 有待, 之间, 基于, 待, 研究]
+    explanation: |
+      Since Unit 2 you have met classical function words in modern formal prose. This unit draws them
+      together. In modern texts they mostly appear in **fixed combinations**, which you can learn as words:
+
+      | Word | In modern prose | Example |
+      |---|---|---|
+      | 之 | 的 | 不足之处 (weak points), 之一, 之间 |
+      | 其 | 他的, 它的, 他们的 | 其适用范围 (its scope) |
+      | 于 | 在, 从, 对, 比 | 生于1145年, 有利于, 重于泰山 |
+      | 以 | 用, 把; in order to | 以人为本, 以⋯⋯为主 |
+      | 为 (wéi) | 是, 成为, 作为 | 称为, 认为, 以⋯⋯为⋯⋯ |
+      | 所 | (before a verb: what is …) | 所谓, 所说的, 为⋯⋯所⋯⋯ |
+      | 者 | ⋯⋯的人; the former / latter | 学者, 读者, 前者, 后者 |
+      | 而 | and; but | 和而不同, 学而不思 |
+      | 则 | 就 (then); 而 (whereas) | 小人则⋯⋯ |
+      | 乃 | 是; 才 | 乃至 (and even) |
+      | 也, 矣 | 是 / 了 (only in quotations and set phrases) | 是知也 |
+
+      In a classical **quotation** the same words are denser and their meanings wider; in **modern prose**
+      they mark a formal register, and the combinations above cover most cases.
+    examples:
+      - {zh: 由此可见，“和”是不同东西之间的协调与平衡。, en: "It follows that 'harmony' is coordination and balance between different things."}
+      - {zh: 本文的结论只基于两个社区，其适用范围还有待进一步研究。, en: "The conclusions are based on two communities only; their scope needs further research."}
+    exercises:
+      - id: l1-q1
+        type: matching
+        prompt: {en: "Match the classical function words with their modern equivalents in these phrases."}
+        pairs:
+          - ["之 (不足之处)", 的]
+          - ["其 (其适用范围)", 它的]
+          - ["于 (生于杭州)", 在]
+          - ["则 (学而不思则罔)", 就]
+        checked: [不足之处, 适用, 生于]
+      - id: l1-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps with classical function words."}
+        text: "这本书{1}价值，不仅在{2}史料丰富，还在于作者有自己的看法。"
+        answers: {1: [之], 2: [于]}
+        word_bank: [之, 于, 则]
+        checked: [价值, 史料, 丰富, 在于]
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "「君子和而不同，小人同而不和」 What does 而 do in both halves?"}
+        options: ["joins two contrasting parts: harmonious but not uniform; uniform but not harmonious", "means 'therefore'", "means 'and then, later'"]
+        answer: 0
+
+  - beyond: "how chengyu are built"
+    title: {zh: 成语的结构, en: "How chengyu are built"}
+    checked: [源远流长, 源, 远, 流, 长, 因地制宜, 因, 地, 制, 宜, 家喻户晓, 喻, 晓, 守株待兔, 守, 株, 待, 兔, 实事求是, 实事, 求, 是, 事半功倍, 功, 倍, 络绎不绝, 精益求精, 循序渐进, 画蛇添足, 未雨绸缪, 对症下药, 多年]
+    explanation: |
+      Most chengyu are four characters long and follow the grammar of Classical Chinese. Three features
+      make them hard and also make them predictable:
+
+      **1. Parallel halves.** Two two-character halves with the same structure:
+
+      | Chengyu | Structure | Meaning |
+      |---|---|---|
+      | 源远·流长 | (noun + adj.) + (noun + adj.) | the source is distant, the flow is long |
+      | 家喻·户晓 | (noun + verb) + (noun + verb) | every family knows, every household understands |
+      | 事半·功倍 | (noun + number) + (noun + number) | half the work, double the result |
+
+      **2. Classical word order and words.** Objects follow verbs in pairs (「守株·待兔」: guard the stump,
+      wait for the hare); 「因地制宜」 is "according to (因) the place, make (制) what is suitable (宜)";
+      「实事求是」 is "from real things (实事) seek (求) what is true (是)": 是 here means "right, true", not
+      "to be".
+
+      **3. Omitted subjects and stories.** Chengyu from stories leave out who did what (「画蛇添足」: someone
+      drew a snake and added feet). Here only the story gives the figurative meaning.
+
+      So: split the chengyu into halves, look for parallels, read each character with its classical
+      meaning, and if it still makes no sense, look for the story.
+    examples:
+      - {zh: 运河在临江已有一千多年的历史，可以说源远流长。, en: "The canal has a history of over a thousand years in Linjiang: its roots go back a long way."}
+      - {zh: 各社区因地制宜，推出了不同的活动。, en: "Each community adapted to local conditions and put on different events."}
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "「家喻户晓」 How are the two halves built?"}
+        options: ["two parallel halves: noun + verb, noun + verb", "verb + object, verb + object", "subject + adjective + noun"]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "In 「实事求是」, what does 是 mean?"}
+        options: ["what is true, right", "to be", "this"]
+        answer: 0
+      - id: l2-q3
+        type: matching
+        prompt: {en: "Match each chengyu with what you need to understand it."}
+        pairs:
+          - [事半功倍, "parallel halves: the characters are enough"]
+          - [守株待兔, "a story from 《韩非子》"]
+          - [因地制宜, "classical word meanings (因 = according to, 宜 = suitable)"]
+        checked: [事半功倍, 守株待兔, 因地制宜, 韩非子]
+
+  - beyond: "以⋯⋯为⋯⋯"
+    pinyin_overrides: {为: wéi}
+    focus: 以、为
+    title: {zh: 以⋯⋯为⋯⋯, en: "以⋯⋯为⋯⋯: to take … as …"}
+    structure: 以 A 为 B
+    checked: [以, 为, 以人为本, 以民为本, 以⋯⋯为⋯⋯, 主题, 中心, 借口, 为重, 为主, 为荣, 为例, 纪传体, 以此为借口, 人物]
+    explanation: |
+      「以 A 为 B」 is classical: "take A as B, regard A as B". It is very common in modern formal Chinese,
+      in policy language, academic prose and set phrases. 为 is read **wéi** here.
+
+      | Example | Meaning |
+      |---|---|
+      | 以人为本 | take people as the root: people-centred |
+      | 本届文化节以“运河与城市”为主题。 | this year's festival takes "the canal and the city" as its theme |
+      | 以人物为中心写历史 | to write history with people at the centre |
+      | 以国家利益为重 | to put the national interest first |
+      | 以本市为例 | taking this city as an example |
+      | 以⋯⋯为主 | to be mainly … |
+
+      Short fixed forms: 以⋯⋯为荣 (to be proud of …), 以⋯⋯为借口 (to use … as an excuse). In Mencius,
+      「民为贵」 shows 为 alone meaning "is": "the people are most precious".
+    examples:
+      - {zh: 本届文化节以“运河与城市”为主题。, en: "This year's festival has 'the canal and the city' as its theme."}
+      - {zh: 这种以人物为中心写历史的方法，叫作“纪传体”。, en: "This way of writing history centred on people is called the 'annals-biography' form."}
+    exercises:
+      - id: l3-q1
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "这次研究{1}两个老社区{2}例，讨论居民参与的方式。"
+        answers: {1: [以], 2: [为]}
+        word_bank: [以, 为, 于]
+        checked: [例, 研究]
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {en: "「如果不送，又怕秦国以此为借口出兵进攻。」 What would Qin use as an excuse?"}
+        options: ["this (Zhao's refusal to send the jade)", "the fifteen cities", "the King of Zhao's illness"]
+        answer: 0
+        checked: [秦国, 以此为借口, 出兵, 进攻]
+
+  - code: 六26
+    title: {zh: 无A无B, en: "无A无B: without A or B"}
+    structure: 无 A 无 B
+    checked: [无, 无忧无虑, 忧, 虑, 无影无踪, 影, 踪, 无边无际, 边, 际, 无穷无尽, 穷, 尽, 无缘无故, 缘, 故, 无声无息, 息, 无私, 玩, 兔, 撞, 再也]
+    explanation: |
+      「无A无B」 puts 无 ("without") before two related words, usually of similar meaning, to stress complete
+      absence. Many are fixed expressions:
+
+      | Expression | Meaning |
+      |---|---|
+      | 无忧无虑 | free from all worries |
+      | 无影无踪 | without a trace |
+      | 无边无际 | boundless |
+      | 无穷无尽 | endless, inexhaustible |
+      | 无缘无故 | for no reason at all |
+      | 无声无息 | silently, without a sound |
+
+      The pattern belongs to written and literary Chinese. A and B are often near-synonyms (边 and 际 both
+      mean "edge"), so you can guess one from the other.
+    examples:
+      - {zh: 孩子们在运河边无忧无虑地玩着。, en: "The children were playing by the canal without a care in the world."}
+      - {zh: 那只兔子撞死以后，再也没有兔子来了，好像无影无踪了。, en: "After that hare died, no more hares came: they had vanished without trace."}
+    exercises:
+      - id: l4-q1
+        type: matching
+        prompt: {en: "Match the expressions with their meanings."}
+        pairs:
+          - [无忧无虑, "carefree"]
+          - [无影无踪, "without a trace"]
+          - [无边无际, "boundless"]
+          - [无缘无故, "for no reason"]
+      - id: l4-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gap."}
+        text: "宇宙是无边无{1}的。"
+        answers: {1: [际]}
+        word_bank: [际, 尽, 故]
+        checked: [无边]
+  - code: 六25
+    title: {zh: 或A或B, en: "或A或B: either A or B; some … some …"}
+    structure: 或 A 或 B
+    checked: [或, 或多或少, 或早或晚, 或重于泰山, 或轻于鸿毛, 重于, 泰山, 轻于, 鸿毛, 固, 一死]
+    explanation: |
+      「或」 is the written form of 「或者」. Repeated, 「或A或B」 has two uses:
+
+      1. **Either A or B; more or less** in fixed expressions: 「或多或少」 (more or less), 「或早或晚」
+         (sooner or later), 「或大或小」 (of various sizes).
+      2. **Some … others …** in classical and formal prose, with 或 as "some (people), some (things)":
+         Sima Qian's 「人固有一死，或重于泰山，或轻于鸿毛」 is "everyone dies, but for some death weighs more
+         than Mount Tai, for others less than a feather".
+
+      | Example | Meaning |
+      |---|---|
+      | 每个城市或多或少都有这样的问题。 | every city has such problems to some extent |
+      | 这些问题或早或晚都要解决。 | these problems will have to be solved sooner or later |
+      | 居民的意见或支持，或反对。 | residents' views were some for, some against |
+    examples:
+      - {zh: 人固有一死，或重于泰山，或轻于鸿毛。, en: "Everyone must die, but some deaths weigh more than Mount Tai, others less than a feather. (Sima Qian)"}
+      - {zh: 每个城市或多或少都有这样的问题。, en: "Every city has such problems to a greater or lesser extent."}
+    exercises:
+      - id: l5-q1
+        type: multiple_choice
+        prompt: {en: "「或多或少」 means:"}
+        options: ["more or less, to some extent", "either many or none", "fewer and fewer"]
+        answer: 0
+      - id: l5-q2
+        type: multiple_choice
+        prompt: {en: "「对于这个计划，居民或支持，或反对。」 What does 或⋯⋯或⋯⋯ mean here?"}
+        options: ["some … others …", "first … then …", "neither … nor …"]
+        answer: 0
+        checked: [计划, 居民, 支持, 反对]

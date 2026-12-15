@@ -1,0 +1,47 @@
+id: bg
+title: {zh: 唐诗宋词, en: "Tang poetry and Song lyrics"}
+body: |
+  **Forms.** Classical Chinese verse (诗) mostly uses lines of five or seven characters. "Ancient-style"
+  verse (古体诗) is relatively free. "Recent-style" or regulated verse (近体诗), perfected in the Tang,
+  follows strict rules: the quatrain (绝句) has four lines, regulated verse (律诗) eight. Even-numbered lines
+  rhyme, the tones of each line follow set patterns of level and oblique tones (平仄), and in regulated
+  verse the middle two couplets must be parallel (对仗), word matching word. Because pronunciation has
+  changed since the Tang, some rhymes no longer work in Mandarin; they often still do in southern dialects
+  such as Cantonese.
+
+  **The Tang (618–907).** Around 50,000 Tang poems survive, collected in the *Complete Tang Poems* (全唐诗,
+  1705). The anthology *Three Hundred Tang Poems* (唐诗三百首, 1763) became the standard book for
+  learners and is still in print. Li Bai and Du Fu are usually ranked highest; Wang Wei is known for
+  landscape and Buddhist calm, Bai Juyi for plain language and social criticism (he was governor of
+  Hangzhou and gave his name to the Bai Causeway on the West Lake).
+
+  **The Song (960–1279).** The lyric (词) began as songs written to existing tunes, often performed by
+  courtesans at banquets; each tune title (词牌) fixes the line lengths and tones. Lines of uneven length
+  made the form suitable for intimate feeling. Su Shi widened its range to philosophy and landscape; Li
+  Qingzhao (李清照), the most famous woman poet in Chinese history, wrote lyrics of great delicacy about
+  love, loss and exile. The music is almost entirely lost.
+
+  **Common images.** The moon (longing for home or for absent people), wine (friendship, freedom,
+  forgetting sorrow), willows (parting, because 柳 sounds like 留 "stay"), wild geese (messages, autumn,
+  homesickness), autumn (sadness and decline), plum blossom, bamboo and pine (integrity), and the
+  traveller far from home. Recognising these images is half of understanding a poem.
+
+  **Translation.** English readers first met Chinese poetry through translators such as Herbert Giles
+  (Cambridge's second professor of Chinese) and Arthur Waley, and through Ezra Pound's free versions in
+  *Cathay* (1915), which influenced modernist poetry. Translators still disagree about how much to keep
+  of the form: rhyme, line length and parallelism are almost impossible to reproduce together. Comparing
+  several translations of one poem is a good way to see what each one keeps and loses.
+key_terms:
+  - [绝句, juéjù, "quatrain"]
+  - [律诗, lǜshī, "regulated verse"]
+  - [词牌, cípái, "tune title"]
+  - [平仄, píngzè, "tonal pattern"]
+  - [对仗, duìzhàng, "parallelism"]
+  - [唐诗三百首, Táng shī sānbǎi shǒu, "Three Hundred Tang Poems"]
+further_reading:
+  - "Burton Watson (tr.), *The Columbia Book of Chinese Poetry* (Columbia University Press, 1984)."
+  - "David Hinton (tr.), *Classical Chinese Poetry: An Anthology* (Farrar, Straus and Giroux, 2008)."
+  - "Eliot Weinberger, *Nineteen Ways of Looking at Wang Wei* (Moyer Bell, 1987; expanded edn New Directions, 2016): one poem in many translations."
+  - "Stephen Owen, *An Anthology of Chinese Literature: Beginnings to 1911* (W. W. Norton, 1996)."
+  - "Ronald C. Egan, *The Burden of Female Talent: The Poet Li Qingzhao and Her History in China* (Harvard University Asia Center, 2013)."
+reflection: {en: "Is there a poem you learnt as a child that comes back to you at certain moments? What does it do for you that prose cannot?"}

@@ -1,0 +1,72 @@
+# Production stack for lcapps.langcen.cam.ac.uk: the three course apps only.
+# The separate Caddy project (/var/www/caddy-reverse-proxy) reaches them over the external Docker
+# network `reverse-proxy` (create it once: docker network create reverse-proxy); its routes are in
+# Caddyfile.lcapps. Apps also listen on 127.0.0.1 for local checks.
+#   cp env.example .env   (fill in secrets)   then   docker compose up -d --build
+
+x-app: &app
+  restart: unless-stopped
+  networks: [reverse-proxy]
+  # Hardening: the app writes only to its instance volume.
+  read_only: true
+  tmpfs: [/tmp]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+services:
+  elementary-chinese:
+    <<: *app
+    build: ../elementary-chinese
+    ports: ["127.0.0.1:8011:8000"]
+    environment:
+      SECRET_KEY: ${ELEMENTARY_SECRET_KEY:?set ELEMENTARY_SECRET_KEY}
+      AUTH_PROVIDER: entra
+      AZURE_CLIENT_ID: ${ELEMENTARY_AZURE_CLIENT_ID:-}
+      AZURE_CLIENT_SECRET: ${ELEMENTARY_AZURE_CLIENT_SECRET:-}
+      SSO_REQUIRE_ALLOWLIST: ${SSO_REQUIRE_ALLOWLIST:-false}
+      COOKIE_PATH: /elementary-chinese
+      OLLAMA_URL: ${OLLAMA_URL:-https://ollama.com}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-kimi-k3}
+      OLLAMA_API_KEY: ${OLLAMA_API_KEY:?set OLLAMA_API_KEY}
+    volumes: [elementary-instance:/app/instance]
+
+  reading-chinese:
+    <<: *app
+    build: ../reading-chinese
+    ports: ["127.0.0.1:8012:8000"]
+    environment:
+      SECRET_KEY: ${READING_SECRET_KEY:?set READING_SECRET_KEY}
+      AUTH_PROVIDER: entra
+      AZURE_CLIENT_ID: ${READING_AZURE_CLIENT_ID:-}
+      AZURE_CLIENT_SECRET: ${READING_AZURE_CLIENT_SECRET:-}
+      SSO_REQUIRE_ALLOWLIST: ${SSO_REQUIRE_ALLOWLIST:-false}
+      COOKIE_PATH: /reading-chinese
+      OLLAMA_URL: ${OLLAMA_URL:-https://ollama.com}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-kimi-k3}
+      OLLAMA_API_KEY: ${OLLAMA_API_KEY:?set OLLAMA_API_KEY}
+    volumes: [reading-instance:/app/instance]
+
+  chinese-culture-and-society:
+    <<: *app
+    build: ../chinese-culture-and-society
+    ports: ["127.0.0.1:8013:8000"]
+    environment:
+      SECRET_KEY: ${CULTURE_SECRET_KEY:?set CULTURE_SECRET_KEY}
+      AUTH_PROVIDER: entra
+      AZURE_CLIENT_ID: ${CULTURE_AZURE_CLIENT_ID:-}
+      AZURE_CLIENT_SECRET: ${CULTURE_AZURE_CLIENT_SECRET:-}
+      SSO_REQUIRE_ALLOWLIST: ${SSO_REQUIRE_ALLOWLIST:-false}
+      COOKIE_PATH: /chinese-culture-and-society
+      OLLAMA_URL: ${OLLAMA_URL:-https://ollama.com}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-kimi-k3}
+      OLLAMA_API_KEY: ${OLLAMA_API_KEY:?set OLLAMA_API_KEY}
+    volumes: [culture-instance:/app/instance]
+
+networks:
+  reverse-proxy:
+    external: true
+
+volumes:
+  elementary-instance:
+  reading-instance:
+  culture-instance:

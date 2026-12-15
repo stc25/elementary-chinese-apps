@@ -1,0 +1,24 @@
+sessions:
+  - id: tu1
+    title: {en: "Voiceless China: Lu Xun's argument for the vernacular"}
+    text: r3
+    focus: {en: "Following an argument in 1920s vernacular prose: the claim, the reasons, the objections and the answers; older forms such as 那 for 哪 and 罢."}
+    opening:
+      en: "Let's read Lu Xun's lecture together. Start with the introduction (导读): what did Hu Shi propose in 1917, and what is Lu Xun's lecture about?"
+    questions:
+      - "What were Hu Shi's 'eight points', and how do they relate to Lu Xun's lecture?"
+      - "Why does Lu Xun say most Chinese people are 'voiceless'? What two groups does he describe in the first paragraph?"
+      - "What, for Lu Xun, is the difference between civilised and uncivilised people? Why is China like 'a plate of loose sand'?"
+      - "Why does he prefer 'literary reform' (文学革新) to 'literary revolution'? Why was a reform of literature not enough?"
+      - "What objections to the vernacular does he report, and how does he answer them?"
+      - "What does he say to young people about being 'childish' (幼稚)?"
+      - "What are the 'two roads' at the end? Which older forms (那, 罢, 么, 的 for 地) did you notice?"
+    goals:
+      - {id: g1, en: "Hu Shi's 1917 article set out eight points for writing (have something to say, do not imitate the ancients, use grammar, avoid clichés and allusions, do not avoid colloquial words); it is seen as the start of the literary revolution, whose argument Lu Xun takes up."}
+      - {id: g2, en: "People are voiceless because the classical written language is too hard: some cannot write at all, and others use it as a treasure only a few understand; either way, most people cannot express their thoughts and feelings."}
+      - {id: g3, en: "Civilised people can pass on their thoughts in writing to others and to the future; China's writing is old and out of touch, so people cannot understand each other: 'a plate of loose sand'."}
+      - {id: g4, en: "'Revolution' frightens people, so 'reform' is milder; but reforming literature alone is not enough, because corrupt ideas can be written in classical or vernacular, so a reform of ideas, and then of society, followed."}
+      - {id: g5, en: "Objections: classical Chinese is understood in all provinces (answer: few people understand it anywhere; with education everyone can read 白话); without it old books cannot be read (answer: most people need not read them, and good ones can be translated)."}
+      - {id: g6, en: "Young people should speak boldly in their own voice; childishness is nothing to be ashamed of, as a child learning to walk is not kept in bed; the two roads: hold on to classical Chinese and die, or give it up and live."}
+    rubric: tutor
+    max_turns: 10

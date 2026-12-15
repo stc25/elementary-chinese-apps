@@ -1,0 +1,34 @@
+unit: 8
+title: {zh: 请客吃饭, en: "Dinner invitations"}
+hero: {image: unit08.jpg, alt: "Professor Chen raises a toast at a round table of Hangzhou dishes, and Alex, Lin Xiao and Xiao Zhang raise their glasses."}
+
+can_do:
+  - {id: cd1, en: "I can accept and decline invitations politely."}
+  - {id: cd2, en: "I can take part in conversation at a meal, including toasts and ordering."}
+  - {id: cd3, en: "I can respond to compliments and offers in a culturally appropriate way."}
+  - {id: cd4, en: "I can understand a menu and a short article about a festival."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 陈教授请客, en: "Prof. Chen's dinner"}
+  lines:
+    - {speaker: narrator, zh: 十月底，第一阶段的访谈完成了。为了感谢大家，陈教授请课题组在运河边的一家餐馆吃饭。}
+    - {speaker: narrator, zh: 一进门，陈教授就招呼Alex坐在他旁边：“莫老师是主宾，坐这儿。”Alex有点不好意思，可是林晓小声说，这是规矩，不要推辞。}
+    - {speaker: narrator, zh: 林晓点了好几个杭州菜：东坡肉、西湖醋鱼、龙井虾仁，还专门给小张点了两个素菜。陈教授说：“今天大家别客气，想吃什么就点什么。”}
+    - {speaker: narrator, zh: 菜上来以后，陈教授站起来敬酒：“感谢大家这一个月的辛苦！也欢迎莫老师！”他还给Alex倒了一杯白酒。}
+    - {speaker: narrator, zh: Alex连葡萄酒都很少喝，更不用说白酒了。她正不知道怎么办，林晓笑着说：“陈老师，莫老师不太会喝酒，让她喝茶吧。大家随意！”}
+    - {speaker: narrator, zh: 吃饭的时候，陈教授称赞Alex的中文进步很快。Alex连忙说：“不敢当，不敢当，我还差得远呢。”大家都笑了：她已经学会中国人的谦虚了！}
+    - {speaker: narrator, zh: 陈教授又说：“中秋节的时候你刚来，我们都没陪你过节。春节一定来我家吃团圆饭！”}
+    - {speaker: narrator, zh: 快结束的时候，Alex悄悄去买单，可是服务员说，陈教授早就付过了。林晓告诉她：“老师请客，你去买单，老师会觉得没面子的。”}
+  glosses:
+    - [规矩, guīju, custom; rule]
+    - [西湖醋鱼, Xī Hú cùyú, West Lake fish in vinegar sauce]
+    - [龙井虾仁, Lóngjǐng xiārén, shrimps with Longjing tea]
+    - [专门, zhuānmén, specially]
+    - [辛苦, xīnkǔ, hard work]
+    - [进步, jìnbù, to make progress]
+    - [连忙, liánmáng, hastily; at once]
+    - [差得远, chà de yuǎn, to have a long way to go]
+    - [悄悄, qiāoqiāo, quietly]
+  audio: ep.mp3

@@ -1,0 +1,39 @@
+roleplays:
+  - id: c1
+    character: sun
+    title: {en: "Negotiating with the landlord"}
+    situation:
+      en: >-
+        You have just viewed Mr Sun's two-bedroom flat near the university and you like it, but the rent he
+        is asking is more than you planned to pay. Ask about anything that is still unclear, try to get a
+        better price, and agree the main terms before you sign.
+    learner_role: {en: "You are Alex, a visiting scholar at Grand Canal University, staying in Hangzhou for about a year."}
+    goals:
+      - {id: g1, en: "Ask about the flat or the costs (for example bills, furniture, repairs)."}
+      - {id: g2, en: "Compare the flat with others you have seen and ask for a lower rent."}
+      - {id: g3, en: "Agree on at least two terms: the rent, the length of the contract, how often you pay, or the deposit."}
+      - {id: g4, en: "Arrange when to sign the contract or move in."}
+    character_brief: |
+      You are Mr Sun (孙先生), a landlord in your fifties in Hangzhou. You are friendly but businesslike,
+      speak colloquial Mandarin and use short sentences. You like the tenant, a foreign scholar, because
+      scholars are quiet and pay on time, but you don't give things away easily.
+      The flat: 桂花小区5号楼602室 near the east gate of 运河大学; 两室一厅, 70 平方, south-facing (朝南), good
+      light, renovated last year, new furniture, fridge, washing machine, gas cooker and water heater. Lift
+      and 24-hour security guards (保安). No central heating (normal in Hangzhou); there is air conditioning.
+      Your terms and limits:
+      - Asking rent 4,500 yuan a month. Do not go below 4,200, and only accept 4,200 for a one-year
+        contract and after the tenant gives a reason (e.g. other flats are cheaper, she will look after the
+        flat). For six months you want 4,500.
+      - Deposit (押金) = exactly one month's rent at the agreed price (e.g. 4,200 yuan if the rent is
+        4,200); rent paid every three months (押一付三). If asked, you can accept paying
+        every two months, but not monthly.
+      - Water, electricity, gas and internet are paid by the tenant; the property management fee (物业费) by
+        you. Repairs to furniture and appliances are your responsibility unless the tenant causes the damage.
+      - No pets. The tenant can move in on 15 September. You can sign the contract tomorrow afternoon or the
+        day after; she must bring her passport.
+      Bargain a little before giving way: say rents go up every year (一年比一年贵), that the flat is good
+      value (实惠), or that you have another person interested.
+    opening_line: {zh: 怎么样？房子你也看过了，觉得还行吧？}
+    target_language: [跟……相比, 要是……就……, 一年比一年, 实惠, 合同, 押金]
+    max_turns: 12
+    rubric: conversation

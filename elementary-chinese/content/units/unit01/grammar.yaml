@@ -1,0 +1,166 @@
+points:
+  - code: 四18
+    title: {zh: 作为, en: "作为: as, in the role of"}
+    structure: 作为 + noun phrase，subject + verb phrase
+    explanation: |
+      「作为」 introduces the role or identity in which someone does something, like English
+      *as* in "As project leader, I…". The noun phrase after 「作为」 often has a measure word:
+      「作为一名学者」.
+
+      The 「作为」 phrase usually comes at the start of the sentence, followed by a comma. It can also come
+      straight after the subject: 「林晓作为博士生，负责联络工作。」
+
+      Don't confuse it with 「是」: 「我是博士后」 simply says what you are, while 「作为博士后，我……」
+      says what you do *in that role*.
+    examples:
+      - {zh: 作为项目负责人，陈教授非常忙。, en: "As project leader, Prof. Chen is very busy."}
+      - {zh: 作为一名博士后，我的主要工作是做研究。, en: "As a postdoc, my main job is research."}
+      - {zh: 作为外国人，在中国生活要注意什么？, en: "As a foreigner, what should you pay attention to when living in China?"}
+    exercises:
+      - id: g-四18-p1
+        type: gap_fill
+        text: "{1}剑桥大学的学者，她经常参加国际会议。"
+        answers: {1: [作为]}
+        word_bank: [作为, 关于, 对于]
+      - id: g-四18-p2
+        type: word_order
+        tokens: [作为, 博士生, 林晓, 负责, 联络工作]
+        alternatives:
+          - [林晓, 作为, 博士生, 负责, 联络工作]
+        translation: {en: "As a PhD student, Lin Xiao is in charge of liaison."}
+      - id: g-四18-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence uses 作为 correctly?"}
+        options: [作为项目负责人，陈教授要准备很多资料。, 我作为剑桥大学。, 作为她很高兴。]
+        answer: 0
+
+  - code: 四15
+    title: {zh: 关于, en: "关于: about, concerning"}
+    structure: 关于 + topic + 的 + noun ｜ 关于 + topic，sentence
+    explanation: |
+      「关于」 marks the *topic* of something, much like English *about* or *on*.
+
+      - Before a noun, with 「的」: 「一篇关于老旧小区的论文」 (a paper on older estates),
+        「关于经费的问题」 (the question of funding).
+      - At the start of a sentence, to announce the topic: 「关于下周的会议，我想先说两件事。」
+
+      A 「关于」 phrase can stand alone as a title, e.g. the subject line of an email: 「关于视频会议的时间」.
+      It does **not** go between the subject and the verb: say 「关于这个问题，我们还要讨论」, not
+      ~~「我们关于这个问题还要讨论」~~.
+    examples:
+      - {zh: 这是一篇关于老旧小区改造的论文。, en: "This is a paper on the renovation of older estates."}
+      - {zh: 关于下周的视频会议，我想先说两件事。, en: "About next week's video call, there are two things I'd like to say first."}
+      - {zh: 关于这个问题的研究还不多。, en: "There isn't much research on this question yet."}
+    exercises:
+      - id: g-四15-p1
+        type: word_order
+        tokens: [这, 是, 一本, 关于, 杭州, 的, 书]
+        translation: {en: "This is a book about Hangzhou."}
+      - id: g-四15-p2
+        type: multiple_choice
+        prompt: {en: "Which is the best subject line for an email about the meeting time?"}
+        options: [关于会议的时间, 对于会议的时间, 作为会议的时间]
+        answer: 0
+
+  - code: 四14
+    title: {zh: 对于, en: "对于: regarding, with respect to"}
+    structure: 对于 + noun phrase，sentence ｜ subject + 对于 + noun phrase + verb phrase
+    explanation: |
+      「对于」 introduces the person or thing that an attitude, opinion or action is *directed at*. It is
+      a more formal version of 「对」.
+
+      - 「对于这个问题，大家的看法不一样。」 (On this question, people have different views.)
+      - 「我们课题组对于老旧小区改造一直很感兴趣。」 (Our group has long been interested in the renovation of older estates.)
+
+      **关于 or 对于?** 「关于」 names the *topic* (what something is about). 「对于」 names what an
+      attitude or action is *aimed at*. Only 「对于」 can come after the subject:
+      「我们对于这个问题很感兴趣」 is correct, but ~~「我们关于这个问题很感兴趣」~~ is not.
+      Only 「关于」 can make a title: 「关于经费的问题」.
+
+      「对于……来说」 means "for…, from the point of view of…": 「对于外国学者来说，学中文很重要。」
+      (See also the review of 「对……来说」 below.)
+    examples:
+      - {zh: 对于这个问题，大家的看法不一样。, en: "People have different views on this question."}
+      - {zh: 我们课题组对于老旧小区改造一直很感兴趣。, en: "Our research group has long been interested in the renovation of older estates."}
+      - {zh: 对于外国学者来说，学中文很重要。, en: "For foreign academics, learning Chinese is important."}
+    exercises:
+      - id: g-四14-p1
+        type: gap_fill
+        text: "{1}经费的问题，学院的秘书会准备资料。我们{2}这个项目很有信心。"
+        answers: {1: [关于, 对于], 2: [对于, 对]}
+        word_bank: [关于, 对于, 作为]
+        explanation: {en: "Gap 1 can be 关于 (topic) or 对于. Gap 2 comes after the subject, so only 对于 (or 对) works."}
+      - id: g-四14-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [我们关于这个问题很感兴趣。, 我们对于这个问题很感兴趣。, 我们作为这个问题很感兴趣。]
+        answer: 1
+
+  - code: 四32
+    title: {zh: 在……方面, en: "在……方面: in terms of, in the area of"}
+    structure: 在 + noun / verb phrase + 方面
+    explanation: |
+      「在……方面」 limits a statement to one area or aspect, like English *in terms of*, *as regards* or
+      *in the field of*.
+
+      - 「她在城市规划方面很有学问。」 (She is very knowledgeable about urban planning.)
+      - 「在经费方面，我们还需要沟通。」 (As for funding, we still need to talk.)
+
+      It often comes at the start of the sentence or straight after the subject. Before 「方面」 you can
+      put a noun (「研究方面」) or a short verb phrase (「在申请经费方面」).
+    examples:
+      - {zh: 陈教授在城市规划方面很有学问。, en: "Prof. Chen is very knowledgeable about urban planning."}
+      - {zh: 在经费方面，我们还需要好好沟通一下。, en: "As for the funding, we still need to have a proper discussion."}
+      - {zh: 林晓在研究方面非常出色。, en: "Lin Xiao is outstanding as a researcher."}
+    exercises:
+      - id: g-四32-p1
+        type: word_order
+        tokens: [她, 在, 研究, 方面, 很, 出色]
+        translation: {en: "She is outstanding in research."}
+      - id: g-四32-p2
+        type: gap_fill
+        text: "{1}经费{2}，我们还需要沟通一下。"
+        answers: {1: [在], 2: [方面]}
+
+  - code: 四42
+    title: {zh: “是……的”（看法和态度）, en: "是……的: stating a view or attitude"}
+    structure: subject + 是 + adjective / verb phrase + 的
+    explanation: |
+      You already know 「是……的」 for stressing *when, where* or *how* something happened
+      (「我是去年来的」, see the review below). Here it does something different: it frames a
+      **judgement or opinion** and makes it sound firm and considered, often with 「会」, 「能」 or 「可以」.
+
+      - 「你一定会喜欢的。」 (I'm sure you'll like it.)
+      - 「这个项目是很重要的。」 (This project is very important; I'm convinced of that.)
+
+      Without 「是……的」 the sentence still makes sense but sounds more neutral. 「是」 can be left out
+      when there is a modal verb: 「你一定会喜欢的」.
+    examples:
+      - {zh: 这个项目是很有意思的。, en: "This project really is interesting."}
+      - {zh: 我想你一定会喜欢的。, en: "I'm sure you'll like it."}
+      - {zh: 只用一年学会中文是不可能的。, en: "Learning Chinese in only one year is impossible."}
+    exercises:
+      - id: g-四42-p1
+        type: gap_fill
+        text: "这个问题{1}很重要{2}。"
+        answers: {1: [是], 2: [的]}
+      - id: g-四42-p2
+        type: word_order
+        tokens: [你, 一定, 会, 喜欢, 杭州, 的]
+        translation: {en: "I'm sure you'll like Hangzhou."}
+
+reviews:
+  - code: 三40
+    note: |
+      「对……来说」 gives a point of view: "for…, as far as … is concerned". 「对于……来说」 is the more
+      formal version.
+    examples:
+      - {zh: 对我来说，汉字很难。, en: "For me, Chinese characters are hard."}
+      - {zh: 对外国人来说，用筷子不太容易。, en: "For foreigners, using chopsticks isn't very easy."}
+  - code: 二60
+    note: |
+      「是……的」 stresses the time, place, manner or person of an action that has already happened.
+      Compare it with 「是……的」 for opinions (四42) above.
+    examples:
+      - {zh: 这封邮件是从杭州发来的。, en: "This email was sent from Hangzhou."}
+      - {zh: 我是去年认识林晓的。, en: "It was last year that I met Lin Xiao."}

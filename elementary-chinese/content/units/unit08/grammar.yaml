@@ -1,0 +1,246 @@
+points:
+  - code: 四66
+    title: {zh: 连……也 / 都……, en: "连……也 / 都……: even"}
+    structure: 连 + emphasised item + 也 / 都 + verb (often negative)
+    explanation: |
+      「连……也 / 都……」 emphasises something surprising or extreme: *even …*. The emphasised item goes
+      after 「连」 and **before the verb**, and 「也」 or 「都」 comes before the verb:
+
+      - 「她连葡萄酒都很少喝。」 (She hardly even drinks wine.)
+      - 「他连东坡肉都没吃过！」 (He hasn't even tried Dongpo pork!)
+      - 「连陈教授也笑了。」 (Even Prof. Chen laughed.)
+
+      The item can be a subject, an object or even a number: 「我连一杯都喝不了。」 (I can't manage even
+      one glass.) It is often followed by 「更不用说……」 (let alone …).
+    examples:
+      - {zh: Alex连葡萄酒都很少喝，更不用说白酒了。, en: "Alex hardly even drinks wine, let alone baijiu."}
+      - {zh: 他来杭州半年了，连龙井茶也没喝过。, en: "He's been in Hangzhou for six months and hasn't even tried Longjing tea."}
+      - {zh: 菜太好吃了，连盘子都快吃干净了。, en: "The food was so good that even the plates were nearly licked clean."}
+    exercises:
+      - id: g-四66-p1
+        type: gap_fill
+        text: "我{1}一杯白酒{2}喝不了。"
+        answers: {1: [连], 2: [都, 也]}
+        word_bank: [连, 都, 就, 才]
+      - id: g-四66-p2
+        type: word_order
+        tokens: [他, 连, 东坡肉, 都, 没, 吃过]
+        translation: {en: "He hasn't even tried Dongpo pork."}
+      - id: g-四66-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [连陈教授也笑了。, 陈教授连也笑了。, 连陈教授笑了也。]
+        answer: 0
+
+  - code: 四53
+    title: {zh: 不管……，都 / 也……, en: "不管……，都 / 也……: no matter …"}
+    structure: 不管 + question word / A还是B / A不A，(subject) + 都 / 也 + result
+    explanation: |
+      「不管」 says that the result is the same **whatever** the circumstances. The 「不管」 clause must
+      contain an open choice: a question word (谁, 什么, 怎么, 多…), 「A还是B」, or 「A不A」:
+
+      - 「不管谁请客，都要说谢谢。」 (No matter who's paying, you say thank you.)
+      - 「不管你喝不喝酒，敬酒的时候都要站起来。」
+      - 「不管多忙，春节一定来我家吃饭。」
+
+      A common mistake is to put a simple statement after 「不管」: ~~不管他很忙，他都来了~~. For a single
+      fact, use 「虽然……但是……」 instead.
+    examples:
+      - {zh: 不管谁请客，都要说谢谢。, en: "No matter who's paying, you should say thank you."}
+      - {zh: 不管你喝不喝酒，敬酒的时候都要站起来。, en: "Whether you drink or not, you stand up when a toast is made."}
+      - {zh: 不管多忙，春节一定来我家吃团圆饭。, en: "However busy you are, you must come to my home for the New Year dinner."}
+    exercises:
+      - id: g-四53-p1
+        type: gap_fill
+        text: "{1}你喝不喝酒，敬酒的时候{2}要站起来。"
+        answers: {1: [不管, 无论], 2: [都]}
+        word_bank: [不管, 都, 虽然, 就]
+      - id: g-四53-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [不管多忙，他都来参加聚会。, 不管他很忙，他都来参加聚会。, 不管他忙，他来参加聚会都。]
+        answer: 0
+        explanation: {en: "不管 needs an open choice such as 多忙, not a single fact like 很忙."}
+
+  - code: 四54
+    title: {zh: 无论……，都 / 也……, en: "无论……，都 / 也……: no matter … (formal)"}
+    structure: 无论 + question word / A还是B / 多么…，(subject) + 都 / 也 + result
+    explanation: |
+      「无论」 works exactly like 「不管」 but is more formal and common in writing and speeches:
+
+      - 「无论走到哪里，她都带着龙井茶。」 (Wherever she goes, she takes Longjing tea with her.)
+      - 「无论工作多么忙，陈教授都坚持每天锻炼。」
+
+      「无论如何」 is a fixed phrase meaning *in any case, whatever happens*: 「无论如何，你一定要来！」
+    examples:
+      - {zh: 无论走到哪里，她都带着龙井茶。, en: "Wherever she goes, she takes Longjing tea with her."}
+      - {zh: 无论是南方人还是北方人，中秋节都吃月饼。, en: "Whether they're from the south or the north, everyone eats mooncakes at Mid-Autumn."}
+      - {zh: 无论如何，春节你一定要来！, en: "Whatever happens, you must come at Spring Festival!"}
+    exercises:
+      - id: g-四54-p1
+        type: word_order
+        tokens: [无论, 走到, 哪里, 她, 都, 带着, 龙井茶]
+        translation: {en: "Wherever she goes, she takes Longjing tea with her."}
+      - id: g-四54-p2
+        type: multiple_choice
+        prompt: {en: "Where would you be more likely to see 无论 than 不管?"}
+        options: [在正式的讲话里, 跟好朋友说话的时候, 给孩子发微信的时候]
+        answer: 0
+
+  - code: 四63
+    title: {zh: 反问句（2）, en: "Rhetorical questions with question words"}
+    structure: question word (谁 / 哪儿 / 怎么 / 什么) + … ？ (= a strong statement)
+    explanation: |
+      A rhetorical question makes a **strong statement** by asking something that doesn't need an answer:
+
+      - 「这么好吃的菜，谁不喜欢？」 = everyone likes it.
+      - 「我哪儿会喝白酒啊？」 = I certainly can't drink baijiu.
+      - 「陈老师请客，你怎么能不来呢？」 = you really must come.
+
+      A positive rhetorical question means a negative statement, and a negative one means a positive
+      statement. They are lively and often end with 「呢」 or 「啊」. With people you don't know well, they
+      can sound a little forceful, so use them with friends.
+    examples:
+      - {zh: 这么好吃的菜，谁不喜欢？, en: "Who wouldn't like food this good? (Everyone likes it.)"}
+      - {zh: 我哪儿会喝白酒啊？, en: "Me, drink baijiu? (I can't drink it at all.)"}
+      - {zh: 陈老师请客，你怎么能不来呢？, en: "Prof. Chen is treating us: how could you not come?"}
+    exercises:
+      - id: g-四63-p1
+        type: multiple_choice
+        prompt: {en: "What does 东坡肉这么有名，谁不知道？ mean?"}
+        options: ["Everyone knows Dongpo pork.", "Nobody knows Dongpo pork.", "Who knows Dongpo pork?"]
+        answer: 0
+      - id: g-四63-p2
+        type: multiple_choice
+        prompt: {en: "Lin Xiao says 我哪儿有时间去酒吧啊？ What does he mean?"}
+        options: ["He has no time to go to a bar.", "He wants to know where the bar is.", "He has plenty of time."]
+        answer: 0
+
+  - code: 四64
+    title: {zh: 双重否定, en: "Double negatives for emphasis"}
+    structure: 没有 + noun + 不… ｜ 不能 / 不会 / 不可能 + 不 + verb
+    explanation: |
+      Two negatives make a **strong positive**, often stronger than a simple positive:
+
+      - 「没有人不喜欢东坡肉。」 (There's nobody who doesn't like Dongpo pork = everybody likes it.)
+      - 「这么重要的聚会，我不能不去。」 (I can't not go = I really must go.)
+      - 「陈老师不会不同意的。」 (Prof. Chen is bound to agree.)
+
+      Common patterns are 「没有……不……」, 「不能不……」 (*must*), 「不会不……」 (*will certainly*) and
+      「不得不……」 (*have no choice but to*).
+    examples:
+      - {zh: 没有人不喜欢东坡肉。, en: "Everybody likes Dongpo pork."}
+      - {zh: 这么重要的聚会，我不能不去。, en: "It's such an important get-together that I simply have to go."}
+      - {zh: 那天我要交报告，不得不推辞了他的邀请。, en: "I had a report due that day, so I had no choice but to decline his invitation."}
+    exercises:
+      - id: g-四64-p1
+        type: multiple_choice
+        prompt: {en: "What does 这么重要的聚会，我不能不去 mean?"}
+        options: ["I really must go to such an important gathering.", "I can't go to such an important gathering.", "I don't want to go to such an important gathering."]
+        answer: 0
+      - id: g-四64-p2
+        type: gap_fill
+        text: "{1}人{2}喜欢东坡肉。"
+        answers: {1: [没有], 2: [不]}
+        word_bank: [没有, 不, 都, 也]
+
+  - code: 五23
+    title: {zh: 不敢当, en: "不敢当: I don't deserve it"}
+    structure: 不敢当 ｜ 哪里哪里 ｜ 您过奖了
+    explanation: |
+      When someone praises you, the traditional Chinese response is to **play it down** rather than to say
+      thank you. 「不敢当」 literally means *I dare not accept it*:
+
+      - A: 「你的中文说得真好！」 B: 「不敢当，不敢当，我还差得远呢。」
+      - A: 「您是这方面的专家。」 B: 「不敢当，我只是做了一点研究。」
+
+      Similar replies are 「哪里哪里」 and 「您过奖了」 (you flatter me). Among younger people and in
+      relaxed settings, 「谢谢」 is now also fine, but 「不敢当」 is safe with older people and in formal
+      situations.
+    examples:
+      - {zh: 不敢当，不敢当，我还差得远呢。, en: "Oh no, I don't deserve that; I've still got a long way to go."}
+      - {zh: 您这么说，我真是不敢当。, en: "You're too kind; I really don't deserve that."}
+    exercises:
+      - id: g-五23-p1
+        type: multiple_choice
+        prompt: {en: "Prof. Chen says 莫老师的研究做得非常好！ Which reply is most appropriate?"}
+        options: [不敢当，我还要向您多学习。, 对，我做得非常好。, 我知道。]
+        answer: 0
+      - id: g-五23-p2
+        type: multiple_choice
+        prompt: {en: "Which is NOT a way of playing down praise?"}
+        options: [没问题, 哪里哪里, 不敢当]
+        answer: 0
+
+  - code: 四67
+    title: {zh: 不X白不X, en: "不X白不X: it would be a waste not to"}
+    structure: 不 + verb + 白不 + verb
+    explanation: |
+      This humorous spoken pattern means *if you don't do it, you're missing out*: the chance is free or
+      too good to waste. 「白」 here means *for nothing*.
+
+      - 「今天陈老师请客，不吃白不吃！」 (Prof. Chen's paying today: we'd be mad not to eat!)
+      - 「门票是免费的，不看白不看。」
+
+      It is very informal and slightly cheeky, so use it among friends, never to the host's face.
+    examples:
+      - {zh: 今天陈老师请客，不吃白不吃！, en: "Prof. Chen's paying today: it'd be a shame not to eat!"}
+      - {zh: 餐厅赠送饮料，不喝白不喝。, en: "The restaurant is giving away free drinks: we may as well have some."}
+    exercises:
+      - id: g-四67-p1
+        type: gap_fill
+        text: "今天林晓请客，不吃{1}不吃！"
+        answers: {1: [白]}
+        word_bank: [白, 就, 也]
+      - id: g-四67-p2
+        type: multiple_choice
+        prompt: {en: "When is 不吃白不吃 appropriate?"}
+        options: [跟同学开玩笑的时候, 跟请客的教授说话的时候, 在正式的宴请上讲话的时候]
+        answer: 0
+
+  - code: 四02
+    title: {zh: 人家, en: "人家: other people; he, she (the person just mentioned)"}
+    pinyin_overrides: {人家: rén jia, 几户人家: jǐ hù rén jiā}
+    structure: 人家 (= others / that person) ｜ 人家 + name
+    explanation: |
+      「人家」 has two common uses:
+
+      - *other people* in general: 「人家请你吃饭，你应该谢谢人家。」 (When someone treats you, you should
+        thank them.)
+      - a specific person already mentioned, often to set them up as an example or to show
+        consideration: 「人家陈老师早就买单了。」 (Prof. Chen had already paid, you know.) 「你看人家林晓，
+        什么菜都会点。」
+
+      It is spoken and a little emotional. Don't confuse 「人家」 rénjia with 「人家」 rénjiā (*household*),
+      as in 「这一带有几户人家」.
+    examples:
+      - {zh: 人家请你吃饭，你应该谢谢人家。, en: "When someone invites you to a meal, you should thank them."}
+      - {zh: 人家陈老师早就买单了。, en: "Prof. Chen had already paid, you know."}
+      - {zh: 你看人家林晓，什么菜都会点。, en: "Look at Lin Xiao: he knows how to order everything."}
+    exercises:
+      - id: g-四02-p1
+        type: multiple_choice
+        prompt: {en: "In 人家陈老师早就买单了, who does 人家 refer to?"}
+        options: [陈老师, 说话的人, 服务员]
+        answer: 0
+      - id: g-四02-p2
+        type: gap_fill
+        text: "{1}请你吃饭，你应该谢谢{2}。"
+        answers: {1: [人家, 别人], 2: [人家, 他]}
+        word_bank: [人家, 自己, 大家]
+
+reviews:
+  - code: 三18
+    note: |
+      「大概」 (probably) and 「恐怕」 (I'm afraid, probably; for something unwelcome) soften a refusal or
+      a guess: 「周六我恐怕去不了。」
+    examples:
+      - {zh: 周六我恐怕去不了，那天要写报告。, en: "I'm afraid I can't make it on Saturday; I have to write a report."}
+      - {zh: 这家餐馆大概要排队。, en: "We'll probably have to queue at this restaurant."}
+  - code: 三19
+    note: |
+      Mood adverbs add attitude: 「其实」 (actually), 「千万」 (whatever you do), 「反正」 (anyway), 「根本」
+      (at all), 「难道」 (surely … not?).
+    examples:
+      - {zh: 其实我不太会喝酒。, en: "Actually, I can't really drink."}
+      - {zh: 你千万别在老师前面买单。, en: "Whatever you do, don't pay before the professor does."}

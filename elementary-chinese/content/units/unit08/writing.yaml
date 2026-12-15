@@ -1,0 +1,20 @@
+tasks:
+  - id: w1
+    title: {en: "Thank-you message to Prof. Chen"}
+    situation: {en: "It is the morning after Prof. Chen's dinner (story and Listening 1). You want to thank him properly."}
+    task:
+      en: >-
+        Write a WeChat message to Prof. Chen. Thank him for the dinner, mention one or two things you
+        especially enjoyed (a dish, the conversation, his toast), respond to his invitation for Spring
+        Festival, and say how you would like to return his kindness. Keep the tone warm but respectful.
+      zh: 给陈教授发一条微信：感谢他请大家吃饭，说一两件你特别喜欢的事（一个菜、大家的谈话、他的敬酒），回答他春节的邀请，再说说你以后想怎么感谢他。语气要热情，也要有礼貌。
+    length: {min: 80, max: 150}
+    rubric: email
+    target_language: [连……都……, 不管 / 无论……都……, 不敢当, 双重否定, 客气]
+    model_answer:
+      zh: |-
+        陈老师，您好！
+        非常感谢您昨天请大家吃饭！东坡肉真是太好吃了，连我这个不太吃肉的人都吃了好几块。您说我的中文进步很快，我真是不敢当，都是大家帮助的结果。
+        谢谢您邀请我春节去您家。不管那时候我在不在杭州，我都非常感谢您的关心。如果我留在杭州，我不会不去的！
+        下个月访谈结束以后，我想请大家喝茶，到时候请您一定光临。
+        莫安

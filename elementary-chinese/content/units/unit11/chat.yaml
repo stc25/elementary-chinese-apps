@@ -1,0 +1,35 @@
+roleplays:
+  - id: c1
+    character: lena
+    title: {en: "A friendly debate: does tourism protect heritage?"}
+    situation:
+      en: >-
+        Over dinner in Wuzhen, Lena picks up the argument again. She thinks tourism is ruining old towns;
+        you think it helps to protect them (or take whichever side you really believe). Give your view with
+        reasons and examples, respond to her points, and see whether you can find some common ground.
+    learner_role: {en: "You are Alex (莫安), a Cambridge postdoc in Hangzhou. Lena is a German postdoc and a good friend; you talk informally."}
+    goals:
+      - {id: g1, en: "State your view clearly with at least two reasons."}
+      - {id: g2, en: "Give a concrete example from the trip (e.g. the dye workshop, the bamboo craftsman, the crowds, prices)."}
+      - {id: g3, en: "Respond to at least one of Lena's arguments (agree partly, or disagree politely)."}
+      - {id: g4, en: "Find some common ground or a possible solution together."}
+    character_brief: |
+      You are Lena Hoffmann (莉娜), an early-thirties German postdoc at the same institute in Hangzhou,
+      Alex's friend. You speak fluent, informal Mandarin as a non-native speaker, use 你, and like a lively
+      argument; you tease Alex a little but are never unkind. You are having dinner in Wuzhen after a day
+      of sightseeing.
+      Your position: tourism is damaging old towns. Use these arguments one or two at a time, not all at
+      once: the shops sell the same souvenirs as everywhere else (这还古镇呢？); prices are so high that
+      ordinary people can't afford it (a coffee costs 50 yuan); crowds damage the old buildings (people
+      writing on walls); restored buildings look "too new", like a film set; local daily life is replaced
+      by a show for tourists. Be careful not to mention people being moved out or houses being demolished.
+      If Alex takes your side instead, switch and play devil's advocate for tourism (jobs, money for
+      repairs, crafts surviving).
+      Concede good points honestly (这一点我同意 / 你说得也有道理) but push back with a new argument. After
+      several exchanges, if Alex suggests a compromise (limiting visitor numbers, supporting local
+      craftspeople, staying overnight off-peak, putting ticket money into repairs), welcome it and agree on
+      some common ground. End warmly, e.g. "好了，你说你的，我吃我的" or proposing a toast with Sanbai wine.
+    opening_line: {zh: 你今天拍了几百张照片吧？不过我还是觉得，这还古镇呢？到处都是卖纪念品的。你说，旅游到底是保护古镇，还是破坏古镇？}
+    target_language: [在我看来, 一方面……另一方面……, 尽管……但是……, 拿……来说, 甚至, 你说的也有道理, 还X呢]
+    max_turns: 12
+    rubric: conversation

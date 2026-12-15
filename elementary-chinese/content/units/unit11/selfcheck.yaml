@@ -1,0 +1,44 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: gap_fill
+    text: "晚上的古镇美得像画儿{1}。"
+    answers: {1: [似的, 一样]}
+    word_bank: [似的, 着, 来]
+  - id: s-q2
+    type: gap_fill
+    text: "我们说{1}说{2}，就到了民宿。"
+    answers: {1: [着], 2: [着]}
+    word_bank: [着, 来, 去, 了]
+  - id: s-q3
+    type: word_order
+    tokens: [我, 想来想去, 还是, 决定, 住, 民宿]
+    translation: {en: "After thinking it over and over, I decided to stay in a guesthouse."}
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "What does 这还古镇呢？ suggest?"}
+    options: ["The speaker doesn't think it deserves to be called an old town.", "The speaker is asking whether it is still an old town.", "The speaker thinks it is a very old town."]
+    answer: 0
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Which is the most natural reply when a friend wants to keep taking photos?"}
+    options: [你拍你的吧，我去那边喝杯茶。, 你拍我的吧。, 我拍你的照片吧。]
+    answer: 0
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [纪念品, "souvenir"]
+      - [民宿, "guesthouse"]
+      - [商业化, "commercialisation"]
+      - [人山人海, "huge crowds"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "Which sentence would suit a formal report rather than a chat with a friend?"}
+    options: [节假日游客比较多，古镇比较挤。, 街上挤死了！, 人多得要命！]
+    answer: 0
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "Which phrase sums up the classic look of a Jiangnan water town?"}
+    options: [小桥流水人家, 人山人海, 大吃大喝]
+    answer: 0

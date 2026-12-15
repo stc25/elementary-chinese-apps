@@ -1,0 +1,158 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 广播节目：一首送别诗, en: "Radio programme: a parting poem"}
+    audio: l1.mp3
+    lines:
+      - {speaker: yeqing, zh: 听众朋友们，晚上好！欢迎收听《每周一诗》。马上就要到毕业季了，很多同学要和朋友告别。所以今天，我们请来了钟教授，给大家讲一首唐代最有名的送别诗——王维的《送元二使安西》。钟教授，您先给我们朗诵一下吧。}
+      - {speaker: zhongjiaoshou, zh: 好的。《送元二使安西》，王维。渭城朝雨浥轻尘，客舍青青柳色新。劝君更尽一杯酒，西出阳关无故人。}
+      - {speaker: yeqing, zh: 谢谢钟教授。这首诗的题目是什么意思呢？}
+      - {speaker: zhongjiaoshou, zh: “元二”是王维的一位朋友，姓元，在家里排行第二。“使”是出使的意思，“安西”就是唐朝设在今天新疆的安西都护府。也就是说，朋友要去很远的西北边疆，王维送他到渭城，在那里分别。渭城在长安的西北边，古代从长安往西走的人，常常在这里和亲友告别。}
+      - {speaker: yeqing, zh: 前两句好像在写风景？}
+      - {speaker: zhongjiaoshou, zh: 对。“朝”是早上，“浥”是打湿的意思。早上下了一场小雨，把路上的尘土打湿了，客店旁边的柳树被雨洗过，显得特别青、特别新。风景很美，很清新，看起来一点儿也不悲伤。可是大家注意，诗里写的是柳树。在中国古诗里，柳树是一个非常重要的意象，因为“柳”跟“留下”的“留”读音相近。古人送别的时候，常常折一根柳枝送给朋友，意思是“希望你留下来”。所以，一看到柳树，读者就知道，这是一首送别的诗。}
+      - {speaker: yeqing, zh: 原来是这样！那后两句呢？}
+      - {speaker: zhongjiaoshou, zh: 后两句是王维对朋友说的话：“请你再喝完这一杯酒吧，往西出了阳关，就再也没有老朋友了。”阳关在今天甘肃敦煌的西南，出了阳关，就是沙漠和陌生的地方。这两句话很简单，没有说“我很难过”，也没有说“我会想你”，可是所有的感情都在这一杯酒里。诗人不说悲伤，读的人却能感到深深的悲伤，这就是中国古诗的含蓄。}
+      - {speaker: yeqing, zh: 听说这首诗后来还被谱成了曲子？}
+      - {speaker: zhongjiaoshou, zh: 是的。唐代的人很喜欢在送别的时候唱这首诗，最后一句要反复唱三遍，所以这首歌又叫《阳关三叠》。一直到今天，还有古琴曲《阳关三叠》。可见，一首好诗是可以流传一千多年的。}
+      - {speaker: yeqing, zh: 谢谢钟教授！要毕业的同学们，不妨把这首诗送给你的朋友。我们下周再见！}
+    pinyin_overrides: {渭城朝雨浥轻尘: Wèi chéng zhāo yǔ yì qīng chén, 客舍青青柳色新: kè shè qīng qīng liǔ sè xīn, 劝君更尽一杯酒: quàn jūn gèng jìn yì bēi jiǔ, 送元二使安西: Sòng Yuán Èr Shǐ Ān xī, 朝是早上: zhāo shì zǎo shang, 排行: pái háng, 阳关三叠: Yáng guān Sān Dié}
+    glosses:
+      - [听众, tīngzhòng, "listeners"]
+      - [收听, shōutīng, "to listen in"]
+      - [毕业季, bìyè jì, "graduation season"]
+      - [告别, gàobié, "to say goodbye"]
+      - [王维, Wáng Wéi, "Wang Wei (701–761), poet"]
+      - [送元二使安西, Sòng Yuán Èr Shǐ Ānxī, "Seeing off Yuan the Second on a Mission to Anxi"]
+      - [渭城, Wèichéng, "Weicheng (near Chang'an)"]
+      - [朝, zhāo, "morning"]
+      - [浥, yì, "to moisten"]
+      - [轻尘, qīng chén, "light dust"]
+      - [客舍, kèshè, "inn"]
+      - [柳色, liǔ sè, "colour of the willows"]
+      - [劝, quàn, "to urge"]
+      - [君, jūn, "you (polite)"]
+      - [更尽, gèng jìn, "to drain one more"]
+      - [阳关, Yángguān, "the Yang Pass"]
+      - [故人, gùrén, "old friend"]
+      - [排行, páiháng, "order of birth among siblings"]
+      - [出使, chūshǐ, "to go on a mission"]
+      - [安西都护府, Ānxī Dūhùfǔ, "the Anxi Protectorate"]
+      - [新疆, Xīnjiāng, "Xinjiang"]
+      - [边疆, biānjiāng, "frontier region"]
+      - [亲友, qīnyǒu, "family and friends"]
+      - [打湿, dǎshī, "to wet"]
+      - [尘土, chéntǔ, "dust"]
+      - [客店, kèdiàn, "inn"]
+      - [柳树, liǔshù, "willow"]
+      - [显得, xiǎnde, "to look"]
+      - [清新, qīngxīn, "fresh"]
+      - [意象, yìxiàng, "image"]
+      - [相近, xiāngjìn, "similar"]
+      - [折, zhé, "to break off"]
+      - [柳枝, liǔzhī, "willow branch"]
+      - [甘肃敦煌, Gānsù Dūnhuáng, "Dunhuang, Gansu"]
+      - [沙漠, shāmò, "desert"]
+      - [陌生, mòshēng, "unfamiliar"]
+      - [含蓄, hánxù, "implicit; understated"]
+      - [谱, pǔ, "to set to music"]
+      - [曲子, qǔzi, "tune"]
+      - [反复, fǎnfù, "repeatedly"]
+      - [阳关三叠, Yángguān Sān Dié, "Three Refrains at the Yang Pass"]
+      - [古琴曲, gǔqín qǔ, "piece for the qin (zither)"]
+    checked: [客舍青青, 这首诗, 一诗, 一首, 送别诗, 客舍青, 青青, 无故, 这首, 首诗, 安西, 唐朝设, 风景, 特别青, 诗里, 柳, 古人, 的诗, 酒吧, 再也, 深深, 好诗, 多年, 毕业, 不妨, 江南, 城里, 在诗]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: 王维的朋友要去哪里？}
+        options: [很远的西北边疆, 江南的杭州, 长安城里]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Why do willows mean parting in Chinese poetry?"}
+        options: [“柳”和“留”读音相近, 柳树长在路边, 柳树在冬天会死]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 钟教授说，王维在诗里直接写了“我很难过”。}
+        answer: false
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "What does 西出阳关无故人 mean?"}
+        options: [往西出了阳关，就没有老朋友了, 阳关的西边没有人, 老朋友住在阳关]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {zh: 这首诗为什么又叫《阳关三叠》？}
+        options: [唱的时候最后一句要反复唱三遍, 王维写了三次, 阳关有三座门]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 高老师谈《游子吟》, en: "Mr Gao on 'The Wanderer's Song'"}
+    audio: l2.mp3
+    lines:
+      - {speaker: gao, zh: 我教了一辈子语文，学生们常常问我：“高老师，您最喜欢哪首诗？”我的回答一直没有变：孟郊的《游子吟》。慈母手中线，游子身上衣。临行密密缝，意恐迟迟归。谁言寸草心，报得三春晖。}
+      - {speaker: gao, zh: 这首诗的意思很简单。慈爱的母亲手里拿着针线，为要出远门的儿子做衣服。儿子临走以前，她一针一针缝得又密又结实，因为她担心儿子很久很久才能回来。最后两句是一个比喻：小草那么一点点的心意，怎么能报答春天阳光的恩情呢？小草就是儿女，春天的阳光就是母亲的爱。}
+      - {speaker: gao, zh: 孟郊是唐代的诗人，一生很不得志，考了好几次科举都没考上，四十六岁才考中，五十岁才当了一个小官。据说，他当官以后，把母亲接到身边，写下了这首诗。所以，这首诗里有对母亲的感谢，也有一点儿惭愧。}
+      - {speaker: gao, zh: 我为什么喜欢这首诗呢？因为它让我想起了我自己的母亲。1974年，我十八岁，要离开北京，到内蒙古的农村去。走的前一天晚上，母亲一夜没睡，在灯下给我缝棉衣。我躺在床上，看着她低着头，一针一针地缝，那个情景，我到今天都记得清清楚楚。后来我在内蒙古待了四年，冬天特别冷，那件棉衣我一直穿着。每次读到“临行密密缝，意恐迟迟归”，我的眼里就会充满泪水。}
+      - {speaker: gao, zh: 很多人觉得古诗离我们的生活很远。其实不是这样。这首诗写于一千二百多年前，可是母亲为孩子做衣服、担心孩子不回家的心情，古今都是一样的。今天的母亲也许不缝衣服了，可是她们会给出国留学的孩子装满一箱子的东西，会每天在手机上问孩子吃饭了没有。由此可见，好的诗写的是人心，人心是不会变的。}
+      - {speaker: gao, zh: 我的母亲二十年前去世了。每年清明节，我去给她扫墓，都会在心里给她背一遍这首诗。谁言寸草心，报得三春晖。这句话，我想所有做儿女的人都能明白。}
+    pinyin_overrides: {地缝: de féng, 临行密密缝: lín xíng mì mì féng, 报得三春晖: bào dé sān chūn huī, 游子吟: Yóu zǐ Yín, 缝得: féng de, 缝棉衣: féng mián yī, 不得志: bù dé zhì}
+    glosses:
+      - [一辈子, yíbèizi, "all one's life"]
+      - [孟郊, Mèng Jiāo, "Meng Jiao (751–814), poet"]
+      - [游子吟, Yóuzǐ Yín, "The Wanderer's Song"]
+      - [慈母, címǔ, "loving mother"]
+      - [线, xiàn, "thread"]
+      - [游子, yóuzǐ, "a person far from home"]
+      - [临行, lín xíng, "about to leave"]
+      - [缝, féng, "to sew"]
+      - [意恐, yì kǒng, "fearing that"]
+      - [迟迟, chíchí, "late; slowly"]
+      - [归, guī, "to return"]
+      - [言, yán, "to say"]
+      - [寸草, cùn cǎo, "a small blade of grass"]
+      - [报, bào, "to repay"]
+      - [三春晖, sān chūn huī, "the sunshine of spring"]
+      - [慈爱, cí'ài, "loving"]
+      - [针线, zhēnxiàn, "needle and thread"]
+      - [针, zhēn, "stitch; needle"]
+      - [结实, jiēshi, "sturdy"]
+      - [比喻, bǐyù, "metaphor"]
+      - [心意, xīnyì, "regard; kind feelings"]
+      - [报答, bàodá, "to repay"]
+      - [恩情, ēnqíng, "kindness"]
+      - [不得志, bù dé zhì, "unsuccessful in one's career"]
+      - [科举, kējǔ, "the imperial examinations"]
+      - [考中, kǎozhòng, "to pass (an examination)"]
+      - [惭愧, cánkuì, "ashamed"]
+      - [内蒙古, Nèi Měnggǔ, "Inner Mongolia"]
+      - [棉衣, miányī, "padded jacket"]
+      - [躺, tǎng, "to lie (down)"]
+      - [扫墓, sǎomù, "to sweep the grave"]
+    checked: [一辈子语文, 哪首诗, 临行密密, 这首诗, 一辈子语, 语文, 哪首, 首诗, 身上衣, 临行密, 密密, 这首, 手里, 儿子临, 又密, 担心, 记得清, 清楚楚, 在内, 在内蒙, 古待, 穿着, 眼里, 多年, 古今, 箱子, 的诗, 年前, 清明节, 都会]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: 《游子吟》里的母亲在做什么？}
+        options: [给要出远门的儿子缝衣服, 给儿子写信, 在门口等儿子回家]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "In the last two lines, what do the grass and the spring sunshine stand for?"}
+        options: [儿女和母亲的爱, 春天和秋天, 农民和土地]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 孟郊年轻的时候就考中了科举。}
+        answer: false
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "Why does this poem mean so much to Mr Gao?"}
+        options: [他十八岁离开北京时，母亲一夜给他缝棉衣, 他的母亲是诗人, 他小时候在比赛中背过这首诗]
+        answer: 0
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {en: "What does Mr Gao conclude?"}
+        options: [好的诗写的是人心，人心不会变, 古诗离我们的生活太远, 今天的母亲不爱孩子了]
+        answer: 0

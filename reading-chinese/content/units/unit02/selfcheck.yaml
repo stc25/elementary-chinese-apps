@@ -1,0 +1,53 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: multiple_choice
+    prompt: {en: "「沪：明起地铁票价上涨」 What does the headline say?"}
+    options: ["Shanghai: underground fares go up from tomorrow.", "Beijing: underground fares go down today.", "Shanghai: the underground closes tomorrow."]
+    answer: 0
+    checked: [票价, 上涨, 明起]
+  - id: s-q2
+    type: matching
+    prompt: {en: "Match the written words with their spoken equivalents."}
+    pairs:
+      - [将, 会 / 要]
+      - [均, 都]
+      - [与, 和]
+      - [首次, 第一次]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「据悉，……」 What does this tell you about the information?"}
+    options: ["It comes from a source the report doesn't name.", "The reporter is giving an opinion.", "It has been denied."]
+    answer: 0
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "「截至昨天，共有300人报名。」 What does 截至 mean here?"}
+    options: ["as of (yesterday)", "starting from (yesterday)", "closing (yesterday)"]
+    answer: 0
+    explanation: {en: "「截至」 (up to, as of) gives the point in time a figure refers to; 「截止」 (Unit 1) means a deadline closes."}
+  - id: s-q5
+    type: select_word
+    prompt: {en: "「本市第一个老年大学于昨日正式开学。」 Select the word that says what happened."}
+    tokens: [本市, 第一个, 老年大学, 于昨日, 正式, 开学。]
+    answer: 5
+    checked: [昨日, 于, 正式, 开学]
+  - id: s-q6
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [出台, "to introduce (a policy)"]
+      - [伤亡, "casualties"]
+      - [补贴, "subsidy"]
+      - [发言人, "spokesperson"]
+      - [高铁, "high-speed rail"]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "「情」 has the phonetic 青 (qīng). How is it probably pronounced?"}
+    options: [qíng, fāng, bāo]
+    answer: 0
+    checked: [情]
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "Where does a short news item usually put who, what, when and where?"}
+    options: ["in the first sentence", "in the headline only", "at the end"]
+    answer: 0

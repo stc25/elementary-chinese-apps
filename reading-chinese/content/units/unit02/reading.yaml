@@ -1,0 +1,302 @@
+texts:
+  - id: r1
+    kind: headline
+    genre: "News headlines"
+    title: {zh: 今日新闻标题, en: "Today's headlines"}
+    before: |
+      Headlines are written to be read in a second. Don't translate them word by word: for each, ask
+      **where**, **who** and **what happened**. A space in the middle usually separates two parts.
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Look quickly at the headlines. Which topic comes up in three of them?"}
+        options: ["transport and travel", "sport", "film and music"]
+        answer: 0
+    lines:
+      - zh: 沪杭高铁新线今日开通　两地最快40分钟
+      - zh: 京：明起大幅降温　最低气温零下8度
+      - zh: 粤东部分地区遭暴雨袭击　气象台发布红色预警
+      - zh: 浙出台新措施　独居老人可申请上门服务
+      - zh: 春运首日　全国铁路发送旅客超千万人次
+      - zh: 本市房价连续三个月下降　租金基本持平
+      - zh: 网约车新规下月实施　乘客安全如何保障引热议
+      - zh: 两会将于3月5日召开　养老、医疗等问题受关注
+      - zh: 一货车与公交车相撞　事故致2人受伤
+      - zh: 老年大学“一座难求”　多地扩大招生
+      - zh: 公积金贷款新政出台　首套房最高可贷100万元
+    glosses:
+      - [沪杭, Hù Háng, "Shanghai–Hangzhou"]
+      - [今日, jīnrì, "today (written)"]
+      - [可, kě, "can, may (written)"]
+      - [新线, xīn xiàn, "new line"]
+      - [两地, liǎng dì, "the two places"]
+      - [最快, zuì kuài, "at the fastest"]
+      - [明起, míng qǐ, "from tomorrow (on)"]
+      - [大幅, dàfú, "sharply, by a wide margin"]
+      - [气温, qìwēn, "(air) temperature"]
+      - [零下, língxià, "below zero"]
+      - [遭, zāo, "to suffer, to be hit by (headline word)"]
+      - [袭击, xíjī, "to hit, to attack"]
+      - [气象台, qìxiàngtái, "weather station, meteorological office"]
+      - [申请, shēnqǐng, "to apply (for)"]
+      - [上门服务, shàngmén fúwù, "home visits, services at home"]
+      - [首日, shǒurì, "the first day"]
+      - [铁路, tiělù, railway]
+      - [发送旅客, fāsòng lǚkè, "to carry passengers (railway term)"]
+      - [超, chāo, "over, more than (headline word)"]
+      - [人次, réncì, "person-trips (one person counted per trip)"]
+      - [连续, liánxù, "in a row, consecutive"]
+      - [下降, xiàjiàng, "to fall, to drop"]
+      - [基本持平, jīběn chípíng, "roughly unchanged"]
+      - [新规, xīn guī, "new rules"]
+      - [保障, bǎozhàng, "to guarantee, to ensure"]
+      - [引, yǐn, "to cause, to lead to (headline word)"]
+      - [于, yú, "at, on (a time; written)"]
+      - [受, shòu, "to receive (attention, criticism…)"]
+      - [货车, huòchē, "lorry, goods vehicle"]
+      - [相撞, xiāngzhuàng, "to collide"]
+      - [致, zhì, "to cause, to result in (headline word)"]
+      - [一座难求, yí zuò nán qiú, "hard to get a place (literally: a seat is hard to find)"]
+      - [多地, duō dì, "many places"]
+      - [扩大, kuòdà, "to expand"]
+      - [招生, zhāoshēng, "to admit students"]
+      - [新政, xīn zhèng, "new policy"]
+      - [首套房, shǒu tào fáng, "first home (that a buyer owns)"]
+      - [可贷, kě dài, "can borrow"]
+    exercises:
+      - id: r1-q1
+        type: matching
+        prompt: {en: "Which headline goes with which story?"}
+        pairs:
+          - [沪杭高铁新线今日开通, "A new rail line between two cities opens."]
+          - [京：明起大幅降温, "Beijing will get much colder from tomorrow."]
+          - [浙出台新措施, "A province introduces help for older people living alone."]
+          - [春运首日, "Over ten million rail trips on the first day of the holiday travel season."]
+          - [老年大学“一座难求”, "Universities for older people are so popular that places are hard to get."]
+      - id: r1-q2
+        type: matching
+        prompt: {en: "Which headline goes with which story?"}
+        pairs:
+          - [本市房价连续三个月下降, "House prices have fallen for the third month running."]
+          - [网约车新规下月实施, "New rules for ride-hailing cars start next month."]
+          - [两会将于3月5日召开, "The annual national meetings begin on 5 March."]
+          - [一货车与公交车相撞, "A lorry and a bus collide."]
+          - [公积金贷款新政出台, "A new policy on housing fund loans is introduced."]
+      - id: r1-q3
+        type: matching
+        prompt: {en: "Match the abbreviations with the places."}
+        pairs:
+          - [京, Beijing]
+          - [沪, Shanghai]
+          - [粤, Guangdong]
+          - [浙, Zhejiang]
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "「事故致2人受伤」 What does 致 tell you?"}
+        options: ["The accident caused two people to be injured.", "Two people caused the accident.", "Two people were arrested."]
+        answer: 0
+        explanation: {en: "「致」 (to cause, to result in) is a headline word for 造成 or 导致."}
+      - id: r1-q5
+        type: true_false
+        statement: {en: "According to the headline, rents in the city have risen sharply."}
+        answer: false
+        explanation: {en: "「租金基本持平」: rents are roughly unchanged."}
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "What does the headline on ride-hailing cars say people are debating?"}
+        options: ["how passenger safety will be guaranteed", "how much the cars cost", "where the cars can park"]
+        answer: 0
+
+  - id: r2
+    kind: news
+    genre: "Short news items (消息)"
+    title: {zh: 三条短讯, en: "Three short news items"}
+    checked: [政, 局]          # 市民政局 is split as 市民 + 政 + 局
+    before: |
+      In a short news item, the first sentence (导语) carries the most important facts. Read only the
+      first sentence of each item and answer: who or what, what happened, when, where?
+    pre_exercises:
+      - id: r2-pre
+        type: multiple_choice
+        prompt: {en: "Read only the first sentence of the first item. What happened?"}
+        options: ["A new high-speed line opened.", "A train had an accident.", "Train tickets became cheaper."]
+        answer: 0
+    lines:
+      - {zh: 本市至临江高铁正式开通, heading: true}
+      - zh: 本报讯（记者 李明）连接本市与临江市的高铁新线路于12月20日上午正式开通。据铁路部门介绍，新线全长约160公里，沿线设站6座，两地之间最快只需45分钟，比此前缩短了一半以上。开通首日，共有约2万名乘客乘坐。铁路部门表示，春运期间还将增开列车，并将根据乘客需求调整运行时间。
+      - {zh: 台风带来暴雨　12条道路临时封闭, heading: true}
+      - zh: 据市气象台消息，受台风影响，本市从昨天下午起出现大到暴雨，部分路段积水严重。市公安局交警支队称，截至今天上午8时，全市共有12条道路临时封闭，暂无人员伤亡报告。电力部门已派出100多名工人连夜抢修。气象部门预计，降雨将持续到周五，提醒市民减少不必要的出行。
+      - {zh: 本市出台措施关爱独居老人, heading: true}
+      - zh: 日前，市民政局出台《关于加强独居老人关爱服务的实施意见》。据悉，本市目前有独居老人约3.5万人，其中不少是子女在外地工作的空巢老人。根据意见，社区工作人员将定期上门看望独居老人，并为80岁以上的老人免费安装紧急呼叫设备。此外，全市还将新建50家老年食堂，为老人提供价格较低的午餐和晚餐。记者获悉，相关服务将于明年1月起陆续实施。
+    glosses:
+      - [至, zhì, "to (written)"]
+      - [之间, zhījiān, "between"]
+      - [首日, shǒurì, "the first day"]
+      - [乘坐, chéngzuò, "to ride, to travel on"]
+      - [根据, gēnjù, "according to, on the basis of"]
+      - [严重, yánzhòng, "serious, severe"]
+      - [降雨, jiàngyǔ, "rainfall"]
+      - [提醒, tíxǐng, "to remind"]
+      - [减少, jiǎnshǎo, "to reduce"]
+      - [关于, guānyú, "about, concerning"]
+      - [免费, miǎnfèi, "free of charge"]
+      - [提供, tígōng, "to provide"]
+      - [于, yú, "at, on, from (a time; written)"]
+      - [李明, Lǐ Míng, "Li Ming (a name)"]
+      - [连接, liánjiē, "to connect"]
+      - [正式, zhèngshì, "officially"]
+      - [铁路部门, tiělù bùmén, "the railway authorities"]
+      - [全长, quáncháng, "total length"]
+      - [沿线, yánxiàn, "along the line"]
+      - [设站, shè zhàn, "to have stations"]
+      - [只需, zhǐ xū, "only need (written)"]
+      - [缩短, suōduǎn, "to shorten"]
+      - [增开, zēngkāi, "to add (extra services)"]
+      - [需求, xūqiú, "demand, needs"]
+      - [运行, yùnxíng, "to run, to operate"]
+      - [受……影响, shòu … yǐngxiǎng, "affected by …"]
+      - [大到暴雨, dà dào bàoyǔ, "heavy rain to rainstorms (weather forecast term)"]
+      - [路段, lùduàn, "section of road"]
+      - [积水, jīshuǐ, "standing water, flooding"]
+      - [公安局, gōng'ānjú, "public security bureau, police"]
+      - [支队, zhīduì, "detachment, unit"]
+      - [封闭, fēngbì, "to close (a road)"]
+      - [暂无, zàn wú, "so far no …"]
+      - [电力部门, diànlì bùmén, "the electricity authorities"]
+      - [派出, pàichū, "to send out"]
+      - [连夜, liányè, "through the night"]
+      - [持续, chíxù, "to last, to continue"]
+      - [不必要, bú bìyào, "unnecessary"]
+      - [民政局, mínzhèngjú, "civil affairs bureau"]
+      - [加强, jiāqiáng, "to strengthen"]
+      - [关爱, guān'ài, "care (and concern)"]
+      - [实施意见, shíshī yìjiàn, "implementation guidelines (a type of official document)"]
+      - [其中, qízhōng, "among them"]
+      - [子女, zǐnǚ, "children (sons and daughters)"]
+      - [外地, wàidì, "another part of the country"]
+      - [定期, dìngqī, "regularly, at fixed intervals"]
+      - [上门, shàngmén, "to visit someone at home"]
+      - [看望, kànwàng, "to visit, to call on"]
+      - [安装, ānzhuāng, "to install"]
+      - [紧急呼叫设备, jǐnjí hūjiào shèbèi, "emergency call device"]
+      - [此外, cǐwài, "in addition"]
+      - [新建, xīnjiàn, "to build (new)"]
+      - [老年食堂, lǎonián shítáng, "canteen for older people"]
+      - [相关, xiāngguān, "related, relevant"]
+      - [陆续, lùxù, "one after another, gradually"]
+      - [需, xū, "to need (written)"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "Item 1: How long does the fastest journey between the two cities take now?"}
+        options: ["45 minutes", "90 minutes", "160 minutes"]
+        answer: 0
+      - id: r2-q2
+        type: true_false
+        statement: {en: "Item 1: The railway will run extra trains during the Spring Festival travel season."}
+        answer: true
+        explanation: {en: "「春运期间还将增开列车」."}
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Item 2: Who reported that 12 roads were closed?"}
+        options: ["the traffic police", "the weather station", "the electricity authorities"]
+        answer: 0
+        explanation: {en: "「市公安局交警支队称……」: the traffic police unit of the city public security bureau said …"}
+      - id: r2-q4
+        type: true_false
+        statement: {en: "Item 2: Two people were injured in the storm."}
+        answer: false
+        explanation: {en: "「暂无人员伤亡报告」: so far no casualties have been reported."}
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "Item 3: What will people over 80 who live alone get?"}
+        options: ["an emergency call device, free of charge", "a free meal every day", "a place in a care home"]
+        answer: 0
+      - id: r2-q6
+        type: true_false
+        statement: {en: "Item 3: The new services start next January, all at the same time."}
+        answer: false
+        explanation: {en: "「将于明年1月起陆续实施」: they will be introduced gradually from January."}
+      - id: r2-q7
+        type: select_word
+        prompt: {en: "「连接本市与临江市的高铁新线路于12月20日上午正式开通。」 Select the main verb."}
+        tokens: [连接, 本市与临江市的, 高铁新线路, 于12月20日上午, 正式, 开通]
+        answer: 5
+        explanation: {en: "「连接」 is inside the long description of the subject (the new line connecting the two cities). The main verb is 「开通」 (opened); 「于12月20日上午」 says when."}
+
+  - id: r3
+    kind: list
+    genre: "A news app's front page"
+    title: {zh: 新闻客户端首页, en: "A news app's front page"}
+    before: |
+      You don't read a front page from top to bottom: you scan it for what interests you. Look at the
+      section names in 【 】 and the sources at the end of each line first.
+    lines:
+      - {zh: 【头条】春运今日启动　预计全国旅客出行超90亿人次（新华社　5分钟前）}
+      - {zh: 【时事】国务院召开会议　研究部署养老服务工作（央视新闻　1小时前）}
+      - {zh: 【社会】一男子骑共享单车逆行被撞　事发路口无红绿灯（本报　2小时前）}
+      - {zh: 【社会】警方通报：抢劫嫌疑人已被抓获（市公安局　3小时前）}
+      - {zh: 【交通】暴雪预警　明起本市部分道路限行（交通广播　3小时前）}
+      - {zh: 【财经】去年全国新建保障房超200万套（新华社　4小时前）}
+      - {zh: 【国际】某国发生6.2级地震　目前已有15人遇难（央视新闻　5小时前）}
+      - {zh: 【评论】老年大学一座难求，舆论为何如此关注？（本报评论员　6小时前）}
+      - {zh: 【健康】据报道：伤者已脱离生命危险（本报　8小时前）}
+    glosses:
+      - [客户端, kèhùduān, "(phone) app, client"]
+      - [今日, jīnrì, "today (written)"]
+      - [超, chāo, "over, more than"]
+      - [人次, réncì, "person-trips"]
+      - [无, wú, "no, without (written)"]
+      - [公安局, gōng'ānjú, "public security bureau, police"]
+      - [明起, míng qǐ, "from tomorrow"]
+      - [首页, shǒuyè, "front page, home page"]
+      - [国务院, Guówùyuàn, "the State Council"]
+      - [研究部署, yánjiū bùshǔ, "to study and plan (official phrase)"]
+      - [男子, nánzǐ, "man (in news)"]
+      - [逆行, nìxíng, "to go the wrong way (against traffic)"]
+      - [被撞, bèi zhuàng, "to be hit (by a vehicle)"]
+      - [红绿灯, hónglǜdēng, "traffic lights"]
+      - [警方, jǐngfāng, "the police"]
+      - [通报, tōngbào, "to give an official statement"]
+      - [抢劫, qiǎngjié, "robbery"]
+      - [抓获, zhuāhuò, "to catch, to arrest"]
+      - [暴雪, bàoxuě, "blizzard, heavy snow"]
+      - [交通广播, jiāotōng guǎngbō, "traffic radio"]
+      - [财经, cáijīng, "business and finance"]
+      - [套, tào, "(measure word for flats, sets)"]
+      - [国际, guójì, "international"]
+      - [某国, mǒu guó, "a certain country"]
+      - [级, jí, "(magnitude of an earthquake)"]
+      - [评论, pínglùn, "commentary, opinion"]
+      - [为何, wèihé, "why (written)"]
+      - [如此, rúcǐ, "so, so much (written)"]
+      - [评论员, pínglùnyuán, "commentator"]
+      - [脱离生命危险, tuōlí shēngmìng wēixiǎn, "to be out of danger"]
+      - [亿, yì, "hundred million"]
+    exercises:
+      - id: r3-q1
+        type: multiple_choice
+        prompt: {en: "You want the latest news about the weather and the roads. Which section do you open?"}
+        options: [【交通】, 【财经】, 【评论】]
+        answer: 0
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "Which item is an opinion piece rather than a news report?"}
+        options: ["老年大学一座难求，舆论为何如此关注？", "去年全国新建保障房超200万套", "春运今日启动"]
+        answer: 0
+        explanation: {en: "It is in the 【评论】 (commentary) section, written by a 评论员 (commentator), and asks a question."}
+      - id: r3-q3
+        type: true_false
+        statement: {en: "According to the app, the robbery suspect has been caught."}
+        answer: true
+        explanation: {en: "「嫌疑人已被抓获」: the suspect has been caught."}
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "Where does the item about the earthquake come from?"}
+        options: ["CCTV News", "Xinhua", "the city police"]
+        answer: 0
+      - id: r3-q5
+        type: true_false
+        statement: {en: "The cyclist in the 【社会】 item was riding against the traffic."}
+        answer: true
+        explanation: {en: "「逆行」: going the wrong way."}

@@ -1,0 +1,271 @@
+sets:
+  - id: v1
+    title: {zh: 国家和政府, en: "State and government"}
+    words:
+      - word: 政府
+        pinyin: zhèngfǔ
+        pos: n.
+        en: government
+        example: {zh: 市政府决定在这里建一个新公园。, en: "The city government has decided to build a new park here."}
+      - word: 政治
+        pinyin: zhèngzhì
+        pos: n.
+        en: politics
+        example: {zh: 他不太关心政治，更喜欢经济。, en: "He isn't very interested in politics; he prefers economics."}
+      - word: 中央
+        pinyin: zhōngyāng
+        pos: n.
+        en: "the centre; central (government)"
+        example: {zh: 这个政策是中央决定的，各地都要执行。, en: "This policy was set by the central government and must be carried out everywhere."}
+      - word: 机构
+        pinyin: jīgòu
+        pos: n.
+        en: "institution; body; organisation"
+        example: {zh: 这是一个帮助老人的机构。, en: "This is an organisation that helps older people."}
+      - word: 机关
+        pinyin: jīguān
+        pos: n.
+        en: "government office; state body"
+        example: {zh: 他大学读完以后，在一个政府机关工作。, en: "After graduating he worked in a government office."}
+      - word: 总理
+        pinyin: zǒnglǐ
+        pos: n.
+        en: "premier; prime minister"
+        example: {zh: 中国的总理是国务院的领导。, en: "China's premier heads the State Council."}
+      - word: 主席
+        pinyin: zhǔxí
+        pos: n.
+        en: "chairman; president"
+        example: {zh: 她被选为学生会主席。, en: "She was elected president of the students' union."}
+      - word: 党
+        pinyin: dǎng
+        pos: n.
+        en: "(political) party"
+        example: {zh: 英国有好几个大的党。, en: "Britain has several large parties."}
+      - word: 官方
+        pinyin: guānfāng
+        pos: n./adj.
+        en: official
+        example: {zh: 这是官方的意见，不一定是大家的看法。, en: "This is the official line, not necessarily what everyone thinks."}
+      - word: 上级
+        pinyin: shàngjí
+        pos: n.
+        en: "higher authorities; superior"
+        example: {zh: 这件事要先问问上级的意见。, en: "We need to ask the higher authorities about this first."}
+      - word: 组织
+        pinyin: zǔzhī
+        pos: v./n.
+        en: "to organise; organisation"
+        example: {zh: 学校组织了一次去北京的旅行。, en: "The school organised a trip to Beijing."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[政府, "government"], [中央, "central (government)"], [总理, "premier"], [党, "party"], [上级, "higher authorities"]]
+
+  - id: v2
+    title: {zh: 法律和权利, en: "Law and rights"}
+    words:
+      - word: 法律
+        pinyin: fǎlǜ
+        pos: n.
+        en: law
+        example: {zh: 每个人都应该遵守法律。, en: "Everyone should obey the law."}
+      - word: 法院
+        pinyin: fǎyuàn
+        pos: n.
+        en: "court (of law)"
+        example: {zh: 这两家公司的问题最后到了法院。, en: "The dispute between the two companies ended up in court."}
+      - word: 律师
+        pinyin: lǜshī
+        pos: n.
+        en: lawyer
+        example: {zh: 有法律问题，最好问问律师。, en: "If you have a legal problem, it's best to ask a lawyer."}
+      - word: 权利
+        pinyin: quánlì
+        pos: n.
+        en: right
+        example: {zh: 每个人都有休息的权利。, en: "Everyone has the right to rest."}
+      - word: 人权
+        pinyin: rénquán
+        pos: n.
+        en: "human rights"
+        example: {zh: 他一直很关心人权问题。, en: "He has always cared about human rights."}
+      - word: 权力
+        pinyin: quánlì
+        pos: n.
+        en: power
+        example: {zh: 权力太大，就需要有人管。, en: "When someone has too much power, someone needs to keep it in check."}
+      - word: 依法
+        pinyin: yīfǎ
+        pos: adv.
+        en: "according to the law"
+        example: {zh: 政府应该依法做事。, en: "The government should act according to the law."}
+      - word: 法制
+        pinyin: fǎzhì
+        pos: n.
+        en: "legal system"
+        example: {zh: 这些年，中国的法制越来越完善。, en: "In recent years China's legal system has become more complete."}
+      - word: 违法
+        pinyin: wéifǎ
+        pos: v.
+        en: "to break the law; illegal"
+        example: {zh: 开车的时候看手机是违法的。, en: "Looking at your phone while driving is illegal."}
+      - word: 公正
+        pinyin: gōngzhèng
+        pos: adj.
+        en: "just; fair; impartial"
+        example: {zh: 大家都希望法院的决定是公正的。, en: "Everyone hopes the court's decision will be fair."}
+      - word: 维护
+        pinyin: wéihù
+        pos: v.
+        en: "to defend; to safeguard; to maintain"
+        example: {zh: 律师的工作是维护他们的权利。, en: "A lawyer's job is to defend their rights."}
+      - word: 监督
+        pinyin: jiāndū
+        pos: v./n.
+        en: "to supervise; to oversee; oversight"
+        example: {zh: 政府的工作要接受大家的监督。, en: "The government's work should be open to public oversight."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[法律, "law"], [法院, "court"], [律师, "lawyer"], [人权, "human rights"], [监督, "to oversee"]]
+
+  - id: v3
+    title: {zh: 政策和决策, en: "Policy and decisions"}
+    words:
+      - word: 政策
+        pinyin: zhèngcè
+        pos: n.
+        en: policy
+        example: {zh: 新的政策对年轻人买房子有帮助。, en: "The new policy helps young people buy homes."}
+      - word: 方针
+        pinyin: fāngzhēn
+        pos: n.
+        en: "guiding principle; policy"
+        example: {zh: 这是国家发展的基本方针。, en: "This is a basic principle of national development."}
+      - word: 决策
+        pinyin: juécè
+        pos: n./v.
+        en: "decision; to make policy"
+        example: {zh: 重要的决策要先听听大家的意见。, en: "Before important decisions are made, people's views should be heard."}
+      - word: 出台
+        pinyin: chūtái
+        pos: v.
+        en: "to be introduced (of a policy); to issue"
+        example: {zh: 去年，市里出台了新的停车规定。, en: "Last year the city introduced new parking rules."}
+      - word: 制订
+        pinyin: zhìdìng
+        pos: v.
+        en: "to draw up; to formulate"
+        example: {zh: 社区正在制订明年的计划。, en: "The community is drawing up next year's plan."}
+      - word: 召开
+        pinyin: zhàokāi
+        pos: v.
+        en: "to convene; to hold (a meeting)"
+        example: {zh: 学校下星期召开一次会议。, en: "The school is holding a meeting next week."}
+      - word: 倡导
+        pinyin: chàngdǎo
+        pos: v.
+        en: "to advocate; to promote"
+        example: {zh: 城市倡导大家多坐公共汽车，少开车。, en: "The city encourages people to take the bus more and drive less."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[政策, "policy"], [决策, "decision"], [出台, "to introduce (a policy)"], [召开, "to hold (a meeting)"], [倡导, "to advocate"]]
+
+  - id: v4
+    title: {zh: 执行和民意, en: "Implementation and public opinion"}
+    words:
+      - word: 实施
+        pinyin: shíshī
+        pos: v.
+        en: "to implement; to put into effect"
+        example: {zh: 新的规定从明年开始实施。, en: "The new rules take effect from next year."}
+      - word: 执行
+        pinyin: zhíxíng
+        pos: v.
+        en: "to carry out; to execute"
+        example: {zh: 计划很好，可是执行起来很难。, en: "The plan is good, but it's hard to carry out."}
+      - word: 落实
+        pinyin: luòshí
+        pos: v.
+        en: "to put into practice; to make sure (something) is done"
+        example: {zh: 政策出台以后，还要看能不能落实。, en: "Once a policy is announced, we still have to see whether it's put into practice."}
+      - word: 深化
+        pinyin: shēnhuà
+        pos: v.
+        en: "to deepen"
+        example: {zh: 两国希望深化文化交流。, en: "The two countries hope to deepen cultural exchange."}
+      - word: 加以
+        pinyin: jiāyǐ
+        pos: v.
+        en: "(formal; before a two-syllable verb) to give; to subject to"
+        example: {zh: 这个问题很重要，必须加以解决。, en: "This problem is important and must be solved."}
+      - word: 职能
+        pinyin: zhínéng
+        pos: n.
+        en: "function (of an organisation)"
+        example: {zh: 居委会的职能是为居民服务。, en: "The function of the residents' committee is to serve residents."}
+      - word: 职责
+        pinyin: zhízé
+        pos: n.
+        en: "duty; responsibility"
+        example: {zh: 保护环境是每个人的职责。, en: "Protecting the environment is everyone's responsibility."}
+      - word: 选举
+        pinyin: xuǎnjǔ
+        pos: v./n.
+        en: "to elect; election"
+        example: {zh: 英国每五年左右选举一次。, en: "Britain holds an election about every five years."}
+      - word: 投票
+        pinyin: tóupiào
+        pos: v.
+        en: "to vote"
+        example: {zh: 大家投票决定是不是建这个停车场。, en: "The residents voted on whether to build the car park."}
+      - word: 民意
+        pinyin: mínyì
+        pos: n.
+        en: "public opinion"
+        example: {zh: 做决策以前，最好先听听民意。, en: "Before making a decision, it's best to find out what the public thinks."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[实施, "to implement"], [落实, "to put into practice"], [职责, "responsibility"], [选举, "election"], [民意, "public opinion"]]
+
+recognition:
+  - {word: 宪法, pinyin: xiànfǎ, en: constitution, text: r1}
+  - {word: 基层, pinyin: jīcéng, en: "grassroots; basic level", text: r1}
+  - {word: 干部, pinyin: gànbù, en: "cadre; official", text: r3}
+  - {word: 腐败, pinyin: fǔbài, en: corruption, text: r3}
+  - {word: 贯彻, pinyin: guànchè, en: "to carry through; to implement", text: r3}
+  - {word: 简称, pinyin: jiǎnchēng, en: "short form; to be called for short", text: r1}
+  - {word: 行政, pinyin: xíngzhèng, en: administration, text: r1}
+  - {word: 司法, pinyin: sīfǎ, en: "judicial; the judiciary", text: r1}
+  - {word: 体制, pinyin: tǐzhì, en: "system (of organisation)", text: r1}
+  - {word: 官员, pinyin: guānyuán, en: official, text: r2}
+  - {word: 全国人民代表大会, pinyin: Quánguó Rénmín Dàibiǎo Dàhuì, en: "National People's Congress", text: r1}
+  - {word: 人大, pinyin: Réndà, en: "National People's Congress (short form)", text: r1}
+  - {word: 政协, pinyin: Zhèngxié, en: "Chinese People's Political Consultative Conference (short form)", text: r1}
+  - {word: 国务院, pinyin: Guówùyuàn, en: "State Council", text: r1}
+  - {word: 总书记, pinyin: zǒngshūjì, en: "general secretary", text: r1}
+  - {word: 国家主席, pinyin: guójiā zhǔxí, en: "President (head of state)", text: r1}
+  - {word: 五年计划, pinyin: wǔ nián jìhuà, en: "five-year plan", text: r2}
+  - {word: 政府工作报告, pinyin: zhèngfǔ gōngzuò bàogào, en: "government work report", text: r1}
+  - {word: 省份, pinyin: shěngfèn, en: province, text: l2}
+  - {word: 乡镇, pinyin: xiāngzhèn, en: township, text: l2}
+  - {word: 居委会, pinyin: jūwěihuì, en: "residents' committee", text: x1}
+  - {word: 村委会, pinyin: cūnwěihuì, en: "village committee", text: l2}
+  - {word: 反腐, pinyin: fǎnfǔ, en: anti-corruption, text: r3}
+  - {word: 一国两制, pinyin: yī guó liǎng zhì, en: "one country, two systems", text: l2}
+  - {word: 两会, pinyin: liǎng huì, en: "the 'Two Sessions' (NPC and CPPCC meetings)", text: r1}
+  - {word: 提案, pinyin: tí'àn, en: "proposal; motion", text: r1}
+  - {word: 全会, pinyin: quánhuì, en: "plenary session", text: r3}
+  - {word: 常委, pinyin: chángwěi, en: "standing committee member", text: r1}
+  - {word: 治国, pinyin: zhìguó, en: "to govern a country", text: r3}
+  - {word: 执政, pinyin: zhízhèng, en: "to be in power; to govern", text: r1}
+  - {word: 立法, pinyin: lìfǎ, en: "to legislate; legislation", text: r1}
+  - {word: 法治, pinyin: fǎzhì, en: "rule of law", text: r3}
+  - {word: 社稷, pinyin: shèjì, en: "the state; the nation (classical)", text: l2}

@@ -1,0 +1,37 @@
+unit: 13
+title: {zh: 近代文献, en: "Early modern texts"}
+hero:
+  image: unit13.jpg
+  alt: "A young woman reads old thread-bound Chinese books and a 1920s magazine laid open on a desk, their pages printed in vertical columns, with a magnifying glass beside them."
+
+can_do:
+  - {id: cd1, en: "I can read short passages of early modern prose (文白夹杂) with glosses, and follow their main argument."}
+  - {id: cd2, en: "I can recognise the classical function words of early modern prose (之, 其, 乃, 亦, 惟, 则, 盖, 焉, 若) and say what they do in a sentence."}
+  - {id: cd3, en: "I can read older forms and punctuation in texts of the 1910s–1940s (那 for 哪, 他 for 她 and 它, 的 for 地) and a text printed vertically, right to left."}
+  - {id: cd4, en: "I can place a text of 1900–1949 in its context: the late Qing reforms, the New Culture and May Fourth movements, and the move from 文言 to 白话."}
+
+intro:
+  id: in
+  genre: "Early modern essays, a speech in a vertical reprint and a short story"
+  theme: "China from 1900 to 1949: reform, the May Fourth Movement and the vernacular"
+  skill: "Reading early modern prose; older forms and punctuation; vertical text"
+  overview: |
+    Between 1900 and 1949 written Chinese changed more than in the thousand years before. At the start of
+    the century serious writing was in 文言 (Classical Chinese); by the 1930s most of it was in 白话, the
+    written vernacular that modern Chinese grew out of. Texts from these decades, which researchers in
+    history, literature and politics read every day, sit in between: classical words and patterns inside
+    vernacular prose (「文白夹杂」), older forms that look like mistakes today, and books printed in vertical
+    columns read from right to left.
+
+    The texts in this unit are authentic and in the public domain. 梁启超's 《少年中国说》 (1900) is a famous
+    call to the "young" nation in reformed classical prose. 蔡元培's address on becoming president of
+    Peking University (1917) is given as a vertical reprint in traditional characters. 鲁迅's lecture
+    《无声的中国》 (1927) argues for the vernacular in the vernacular. The extensive reading is a short history
+    of the period and an abridged version of 鲁迅's story 《故乡》 (1921).
+
+    These texts are hard, and you are not expected to understand every line. Use the glosses, read for the
+    argument, and watch the small classical words: 之, 其, 则, 惟, 乃, 盖, 若. They carry the structure.
+  questions:
+    - {en: "What do you already know about the May Fourth Movement or the New Culture Movement?"}
+    - {en: "Why might a reformer write in classical Chinese in 1900, and in the vernacular in 1920?"}
+    - {en: "Have you read texts in an older form of your own language? What made them hard?"}

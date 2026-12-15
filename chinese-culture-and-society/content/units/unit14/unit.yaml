@@ -1,0 +1,33 @@
+unit: 14
+title: {zh: 政治与政府, en: Politics and government}
+hero: {image: unit14.jpg, alt: "Residents and local officials discuss a neighbourhood plan around a map in a meeting room."}
+
+can_do:
+  - {id: cd1, en: "I can understand how the Chinese state is organised and the main institutions named in the news."}
+  - {id: cd2, en: "I can follow a news broadcast in the official style and a short explanation of the levels of government."}
+  - {id: cd3, en: "I can recognise official set phrases and abbreviations, and use 依照, 凡是⋯⋯都⋯⋯ and long modifiers."}
+  - {id: cd4, en: "I can summarise an official news report in plain Chinese."}
+
+intro:
+  id: in
+  overview: |
+    China is a one-party state led by the Communist Party of China, and its constitution says so. Beside
+    the Party there is a full state structure: a national legislature, the National People's Congress; a
+    government, the State Council, headed by the premier; courts; and four levels of local government
+    below the centre, down to the township. At the bottom, residents' and villagers' committees deal with
+    everyday matters. Official news and documents use a recognisable register, full of set phrases such as
+    「进一步加强」 and abbreviations such as 「人大」 and 「两会」, which can be hard to read at first.
+
+    The readings explain the structure of the state, the five-year plans and the annual government work
+    report, and how to read official phrases in news headlines. The extensive reading follows one
+    neighbourhood in Hangzhou as it decides whether to put lifts into its old blocks of flats. You hear a
+    news broadcast in the official style, and Dr Fang explains the levels of government. Questions such as
+    the role of the Party, human rights, Hong Kong and Xinjiang are contested; the texts say what is
+    generally agreed and present the main views, with their sources.
+
+    The grammar is the grammar of official Chinese: 「依照」, 「凡是⋯⋯都⋯⋯」, several adverbials and
+    long modifiers in one sentence, and the set phrases and abbreviations of the news.
+  questions:
+    - {en: "Who makes the important decisions in China: the Party, the government or the National People's Congress?"}
+    - {en: "How are decisions about a neighbourhood made where you live, and who takes part?"}
+    - {en: "Why do official texts in any language use set phrases, and how do you learn to read them?"}

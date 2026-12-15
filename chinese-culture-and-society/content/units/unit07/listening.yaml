@@ -1,0 +1,174 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 兵马俑博物馆语音导览, en: "Audio guide to the Terracotta Army museum"}
+    audio: l1.mp3
+    lines:
+      - {speaker: museumguide, zh: 各位观众，欢迎来到秦始皇帝陵博物院。我们现在所在的地方，是兵马俑一号坑。在开始参观以前，我先给大家讲一个故事。1974年春天，这里发生了严重的旱灾。临潼县西杨村的几位农民在地里打井，挖到四五米深的时候，挖出了一些陶片和一个陶俑的头。他们当时并不知道这是什么，还以为是庙里的神像。后来，考古学家来到这里，才发现这是两千二百多年前秦始皇的陪葬坑。这个发现很快震惊了世界，兵马俑被称为“世界第八大奇迹”。}
+      - {speaker: museumguide, zh: 请大家往前看。一号坑是三个坑里面积最大的，东西长二百三十米，南北宽六十二米，里面估计有六千多个陶俑和陶马。它们排成整齐的队伍，面向东方。为什么向东呢？有一种说法是，秦国在西边，被征服的六个国家都在东边，所以军队面向东方，随时准备作战。}
+      - {speaker: museumguide, zh: 如果您走近一点儿看，就会发现，这些陶俑的样子都不一样：有的年纪大，有的年纪轻；有的表情严肃，有的好像在微笑。他们的发型、胡子、衣服和鞋子也各不相同。他们的身份也不一样，有将军，有步兵，有弓箭手，还有骑兵。将军俑个子最高，接近两米。考古学家认为，工匠们可能是以真实的士兵为模特儿做的。在一些陶俑身上，还能看到工匠的名字，这是当时的一种质量管理制度：如果做得不好，就能找到是谁做的。}
+      - {speaker: museumguide, zh: 大家现在看到的陶俑都是灰色的，可是当年，它们身上都画着鲜艳的颜色，红的、绿的、蓝的、紫的都有。很可惜，陶俑出土以后，一接触空气，几分钟之内颜色就会掉下来。所以，现在考古学家非常小心，很多坑只挖了一部分，等技术更好了再继续。}
+      - {speaker: museumguide, zh: 很多观众会问：秦始皇自己的墓在哪儿？它就在离这里一公里多的骊山脚下，是一座高大的土山。据《史记》记载，墓里有用水银做的江河大海，上面有日月星辰。科学家在土里检测到的水银含量确实比周围高很多，这说明司马迁的记载可能有一定的根据。不过，到目前为止，秦始皇陵还没有被打开。一方面是因为保护文物的技术还不够，另一方面，考古学家认为，把它完整地留给后代，比现在打开更重要。}
+      - {speaker: museumguide, zh: 好，下面请大家跟着我，去看看二号坑和三号坑。二号坑里有骑兵和战车，三号坑是这支地下军队的指挥部。还有一件非常珍贵的文物——铜车马，在后面的展厅里，大家千万不要错过。}
+    glosses:
+      - [观众, guānzhòng, "visitors; audience"]
+      - [秦始皇帝陵博物院, Qín Shǐhuángdì Líng Bówùyuàn, "Emperor Qinshihuang's Mausoleum Site Museum"]
+      - [坑, kēng, "pit"]
+      - [旱灾, hànzāi, "drought"]
+      - [临潼县西杨村, Líntóng xiàn Xīyáng cūn, "Xiyang village, Lintong county"]
+      - [打井, dǎjǐng, "to dig a well"]
+      - [挖, wā, "to dig"]
+      - [陶片, táopiàn, "pottery fragments"]
+      - [神像, shénxiàng, "statue of a god"]
+      - [考古学家, kǎogǔxuéjiā, "archaeologist"]
+      - [陪葬坑, péizàngkēng, "burial pit (for objects buried with the dead)"]
+      - [震惊, zhènjīng, "to astonish"]
+      - [奇迹, qíjì, "wonder; miracle"]
+      - [面积, miànjī, "area"]
+      - [估计, gūjì, "to estimate"]
+      - [整齐, zhěngqí, "neat; in order"]
+      - [队伍, duìwu, "ranks; formation"]
+      - [随时, suíshí, "at any time"]
+      - [作战, zuòzhàn, "to fight"]
+      - [表情, biǎoqíng, "expression"]
+      - [严肃, yánsù, "serious"]
+      - [微笑, wēixiào, "to smile"]
+      - [发型, fàxíng, "hairstyle"]
+      - [胡子, húzi, "beard; moustache"]
+      - [身份, shēnfèn, "status; identity"]
+      - [步兵, bùbīng, "infantry"]
+      - [弓箭手, gōngjiànshǒu, "archer"]
+      - [骑兵, qíbīng, "cavalry"]
+      - [接近, jiējìn, "to be close to"]
+      - [工匠, gōngjiàng, "craftsman"]
+      - [真实, zhēnshí, "real"]
+      - [模特儿, mótèr, "model"]
+      - [质量, zhìliàng, "quality"]
+      - [灰色, huīsè, "grey"]
+      - [鲜艳, xiānyàn, "bright-coloured"]
+      - [紫, zǐ, "purple"]
+      - [出土, chūtǔ, "to be unearthed"]
+      - [接触, jiēchù, "to come into contact with"]
+      - [骊山, Lí Shān, "Mount Li"]
+      - [水银, shuǐyín, "mercury"]
+      - [星辰, xīngchén, "stars"]
+      - [检测, jiǎncè, "to detect; to test"]
+      - [含量, hánliàng, "content; level"]
+      - [司马迁, Sīmǎ Qiān, "Sima Qian, historian"]
+      - [根据, gēnjù, "basis"]
+      - [陵, líng, "imperial tomb"]
+      - [完整, wánzhěng, "intact; whole"]
+      - [后代, hòudài, "future generations"]
+      - [战车, zhànchē, "chariot"]
+      - [指挥部, zhǐhuībù, "headquarters"]
+      - [铜车马, tóng chē mǎ, "bronze chariots and horses"]
+      - [展厅, zhǎntīng, "exhibition hall"]
+      - [错过, cuòguò, "to miss"]
+    pinyin_overrides: {东西长: dōng xī cháng}
+    checked: [不知道, 并不知道, 严重, 之内, 以真实, 位置, 将军俑, 南北, 可惜, 后人, 地下, 多年, 宽, 庙, 所在, 政府, 江河大海, 里面积, 说法, 走近, 陶马, 面向, 高大]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: 兵马俑是怎么被发现的？}
+        options: [农民打井的时候挖出来的, 考古学家找了很多年才找到, 一位皇帝在书里写了位置]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Why do the figures face east, according to one explanation?"}
+        options: [被征服的六个国家都在东边, 太阳从东边出来, 秦始皇的墓在东边]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 兵马俑的样子都一样。}
+        answer: false
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "Why are some workers' names on the figures?"}
+        options: [这是一种质量管理制度, 工匠想让后人记住自己, 皇帝想知道谁最努力]
+        answer: 0
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "Why has the First Emperor's tomb not been opened?"}
+        options: [保护文物的技术还不够，也想留给后代, 不知道墓在哪儿, 政府没有钱]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 方博士讲大运河, en: "Dr Fang on the Grand Canal"}
+    audio: l2.mp3
+    lines:
+      - {speaker: fang, zh: 同学们，今天我们讲中国古代最伟大的工程之一——大运河。说到中国古代的大工程，大家首先想到的可能是长城。可是，有学者说，长城是为了把人隔开，而大运河是为了把人连起来。}
+      - {speaker: fang, zh: 首先，我们要了解中国的地理。中国的大河，比如黄河和长江，大都是从西向东流的。可是在古代，经济的重心慢慢地从北方转移到了南方，而政治中心，也就是都城，却常常在北方。于是就有了一个问题：怎样把南方的粮食运到北方去呢？走陆路又慢又贵，最好的办法就是修一条南北方向的运河，把几条大河连接起来。}
+      - {speaker: fang, zh: 其实，早在春秋时期，吴国就开始挖运河了。可是，真正把南北连成一个系统的，是隋朝。公元605年，隋炀帝下令修建大运河。只用了六年时间，就修成了以洛阳为中心、北到今天北京附近、南到杭州的大运河，全长两千多公里。为了修运河，朝廷征发了几百万民工，很多人死于劳累和疾病。隋炀帝还多次坐着豪华的龙舟沿运河南下游玩，花费极大。不久以后，各地发生起义，隋朝很快就灭亡了。所以，在很多史书里，隋炀帝是一个不好的皇帝。}
+      - {speaker: fang, zh: 不过，晚唐诗人皮日休写过这样的意思：如果不是因为龙舟游玩，隋炀帝修运河的功劳几乎可以跟大禹治水相比。也就是说，大运河虽然给当时的老百姓带来了痛苦，却给后来的朝代留下了宝贵的遗产。}
+      - {speaker: fang, zh: 到了元朝，都城在今天的北京。为了不再绕道洛阳，元朝把运河取直，修成了从北京到杭州的京杭大运河，全长一千七百多公里。此后的明清两代，每年都有几百万石的粮食通过运河从南方运到北京，这叫“漕运”。运河沿岸的城市，比如扬州、苏州和杭州，也因为运河而繁荣起来。}
+      - {speaker: fang, zh: 十九世纪以后，海运和铁路发展起来，运河的作用慢慢减小了，有些河段甚至干了。2014年，中国大运河被列入《世界遗产名录》。今天，在杭州的拱宸桥一带，你还能看到运河上来来往往的船。下一次，我们来看看运河给杭州带来了什么。}
+    glosses:
+      - [伟大, wěidà, "great"]
+      - [工程, gōngchéng, "engineering project"]
+      - [隔开, gékāi, "to separate"]
+      - [地理, dìlǐ, "geography"]
+      - [黄河, Huáng Hé, "the Yellow River"]
+      - [长江, Cháng Jiāng, "the Yangtze"]
+      - [重心, zhòngxīn, "centre of gravity; focus"]
+      - [转移, zhuǎnyí, "to shift"]
+      - [粮食, liángshi, "grain; food"]
+      - [陆路, lùlù, "by land"]
+      - [连接, liánjiē, "to link"]
+      - [吴国, Wúguó, "the state of Wu"]
+      - [挖, wā, "to dig"]
+      - [系统, xìtǒng, "system"]
+      - [洛阳, Luòyáng, "Luoyang"]
+      - [征发, zhēngfā, "to conscript"]
+      - [民工, míngōng, "labourer"]
+      - [劳累, láolèi, "exhaustion"]
+      - [疾病, jíbìng, "disease"]
+      - [豪华, háohuá, "luxurious"]
+      - [龙舟, lóngzhōu, "dragon boat"]
+      - [游玩, yóuwán, "to go on pleasure trips"]
+      - [花费, huāfèi, "cost; expense"]
+      - [起义, qǐyì, "uprising"]
+      - [灭亡, mièwáng, "to fall"]
+      - [皮日休, Pí Rìxiū, "Pi Rixiu (c. 834–883), poet"]
+      - [功劳, gōngláo, "achievement"]
+      - [大禹治水, Dà Yǔ zhì shuǐ, "Yu the Great controls the floods"]
+      - [痛苦, tòngkǔ, "suffering"]
+      - [宝贵, bǎoguì, "valuable"]
+      - [绕道, ràodào, "to make a detour"]
+      - [取直, qǔzhí, "to straighten"]
+      - [京杭大运河, Jīng-Háng Dà Yùnhé, "the Beijing–Hangzhou Grand Canal"]
+      - [石, dàn, "(unit of grain, about 60 kg)"]
+      - [漕运, cáoyùn, "grain transport by water"]
+      - [沿岸, yán'àn, "along the banks"]
+      - [扬州, Yángzhōu, "Yangzhou"]
+      - [海运, hǎiyùn, "sea transport"]
+      - [河段, héduàn, "section of a river"]
+      - [列入, lièrù, "to be included in"]
+      - [世界遗产名录, Shìjiè Yíchǎn Mínglù, "World Heritage List"]
+      - [拱宸桥, Gǒngchén Qiáo, "Gongchen Bridge (Hangzhou)"]
+    pinyin_overrides: {大都是: dà dōu shì, 干了: gān le}
+    checked: [一带, 下令, 南下, 游玩, 不再, 了解, 以洛阳为中心, 全长, 减小, 南北, 后代, 晚唐, 多次, 大都, 排列, 政治, 春秋, 来往, 沿运河, 甚至, 而, 诗人, 运到, 附近, 顺序]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: 方博士说，长城和大运河有什么不同？}
+        options: [长城把人隔开，大运河把人连起来, 长城更长，大运河更短, 长城在南方，大运河在北方]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "Why was a north–south canal needed?"}
+        options: [经济重心在南方，都城却在北方, 北方的粮食太多了, 南方没有河]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 隋炀帝修运河用了几十年时间。}
+        answer: false
+      - id: l2-q4
+        type: sentence_order
+        prompt: {zh: 按照时间顺序排列。}
+        sentences: [吴国开始挖运河, 隋炀帝下令修建大运河, 元朝修成京杭大运河, 大运河被列入《世界遗产名录》]
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {en: "What does Dr Fang suggest about Emperor Yang of Sui?"}
+        options: [他给当时的人带来了痛苦，却给后代留下了宝贵的遗产, 他是中国最好的皇帝, 他没有修过运河]
+        answer: 0

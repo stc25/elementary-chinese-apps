@@ -1,0 +1,366 @@
+texts:
+  - id: r1
+    kind: essay
+    genre: "Opinion piece (评论)"
+    title: {zh: 考研降温，考公升温：年轻人在想什么？, en: "Fewer postgraduate applicants, more civil-service applicants: what are young people thinking?"}
+    source: "Written for the course; the commentator is fictional. The applicant numbers are from the Ministry of Education and the national civil service exam authority."
+    before: |
+      A signed opinion piece gives one person's view. Find the thesis first: look for 「笔者」 (the
+      writer) near the end of the second paragraph. Then find the reasons (首先, 其次), the point the
+      writer admits to the other side (诚然) and the conclusion (综上所述).
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Read the first two paragraphs. Which view does the writer lean towards? (Look for 笔者倾向于……)"}
+        options: ["Young people have become more rational.", "Young people have lost the will to work hard.",
+                  "Young people only want secure jobs."]
+        answer: 0
+    lines:
+      - {zh: 考研降温，考公升温：年轻人在想什么？, heading: true}
+      - {who: 评论员, zh: 林远}
+      - zh: 最近几年，大学毕业生的选择出现了一个明显的变化。全国硕士研究生招生考试的报名人数在2023年达到474万的最高点以后，连续两年下降，2025年只有388万。与此同时，“考公”却越来越热：国家公务员考试通过资格审查的人数连续几年超过三百万，而招录的人数不到四万。
+      - figure:
+          type: bar
+          title: 图1　全国硕士研究生招生考试报名人数
+          unit: 万人
+          x: [2021年, 2022年, 2023年, 2024年, 2025年]
+          values: [377, 457, 474, 438, 388]
+          source: 教育部
+      - zh: 对于这种变化，社会上有不同的看法。有人认为，这说明年轻人失去了奋斗的精神，只想找一个“铁饭碗”；也有人认为，这说明年轻人变得更理性了。笔者倾向于后一种看法。
+      - zh: 首先，考研降温并不等于年轻人不愿意学习了。过去，很多人把考研视为推迟就业的办法，或者认为学历越高越好。然而，随着硕士毕业生越来越多，一个硕士学位在求职中的优势已经不像以前那么明显。在这种情况下，与其花两三年时间准备一场没有把握的考试，不如先工作，等明确了自己的方向，再决定要不要读研。可见，很多人放弃考研，不是放弃学习，而是不再盲目地追求学历。
+      - zh: 其次，“考公热”也有它的道理。在经济增速放慢、一些行业不断裁员的情况下，年轻人看重工作的稳定，是很正常的选择。何况，公务员的工作本身就是为社会服务，不应该被简单地看成没有理想的表现。
+      - zh: 诚然，几百万人去争几万个岗位，难免造成人才的浪费；其中也不免有一些人并不了解公务员的工作，只是跟着别人报名。这种焦虑的心态值得关注。但是，问题的根源不在年轻人身上，而在于其他的工作还不够有吸引力。
+      - zh: 综上所述，与其指责年轻人“不努力”，不如认真想一想：怎样让更多的工作岗位既有发展的机会，又能给人安全感？只有这样，年轻人的选择才能真正多样起来。
+    checked: [林, 研, 人身, 要不, 裁, 于, 感]
+    glosses:
+      - [而, "ér", "but, whereas"]
+      - [既, "jì", "both"]
+      - [林远, "Lín Yuǎn", "Lin Yuan (a fictional commentator)"]
+      - [升温, "shēngwēn", "to heat up, to become more popular"]
+      - [降温, "jiàngwēn", "to cool down, to become less popular"]
+      - [毕业生, "bìyèshēng", "graduates"]
+      - [硕士研究生, "shuòshì yánjiūshēng", "master's student"]
+      - [研究生, "yánjiūshēng", "postgraduate student"]
+      - [招生, "zhāoshēng", "admissions"]
+      - [连续, "liánxù", "in a row"]
+      - [与此同时, "yǔ cǐ tóngshí", "at the same time"]
+      - [却, "què", "but, yet"]
+      - [公务员, "gōngwùyuán", "civil servant"]
+      - [资格审查, "zīgé shěnchá", "eligibility check"]
+      - [招录, "zhāolù", "to recruit (civil servants)"]
+      - [教育部, "Jiàoyùbù", "Ministry of Education"]
+      - [对于, "duìyú", "as for, about"]
+      - [失去, "shīqù", "to lose"]
+      - [奋斗, "fèndòu", "to strive, to work hard"]
+      - [精神, "jīngshen", "spirit"]
+      - [后一种, "hòu yì zhǒng", "the latter"]
+      - [首先, "shǒuxiān", "first"]
+      - [等于, "děngyú", "to equal, to mean"]
+      - [推迟, "tuīchí", "to postpone"]
+      - [就业, "jiùyè", "employment, getting a job"]
+      - [随着, "suízhe", "as, along with"]
+      - [优势, "yōushì", "advantage"]
+      - [把握, "bǎwò", "certainty, confidence"]
+      - [明确, "míngquè", "to make clear"]
+      - [方向, "fāngxiàng", "direction"]
+      - [读研, "dú yán", "to do a master's"]
+      - [要不要, "yào bu yào", "whether (to)"]
+      - [放弃, "fàngqì", "to give up"]
+      - [而是, "ér shì", "but rather"]
+      - [不再, "bú zài", "no longer"]
+      - [盲目, "mángmù", "blindly"]
+      - [追求, "zhuīqiú", "to pursue"]
+      - [其次, "qícì", "second"]
+      - [道理, "dàoli", "reason, sense"]
+      - [增速, "zēngsù", "growth rate"]
+      - [放慢, "fàngmàn", "to slow down"]
+      - [行业, "hángyè", "industry"]
+      - [不断, "búduàn", "continually"]
+      - [裁员, "cáiyuán", "to cut jobs"]
+      - [看重, "kànzhòng", "to value"]
+      - [稳定, "wěndìng", "stability; stable"]
+      - [选择, "xuǎnzé", "choice"]
+      - [本身, "běnshēn", "itself"]
+      - [看成, "kànchéng", "to regard as"]
+      - [理想, "lǐxiǎng", "ideals"]
+      - [表现, "biǎoxiàn", "sign, expression"]
+      - [争, "zhēng", "to compete for"]
+      - [人才, "réncái", "talent, talented people"]
+      - [浪费, "làngfèi", "waste"]
+      - [了解, "liǎojiě", "to understand"]
+      - [报名, "bàomíng", "to apply, to sign up"]
+      - [值得, "zhídé", "to deserve"]
+      - [关注, "guānzhù", "attention"]
+      - [根源, "gēnyuán", "root cause"]
+      - [身上, "shēnshang", "in (someone)"]
+      - [而在于, "ér zàiyú", "but lies in"]
+      - [吸引力, "xīyǐnlì", "attraction"]
+      - [既⋯⋯又⋯⋯, "jì … yòu …", "both … and …"]
+      - [安全感, "ānquángǎn", "sense of security"]
+      - [多样, "duōyàng", "varied, diverse"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What is the writer's thesis?"}
+        options: ["The changes show young people are making more rational choices, and society should offer better options.",
+                  "Young people should all take the civil service exam.", "Postgraduate study is a waste of time."]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {en: "The number of postgraduate exam applicants has fallen every year since 2021."}
+        answer: false
+        explanation: {en: "It rose to a peak of 4.74 million in 2023 and then fell for two years."}
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "Why, according to the writer, do many people now give up postgraduate study?"}
+        options: ["A master's no longer gives a clear advantage in the job market.", "They don't want to study any more.",
+                  "Universities have fewer places."]
+        answer: 0
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "What does the writer admit in the paragraph beginning 「诚然」?"}
+        options: ["So many people competing for so few posts wastes talent, and some apply without knowing the job.",
+                  "Young people are lazy.", "Civil service jobs are badly paid."]
+        answer: 0
+      - id: r1-q5
+        type: matching
+        prompt: {en: "Fact or opinion?"}
+        pairs:
+          - ["388万 applicants in 2025", "fact"]
+          - ["young people have become more rational", "the writer's opinion"]
+          - ["young people have lost the will to work hard", "other people's opinion"]
+      - id: r1-q6
+        type: select_word
+        prompt: {en: "「问题的根源不在年轻人身上，而在于其他的工作还不够有吸引力」 Which word introduces where the writer thinks the cause lies?"}
+        tokens: [问题的根源, 不在, 年轻人身上，, 而在于, 其他的工作, 还不够有吸引力]
+        answer: 3
+
+  - id: r2
+    kind: essay
+    genre: "Editorial (社论)"
+    title: {zh: 减负，要减到孩子心里, en: "Reducing the burden must reach children's hearts"}
+    source: "Written for the course in the style of a Chinese newspaper editorial. The 2021 'double reduction' document is real."
+    before: |
+      An editorial (社论) is unsigned and gives the newspaper's own position. Chinese editorials on
+      government policy usually support it and then discuss how to carry it out well, so read for what
+      the editorial says is still a problem and what it proposes.
+    lines:
+      - {zh: 减负，要减到孩子心里, heading: true}
+      - {who: 社论, zh: 本报}
+      - zh: 2021年7月，中共中央办公厅、国务院办公厅印发了《关于进一步减轻义务教育阶段学生作业负担和校外培训负担的意见》，也就是人们常说的“双减”。几年来，中小学生的作业明显减少，校外的学科补习机构大大减少，很多孩子晚上终于能在十点以前睡觉了。毋庸置疑，这是一项受到大多数家长欢迎的改革。
+      - zh: 然而，减负并不只是少写几页作业、少上几节补习课。不可否认，一些家长的焦虑并没有因此减少：有的家长花更高的价钱请家教，有的家长继续花大钱买学区房、为孩子择校，“鸡娃”的现象在一些城市仍然存在。在这些家长看来，只要升学考试还在，竞争就不会停止，谁家的孩子都不能“输在起跑线上”。
+      - zh: 同时也要看到，“双减”以后，很多学校开始提供课后服务，学生放学后可以留在学校做作业，参加体育和艺术活动，这在很大程度上减轻了双职工家庭的负担。不过，各地课后服务的质量差别很大，一些老师的工作时间也因此变长了。这些问题，都需要在实践中一步一步地解决。
+      - zh: 众所周知，教育的问题从来不只是学校的问题。家长的焦虑，说到底来自对未来的担心：担心孩子考不上好高中、好大学，将来找不到好工作。因此，要让减负真正落到实处，不仅要管好校外培训，更要改革评价的方式，让分数不再是衡量学生的唯一标准。
+      - zh: 从应试教育到素质教育，这种转变不可能在几年内完成。学校要提高课堂教学的质量，让学生在学校里就能学好；高校招生要更多地看学生的综合素质；社会也要为不同类型的人才提供发展的空间，让读职业学校的孩子同样有好的前途。只有这样，家长才能真正放下焦虑。
+      - zh: 减负，减的是不必要的负担，而不是对孩子的期望。我们希望，孩子们能在更轻松的环境中，培养起真正的兴趣和能力。
+    checked: [减, 务, 印, 厅, 校, 实, 落, 负, 处, 共, 项, 办公, 中央]
+    glosses:
+      - [从来不, "cónglái bù", "never"]
+      - [不再, "bú zài", "no longer"]
+      - [招生, "zhāoshēng", "admissions"]
+      - [而, "ér", "but rather"]
+      - [本报, "běn bào", "this newspaper"]
+      - [中共中央办公厅, "Zhōnggòng Zhōngyāng Bàngōngtīng", "General Office of the CPC Central Committee"]
+      - [国务院办公厅, "Guówùyuàn Bàngōngtīng", "General Office of the State Council"]
+      - [印发, "yìnfā", "to issue (a document)"]
+      - [关于, "guānyú", "on, concerning"]
+      - [进一步, "jìnyíbù", "further"]
+      - [减轻, "jiǎnqīng", "to reduce, to lighten"]
+      - [义务教育, "yìwù jiàoyù", "compulsory education"]
+      - [阶段, "jiēduàn", "stage"]
+      - [负担, "fùdān", "burden"]
+      - [校外, "xiàowài", "outside school"]
+      - [培训, "péixùn", "training, tutoring"]
+      - [意见, "yìjiàn", "guidelines, opinions"]
+      - [减少, "jiǎnshǎo", "to fall, to reduce"]
+      - [学科, "xuékē", "(school) subject"]
+      - [一项, "yí xiàng", "a (measure word for reforms)"]
+      - [改革, "gǎigé", "reform"]
+      - [减负, "jiǎnfù", "to reduce the burden"]
+      - [页, "yè", "page"]
+      - [价钱, "jiàqian", "price"]
+      - [家教, "jiājiào", "private tutor"]
+      - [现象, "xiànxiàng", "phenomenon"]
+      - [仍然, "réngrán", "still"]
+      - [看来, "kànlái", "in (someone's) view"]
+      - [起跑线, "qǐpǎoxiàn", "starting line"]
+      - [同时, "tóngshí", "at the same time"]
+      - [提供, "tígōng", "to provide"]
+      - [课后服务, "kèhòu fúwù", "after-school services"]
+      - [双职工, "shuāng zhígōng", "with both parents working"]
+      - [各地, "gèdì", "in different places"]
+      - [质量, "zhìliàng", "quality"]
+      - [差别, "chābié", "difference"]
+      - [实践, "shíjiàn", "practice"]
+      - [从来, "cónglái", "always, ever"]
+      - [说到底, "shuō dào dǐ", "in the end, fundamentally"]
+      - [担心, "dānxīn", "worry"]
+      - [未来, "wèilái", "the future"]
+      - [落到实处, "luò dào shíchù", "to be put into practice properly"]
+      - [管好, "guǎnhǎo", "to regulate properly"]
+      - [评价, "píngjià", "assessment, evaluation"]
+      - [方式, "fāngshì", "way, method"]
+      - [唯一, "wéiyī", "only"]
+      - [标准, "biāozhǔn", "standard"]
+      - [转变, "zhuǎnbiàn", "change, shift"]
+      - [完成, "wánchéng", "to complete"]
+      - [课堂, "kètáng", "classroom"]
+      - [教学, "jiàoxué", "teaching"]
+      - [高校, "gāoxiào", "universities"]
+      - [综合素质, "zōnghé sùzhì", "all-round ability"]
+      - [类型, "lèixíng", "type"]
+      - [人才, "réncái", "talent, talented people"]
+      - [空间, "kōngjiān", "room, space"]
+      - [职业学校, "zhíyè xuéxiào", "vocational school"]
+      - [前途, "qiántú", "prospects"]
+      - [放下, "fàngxià", "to put down"]
+      - [不必要, "bú bìyào", "unnecessary"]
+      - [期望, "qīwàng", "expectations"]
+      - [轻松, "qīngsōng", "relaxed"]
+      - [环境, "huánjìng", "environment"]
+      - [兴趣, "xìngqù", "interest"]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {en: "What is the editorial's position on the 'double reduction' policy?"}
+        options: ["It supports it, but says the root of the problem must also be tackled.",
+                  "It opposes it as a failure.", "It says the policy has solved the problem."]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "What does the editorial admit has NOT changed? (look after 不可否认)"}
+        options: ["Some parents are still anxious and find other ways to push their children.",
+                  "Children still have as much homework.", "Tutoring companies are as common as before."]
+        answer: 0
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Where does parents' anxiety come from, according to the third paragraph?"}
+        options: ["worry about their children's future", "too much homework", "the cost of tutoring"]
+        answer: 0
+      - id: r2-q4
+        type: sentence_order
+        prompt: {en: "Put the editorial's argument in order."}
+        sentences: ["The policy has reduced homework and tutoring.", "But some parents are still anxious.",
+                    "The anxiety comes from worry about the future.", "So the way students are assessed must change.",
+                    "Schools, universities and society all have a part to play."]
+      - id: r2-q5
+        type: select_word
+        prompt: {en: "「在这些家长看来，只要升学考试还在，竞争就不会停止」 Whose view is this?"}
+        tokens: [在, 这些家长, 看来，, 只要, 升学考试, 还在]
+        answer: 1
+
+  - id: r3
+    kind: post
+    genre: "Forum thread"
+    title: {zh: 本科毕业，先工作还是先读研？, en: "After a first degree: work first or a master's first?"}
+    source: "Written for the course in the style of a Chinese online forum; the users are fictional."
+    before: |
+      A forum thread gives several views. For each post, ask: what does this person recommend, and
+      what is their reason: experience, a figure, a principle? Is it a fact or a claim?
+    lines:
+      - {zh: 本科毕业，先工作还是先读研？, heading: true}
+      - {who: 楼主　迷茫的小鹿, zh: 我是一所普通大学的大四学生，学的是计算机。现在有两个选择：一是去杭州一家中型互联网公司工作，薪水还可以，但是听说加班很多；二是继续准备考研。家里人都希望我读研，说现在只有本科学历没有竞争力。大家怎么看？}
+      - {who: 1楼　老张说职场, zh: 说实话，我不赞成为了学历去读研。我在公司负责招聘，我们更看重能力和经验，而不是学历。何况你学的是计算机，这个行业变化很快，早两年工作积累的经验，未必比一个硕士学位的价值低。}
+      - {who: 2楼　研三在读, zh: 我的看法正好相反。我们学校硕士毕业的同学，第一份工作的薪水比本科生平均高三分之一左右，而且很多大公司的研发岗位只招硕士。与其以后后悔，不如现在多读两年。}
+      - {who: 3楼　HR小王, zh: 楼上说的情况确实存在，但是也不能一概而论。读研值不值，关键看你想走哪条路：想做研究，或者进大公司的研发部门，读研几乎是必须的；想尽快积累工作经验，就没有必要。}
+      - {who: 4楼　自由的风, zh: 为什么只有这两条路？我本科毕业后选择了灵活就业，现在自己接项目，收入不比上班少，时间也自由。别让“铁饭碗”“名校”这些偏见限制了你的思维。}
+      - {who: 5楼　小雨点, zh: 4楼说得轻松，可是灵活就业没有稳定的收入，也难以得到保障，不是每个人都适合。我觉得楼主还是要先想清楚自己想要什么，再决定走哪条路。}
+      - {who: 6楼　读研两年, zh: 补充一点：读研不只是为了找工作。我读研的两年里，跟着导师做项目，最大的收获是学会了怎么独立思考和解决问题。这种能力在工作中也很有用。}
+      - {who: 7楼　老张说职场, zh: 同意6楼。我反对的不是读研，而是为了逃避找工作而读研。如果你真的对研究有兴趣，那当然值得。}
+      - {who: 8楼　迷茫的小鹿, zh: 谢谢大家！看来没有标准答案。我打算先去这家公司实习几个月，看看自己到底适不适合这份工作，再做决定。}
+      - {who: 9楼　HR小王, zh: 楼主这个想法挺理性的。不管选哪条路，都比在家里焦虑强。加油！}
+    checked: [主, 研, 校, 适, 不适, 决, 和解, 生平, 不值, 项目]
+    glosses:
+      - [毕业, "bìyè", "to graduate"]
+      - [招, "zhāo", "to recruit"]
+      - [看来, "kànlái", "it seems"]
+      - [楼主, "lóuzhǔ", "original poster (OP)"]
+      - [迷茫, "mímáng", "confused, lost"]
+      - [普通, "pǔtōng", "ordinary"]
+      - [大四, "dàsì", "fourth-year (student)"]
+      - [计算机, "jìsuànjī", "computer science"]
+      - [中型, "zhōngxíng", "medium-sized"]
+      - [互联网, "hùliánwǎng", "internet"]
+      - [继续, "jìxù", "to continue"]
+      - [楼, "lóu", "post (in a forum thread)"]
+      - [职场, "zhíchǎng", "the workplace"]
+      - [说实话, "shuō shíhuà", "to be honest"]
+      - [看重, "kànzhòng", "to value"]
+      - [积累, "jīlěi", "to accumulate"]
+      - [未必, "wèibì", "not necessarily"]
+      - [价值, "jiàzhí", "value"]
+      - [研三, "yán sān", "third-year master's"]
+      - [在读, "zàidú", "currently studying"]
+      - [相反, "xiāngfǎn", "opposite"]
+      - [本科生, "běnkēshēng", "undergraduates"]
+      - [三分之一, "sān fēn zhī yī", "a third"]
+      - [研发, "yánfā", "R&D"]
+      - [后悔, "hòuhuǐ", "to regret"]
+      - [楼上, "lóushàng", "the post above"]
+      - [确实, "quèshí", "indeed"]
+      - [一概而论, "yígài ér lùn", "to generalise"]
+      - [值不值, "zhí bu zhí", "whether it is worth it"]
+      - [研究, "yánjiū", "research"]
+      - [部门, "bùmén", "department"]
+      - [几乎, "jīhū", "almost"]
+      - [必须, "bìxū", "necessary"]
+      - [尽快, "jǐnkuài", "as soon as possible"]
+      - [必要, "bìyào", "necessary"]
+      - [接项目, "jiē xiàngmù", "to take on projects"]
+      - [名校, "míngxiào", "top university"]
+      - [限制, "xiànzhì", "to limit"]
+      - [稳定, "wěndìng", "steady"]
+      - [保障, "bǎozhàng", "security, protection"]
+      - [适合, "shìhé", "to suit"]
+      - [补充, "bǔchōng", "to add"]
+      - [导师, "dǎoshī", "supervisor"]
+      - [收获, "shōuhuò", "gain"]
+      - [学会, "xuéhuì", "to learn (to)"]
+      - [独立, "dúlì", "independently"]
+      - [思考, "sīkǎo", "to think"]
+      - [解决, "jiějué", "to solve"]
+      - [而是, "ér shì", "but rather"]
+      - [逃避, "táobì", "to escape, to avoid"]
+      - [而, "ér", "(linking a purpose to an action)"]
+      - [兴趣, "xìngqù", "interest"]
+      - [值得, "zhídé", "to be worth it"]
+      - [答案, "dá'àn", "answer"]
+      - [打算, "dǎsuan", "to plan"]
+      - [实习, "shíxí", "to do an internship"]
+      - [决定, "juédìng", "decision"]
+      - [不管, "bùguǎn", "no matter"]
+      - [选择, "xuǎnzé", "choice"]
+      - [轻松, "qīngsōng", "easy, relaxed"]
+    exercises:
+      - id: r3-q1
+        type: matching
+        prompt: {en: "Match each user with what they recommend."}
+        pairs:
+          - [老张说职场, "work first: skills matter more than degrees"]
+          - [研三在读, "do the master's now"]
+          - [HR小王, "it depends on the path you want"]
+          - [自由的风, "consider flexible, freelance work"]
+        checked: [王, 老张, 小王]
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "What kind of support does 研三在读 give for their view?"}
+        options: ["figures from their own university (salaries, job requirements)", "a government report",
+                  "their experience as a recruiter"]
+        answer: 0
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "What does 小雨点 object to in post 4?"}
+        options: ["Flexible work has no steady income or security and doesn't suit everyone.",
+                  "Freelancers earn too little.", "Post 4 is not about computing."]
+        answer: 0
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "What does the original poster decide in the end?"}
+        options: ["to do an internship at the company first, then decide", "to take the postgraduate exam",
+                  "to become a freelancer"]
+        answer: 0
+      - id: r3-q5
+        type: select_word
+        prompt: {en: "「与其以后后悔，不如现在多读两年」 Which part is the option the writer recommends?"}
+        tokens: [与其, 以后后悔，, 不如, 现在多读两年]
+        answer: 3

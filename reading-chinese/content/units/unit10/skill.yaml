@@ -1,0 +1,119 @@
+points:
+  - title: {zh: 法律条文的结构, en: "How legal texts are structured"}
+    checked: [项, 至, 情形, 需]
+    explanation: |
+      Chinese laws, regulations and agreements are built from the same units, from the largest to the
+      smallest:
+
+      | Unit | Example | English |
+      |---|---|---|
+      | 章 | 「第二章　个人信息处理规则」 | chapter |
+      | 条 | 「第十三条」 | article |
+      | 款 | the paragraphs inside an article (not numbered) | paragraph |
+      | 项 | 「（一）」「（二）」 | item |
+
+      An article is cited from the largest unit down: 「第十三条第一款第（二）项」 = Article 13(1)(ii).
+      Inside a law, references are short: 「前款」 (the preceding paragraph), 「本条」 (this article),
+      「本法」 (this law), 「前款第二项至第七项」 (items 2 to 7 of the preceding paragraph).
+
+      Most laws follow the same order of chapters: **总则** (general provisions: purpose, scope,
+      principles), the **rules** themselves, **rights**, **supervision**, **法律责任** (penalties), and
+      **附则** (supplementary provisions: definitions, date of entry into force). If you need to know
+      what happens to someone who breaks the law, go straight to 法律责任.
+
+      Agreements are simpler: the parties (甲方, 乙方), a preamble (「经友好协商，达成如下协议」), then
+      numbered articles, usually ending with disputes (争议解决) and entry into force (生效).
+    examples:
+      - {zh: 依照本法其他有关规定，处理个人信息应当取得个人同意，但是有前款第二项至第七项规定情形的，不需取得个人同意。, en: "Where other provisions of this Law require consent for handling personal information, consent is not needed in the situations in items 2 to 7 of the preceding paragraph."}
+    exercises:
+      - id: sk-q1
+        type: sentence_order
+        prompt: {en: "Put the units in order, from the largest to the smallest."}
+        sentences: [章, 条, 款, 项]
+        checked: [章, 款, 项]
+      - id: sk-q2
+        type: multiple_choice
+        prompt: {en: "「第十三条第一款第（一）项」 How would you cite this in English?"}
+        options: ["Article 13(1)(i)", "Chapter 13, Article 1", "Article 1(13)(i)"]
+        answer: 0
+        checked: [款, 项]
+      - id: sk-q3
+        type: multiple_choice
+        prompt: {en: "You want to know when a regulation takes effect. Where do you look first?"}
+        options: ["the last article (附则)", "the first article (总则)", "the chapter on penalties"]
+        answer: 0
+        checked: [附则, 总则]
+
+  - title: {zh: 定义、条件和例外, en: "Definitions, conditions and exceptions"}
+    checked: [其, 享有, 知, 情, 权, 另, 除外]
+    explanation: |
+      Legal sentences are long because they say exactly **to what**, **when** and **with what
+      exceptions** a rule applies. Learn to spot the three signals.
+
+      **Definitions.** 「X是指⋯⋯」, 「本法所称X，是指⋯⋯」 (X, as used in this law, means …), or a long
+      description ending in 「的X」: 「敏感个人信息是一旦泄露⋯⋯容易导致⋯⋯的个人信息」. Read the
+      definition to the end: what is left out (「不包括⋯⋯」) can matter as much as what is in.
+
+      **Conditions.** A clause ending in 「的」, followed by a comma, means "where …, in cases where …":
+      「违反本法规定处理个人信息⋯⋯的，由⋯⋯责令改正」. Also 「符合下列情形之一的」 (in any of the following
+      cases), 「在⋯⋯的情形下」, 「经⋯⋯同意后方可⋯⋯」 (only after … agrees may …).
+
+      **Exceptions.** 「但是⋯⋯」 (however, except that), 「⋯⋯除外」 (except …), 「另有规定的，从其规定」
+      (where other laws provide otherwise, those provisions apply), and in Taiwan 「不在此限」 (this does
+      not apply). The exception usually comes **at the end** of the sentence, so never stop reading at
+      the first full stop.
+
+      Also watch for 「视为」 (is deemed to be): 「未按时申请的，视为放弃延期」. It turns silence or
+      inaction into a legal decision.
+    examples:
+      - {zh: 个人对其个人信息的处理享有知情权、决定权；法律、行政法规另有规定的除外。, en: "Individuals have the right to know about and decide on the handling of their personal information, except where laws or administrative regulations provide otherwise."}
+    exercises:
+      - id: sk-q4
+        type: select_word
+        prompt: {en: "Which part of the sentence is the exception?"}
+        tokens: [个人对其个人信息的处理, 享有知情权、决定权；, 法律、行政法规另有规定的除外。]
+        answer: 2
+        checked: [知情权, 决定权, 另有, 除外, 享有]
+      - id: sk-q5
+        type: multiple_choice
+        prompt: {en: "「受访者在三十日内未提出异议的，视为同意。」 What does this mean?"}
+        options: ["If the interviewee raises no objection within 30 days, they are taken to agree.", "The interviewee must agree within 30 days.", "The interviewee may not object."]
+        answer: 0
+        checked: [受访者, 异议]
+
+  - title: {zh: 谁必须、谁可以、谁不得, en: "Who must, who may, who must not"}
+    checked: [未经, 书面, 以, 名义, 对外]
+    explanation: |
+      Every article of a law or an agreement answers one question: **who** shall, may or shall not do
+      **what**? A good way to read a legal text is to turn each article into one line of a table.
+
+      | Who | Shall / may / shall not | Do what | Condition or exception |
+      |---|---|---|---|
+      | 个人信息处理者 | 应当 | 提供便捷的撤回同意的方式 | — |
+      | 个人 | 有权 | 撤回其同意 | 基于个人同意处理的 |
+      | 访问学者 | 不得 | 以学校名义签订合同 | 未经学校书面授权 |
+
+      The **who** is often far from the verb, or left out: 「收集个人信息，应当⋯⋯」 means "(whoever)
+      collects personal information shall …". In agreements, look for 甲方, 乙方, 双方 (both parties),
+      一方 (either party) and 另一方 (the other party).
+
+      Distinguish rights from duties: 「享有⋯⋯权」 and 「有权⋯⋯」 give a right; 「负有⋯⋯义务」 and
+      「应当」 impose a duty. 「由X负责」 or 「由X⋯⋯」 names who carries out an action: 「由主管部门责令改正」.
+    examples:
+      - {zh: 未经学校书面授权，访问学者不得以学校名义对外签订合同。, en: "Without the university's written authorisation, visiting scholars shall not sign contracts in the university's name."}
+    exercises:
+      - id: sk-q6
+        type: multiple_choice
+        prompt: {en: "「双方对在合作中知悉的对方未公开的信息负有保密义务。」 Who has a duty, and what is it?"}
+        options: ["both parties: to keep the other's unpublished information confidential", "one party: to publish the information", "both parties: the right to see all information"]
+        answer: 0
+        checked: [知悉, 负有, 公开]
+      - id: sk-q7
+        type: matching
+        prompt: {en: "Match the phrases with what they express."}
+        pairs:
+          - [有权, "a right"]
+          - [负有⋯⋯义务, "a duty"]
+          - [不得, "a prohibition"]
+          - [可以, "a permission"]
+        checked: [有权, 负有]

@@ -1,0 +1,25 @@
+unit: 1
+title: {zh: 好消息, en: "Good news"}
+hero: {image: unit01.jpg, alt: "In a Cambridge office, Alex laughs with delight at her laptop while Lin Xiao waves from a video call on a second screen."}
+
+can_do:
+  - {id: cd1, en: "I can introduce myself and my research in a professional setting."}
+  - {id: cd2, en: "I can understand a formal email and a short project summary."}
+  - {id: cd3, en: "I can write a short formal email reply."}
+  - {id: cd4, en: "I can use appropriate forms of address with Chinese colleagues."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 一封邮件, en: "An email"}
+  lines:
+    - {speaker: narrator, zh: 三月的一个早上，Alex正在剑桥大学的办公室里工作。她是城市规划方面的博士后，研究方向是老旧小区改造。}
+    - {speaker: narrator, zh: 她打开电脑，看到了一封新邮件。邮件是从杭州的运河大学发来的。}
+    - {speaker: narrator, zh: 邮件里说，她和运河大学一起申请的项目已经获得了资助！}
+    - {speaker: narrator, zh: 这个项目她已经准备了一年多，她高兴得站了起来。}
+    - {speaker: narrator, zh: 项目一共两年。从今年九月开始，她要在杭州工作一年。中方负责人是运河大学的陈立华教授，他在城市规划方面很有学问。}
+    - {speaker: narrator, zh: 一个小时以后，她给陈教授回复了邮件。}
+    - {speaker: narrator, zh: 下午，她想：去中国工作，最好有一个中文名字。她的姓是Morgan，所以她想姓“莫”。名字呢？她还没想好。}
+  glosses:
+    - [中方, zhōngfāng, the Chinese side (of a partnership)]
+  audio: ep.mp3

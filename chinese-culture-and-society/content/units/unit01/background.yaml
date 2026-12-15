@@ -1,0 +1,43 @@
+id: bg
+title: {zh: 中国的饮食文化, en: "Chinese food culture"}
+body: |
+  **Many cuisines, not one.** Chinese cooking is as varied as European cooking, and for similar reasons:
+  climate, crops, history and contact with neighbours. A rough line runs between the wheat-growing north,
+  where noodles, dumplings and steamed buns (「馒头」) are the staples, and the rice-growing south. The idea
+  of the "eight great cuisines" (「八大菜系」) is a twentieth-century classification and leaves out a great
+  deal: the food of Yunnan, of the north-west with its Muslim (Hui and Uyghur) traditions, or of the
+  Hakka. Within any one province, too, cooking changes from town to town.
+
+  **Fan and cai.** A traditional meal is built around a staple, 「饭」 in the narrow sense (rice, or wheat
+  in the north), with 「菜」, dishes of vegetables, meat or fish, to go with it. Dishes are shared from the
+  middle of the table rather than served on separate plates. Soup may come at the start (in the south)
+  or towards the end of the meal.
+
+  **Banquets and hospitality.** At a formal meal, the seating, the order of dishes and the toasts all
+  follow customs. The host or the most senior guest sits facing the door; a whole fish is often served
+  near the end, because 「鱼」 (yú) sounds like 「余」 (surplus). Ordering more than the guests can eat has
+  long been a sign of generosity, but attitudes are changing: since 2013 official campaigns have targeted
+  lavish banquets and food waste, and taking leftovers home (「打包」) is now normal.
+
+  **Tea.** China is the original home of tea. Tea was a medicine and a luxury before it became an
+  everyday drink under the Tang dynasty (618–907), when Lu Yu wrote 《茶经》, the first book on tea. The
+  main types are distinguished by how far the leaves are oxidised ("fermented" in Chinese usage): green
+  tea such as Longjing (「龙井」) hardly at all, oolong partly, black tea (「红茶」, literally "red tea")
+  fully. Teahouses (「茶馆」) have long been places to meet, talk and listen to storytellers; in Guangdong,
+  "morning tea" (「早茶」) with dim sum is a social occasion in its own right.
+
+  **Change.** Diets in China have changed fast over the last forty years. Meat, dairy and processed food
+  are far more common, food delivery apps are everywhere, and concern about health and food safety has
+  grown with them. Regional food also travels: Sichuan restaurants are found in every Chinese city, and
+  in many cities abroad.
+key_terms:
+  - [菜系, càixì, "regional cuisine"]
+  - [主食, zhǔshí, "staple food"]
+  - [宴席, yànxí, "banquet; feast"]
+  - [打包, dǎbāo, "to take leftovers home"]
+  - [茶馆, cháguǎn, "teahouse"]
+further_reading:
+  - "Fuchsia Dunlop, *Invitation to a Banquet: The Story of Chinese Food* (Particular Books, 2023): a history of Chinese cooking through thirty dishes."
+  - "E. N. Anderson, *The Food of China* (Yale University Press, 1988): a classic study of Chinese food from prehistory to the present."
+  - "Yuan Mei, 《随园食单》 (1792): a famous eighteenth-century recipe collection and food essay; English translation by Sean J. S. Chen, *The Way of Eating* (Berkshire, 2019)."
+reflection: {en: "Is there a dish in your own country that has a story behind its name? How would you explain it to a Chinese visitor?"}

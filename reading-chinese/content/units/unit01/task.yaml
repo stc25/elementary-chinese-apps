@@ -1,0 +1,42 @@
+tasks:
+  - id: t1
+    title: {en: "What do the banners say?"}
+    text: r3
+    task:
+      en: |
+        A colleague who doesn't read Chinese has just come back from a conference in China with photos
+        of the banners in Text 3, and asks you what they say. Write a short reply in English:
+
+        - explain what **four or five** of the banners ask people to do;
+        - say briefly how the slogans are built;
+        - explain, using the paragraph at the start of the text, why banners like these are so common.
+
+        Quote the Chinese where it helps your colleague recognise a banner.
+    length: {min: 80, max: 220}
+    rubric: summary
+    key_points:
+      - {id: k1, en: "At least four banners are explained correctly (e.g. give way to pedestrians, queue and keep order, sort rubbish, don't cheat in exams, work safely)."}
+      - {id: k2, en: "Slogans are short, usually two parallel phrases of four characters (patterns such as 共建……共享……, ……从我做起, ……人人有责)."}
+      - {id: k3, en: "Banners encourage a way of behaving or call on people to do something together."}
+      - {id: k4, en: "They are used by the government, schools, neighbourhoods and companies to promote their requirements and values, and have a long history in China."}
+      - {id: k5, en: "The last banner lists the 12 official 'core socialist values' (24 characters)."}
+    model_answer:
+      en: |
+        The banners are public slogans, the kind you see across streets, on campuses and on building sites.
+        Most ask people to behave in a particular way:
+
+        - 「文明出行，礼让行人」: travel considerately and give way to pedestrians (at a crossing).
+        - 「自觉排队，维护秩序」: queue without being told and keep order (in the underground).
+        - 「垃圾分类，从我做起」: sort your rubbish; it starts with me.
+        - 「诚信考试，公平竞争」: be honest in exams and compete fairly (on campus).
+        - 「安全生产，人人有责」: safety at work is everyone's responsibility (on a building site).
+
+        They are built as short parallel phrases, usually two four-character halves, with set patterns
+        such as 「共建……，共享……」 (build together, share together) or 「……，人人有责」. That makes them easy to
+        read from a distance and to remember.
+
+        According to the text, the government, schools, neighbourhoods and companies all use slogans to
+        promote their requirements and values, and this way of publicising things has a long history in
+        China. Some banners are part of official campaigns, such as the city's bid to become a "civilised
+        city" (「创建全国文明城市」). The last one lists the twelve "core socialist values" (富强, 民主, 文明…),
+        which you will see on many walls.

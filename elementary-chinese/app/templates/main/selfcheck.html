@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, exercise %}
+{% block title %}Unit {{ n }} self-check{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/exercises.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Self-check</span> How did you get on?</h1>
+<p class="lead">This check is for you only: there is no pass mark. Use it to decide what to look at again.</p>
+
+{% if rated %}
+<section class="unit-section" aria-labelledby="ratings-title">
+  <h2 id="ratings-title">What can you do now?</h2>
+  <form method="post" class="card ratings">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    {% for c in rated %}
+    {% set saved = progress.get(c.id) %}
+    {% set current = ((saved.score or 0) * 4) | round | int if saved else 0 %}
+    <fieldset class="rating">
+      <legend>{{ c.en }}</legend>
+      <div class="rating__options">
+        {% for value, label in ratings %}
+        <label class="choice"><input type="radio" name="rating-{{ c.id }}" value="{{ value }}" {% if value == current %}checked{% endif %}> {{ label }}</label>
+        {% endfor %}
+      </div>
+    </fieldset>
+    {% endfor %}
+    <button type="submit" class="button">Save my ratings</button>
+  </form>
+</section>
+{% endif %}
+
+{% if quiz %}
+<section class="unit-section" aria-labelledby="quiz-title">
+  <h2 id="quiz-title">Quick quiz</h2>
+  {% for ex in quiz %}{{ exercise(exercise_view(ex), n, progress) }}{% endfor %}
+</section>
+{% endif %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

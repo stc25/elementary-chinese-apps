@@ -1,0 +1,204 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 从机场到学校, en: "From the airport to the university"}
+    lines:
+      - {speaker: driver, zh: 您好！是去运河大学学术交流中心吧？行李我来帮您放。}
+      - {speaker: alex, zh: 谢谢师傅！对，去交流中心。大概要多长时间？}
+      - {speaker: driver, zh: 现在不堵车，四十分钟左右吧。您中文说得真好，是第一次来杭州吗？}
+      - {speaker: alex, zh: 不是，我前年在运河大学工作过一年，这次是回来访问的。}
+      - {speaker: driver, zh: 怪不得！那您看看，杭州是不是变化挺大的？自从您走了以后，又开了两条地铁线，从机场到市中心方便多了。}
+      - {speaker: alex, zh: 是啊，我刚才在机场就看到了。运河边好像也不一样了。}
+      - {speaker: driver, zh: 对，随着运河边的老房子一栋一栋地改造好，晚上去散步的人越来越多。不过我跟您说，房子是改造好了，老街坊还都住在那儿，这一点我觉得特别好。}
+      - {speaker: alex, zh: 我同意。我们的研究就是关于老小区改造的，最重要的就是让居民参与进来。}
+      - {speaker: driver, zh: 原来您是做这个的！那您一定要多写写我们杭州。前面就是交流中心了。车费在手机上付就行。}
+      - {speaker: alex, zh: 好的，已经付了。谢谢您，师傅，再见！}
+    glosses:
+      - [学术交流中心, xuéshù jiāoliú zhōngxīn, academic exchange centre]
+      - [师傅, shīfu, (polite address for a driver)]
+      - [堵车, dǔchē, traffic jam]
+      - [前年, qiánnián, the year before last]
+      - [怪不得, guàibude, no wonder]
+      - [地铁线, dìtiě xiàn, metro line]
+      - [栋, dòng, (measure word for buildings)]
+      - [街坊, jiēfang, neighbours]
+      - [原来, yuánlái, so (it turns out)]
+      - [车费, chēfèi, fare]
+      - [付, fù, to pay]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "How long will the journey take?"}
+        options: [四十分钟左右, 两个小时, 十分钟]
+        answer: 0
+        units: [6]
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "Why does the driver say 怪不得 (no wonder)?"}
+        options: [Alex以前在杭州工作过一年, Alex是第一次来杭州, Alex有很多行李]
+        answer: 0
+        units: [3, 6]
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "What has changed since Alex left?"}
+        options: [开了两条新的地铁线, 机场搬走了, 运河边的老房子都没有了]
+        answer: 0
+        units: [6]
+        grammar: [四30]
+      - id: l1-q4
+        type: multiple_choice
+        prompt: {en: "What does the driver particularly like about the canal-side renovation?"}
+        options: [老街坊还住在那儿, 房子变得更贵了, 来了很多游客]
+        answer: 0
+        units: [7, 11]
+        grammar: [五09]
+      - id: l1-q5
+        type: true_false
+        statement: {zh: Alex下车的时候给了师傅现金。}
+        answer: false
+        units: [4, 6]
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 访问周大爷, en: "Visiting Mr Zhou"}
+    lines:
+      - {speaker: zhou, zh: 莫老师！你总算回来了！快进来坐。还带什么东西，太客气了。}
+      - {speaker: alex, zh: 周大爷，一点儿小意思，是从英国带来的茶。您身体怎么样？}
+      - {speaker: zhou, zh: 好多了！去年冬天我感冒了一场，差点儿住院。现在有了电梯，我每天都下楼去公园走走，医生说我的身体比以前好多了。}
+      - {speaker: alex, zh: 太好了！大妈呢？她以前一个月都下不了几次楼。}
+      - {speaker: zhou, zh: 她啊，现在天天出去跟老姐妹们跳舞，比我还忙！以前爬五楼，她不得不在家里待着；现在，她再也不说自己老了。}
+      - {speaker: alex, zh: 那电梯的费用，大家都满意吗？}
+      - {speaker: zhou, zh: 说实话，刚开始的时候意见不少，一楼的马师傅还担心挡他家的阳光。后来大家开了好几次会，方工改了方案，问题总算解决了。每个月交的钱也不多，我们五楼一个月五十块。}
+      - {speaker: alex, zh: 您觉得议事会对大家有帮助吗？}
+      - {speaker: zhou, zh: 当然有！以前开会，一个人说，大家听。现在不一样了，年轻人在微信群里说，我们老人在会上说，何主任都一条一条地记下来。连租房的小杨都来开过会！}
+      - {speaker: alex, zh: 这些话太有用了。周大爷，我能把您说的写进我们的报告里吗？}
+      - {speaker: zhou, zh: 写吧写吧！不过别写我的名字，就写“一位老居民”。来，先吃饭，菜都快凉了！}
+    glosses:
+      - [小意思, xiǎo yìsi, a small token (of thanks)]
+      - [感冒, gǎnmào, to catch a cold]
+      - [下楼, xià lóu, to go downstairs]
+      - [住院, zhùyuàn, to be admitted to hospital]
+      - [大妈, dàmā, (here) your wife]
+      - [老姐妹, lǎo jiěmèi, old (female) friends]
+      - [跳舞, tiàowǔ, to dance]
+      - [待, dāi, to stay]
+      - [说实话, shuō shíhuà, to be honest]
+      - [挡, dǎng, to block]
+      - [阳光, yángguāng, sunlight]
+      - [方案, fāng'àn, "plan, design"]
+      - [凉, liáng, cold]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "What did Alex bring Mr Zhou?"}
+        options: [英国的茶, 水果, 一本书]
+        answer: 0
+        units: [8]
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "What happened to Mr Zhou last winter?"}
+        options: [感冒了，差点儿住院, 住了一个月的院, 去了好几次医院]
+        answer: 0
+        units: [9]
+        grammar: [五08]
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "How has Mr Zhou's wife changed since the lift was installed?"}
+        options: [天天出去跳舞，再也不说自己老了, 还是不太下楼, 每天去公园走路]
+        answer: 0
+        units: [7, 15]
+        grammar: [五57, 四64]
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {en: "How was the problem with Master Ma solved?"}
+        options: [开了几次会，方工改了方案, 马师傅搬家了, 电梯不装了]
+        answer: 0
+        units: [10, 13]
+      - id: l2-q5
+        type: true_false
+        statement: {zh: 住在五楼的周大爷每个月要交五十块钱电梯费。}
+        answer: true
+        units: [10, 6]
+      - id: l2-q6
+        type: multiple_choice
+        prompt: {en: "How have the residents' meetings changed, according to Mr Zhou?"}
+        options: [大家都能说话，连租房的人也来开会, 只有老人去开会, 现在都不开会了]
+        answer: 0
+        units: [10, 12]
+        grammar: [四66]
+
+  - id: l3
+    kind: dialogue
+    title: {zh: 在住建局开会, en: "A meeting at the Housing Bureau"}
+    lines:
+      - {speaker: zheng, zh: 欢迎莫老师再次来我们区。今天请大家来，主要是想听听试点一年来的情况，再讨论一下下半年的工作。莫老师，您先说说吧。}
+      - {speaker: alex, zh: 好的，谢谢郑局长。依据我们这个月的回访，试点主要有两个变化。第一，参加议事会的居民从22%增加到了41%；第二，租房居民的参与明显提高了。之所以有这些变化，是因为会议时间更灵活，信息也更公开了。}
+      - {speaker: fang, zh: 我补充一点。从设计的角度来看，居民提的意见非常有用。比如3号楼的电梯，我们本来的方案会挡住一楼的阳光，是居民在会上提出来，我们才改了位置。}
+      - {speaker: zheng, zh: 很好。下半年我们打算把这个做法推广到另外两个小区。陈教授，您看怎么样？}
+      - {speaker: chen, zh: 我们很支持。不过那两个小区的情况跟运北不一样，年轻的租户比较多，老人比较少。运北的经验未必都适合。我建议先做一个小规模的调查。}
+      - {speaker: alex, zh: 我同意陈教授的看法。除非我们先了解那两个小区居民的需要，否则很难知道哪些做法有效。我们可以用三个月的时间，做问卷和访谈，九月以前把建议交给区里。}
+      - {speaker: zheng, zh: 三个月，时间有点儿紧啊。说不定可以跟街道办合作，让他们帮忙发问卷。}
+      - {speaker: fang, zh: 这个办法好，街道办对居民比较熟悉。}
+      - {speaker: zheng, zh: 那就这样吧。调查由运河大学负责，街道办配合。莫老师，您回英国以后，也请继续给我们提建议。}
+      - {speaker: alex, zh: 一定。谢谢郑局长给我们这个机会。}
+    glosses:
+      - [灵活, línghuó, flexible]
+      - [位置, wèizhi, position]
+      - [补充, bǔchōng, to add]
+      - [设计, shèjì, design]
+      - [角度, jiǎodù, "angle, point of view"]
+      - [挡住, dǎngzhù, to block]
+      - [阳光, yángguāng, sunlight]
+      - [推广, tuīguǎng, to roll out]
+      - [租户, zūhù, tenant]
+      - [规模, guīmó, scale]
+      - [了解, liǎojiě, to find out]
+      - [有效, yǒuxiào, effective]
+      - [紧, jǐn, tight]
+      - [街道办, jiēdàobàn, sub-district office]
+      - [熟悉, shúxī, familiar with]
+      - [配合, pèihé, "to cooperate, to assist"]
+    audio: l3.mp3
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {en: "What does Director Zheng want to discuss?"}
+        options: [试点的情况和下半年的工作, 莫老师的论文, 电梯的费用]
+        answer: 0
+        units: [13]
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {en: "According to Alex, why has participation increased?"}
+        options: [会议时间更灵活，信息更公开, 居民开会能拿钱, 政府要求大家参加]
+        answer: 0
+        units: [12, 10]
+        grammar: [五13]
+      - id: l3-q3
+        type: multiple_choice
+        prompt: {en: "What example does Engineer Fang give?"}
+        options: [居民在会上提出来以后，电梯改了位置, 居民不想装电梯, 电梯的费用少了]
+        answer: 0
+        units: [10, 13]
+        grammar: [五26]
+      - id: l3-q4
+        type: multiple_choice
+        prompt: {en: "Why is Prof. Chen cautious about the two other estates?"}
+        options: [那里年轻租户多，老人少, 那里的居民不愿意参与, 区里没有钱]
+        answer: 0
+        units: [13, 7]
+        grammar: [四10]
+      - id: l3-q5
+        type: true_false
+        statement: {zh: Alex认为不先做调查也可以直接推广运北的做法。}
+        answer: false
+        units: [14, 12]
+        grammar: [五49]
+      - id: l3-q6
+        type: multiple_choice
+        prompt: {en: "What is finally decided?"}
+        options: [运河大学负责调查，街道办配合, 街道办负责调查, 先不做调查]
+        answer: 0
+        units: [13, 5]
+        grammar: [五11, 四27]

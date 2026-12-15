@@ -1,0 +1,19 @@
+tasks:
+  - id: w1
+    title: {en: "WeChat Moments post: first impressions of Hangzhou"}
+    situation: {en: "You have been in Hangzhou for about a month and have just spent the National Day holiday exploring the city. Friends and colleagues in China and at home follow your WeChat Moments (朋友圈)."}
+    task:
+      en: >-
+        Write a WeChat Moments post about your first impressions of Hangzhou. Describe how you get around
+        and compare at least two ways of travelling, describe a place you visited and how it has changed,
+        and say how Hangzhou compares with your own city. Use at least one number or trend.
+      zh: 发一条朋友圈，谈谈你对杭州的第一印象：你平时怎么出行（比较至少两种交通方式），介绍一个你去过的地方和它的变化，再把杭州跟你自己的城市比一比。至少用一个数字或者说一说一个趋势。
+    length: {min: 100, max: 180}
+    rubric: email
+    target_language: [随着, 自……以来, 越来越, 倍 / 分之, 数词+来+量词, 只有……才……]
+    model_answer:
+      zh: |-
+        来杭州一个月了，我越来越喜欢这座城市！
+        我平时坐地铁上班，二十来分钟就到，从来不堵车。周末我喜欢骑共享单车，又方便又便宜。
+        国庆节，林晓带我去了运河边的拱宸桥。这座桥是明朝建造的，以前四周都是码头。林晓说，他小时候运河的水又黑又臭，如今两边都是公园和步行道，变化真大！
+        跟剑桥相比，杭州大多了，人口是剑桥的八十多倍。不过，只有沿着运河慢慢走，才能感觉到这座城市古老的一面。

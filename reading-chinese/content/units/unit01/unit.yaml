@@ -1,0 +1,34 @@
+unit: 1
+title: {zh: 公共文字, en: "Public texts: signs, notices and slogans"}
+hero:
+  image: unit01.jpg
+  alt: "A street in a Chinese city: a red banner hangs across the gate of a residential compound, with signs and a noticeboard by a building entrance; an older man walks past and a young woman cycles by."
+
+can_do:
+  - {id: cd1, en: "I can understand common signs, instructions and prohibitions in public places."}
+  - {id: cd2, en: "I can scan a notice for the key facts: what happens, when, where and what to do."}
+  - {id: cd3, en: "I can understand what a slogan banner asks people to do and recognise how slogans are built."}
+  - {id: cd4, en: "I can use common radicals to guess what a character is about."}
+
+intro:
+  id: in
+  genre: "Signs, notices and slogan banners"
+  theme: "Daily life in a Chinese city and on campus"
+  skill: "Recognising set formulas; scanning a notice for what matters to you"
+  overview: |
+    The first Chinese you read in China is not a book but the city itself: signs on doors, notices on
+    noticeboards and in lifts, and the red banners (横幅) with slogans (标语) that hang across streets,
+    campus gates and building sites.
+
+    Public texts are short, but they are written in a register of their own. They leave out everything
+    that is not needed, use set formulas such as 「请勿」 and 「禁止」, and borrow words from the formal
+    written language (书面语), such as 「勿」 (do not) and 「须」 (must). Once you know the formulas, you can
+    read most signs at a glance.
+
+    In this unit you learn the formulas of signs and notices, how to scan a notice for the few facts that
+    matter to you, and how slogans are built. You will also meet twenty radicals that help you guess what
+    an unknown character is about.
+  questions:
+    - {en: "What words do signs use to tell people what they must or must not do?"}
+    - {en: "Where in a notice do you find what happens, when, and what you have to do?"}
+    - {en: "Why do slogans so often come in pairs of four-character phrases?"}

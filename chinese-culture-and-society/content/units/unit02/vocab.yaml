@@ -1,0 +1,289 @@
+sets:
+  - id: v1
+    title: {zh: 家里的人, en: "Family members and generations"}
+    words:
+      - word: 祖父
+        pinyin: zǔfù
+        pos: n.
+        en: "grandfather (father's father; formal)"
+        example: {zh: 我的祖父是医生，他一辈子都在农村看病。, en: "My grandfather was a doctor. He spent his whole life treating patients in the countryside."}
+      - word: 祖母
+        pinyin: zǔmǔ
+        pos: n.
+        en: "grandmother (father's mother; formal)"
+        example: {zh: 祖母今年九十岁了，身体还很好。, en: "My grandmother is ninety this year, and she is still in good health."}
+      - word: 孙子
+        pinyin: sūnzi
+        pos: n.
+        en: "grandson (son's son)"
+        example: {zh: 王奶奶每天都去学校接孙子。, en: "Grandma Wang picks up her grandson from school every afternoon."}
+      - word: 孙女
+        pinyin: sūnnǚ
+        pos: n.
+        en: "granddaughter (son's daughter)"
+        example: {zh: 他的孙女在英国读书，每个星期给他打电话。, en: "His granddaughter studies in Britain and phones him every week."}
+      - word: 儿女
+        pinyin: érnǚ
+        pos: n.
+        en: "sons and daughters; children"
+        example: {zh: 很多老人的儿女都在大城市工作。, en: "Many older people's children work in big cities."}
+      - word: 长辈
+        pinyin: zhǎngbèi
+        pos: n.
+        en: "elder; member of an older generation"
+        example: {zh: 过年的时候，要先去看望长辈。, en: "At New Year, you first give New Year greetings to your elders."}
+      - word: 辈
+        pinyin: bèi
+        pos: n.
+        en: generation
+        example: {zh: 我们家四辈人住在一起。, en: "Four generations of our family live together."}
+      - word: 一辈子
+        pinyin: yíbèizi
+        pos: n.
+        en: "all one's life; a lifetime"
+        example: {zh: 他一辈子没离开过这个小城。, en: "He never left this small town in his whole life."}
+      - word: 亲属
+        pinyin: qīnshǔ
+        pos: n.
+        en: "relatives; family members (formal)"
+        example: {zh: 医院只让病人的亲属进去看望。, en: "The hospital only lets the patient's relatives in to visit."}
+      - word: 夫妻
+        pinyin: fūqī
+        pos: n.
+        en: "husband and wife; married couple"
+        example: {zh: 这对夫妻结婚三十年了，从来没吵过架。, en: "This couple have been married thirty years and have never quarrelled."}
+      - word: 邻居
+        pinyin: línjū
+        pos: n.
+        en: neighbour
+        example: {zh: 以前住在老房子里，邻居们每天都见面。, en: "When we lived in the hutong, the neighbours saw each other every day."}
+      - word: 年龄
+        pinyin: niánlíng
+        pos: n.
+        en: age
+        example: {zh: 在中国，第一次见面就问年龄的人不少。, en: "In China, asking someone's age is not necessarily impolite."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[长辈, elder], [孙女, granddaughter], [邻居, neighbour], [一辈子, "a lifetime"], [夫妻, "married couple"]]
+
+  - id: v2
+    title: {zh: 恋爱和婚姻, en: "Love and marriage"}
+    words:
+      - word: 恋爱
+        pinyin: liàn'ài
+        pos: v./n.
+        en: "to be in love; (romantic) love"
+        example: {zh: 他们在大学里谈恋爱，工作以后就结婚了。, en: "They went out together at university and married after graduating."}
+      - word: 约会
+        pinyin: yuēhuì
+        pos: v./n.
+        en: "to go on a date; date; appointment"
+        example: {zh: 第一次约会，他们去西湖边喝茶。, en: "On their first date they went for tea by West Lake."}
+      - word: 婚姻
+        pinyin: hūnyīn
+        pos: n.
+        en: marriage
+        example: {zh: 她觉得婚姻不是人生的全部。, en: "She feels that marriage isn't everything in life."}
+      - word: 婚礼
+        pinyin: hūnlǐ
+        pos: n.
+        en: "wedding (ceremony)"
+        example: {zh: 现在年轻人的婚礼一般都很简单。, en: "Many young people's weddings are very simple now."}
+      - word: 新郎
+        pinyin: xīnláng
+        pos: n.
+        en: bridegroom
+        example: {zh: 新郎穿了一件红衣服。, en: "The groom wore a red Chinese-style jacket."}
+      - word: 新娘
+        pinyin: xīnniáng
+        pos: n.
+        en: bride
+        example: {zh: 新娘笑得特别开心。, en: "The bride was smiling happily."}
+      - word: 生育
+        pinyin: shēngyù
+        pos: v.
+        en: "to give birth; to have children"
+        example: {zh: 跟以前相比，现在的年轻人生的孩子少多了。, en: "Compared with the past, young people now have far fewer children."}
+      - word: 期望
+        pinyin: qīwàng
+        pos: n./v.
+        en: "expectation; hope; to expect"
+        example: {zh: 父母对孩子的期望太高，孩子的压力就会很大。, en: "If parents' expectations are too high, children come under a lot of pressure."}
+      - word: 面子
+        pinyin: miànzi
+        pos: n.
+        en: "face; reputation; prestige"
+        example: {zh: 有的父母觉得孩子不结婚，自己没面子。, en: "Some parents feel they lose face if their child doesn't marry."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[新娘, bride], [婚姻, marriage], [期望, expectation], [面子, "face; reputation"], [约会, "to go on a date"]]
+
+  - id: v3
+    title: {zh: 家里的关系, en: "Family relationships"}
+    words:
+      - word: 相处
+        pinyin: xiāngchǔ
+        pos: v.
+        en: "to get along (with each other)"
+        example: {zh: 她跟邻居们相处得很好。, en: "She gets on well with her mother-in-law."}
+      - word: 沟通
+        pinyin: gōutōng
+        pos: v.
+        en: "to communicate"
+        example: {zh: 有问题的时候，家里人要多沟通。, en: "When there are problems, family members should talk to each other more."}
+      - word: 矛盾
+        pinyin: máodùn
+        pos: n./adj.
+        en: "conflict; contradiction; conflicted"
+        example: {zh: 两代人住在一起，常常会有一些矛盾。, en: "When two generations live together, some conflicts are hard to avoid."}
+      - word: 抱怨
+        pinyin: bàoyuàn
+        pos: v.
+        en: "to complain"
+        example: {zh: 他常常抱怨工作太忙，没时间回家。, en: "He often complains that work is too busy and he has no time to go home."}
+      - word: 心疼
+        pinyin: xīnténg
+        pos: v.
+        en: "to feel for (someone); to love dearly; to hate to waste"
+        example: {zh: 看到儿子每天工作到半夜，妈妈很心疼。, en: "Seeing her son work until midnight every day, his mother feels for him."}
+      - word: 尊敬
+        pinyin: zūnjìng
+        pos: v.
+        en: "to respect; to honour"
+        example: {zh: 中国人从小就学习尊敬老人。, en: "Chinese people learn to respect older people from childhood."}
+      - word: 孝顺
+        pinyin: xiàoshùn
+        pos: adj./v.
+        en: "dutiful to one's parents; filial"
+        example: {zh: 他很孝顺，每个周末都回家看父母。, en: "He is a good son: he goes home to see his parents every weekend."}
+      - word: 舍不得
+        pinyin: shěbude
+        pos: v.
+        en: "to hate to part with; to be reluctant to (spend, leave)"
+        example: {zh: 奶奶舍不得离开住了五十年的老房子。, en: "Grandma can't bear to leave the old house she has lived in for fifty years."}
+      - word: 依靠
+        pinyin: yīkào
+        pos: v./n.
+        en: "to rely on; support"
+        example: {zh: 以前，老人主要依靠儿女养老。, en: "In the past, older people relied mainly on their children in old age."}
+      - word: 负担
+        pinyin: fùdān
+        pos: n.
+        en: "burden; load"
+        example: {zh: 她不想成为孩子的负担。, en: "She doesn't want to become a burden on her children."}
+      - word: 承担
+        pinyin: chéngdān
+        pos: v.
+        en: "to bear; to take on (responsibility, costs)"
+        example: {zh: 照顾老人的责任不应该只由女儿承担。, en: "The responsibility of caring for the old shouldn't fall on daughters alone."}
+      - word: 家务
+        pinyin: jiāwù
+        pos: n.
+        en: housework
+        example: {zh: 他们夫妻两个人一起做家务。, en: "The couple share the housework."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[沟通, "to communicate"], [抱怨, "to complain"], [负担, burden], [孝顺, "dutiful to one's parents"], [相处, "to get along"]]
+
+  - id: v4
+    title: {zh: 变化和回忆, en: "Change and memory"}
+    words:
+      - word: 随着
+        pinyin: suízhe
+        pos: prep.
+        en: "along with; as (something changes)"
+        example: {zh: 随着年龄越来越大，他越来越怀念童年。, en: "As he grows older, he misses his childhood more and more."}
+      - word: 渐渐
+        pinyin: jiànjiàn
+        pos: adv.
+        en: "gradually; little by little"
+        example: {zh: 来杭州以后，奶奶渐渐习惯了城市生活。, en: "After coming to Hangzhou, Grandma gradually got used to city life."}
+      - word: 逐渐
+        pinyin: zhújiàn
+        pos: adv.
+        en: "gradually; step by step (more formal)"
+        example: {zh: 中国的家庭逐渐变小了。, en: "Chinese families have gradually become smaller."}
+      - word: 尽管
+        pinyin: jǐnguǎn
+        pos: conj.
+        en: "although; even though"
+        example: {zh: 尽管工作很忙，他每天还是给母亲打电话。, en: "Even though he is busy at work, he still phones his mother every day."}
+      - word: 童年
+        pinyin: tóngnián
+        pos: n.
+        en: childhood
+        example: {zh: 我的童年是在祖母家过的。, en: "I spent my childhood at my grandmother's home."}
+      - word: 怀念
+        pinyin: huáiniàn
+        pos: v.
+        en: "to miss; to think fondly of (the past, someone far away or dead)"
+        example: {zh: 他常常怀念以前住在老房子里的日子。, en: "He often thinks fondly of the days when he lived in the hutong."}
+      - word: 看望
+        pinyin: kànwàng
+        pos: v.
+        en: "to visit (someone, especially the old or sick)"
+        example: {zh: 春节的时候，我们去看望了爷爷奶奶。, en: "At Spring Festival we went to visit Grandpa and Grandma."}
+      - word: 养老
+        pinyin: yǎnglǎo
+        pos: v.
+        en: "to provide for the old; to live in retirement"
+        example: {zh: 现在，养老成了很多家庭关心的问题。, en: "Care in old age has now become a concern for many families."}
+      - word: 长寿
+        pinyin: chángshòu
+        pos: adj.
+        en: "long-lived; long life"
+        example: {zh: 这个村子里有很多长寿的老人。, en: "Many people in this village live to a great age."}
+      - word: 孤独
+        pinyin: gūdú
+        pos: adj.
+        en: "lonely; alone"
+        example: {zh: 儿女都不在身边，老人常常觉得孤独。, en: "With their children far away, older people can't help feeling lonely."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[童年, childhood], [孤独, lonely], [看望, "to visit (the old or sick)"], [怀念, "to think fondly of"], [逐渐, gradually]]
+
+recognition:
+  - {word: 四世同堂, pinyin: sì shì tóng táng, en: "four generations under one roof", text: r1}
+  - {word: 宗族, pinyin: zōngzú, en: "clan; lineage", text: r1}
+  - {word: 祠堂, pinyin: cítáng, en: "ancestral hall", text: r1}
+  - {word: 族谱, pinyin: zúpǔ, en: "genealogy; family tree", text: r1}
+  - {word: 传宗接代, pinyin: chuán zōng jiē dài, en: "to carry on the family line", text: r1}
+  - {word: 光宗耀祖, pinyin: guāng zōng yào zǔ, en: "to bring honour to one's ancestors", text: r1}
+  - {word: 孝道, pinyin: xiàodào, en: "filial piety", text: r1}
+  - {word: 家族, pinyin: jiāzú, en: "clan; extended family", text: r1}
+  - {word: 计划生育, pinyin: jìhuà shēngyù, en: "family planning (birth control policy)", text: r1}
+  - {word: 独生子女, pinyin: dúshēng zǐnǚ, en: "only child", text: r1}
+  - {word: 核心家庭, pinyin: héxīn jiātíng, en: "nuclear family", text: r1}
+  - {word: 老龄化, pinyin: lǎolínghuà, en: "ageing (of a population)", text: r1}
+  - {word: 出生率, pinyin: chūshēnglǜ, en: "birth rate", text: r1}
+  - {word: 三孩政策, pinyin: sān hái zhèngcè, en: "three-child policy", text: r1}
+  - {word: 亲戚, pinyin: qīnqi, en: "relative", text: r1}
+  - {word: 相亲, pinyin: xiāngqīn, en: "to go on an arranged blind date", text: r2}
+  - {word: 嫁妆, pinyin: jiàzhuang, en: "dowry", text: r2}
+  - {word: 门当户对, pinyin: mén dāng hù duì, en: "(of families) well matched in social status", text: r2}
+  - {word: 单身, pinyin: dānshēn, en: "single; unmarried", text: r2}
+  - {word: 彩礼, pinyin: cǎilǐ, en: "betrothal gifts; bride price", text: r2}
+  - {word: 女婿, pinyin: nǚxu, en: "son-in-law", text: r2}
+  - {word: 催婚, pinyin: cuīhūn, en: "to pressure someone to marry", text: r3}
+  - {word: 养儿防老, pinyin: yǎng ér fáng lǎo, en: "to raise children as security for old age", text: r3}
+  - {word: 代沟, pinyin: dàigōu, en: "generation gap", text: r3}
+  - {word: 剩女, pinyin: shèngnǚ, en: "'leftover woman' (unmarried woman over a certain age; derogatory)", text: r3}
+  - {word: 丁克, pinyin: dīngkè, en: "DINK (dual income, no kids)", text: r3}
+  - {word: 媳妇, pinyin: xífu, en: "daughter-in-law; wife", text: x1}
+  - {word: 公婆, pinyin: gōngpó, en: "husband's parents", text: x1}
+  - {word: 保姆, pinyin: bǎomǔ, en: "nanny; domestic helper", text: x1}
+  - {word: 空巢老人, pinyin: kōngcháo lǎorén, en: "'empty-nest' elderly (whose children live elsewhere)", text: x1}
+  - {word: 天伦之乐, pinyin: tiānlún zhī lè, en: "the joy of family life", text: x1}
+  - {word: 晚婚, pinyin: wǎnhūn, en: "to marry late", text: l1}
+  - {word: 啃老, pinyin: kěnlǎo, en: "to live off one's parents", text: l1}
+  - {word: 养老院, pinyin: yǎnglǎoyuàn, en: "care home; old people's home", text: l2}
+  - {word: 赡养, pinyin: shànyǎng, en: "to support (one's parents)", text: l2}
+  - {word: 抚养, pinyin: fǔyǎng, en: "to bring up (a child)", text: l2}

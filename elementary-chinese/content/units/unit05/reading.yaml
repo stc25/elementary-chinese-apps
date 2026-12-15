@@ -1,0 +1,106 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 组会议程, en: "Group meeting agenda"}
+    lines:
+      - zh: “老旧小区改造中的居民参与”课题组　第一次组会议程
+      - zh: 时间：9月28日（星期一）上午8:30—10:30
+      - zh: 地点：城市规划学院三楼会议室
+      - zh: 出席：陈立华教授、莫安博士、林晓、小王、小张
+      - zh: 一、陈教授介绍项目的目标和计划（8:30—9:00）
+      - zh: 二、莫安博士介绍英国的相关研究（9:00—9:20）
+      - zh: 三、讨论调研方案：问卷调查和采访居民（9:20—10:00）
+      - zh: 四、确定分工和截止日期（10:00—10:20）
+      - zh: 五、其他事项（10:20—10:30）
+      - zh: 请大家会前看一下调研方案（见附件），做好充分准备。会议纪要由小张负责。
+    glosses:
+      - [老旧小区, lǎojiù xiǎoqū, older residential estate]
+      - [改造, gǎizào, renewal; to transform]
+      - [参与, cānyù, participation; to take part]
+      - [议程, yìchéng, agenda]
+      - [城市规划, chéngshì guīhuà, urban planning]
+      - [会议室, huìyìshì, meeting room]
+      - [相关, xiāngguān, related]
+      - [事项, shìxiàng, matters; items]
+      - [附件, fùjiàn, attachment]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "How long is the meeting planned to last?"}
+        options: [两个小时, 一个半小时, 三个小时]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 莫安博士会介绍英国的相关研究。}
+        answer: true
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "What should everyone read before the meeting?"}
+        options: [调研方案, 会议纪要, 英国的研究]
+        answer: 0
+      - id: r1-q4
+        type: true_false
+        statement: {zh: 会议纪要由林晓来写。}
+        answer: false
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "What comes just before the division of labour on the agenda?"}
+        options: [讨论调研方案, 介绍项目的目标, 其他事项]
+        answer: 0
+
+  - id: r2
+    kind: notice
+    title: {zh: 会议纪要, en: "Minutes of the meeting"}
+    lines:
+      - zh: 课题组第一次组会　会议纪要
+      - zh: 时间：9月28日上午8:30—10:45　地点：学院三楼会议室
+      - zh: 出席人：陈立华、莫安、林晓、小王、小张　记录人：小张
+      - zh: 一、陈教授介绍了项目的目标和计划。项目周期为一年，分为三个阶段：调研、分析数据、写报告。
+      - zh: 二、莫安博士介绍了英国老旧小区改造中居民参与的几个例子。
+      - zh: 三、讨论调研方案。莫安博士建议先采访十位左右的居民，再设计问卷，这样问卷的问题会更有针对性。大家一致赞成。
+      - zh: 四、分工：
+      - zh: 1. 联系社区并安排小区考察：陈教授负责，10月9日以前落实考察时间。
+      - zh: 2. 采访居民：莫安负责，林晓协助，10月20日以前完成。
+      - zh: 3. 问卷设计：林晓、小王负责，10月31日以前交初稿。
+      - zh: 4. 数据统计：小张负责。
+      - zh: 五、其他：组会由下周起改为每周二上午九点。请大家在组会上汇报一周的工作进度。
+    glosses:
+      - [老旧小区, lǎojiù xiǎoqū, older residential estate]
+      - [改造, gǎizào, renewal; to transform]
+      - [参与, cānyù, participation; to take part]
+      - [出席人, chūxírén, those present]
+      - [记录人, jìlùrén, minute-taker]
+      - [为, wéi, to be (formal)]
+      - [有针对性, yǒu zhēnduìxìng, targeted; to the point]
+      - [社区, shèqū, (local) community]
+      - [协助, xiézhù, to assist]
+      - [初稿, chūgǎo, first draft]
+      - [起, qǐ, from (a time) on]
+      - [改为, gǎiwéi, to change to]
+    pinyin_overrides: {为一年: wéi yì nián}
+    exercises:
+      - id: r2-q1
+        type: true_false
+        statement: {zh: 会议比原来的计划晚结束了一刻钟。}
+        answer: true
+        explanation: {en: "The agenda said 10:30; the minutes say the meeting ended at 10:45."}
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "What did Dr Mo suggest?"}
+        options: [先采访居民，再设计问卷, 先设计问卷，再采访居民, 不用设计问卷]
+        answer: 0
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Who will help Alex with the interviews?"}
+        options: [林晓, 小王, 小张]
+        answer: 0
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "When is the first draft of the questionnaire due?"}
+        options: [10月31日以前, 10月20日以前, 10月9日以前]
+        answer: 0
+      - id: r2-q5
+        type: true_false
+        statement: {zh: 从下个星期开始，组会还是每个星期一上午开。}
+        answer: false
+        explanation: {en: "Point 5: from next week the meeting moves to Tuesdays at nine."}

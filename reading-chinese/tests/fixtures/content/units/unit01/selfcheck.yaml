@@ -1,0 +1,7 @@
+ratings: [cd1, cd2, cd3]
+quiz:
+  - id: s-q1
+    type: multiple_choice
+    prompt: {en: "What does 请勿吸烟 mean?"}
+    options: ["Please do not smoke", "Smoking area", "Please smoke here"]
+    answer: 0

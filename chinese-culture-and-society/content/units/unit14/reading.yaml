@@ -1,0 +1,311 @@
+texts:
+  - id: r1
+    kind: article
+    title: {zh: 中国的国家机构是怎样组成的？, en: "How is the Chinese state organised?"}
+    lines:
+      - zh: 在英国，说到政治，人们首先想到的是议会、首相和各个政党的选举。中国的政治体制跟英国很不一样。了解中国的国家机构，最好从1982年的宪法开始。这部宪法后来修改过五次，最近一次是在2018年。宪法规定，中国是“工人阶级领导的、以工农联盟为基础的人民民主专政的社会主义国家”，中国共产党的领导是“中国特色社会主义最本质的特征”。
+      - zh: 宪法规定，最高国家权力机关是全国人民代表大会，简称“全国人大”或者“人大”。全国人大有将近三千名代表，每届任期五年，每年三月在北京开一次大会，一般开一个星期左右。人大的主要职能是立法、修改宪法、选举国家主席、决定国务院总理的人选，还要审议政府工作报告和国家预算。因为大会的时间很短，平时的立法工作主要由人大常委会来做。人大常委会有一百七十多名委员，一般每两个月开一次会。
+      - zh: 跟人大同时开会的，还有中国人民政治协商会议，简称“政协”。政协的委员来自共产党、八个“民主党派”、各个行业和社会团体，其中有不少科学家、企业家、演员和运动员。政协不是立法机关，主要的作用是讨论国家大事、提出建议。委员们每年都会提交几千份提案，内容从教育、医疗到环境保护，什么都有。因为人大和政协的会议都在三月召开，所以人们把它们合称为“两会”。
+      - zh: 国务院是中央人民政府，也是最高国家行政机关，由总理领导，下面有二十多个部和委员会，比如外交部、教育部、国家发展和改革委员会。国务院负责执行法律、制订具体的政策、管理全国的经济和社会事务。国家主席是国家元首，代表国家进行外交活动。最高人民法院和最高人民检察院是最高的司法机关。另外，中央军事委员会领导全国的武装力量。跟英国不同，中国的总理和部长都不是选出来的议员，而是由人大决定或者任命的。国家主席也由全国人大选举产生，每届任期五年。
+      - zh: 不过，要真正了解中国政治，还必须了解中国共产党。中国共产党是执政党，党员已经超过了一亿人。党的全国代表大会每五年召开一次，选出中央委员会；中央委员会再选出中央政治局和政治局常委会。政治局常委只有七个人，是最重要的决策机构，领导人是中共中央总书记。从九十年代起，总书记一般同时担任国家主席和中央军委主席。在各级地方，也都有党委和政府两套机构：比如一个省，既有省委书记，也有省长，一般来说，省委书记的地位更高。
+      - zh: 对这种体制，看法很不一样。中国官方认为，这是适合中国国情的制度，可以“集中力量办大事”，也能制订长期的发展规划，不会因为换了政府就改变方向；官方还把它称为“全过程人民民主”。很多西方学者和政治家则认为，这种体制没有不同政党之间的竞争性选举，也没有三权分立，法院和媒体都不能独立地监督权力。也有一些学者指出，中国政府虽然没有竞争性选举，但是也通过调查、网上留言和基层试点等方式了解民意，并根据民意调整一些政策。
+    pinyin_overrides: {修改过: xiū gǎi guo, 阶级: jiē jí, 专政: zhuān zhèng, 本质: běn zhì, 将近: jiāng jìn, 每届: měi jiè, 任期: rèn qī, 人选: rén xuǎn, 审议: shěn yì, 预算: yù suàn, 常委会: cháng wěi huì, 协商: xié shāng, 党派: dǎng pài, 团体: tuán tǐ, 提交: tí jiāo, 合称: hé chēng, 元首: yuán shǒu, 检察院: jiǎn chá yuàn, 担任: dān rèn, 军委: jūn wěi, 两套: liǎng tào, 省委书记: shěng wěi shū ji, 地位: dì wèi, 国情: guó qíng, 三权分立: sān quán fēn lì, 竞争性: jìng zhēng xìng, 一亿: yí yì}
+    glosses:
+      - [议会, yìhuì, parliament]
+      - [首相, shǒuxiàng, "prime minister"]
+      - [政党, zhèngdǎng, "political party"]
+      - [修改, xiūgǎi, "to amend"]
+      - [规定, guīdìng, "to stipulate"]
+      - [工人阶级, gōngrén jiējí, "the working class"]
+      - [以⋯⋯为基础, yǐ⋯⋯wéi jīchǔ, "based on"]
+      - [工农联盟, gōng-nóng liánméng, "alliance of workers and peasants"]
+      - [人民民主专政, rénmín mínzhǔ zhuānzhèng, "people's democratic dictatorship"]
+      - [社会主义, shèhuìzhǔyì, socialism]
+      - [中国共产党, Zhōngguó Gòngchǎndǎng, "the Communist Party of China"]
+      - [领导, lǐngdǎo, "leadership; to lead"]
+      - [本质, běnzhì, essential]
+      - [特征, tèzhēng, feature]
+      - [将近, jiāngjìn, "nearly"]
+      - [代表, dàibiǎo, "deputy; representative"]
+      - [届, jiè, "(measure word for sessions or terms)"]
+      - [任期, rènqī, "term of office"]
+      - [人选, rénxuǎn, "candidate (for a post)"]
+      - [审议, shěnyì, "to review; to deliberate"]
+      - [预算, yùsuàn, budget]
+      - [委员, wěiyuán, "committee member"]
+      - [中国人民政治协商会议, Zhōngguó Rénmín Zhèngzhì Xiéshāng Huìyì, "the Chinese People's Political Consultative Conference"]
+      - [民主党派, mínzhǔ dǎngpài, "the 'democratic parties' (eight small parties)"]
+      - [社会团体, shèhuì tuántǐ, "social organisations"]
+      - [提交, tíjiāo, "to submit"]
+      - [医疗, yīliáo, "medical care"]
+      - [合称, héchēng, "to be called together"]
+      - [委员会, wěiyuánhuì, commission]
+      - [外交部, Wàijiāobù, "Ministry of Foreign Affairs"]
+      - [国家发展和改革委员会, Guójiā Fāzhǎn hé Gǎigé Wěiyuánhuì, "National Development and Reform Commission"]
+      - [负责, fùzé, "to be responsible for"]
+      - [具体, jùtǐ, specific]
+      - [事务, shìwù, affairs]
+      - [元首, yuánshǒu, "head of state"]
+      - [外交, wàijiāo, diplomacy]
+      - [最高人民法院, Zuìgāo Rénmín Fǎyuàn, "the Supreme People's Court"]
+      - [最高人民检察院, Zuìgāo Rénmín Jiǎncháyuàn, "the Supreme People's Procuratorate"]
+      - [执政党, zhízhèngdǎng, "ruling party"]
+      - [党员, dǎngyuán, "party member"]
+      - [中央委员会, Zhōngyāng Wěiyuánhuì, "the Central Committee"]
+      - [中央政治局, Zhōngyāng Zhèngzhìjú, "the Politburo"]
+      - [中共中央, Zhōnggòng Zhōngyāng, "the Central Committee of the CPC"]
+      - [担任, dānrèn, "to hold (a post)"]
+      - [中央军委, Zhōngyāng Jūnwěi, "the Central Military Commission"]
+      - [党委, dǎngwěi, "party committee"]
+      - [套, tào, set]
+      - [省委书记, shěngwěi shūji, "provincial party secretary"]
+      - [省长, shěngzhǎng, "provincial governor"]
+      - [地位, dìwèi, "status; position"]
+      - [国情, guóqíng, "national conditions"]
+      - [集中力量办大事, jízhōng lìliàng bàn dàshì, "to concentrate resources on major tasks"]
+      - [规划, guīhuà, plan]
+      - [全过程人民民主, quán guòchéng rénmín mínzhǔ, "'whole-process people's democracy'"]
+      - [西方, Xīfāng, "the West"]
+      - [竞争性选举, jìngzhēngxìng xuǎnjǔ, "competitive elections"]
+      - [三权分立, sān quán fēn lì, "separation of powers"]
+      - [媒体, méitǐ, media]
+      - [独立, dúlì, independent]
+      - [试点, shìdiǎn, "pilot scheme"]
+      - [调整, tiáozhěng, "to adjust"]
+    checked: [军事, 武装, 议员, 任命, 各个, 了解, 大会, 运动员, 大事, 都会, 教育部, 政治局, 既有, 一般来说, 家则, 之间, 根据]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {zh: 根据宪法，中国的最高国家权力机关是什么？}
+        options: [全国人民代表大会, 国务院, 政协]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 全国人大一年开好几次大会，每次开几个月。}
+        answer: false
+      - id: r1-q3
+        type: matching
+        prompt: {zh: 把机构和它的职能连起来。}
+        pairs: [[全国人大, 立法、审议政府工作报告], [政协, 讨论国家大事、提出建议], [国务院, 执行法律、管理经济和社会事务]]
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {zh: 为什么叫“两会”？}
+        options: [人大和政协的会议都在三月召开, 每年开两次会, 有两个政党参加]
+        answer: 0
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {zh: 中国最重要的决策机构是哪一个？}
+        options: [政治局常委会, 政协, 最高人民法院]
+        answer: 0
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {zh: 有些学者指出了什么？}
+        options: [中国政府虽然没有竞争性选举，但也通过一些方式了解民意, 中国有三权分立, 中国没有政府]
+        answer: 0
+
+  - id: r2
+    kind: article
+    title: {zh: 五年规划和政府工作报告, en: "Five-year plans and the government work report"}
+    lines:
+      - zh: 很多国家的政府每几年就会因为选举而换一次，政策也常常跟着变。中国的特点之一，是用五年计划来安排国家的长期发展。第一个五年计划从1953年开始，那时候中国学习苏联，计划的内容非常具体：要建多少工厂，生产多少钢，都写得清清楚楚。
+      - zh: 改革开放以后，市场的作用越来越大，五年计划的内容也发生了变化。从2006年开始的第十一个五年计划起，“计划”改成了“规划”，一个字的变化，说明国家不再直接规定企业生产多少，而是提出发展的方向和目标。现在的规划里，除了经济增长，还有很多跟老百姓生活有关的指标，比如人均寿命、每千人有多少医生、城市空气质量好的天数、森林覆盖率等等。在“十四五”规划里，这样的指标一共有二十个，其中一部分是“约束性”的，必须完成；另一部分是“预期性”的，表示希望达到的方向。人们习惯用简称来说这些规划，比如2021年到2025年是“十四五”，2026年到2030年是“十五五”。
+      - zh: 五年规划是怎么制订的呢？一般来说，先由党中央提出“建议”，然后国务院根据建议起草规划纲要，在这个过程中，还要征求专家、地方政府和社会各方面的意见；最后，规划纲要提交全国人大审议，人大投票通过以后，才正式实施。在实施过程中，中间还要进行评估，看哪些目标完成了，哪些没有完成。除了全国的规划以外，每个省、市、县也都要制订自己的五年规划，还有专门的规划，比如交通、教育、环境保护的规划。所以，一个五年规划，其实是一整套大大小小的规划。
+      - zh: 如果说五年规划是一张长期的“路线图”，那么每年的政府工作报告就是这一年的“施工图”。每年三月，在全国人大会议开幕的那一天，国务院总理要在人民大会堂作政府工作报告。报告一般分为三个部分：第一部分总结过去一年的工作，第二部分提出今年的主要目标，比如经济增长百分之多少、城镇新增就业多少人、物价涨幅控制在多少以内；第三部分说明今年要做的重点工作。报告结束以后，代表们分组讨论，最后投票通过。
+      - zh: 对外国人来说，政府工作报告不太容易读懂，因为里面有很多固定的说法。比如，“进一步加强”“深入推进”“坚持稳中求进”“着力扩大内需”。有的读者觉得，这些说法每年都差不多，看不出有什么新内容。可是，研究中国政治的学者常常仔细地比较每年的报告：哪些词是新出现的，哪些词不再提了，哪些工作的位置排在了前面。比如，“新质生产力”这个词在2024年第一次写进政府工作报告，很多人认为，这说明国家越来越重视科技和新兴产业。
+      - zh: 当然，规划和报告里写的目标，并不是每一个都能完成。比如，有些地方为了完成经济增长的指标，曾经不顾环境，盲目投资；有些目标定得太高，最后只好调整。近年来，中央也提出，不能“唯GDP论英雄”，评价地方官员的时候，还要看环境保护、民生和社会稳定。不过，经济增长仍然是最受关注的指标之一。总的来说，五年规划和政府工作报告是了解中国发展方向最重要的文件，也是学习正式中文的好材料。
+    pinyin_overrides: {钢: gāng, 人均寿命: rén jūn shòu mìng, 覆盖率: fù gài lǜ, 十四五: shí sì wǔ, 十五五: shí wǔ wǔ, 起草: qǐ cǎo, 纲要: gāng yào, 征求: zhēng qiú, 评估: píng gū, 路线图: lù xiàn tú, 施工图: shī gōng tú, 开幕: kāi mù, 人民大会堂: Rén mín Dà huì táng, 作政府: zuò zhèng fǔ, 涨幅: zhǎng fú, 分组: fēn zǔ, 稳中求进: wěn zhōng qiú jìn, 着力: zhuó lì, 内需: nèi xū, 新质生产力: xīn zhì shēng chǎn lì, 不顾: bú gù, 盲目: máng mù, 唯: wéi, 论英雄: lùn yīng xióng, 民生: mín shēng, 一张: yì zhāng}
+    glosses:
+      - [安排, ānpái, "to arrange; to plan"]
+      - [苏联, Sūlián, "the Soviet Union"]
+      - [钢, gāng, steel]
+      - [改革开放, gǎigé kāifàng, "reform and opening up"]
+      - [市场, shìchǎng, market]
+      - [规划, guīhuà, "plan (long-term)"]
+      - [规定, guīdìng, "to stipulate"]
+      - [目标, mùbiāo, target]
+      - [人均寿命, rénjūn shòumìng, "average life expectancy"]
+      - [质量, zhìliàng, quality]
+      - [森林覆盖率, sēnlín fùgàilǜ, "forest cover"]
+      - [十四五, shísì-wǔ, "the 14th Five-Year Plan (2021–2025)"]
+      - [十五五, shíwǔ-wǔ, "the 15th Five-Year Plan (2026–2030)"]
+      - [党中央, dǎng zhōngyāng, "the Party Central Committee"]
+      - [起草, qǐcǎo, "to draft"]
+      - [纲要, gāngyào, outline]
+      - [过程, guòchéng, process]
+      - [征求, zhēngqiú, "to solicit; to ask for"]
+      - [专家, zhuānjiā, expert]
+      - [通过, tōngguò, "to pass (a vote)"]
+      - [正式, zhèngshì, formally]
+      - [评估, pínggū, "to evaluate"]
+      - [路线图, lùxiàntú, "road map"]
+      - [施工图, shīgōngtú, "construction drawing; detailed plan"]
+      - [开幕, kāimù, "to open (of a meeting)"]
+      - [人民大会堂, Rénmín Dàhuìtáng, "the Great Hall of the People"]
+      - [作报告, zuò bàogào, "to deliver a report"]
+      - [总结, zǒngjié, "to sum up"]
+      - [城镇, chéngzhèn, urban]
+      - [新增就业, xīnzēng jiùyè, "new jobs"]
+      - [物价涨幅, wùjià zhǎngfú, "rise in prices"]
+      - [控制, kòngzhì, "to control; to keep within"]
+      - [重点, zhòngdiǎn, "key; priority"]
+      - [分组, fēnzǔ, "in groups"]
+      - [固定, gùdìng, fixed]
+      - [进一步, jìnyíbù, further]
+      - [加强, jiāqiáng, "to strengthen"]
+      - [深入推进, shēnrù tuījìn, "to push forward in depth"]
+      - [坚持, jiānchí, "to persist in; to uphold"]
+      - [稳中求进, wěn zhōng qiú jìn, "seek progress while keeping stability"]
+      - [着力, zhuólì, "to concentrate efforts on"]
+      - [扩大内需, kuòdà nèixū, "to expand domestic demand"]
+      - [位置, wèizhi, position]
+      - [新质生产力, xīnzhì shēngchǎnlì, "new quality productive forces"]
+      - [科技, kējì, "science and technology"]
+      - [新兴产业, xīnxīng chǎnyè, "emerging industries"]
+      - [不顾, búgù, "regardless of"]
+      - [盲目, mángmù, blindly]
+      - [唯GDP论英雄, wéi GDP lùn yīngxióng, "judging officials by GDP alone"]
+      - [评价, píngjià, "to assess"]
+      - [官员, guānyuán, official]
+      - [民生, mínshēng, "people's livelihood"]
+      - [稳定, wěndìng, stability]
+      - [文件, wénjiàn, document]
+      - [材料, cáiliào, material]
+    checked: [约束, 另一部分, 预期, 县也, 人大审议, 得清, 清楚楚, 不再, 有关, 一般来说, 根据, 提交, 人大审, 审议, 如果说, 人民大会堂作, 分为, 以内, 对外, 说法, 研究, 仔细, 目标定, 近年来, 唯, 论英雄, 总的来说, 了解, 天作, 能唯]
+    exercises:
+      - id: r2-q1
+        type: multiple_choice
+        prompt: {zh: 第一个五年计划是什么时候开始的？}
+        options: [1953年, 1978年, 2006年]
+        answer: 0
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {zh: 从“计划”改成“规划”，说明了什么？}
+        options: [国家不再直接规定企业生产多少，而是提出方向和目标, 国家不再关心经济, 规划比计划更具体]
+        answer: 0
+      - id: r2-q3
+        type: sentence_order
+        prompt: {zh: 把五年规划的制订过程排好。}
+        sentences: [党中央提出“建议”, 国务院起草规划纲要，征求各方面的意见, 全国人大审议、投票通过, 正式实施，中间进行评估]
+      - id: r2-q4
+        type: true_false
+        statement: {zh: 政府工作报告由国家主席在全国人大会议开幕那一天作。}
+        answer: false
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {zh: 学者为什么要仔细比较每年的政府工作报告？}
+        options: [看哪些词是新的、哪些不再提了、哪些工作排在前面, 因为报告每年都完全一样, 为了学习书法]
+        answer: 0
+      - id: r2-q6
+        type: multiple_choice
+        prompt: {zh: “不能唯GDP论英雄”是什么意思？}
+        options: [评价官员不能只看经济增长，还要看环境、民生等, 经济增长不重要, 官员都是英雄]
+        answer: 0
+
+  - id: r3
+    kind: article
+    title: {zh: 怎样读懂新闻标题里的“官方语言”, en: "How to read the 'official language' of news headlines"}
+    lines:
+      - zh: 打开中国的新闻网站，常常能看到这样的标题：“国务院常务会议研究部署进一步做好稳就业工作”“全国人大常委会第十五次会议在京闭幕”“中央纪委国家监委通报五起违反中央八项规定精神问题”“各地领导干部认真学习贯彻全会精神”。对学中文的外国人来说，这些标题里的每个字好像都认识，可是合在一起，却不太明白是什么意思。其实，只要掌握几个规律，官方新闻并没有那么难懂。
+      - zh: 第一个规律是简称多。中文里的长名字，常常取每个词的第一个字，组成一个新的词。比如，“北京大学”叫“北大”，“全国人民代表大会”叫“人大”，“中国人民政治协商会议”叫“政协”，“中央纪律检查委员会”叫“中纪委”或者“中央纪委”。还有一种简称是用数字，比如“两会”“十四五”“一带一路”“三农”（农业、农村、农民）。如果遇到不认识的简称，最好的办法是在网上查它的全称。有时候，同一个简称在不同的地方意思也不一样：比如“人大”，在新闻里一般指人民代表大会，在大学里却常常指中国人民大学。
+      - zh: 第二个规律是固定说法多。官方文件和新闻喜欢用“动词加名词”的四字结构，比如“加强管理”“推动发展”“深化改革”“落实政策”“维护稳定”。这些动词常常前面再加上“进一步”“全面”“坚持”“切实”，意思是“更多地、全面地、一直、认真地”。所以，“进一步加强基层建设”的意思其实很简单：更好地做好最基层的工作。还有一些固定的说法，比如“以人民为中心”“稳中求进”“高质量发展”“依法治国”“建设法治国家”，每年都会出现很多次。其中，“全会”指的是党的中央委员会全体会议，“干部”指的是在党和政府机关工作的人员，“贯彻”的意思是认真地执行。
+      - zh: 第三个规律是“一句话包含很多信息”。官方新闻的句子往往很长，前面有好几个定语和状语，主要的动词放在很后面。读这样的句子，可以先找主语和动词，再看前面的修饰成分。比如“市政府近日依照有关法律法规正式出台了关于加快老旧小区改造的实施意见”，主干是“市政府出台了实施意见”，其他都是补充的信息。
+      - zh: 了解了这些规律，就可以看懂很多重要的新闻了。比如，“反腐”是这十多年来新闻里最常见的词之一。2012年底，中央出台了“八项规定”，要求官员改进工作作风，不能用公款吃喝、旅游、送礼。此后，反腐运动的规模越来越大，新闻里常说“打虎”“拍蝇”：“老虎”指的是高级官员，“苍蝇”指的是基层的小官员。据中央纪委公布的数据，从2012年到2022年，全国纪检监察机关立案审查了四百六十多万件案子。
+      - zh: 对这场反腐运动，看法也不一样。很多中国老百姓支持反腐，认为腐败是社会最大的问题之一，反腐以后，官员的作风确实有了很大的变化。官方认为，反腐“取得了压倒性胜利”。也有一些外国学者和媒体认为，反腐缺少独立的司法和媒体监督，在有的情况下也可能被用来打击政治上的对手；还有人指出，反腐以后，一些官员为了不出错，干脆什么事情都不做，被称为“懒政”。不管怎样，读懂这些新闻，是了解今天中国政治的一个重要的开始。
+    pinyin_overrides: {常务会议: cháng wù huì yì, 部署: bù shǔ, 在京闭幕: zài Jīng bì mù, 中央纪委: Zhōng yāng Jì wěi, 国家监委: Guó jiā Jiān wěi, 通报五起: tōng bào wǔ qǐ, 八项规定: bā xiàng guī dìng, 规律: guī lǜ, 全称: quán chēng, 中纪委: Zhōng jì wěi, 三农: sān nóng, 切实: qiè shí, 定语: dìng yǔ, 状语: zhuàng yǔ, 修饰: xiū shì, 主干: zhǔ gàn, 法规: fǎ guī, 老旧小区: lǎo jiù xiǎo qū, 作风: zuò fēng, 公款: gōng kuǎn, 送礼: sòng lǐ, 打虎: dǎ hǔ, 拍蝇: pāi yíng, 苍蝇: cāng ying, 纪检监察: jì jiǎn jiān chá, 立案审查: lì àn shěn chá, 压倒性: yā dǎo xìng, 打击: dǎ jī, 对手: duì shǒu, 干脆: gān cuì, 懒政: lǎn zhèng, 不出错: bù chū cuò, 只要掌握: zhǐ yào zhǎng wò}
+    glosses:
+      - [网站, wǎngzhàn, website]
+      - [标题, biāotí, headline]
+      - [常务会议, chángwù huìyì, "executive meeting"]
+      - [研究部署, yánjiū bùshǔ, "to study and plan"]
+      - [稳就业, wěn jiùyè, "to stabilise employment"]
+      - [在京, zài Jīng, "in Beijing"]
+      - [闭幕, bìmù, "to close (of a meeting)"]
+      - [中央纪委, Zhōngyāng Jìwěi, "the Central Commission for Discipline Inspection"]
+      - [国家监委, Guójiā Jiānwěi, "the National Supervisory Commission"]
+      - [通报, tōngbào, "to circulate a notice about"]
+      - [起, qǐ, "(measure word for cases)"]
+      - [八项规定, bā xiàng guīdìng, "the Eight-point Regulation (2012)"]
+      - [精神, jīngshén, spirit]
+      - [掌握, zhǎngwò, "to master"]
+      - [规律, guīlǜ, "pattern; rule"]
+      - [组成, zǔchéng, "to form"]
+      - [纪律检查, jìlǜ jiǎnchá, "discipline inspection"]
+      - [一带一路, Yīdài Yīlù, "the Belt and Road Initiative"]
+      - [三农, sān nóng, "agriculture, rural areas and farmers"]
+      - [全称, quánchēng, "full name"]
+      - [结构, jiégòu, structure]
+      - [推动, tuīdòng, "to promote; to push forward"]
+      - [改革, gǎigé, reform]
+      - [稳定, wěndìng, stability]
+      - [全面, quánmiàn, "comprehensive"]
+      - [坚持, jiānchí, "to persist in"]
+      - [切实, qièshí, "earnestly; in a practical way"]
+      - [基层建设, jīcéng jiànshè, "grassroots work"]
+      - [以人民为中心, yǐ rénmín wéi zhōngxīn, "people-centred"]
+      - [稳中求进, wěn zhōng qiú jìn, "seek progress while keeping stability"]
+      - [高质量发展, gāo zhìliàng fāzhǎn, "high-quality development"]
+      - [包含, bāohán, "to contain"]
+      - [信息, xìnxī, information]
+      - [定语, dìngyǔ, "attributive (modifier of a noun)"]
+      - [状语, zhuàngyǔ, "adverbial"]
+      - [主语, zhǔyǔ, subject]
+      - [修饰成分, xiūshì chéngfèn, modifiers]
+      - [近日, jìnrì, recently]
+      - [依照, yīzhào, "according to"]
+      - [法规, fǎguī, regulations]
+      - [老旧小区, lǎojiù xiǎoqū, "old housing estate"]
+      - [改造, gǎizào, "to renovate"]
+      - [实施意见, shíshī yìjiàn, "implementation guidelines"]
+      - [主干, zhǔgàn, "core; main part"]
+      - [补充, bǔchōng, "additional"]
+      - [改进, gǎijìn, "to improve"]
+      - [作风, zuòfēng, "style of work"]
+      - [公款, gōngkuǎn, "public money"]
+      - [送礼, sònglǐ, "to give gifts"]
+      - [运动, yùndòng, campaign]
+      - [规模, guīmó, scale]
+      - [打虎, dǎ hǔ, "to fight tigers (senior officials)"]
+      - [拍蝇, pāi yíng, "to swat flies (junior officials)"]
+      - [苍蝇, cāngying, fly]
+      - [高级, gāojí, "high-ranking"]
+      - [纪检监察机关, jìjiǎn jiānchá jīguān, "discipline inspection and supervision bodies"]
+      - [立案审查, lì'àn shěnchá, "to open a case for investigation"]
+      - [案子, ànzi, case]
+      - [确实, quèshí, indeed]
+      - [取得, qǔdé, "to achieve"]
+      - [压倒性胜利, yādǎoxìng shènglì, "overwhelming victory"]
+      - [缺少, quēshǎo, "to lack"]
+      - [打击, dǎjī, "to strike at"]
+      - [对手, duìshǒu, rival]
+      - [干脆, gāncuì, "simply; just"]
+      - [懒政, lǎnzhèng, "lazy governance"]
+    checked: [同一, 大会, 违反, 协商, 委员会, 中纪委, 遇到, 固定, 说法, 都会, 多次, 一句话, 有关, 关于, 了解, 多年来, 老虎, 独立, 用来, 不管, 大楼, 不再]
+    exercises:
+      - id: r3-q1
+        type: matching
+        prompt: {zh: 把简称和全称连起来。}
+        pairs: [[北大, 北京大学], [人大, 全国人民代表大会], [政协, 中国人民政治协商会议], [三农, 农业、农村、农民]]
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {zh: “进一步加强基层建设”是什么意思？}
+        options: [更好地做好最基层的工作, 建一座新的大楼, 不再管基层的工作]
+        answer: 0
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {zh: 读很长的官方句子，文章建议先做什么？}
+        options: [先找主语和动词, 先查每一个字, 先读最后一个字]
+        answer: 0
+      - id: r3-q4
+        type: true_false
+        statement: {zh: 新闻里的“老虎”指的是基层的小官员。}
+        answer: false
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {zh: “八项规定”要求官员做什么？}
+        options: [改进作风，不能用公款吃喝、旅游、送礼, 每天工作八个小时, 每年开八次会]
+        answer: 0
+      - id: r3-q6
+        type: multiple_choice
+        prompt: {zh: 文章介绍了对反腐的哪些看法？}
+        options: [很多人支持，也有人认为缺少独立监督，还有“懒政”的问题, 大家都反对反腐, 反腐已经完全结束了]
+        answer: 0

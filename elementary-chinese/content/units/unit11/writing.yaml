@@ -1,0 +1,21 @@
+tasks:
+  - id: w1
+    title: {en: "Travel blog post about the weekend"}
+    situation: {en: "After the weekend in Wuzhen (story, Reading 1 and both listenings), you want to write a post for your Chinese blog or WeChat Moments."}
+    task:
+      en: >-
+        Write a travel blog post of about 250 characters. Tell the story of the trip in order (getting
+        there, what you saw and did, where you stayed), describe one or two places vividly, and finish with
+        your impressions, including what you think about tourism in old towns. The tone can be relaxed and
+        personal.
+      zh: 写一篇两百五十字左右的旅行博客：按时间顺序讲讲这次旅行（怎么去的、看了什么、做了什么、住在哪儿），生动地描写一两个地方，最后写写你的感想，包括你对古镇旅游的看法。语气可以轻松一点。
+    length: {min: 200, max: 320}
+    rubric: report
+    target_language: [像……似的, V着V着, V来V去, 得要命 / 死了, 只见, 先后, 一方面……另一方面……]
+    model_answer:
+      zh: |-
+        乌镇：一个周末的感想
+        上个周末，我跟朋友莉娜去了乌镇。我们坐高铁到桐乡，再坐车，一个多小时就到了。
+        白天我们先后参观了茅盾故居和一个传统的染坊。院子里挂着又高又长的蓝花布，风一吹，像蓝色的瀑布似的。我拍来拍去，拍了一百多张照片。不过东栅的老街上挤得要命，卖纪念品的商店一家挨着一家。
+        晚上我们住在西栅的一家民宿。灯亮了以后，只见小河和石桥都映在水里，美得像画儿一样。我们走着走着，就走到了十点多。
+        我的感想是：乌镇确实有点商业化，物价也很高。可是一方面，游客的钱可以用来保护老房子；另一方面，传统手艺也因为游客才有了新的机会。如果你去乌镇，我建议住一晚，早上和晚上最迷人！

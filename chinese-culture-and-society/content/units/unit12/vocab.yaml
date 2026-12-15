@@ -1,0 +1,276 @@
+sets:
+  - id: v1
+    title: {zh: 电影, en: "Film"}
+    words:
+      - word: 影迷
+        pinyin: yǐngmí
+        pos: n.
+        en: "film fan"
+        example: {zh: 他是一个老影迷，每个星期都要去电影院。, en: "He's a keen film fan and goes to the cinema every week."}
+      - word: 影星
+        pinyin: yǐngxīng
+        pos: n.
+        en: "film star"
+        example: {zh: 很多影迷在门口等着看影星。, en: "Lots of fans were waiting at the door to see the film stars."}
+      - word: 艺人
+        pinyin: yìrén
+        pos: n.
+        en: "performer; entertainer"
+        example: {zh: 这位艺人又会唱歌，又会表演。, en: "This performer can both sing and act."}
+      - word: 上演
+        pinyin: shàngyǎn
+        pos: v.
+        en: "to put on (a show); to be on (at a cinema or theatre)"
+        example: {zh: 这个戏下星期在北京上演。, en: "The play opens in Beijing next week."}
+      - word: 播
+        pinyin: bō
+        pos: v.
+        en: "to broadcast; to show"
+        example: {zh: 这个电视剧每天晚上八点播。, en: "This TV drama is on every evening at eight."}
+      - word: 拍摄
+        pinyin: pāishè
+        pos: v.
+        en: "to film; to shoot"
+        example: {zh: 这部电影是在杭州拍摄的。, en: "This film was shot in Hangzhou."}
+      - word: 摄影
+        pinyin: shèyǐng
+        pos: n./v.
+        en: "photography; cinematography"
+        example: {zh: 这部电影的摄影非常美。, en: "The cinematography of this film is beautiful."}
+      - word: 镜头
+        pinyin: jìngtóu
+        pos: n.
+        en: "shot (in a film); camera lens"
+        example: {zh: 电影的第一个镜头是一条小河。, en: "The first shot of the film is a small river."}
+      - word: 画面
+        pinyin: huàmiàn
+        pos: n.
+        en: "picture; image (on screen)"
+        example: {zh: 这部电影的画面很漂亮，可是故事一般。, en: "The images in this film are beautiful, but the story is ordinary."}
+      - word: 场面
+        pinyin: chǎngmiàn
+        pos: n.
+        en: "scene; spectacle"
+        example: {zh: 电影里有很多大场面，一定要去电影院看。, en: "The film has many big set pieces; you must see it in the cinema."}
+      - word: 场景
+        pinyin: chǎngjǐng
+        pos: n.
+        en: "scene; setting"
+        example: {zh: 这个场景让我想起了小时候。, en: "This scene reminded me of my childhood."}
+      - word: 剧
+        pinyin: jù
+        pos: n.
+        en: "play; drama; (TV) series"
+        example: {zh: 最近有一部新剧特别火。, en: "There's a new series that's really popular at the moment."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[镜头, "shot (camera)"], [拍摄, "to film"], [影迷, "film fan"], [场景, "scene; set"], [剧, "drama; play"]]
+
+  - id: v2
+    title: {zh: 音乐和表演, en: "Music and performance"}
+    words:
+      - word: 歌星
+        pinyin: gēxīng
+        pos: n.
+        en: "pop star; singer"
+        example: {zh: 她是八十年代最有名的歌星。, en: "She was the most famous singer of the 1980s."}
+      - word: 戏
+        pinyin: xì
+        pos: n.
+        en: "opera; play; show"
+        example: {zh: 爷爷最喜欢看戏。, en: "Grandpa loves going to the opera."}
+      - word: 戏曲
+        pinyin: xìqǔ
+        pos: n.
+        en: "traditional Chinese opera"
+        example: {zh: 中国各地有三百多个地方戏曲。, en: "China has more than three hundred regional operas."}
+      - word: 相声
+        pinyin: xiàngsheng
+        pos: n.
+        en: "crosstalk (comic dialogue)"
+        example: {zh: 他们两个人说的相声，大家都笑了。, en: "Everyone laughed at the two of them doing crosstalk."}
+      - word: 舞蹈
+        pinyin: wǔdǎo
+        pos: n.
+        en: dance
+        example: {zh: 晚会上有歌曲，也有舞蹈。, en: "The evening show had songs as well as dance."}
+      - word: 歌曲
+        pinyin: gēqǔ
+        pos: n.
+        en: song
+        example: {zh: 这首歌曲，不少年轻人都能唱。, en: "Lots of young people can sing this song."}
+      - word: 歌词
+        pinyin: gēcí
+        pos: n.
+        en: "lyrics"
+        example: {zh: 这首歌的歌词写得像一首诗。, en: "The lyrics of this song are like a poem."}
+      - word: 专辑
+        pinyin: zhuānjí
+        pos: n.
+        en: album
+        example: {zh: 她明年要出一张新专辑。, en: "She's bringing out a new album next year."}
+      - word: 民歌
+        pinyin: míngē
+        pos: n.
+        en: "folk song"
+        example: {zh: 这是一首有名的四川民歌。, en: "This is a famous Sichuan folk song."}
+      - word: 演奏
+        pinyin: yǎnzòu
+        pos: v.
+        en: "to play (music); to perform"
+        example: {zh: 他用二胡演奏了一首民歌。, en: "He played a folk song on the erhu."}
+      - word: 主持人
+        pinyin: zhǔchírén
+        pos: n.
+        en: "host; presenter"
+        example: {zh: 这个节目的主持人说话很幽默。, en: "The host of this programme is very funny."}
+      - word: 嘉宾
+        pinyin: jiābīn
+        pos: n.
+        en: "guest (on a show)"
+        example: {zh: 今天节目的嘉宾是一位电影导演。, en: "Today's guest on the programme is a film director."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[相声, "crosstalk (comic dialogue)"], [歌词, "lyrics"], [专辑, "album"], [嘉宾, "guest"], [演奏, "to play (music)"]]
+
+  - id: v3
+    title: {zh: 流行和娱乐, en: "Pop culture and entertainment"}
+    words:
+      - word: 娱乐
+        pinyin: yúlè
+        pos: n./v.
+        en: "entertainment; to entertain"
+        example: {zh: 周末他最喜欢的娱乐是看电影。, en: "His favourite weekend entertainment is going to the cinema."}
+      - word: 时装
+        pinyin: shízhuāng
+        pos: n.
+        en: "fashion; fashionable clothes"
+        example: {zh: 她在一家时装公司工作。, en: "She works for a fashion company."}
+      - word: 品牌
+        pinyin: pǐnpái
+        pos: n.
+        en: brand
+        example: {zh: 现在，不少年轻人喜欢买中国品牌。, en: "Many young people now like buying Chinese brands."}
+      - word: 国产
+        pinyin: guóchǎn
+        pos: adj.
+        en: "domestically made; Chinese-made"
+        example: {zh: 这几年，国产电影越来越受欢迎。, en: "In recent years, Chinese-made films have become more and more popular."}
+      - word: 动画
+        pinyin: dònghuà
+        pos: n.
+        en: "animation; cartoon"
+        example: {zh: 这部动画电影大人和孩子都喜欢。, en: "Both adults and children love this animated film."}
+      - word: 漫画
+        pinyin: mànhuà
+        pos: n.
+        en: "comics; manga"
+        example: {zh: 他小时候特别爱看漫画。, en: "As a child he loved reading comics."}
+      - word: 游戏机
+        pinyin: yóuxìjī
+        pos: n.
+        en: "games console"
+        example: {zh: 他用第一个月的工资买了一台游戏机。, en: "He bought a games console with his first month's pay."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[娱乐, "entertainment"], [时装, "fashion"], [品牌, "brand"], [国产, "made in China"], [动画, "animation"]]
+
+  - id: v4
+    title: {zh: 评价, en: "Judging and praising"}
+    words:
+      - word: 评
+        pinyin: píng
+        pos: v.
+        en: "to judge; to rate; to review"
+        example: {zh: 这部电影被评为今年最好的国产片。, en: "The film was voted the best Chinese film of the year."}
+      - word: 评选
+        pinyin: píngxuǎn
+        pos: v.
+        en: "to choose by vote; to select"
+        example: {zh: 观众们一起评选最受欢迎的演员。, en: "The audience votes together for the most popular actor."}
+      - word: 获奖
+        pinyin: huòjiǎng
+        pos: v.
+        en: "to win a prize"
+        example: {zh: 这部电影在国外获奖了。, en: "This film won a prize abroad."}
+      - word: 冠军
+        pinyin: guànjūn
+        pos: n.
+        en: "champion; first place"
+        example: {zh: 这部电影是春节票房的冠军。, en: "This film topped the Spring Festival box office."}
+      - word: 喜爱
+        pinyin: xǐ'ài
+        pos: v.
+        en: "to love; to be fond of"
+        example: {zh: 这位歌星很受年轻人喜爱。, en: "This singer is much loved by young people."}
+      - word: 赞赏
+        pinyin: zànshǎng
+        pos: v.
+        en: "to praise; to admire"
+        example: {zh: 很多人赞赏这部电影的摄影。, en: "Many people admire the film's cinematography."}
+      - word: 难免
+        pinyin: nánmiǎn
+        pos: adj.
+        en: "hard to avoid; bound to happen"
+        example: {zh: 第一次拍电影，难免会有一些问题。, en: "When you make your first film, some problems are bound to happen."}
+      - word: 反而
+        pinyin: fǎn'ér
+        pos: adv.
+        en: "on the contrary; instead"
+        example: {zh: 他不但不生气，反而笑了。, en: "Far from getting angry, he laughed."}
+      - word: 究竟
+        pinyin: jiūjìng
+        pos: adv.
+        en: "after all; exactly (in questions)"
+        example: {zh: 这部电影究竟为什么这么受欢迎？, en: "Why exactly is this film so popular?"}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[获奖, "to win a prize"], [冠军, "champion"], [赞赏, "to admire"], [难免, "hard to avoid"], [究竟, "after all; exactly"]]
+
+recognition:
+  - {word: 票房, pinyin: piàofáng, en: "box office", text: r1}
+  - {word: 上映, pinyin: shàngyìng, en: "to be released; to be showing", text: r1}
+  - {word: 剧组, pinyin: jùzǔ, en: "cast and crew", text: r1}
+  - {word: 字幕, pinyin: zìmù, en: "subtitles", text: r1}
+  - {word: 大片, pinyin: dàpiàn, en: "blockbuster", text: r1}
+  - {word: 演技, pinyin: yǎnjì, en: "acting skills", text: r1}
+  - {word: 剧情, pinyin: jùqíng, en: "plot (of a film or play)", text: r2}
+  - {word: 银幕, pinyin: yínmù, en: "the (cinema) screen", text: r1}
+  - {word: 出演, pinyin: chūyǎn, en: "to appear in; to play (a role)", text: x1}
+  - {word: 对白, pinyin: duìbái, en: "dialogue (in a film)", text: r1}
+  - {word: 放映, pinyin: fàngyìng, en: "to show; to screen", text: r1}
+  - {word: 纪录片, pinyin: jìlùpiàn, en: "documentary", text: r1}
+  - {word: 巨星, pinyin: jùxīng, en: "superstar", text: r1}
+  - {word: 拍戏, pinyin: pāixì, en: "to shoot a film", text: r1}
+  - {word: 配音, pinyin: pèiyīn, en: "to dub; dubbing; voice acting", text: r1}
+  - {word: 幕后, pinyin: mùhòu, en: "behind the scenes", text: r1}
+  - {word: 亮相, pinyin: liàngxiàng, en: "to appear (in public); to debut", text: r1}
+  - {word: 第五代导演, pinyin: dì wǔ dài dǎoyǎn, en: "the Fifth Generation directors", text: r1}
+  - {word: 武侠片, pinyin: wǔxiápiàn, en: "martial-arts (wuxia) film", text: r1}
+  - {word: 功夫片, pinyin: gōngfupiàn, en: "kung fu film", text: r1}
+  - {word: 科幻片, pinyin: kēhuànpiàn, en: "science-fiction film", text: r1}
+  - {word: 影评, pinyin: yǐngpíng, en: "film review", text: r1}
+  - {word: 影评人, pinyin: yǐngpíngrén, en: "film critic", text: r1}
+  - {word: 国潮, pinyin: guócháo, en: "'national trend' (Chinese-style fashion and design)", text: r1}
+  - {word: 汉服, pinyin: Hànfú, en: "Hanfu (traditional Han clothing)", text: r1}
+  - {word: 粤语, pinyin: Yuèyǔ, en: "Cantonese", text: r1}
+  - {word: 港台, pinyin: Gǎng-Tái, en: "Hong Kong and Taiwan", text: r1}
+  - {word: 禁映, pinyin: jìnyìng, en: "to ban (a film) from screening", text: r1}
+  - {word: 配乐, pinyin: pèiyuè, en: "soundtrack; score", text: r1}
+  - {word: 续集, pinyin: xùjí, en: "sequel", text: r1}
+  - {word: 院线, pinyin: yuànxiàn, en: "cinema chain; cinema release", text: r1}
+  - {word: 首映, pinyin: shǒuyìng, en: "premiere", text: r1}
+  - {word: 武打, pinyin: wǔdǎ, en: "fight scenes; martial-arts action", text: r1}
+  - {word: 好莱坞, pinyin: Hǎoláiwù, en: "Hollywood", text: r1}
+  - {word: 偶像剧, pinyin: ǒuxiàngjù, en: "idol drama (TV)", text: r1}
+  - {word: 综艺, pinyin: zōngyì, en: "variety show", text: r1}
+  - {word: 春节档, pinyin: Chūnjié dàng, en: "the Spring Festival film season", text: r1}
+  - {word: 追星, pinyin: zhuīxīng, en: "to be a fan of a star", text: r1}

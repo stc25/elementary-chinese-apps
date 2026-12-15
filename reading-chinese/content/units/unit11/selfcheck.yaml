@@ -1,0 +1,51 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: sentence_order
+    prompt: {en: "Put the parts of an abstract in the usual order."}
+    sentences: [目的, 方法, 结果, 结论]
+    checked: [目的, 方法, 结果, 结论]
+  - id: s-q2
+    type: matching
+    prompt: {en: "Match the phrases with the part of the abstract they introduce."}
+    pairs:
+      - [本文旨在, "purpose"]
+      - [通过问卷调查, "method"]
+      - [研究发现, "results"]
+    checked: [旨在, 问卷, 研究]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「⋯⋯：以杭州市为例」 What does this part of a title tell you?"}
+    options: ["the case studied", "the author's university", "the journal"]
+    answer: 0
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "「对调查数据进行了统计分析」 What was done?"}
+    options: ["The survey data were analysed statistically.", "Survey data were collected.", "The survey was designed."]
+    answer: 0
+    checked: [统计]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Which search field in CNKI gives the most results?"}
+    options: ["全文 (full text)", "篇名 (title)", "关键词 (keyword)"]
+    answer: 0
+    checked: [篇名, 全文]
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "「至于其他城市的情况，有待进一步研究。」 What is the writer saying?"}
+    options: ["Other cities still need to be studied.", "Other cities are the same.", "Other cities were studied first."]
+    answer: 0
+    checked: [有待]
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "What is CSSCI?"}
+    options: ["a list of leading journals in the humanities and social sciences", "a Chinese search engine", "a type of abstract"]
+    answer: 0
+  - id: s-q8
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [揭示, "to reveal"]
+      - [样本, "sample"]
+      - [结论, "conclusion"]
+      - [综述, "literature review"]

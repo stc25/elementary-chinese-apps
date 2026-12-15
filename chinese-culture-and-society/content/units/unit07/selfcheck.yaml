@@ -1,0 +1,38 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {zh: 把词语和意思连起来。}
+    pairs: [[征服, "to conquer"], [继承, "to inherit"], [珍贵, precious], [遗产, heritage]]
+  - id: s-q2
+    type: gap_fill
+    text: "郑和出生{1}云南。秦始皇统一中国以后，{2}要求全国用一样的文字。"
+    answers: {1: [于], 2: [便, 就]}
+    word_bank: [于, 便, 所]
+  - id: s-q3
+    type: sentence_order
+    prompt: {en: "Put the dynasties in order."}
+    sentences: [秦朝, 汉朝, 唐朝, 宋朝, 明朝]
+  - id: s-q4
+    type: matching
+    prompt: {en: "Match the people with what they did."}
+    pairs: [[秦始皇, 统一中国], [隋炀帝, 修建大运河], [郑和, 率领船队出海]]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "Which sentence means 'The Terracotta Army became known to the world'?"}
+    options: [兵马俑为世人所知。, 兵马俑知道了世人。, 兵马俑为了世人。]
+    answer: 0
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "Which word moves a story on: 'so, and then'?"}
+    options: [于是, 由于, 对于]
+    answer: 0
+  - id: s-q7
+    type: true_false
+    statement: {zh: 兵马俑是考古学家在1974年发现的。}
+    answer: false
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "What does 分久必合，合久必分 say about Chinese history?"}
+    options: [国家常常分开，又常常统一, 中国从来没有分开过, 统一以后就不会再分开]
+    answer: 0

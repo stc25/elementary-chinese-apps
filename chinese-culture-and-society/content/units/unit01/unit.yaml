@@ -1,0 +1,29 @@
+unit: 1
+title: {zh: 饮食文化, en: Food culture}
+hero: {image: unit01.jpg, alt: "A podcast presenter interviews a chef as he serves braised pork, with regional Chinese dishes on the table in front."}
+
+can_do:
+  - {id: cd1, en: "I can understand texts about regional cuisines and eating customs."}
+  - {id: cd2, en: "I can follow an interview or a short feature about food and tea."}
+  - {id: cd3, en: "I can describe the taste and preparation of a dish."}
+  - {id: cd4, en: "I can talk about eating customs in China and in my own country."}
+
+intro:
+  id: in
+  overview: |
+    Food is one of the easiest ways into Chinese culture, and one of the richest. A country the size of
+    Europe has many cuisines, not one: the people of Sichuan love numbing heat, the Cantonese prize fresh
+    seafood and light flavours, and Hangzhou is known for dishes that are sweet, delicate and full of
+    stories. Chinese people often say 「民以食为天」, "for the people, food is heaven".
+
+    In this unit you read about the eight great regional cuisines (「八大菜系」), a food blogger's weekend in
+    Hangzhou and the customs of a Chinese dinner party. You hear a Hangzhou chef talk about his work on
+    Ye Qing's podcast and a short feature on tea. The extensive reading tells the story of the poet
+    Su Dongpo and the pork dish named after him.
+
+    The grammar helps you put things in order (「首先⋯⋯，其次⋯⋯」), compare (「跟⋯⋯相比」) and describe
+    with strong adverbs (「格外」「极其」). New words cover tastes, cooking methods and foods.
+  questions:
+    - {en: "Why does China have so many regional cuisines, and what makes them different?"}
+    - {en: "What does a host do to make guests feel welcome at a Chinese meal?"}
+    - {en: "How are eating habits in China changing?"}

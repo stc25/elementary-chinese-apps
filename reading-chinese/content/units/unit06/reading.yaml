@@ -1,0 +1,385 @@
+texts:
+  - id: r1
+    kind: news
+    genre: "Business news"
+    title: {zh: 临江恒能电池去年营收增长三成, en: "Linjiang battery maker's revenue up by a third"}
+    source: "Written for the course. Linjiang and the company are fictional; the national sales figures are from the China Association of Automobile Manufacturers."
+    before: |
+      A business news report puts everything important in its first sentence (导语, the lead): who, what,
+      and the key figures. Find the subject and the main verb of that sentence before you read on.
+    pre_exercises:
+      - id: r1-pre
+        type: select_word
+        prompt: {en: "First sentence, cut down: 「……民营企业临江恒能电池科技有限公司……去年实现营收86.5亿元……」 Which is the main verb?"}
+        tokens: [民营企业, 临江恒能电池科技有限公司, 去年, 实现, 营收86.5亿元]
+        answer: 3
+    lines:
+      - {zh: 临江恒能电池去年营收增长三成　新能源汽车产业链加快形成, heading: true}
+      - zh: 记者从临江市经济和信息化局了解到，作为本市新能源汽车产业链的龙头企业，民营企业临江恒能电池科技有限公司（以下简称“恒能电池”）去年实现营收86.5亿元，同比增长32%，实现净利润7.2亿元，电池出货量和国内市场份额都创下了历史新高。
+      - zh: 恒能电池成立于2015年，总部位于临江高新区，主要为国内外新能源汽车企业研发和供应动力电池。公司总裁王立新在接受记者采访时表示，随着新能源汽车在国内市场的快速普及和海外需求的不断增长，公司去年的订单明显增加，目前工厂的几条生产线几乎每天二十四小时运作。
+      - figure:
+          type: bar
+          title: 图1　恒能电池2021—2025年营收
+          unit: 亿元
+          x: [2021年, 2022年, 2023年, 2024年, 2025年]
+          values: [21.3, 35.8, 52.4, 65.5, 86.5]
+          source: 恒能电池年度报告
+      - zh: 去年，恒能电池在海外的销售额占总营收的近四分之一，产品主要出口到欧洲和东南亚。为了降低运输成本、更好地为海外客户服务，公司正在考虑在海外建设第一家工厂。
+      - zh: 新能源汽车是近年来中国发展最快的行业之一。根据中国汽车工业协会的数据，2024年全国新能源汽车销量达到1286.6万辆，同比增长35.5%，占新车总销量的40%以上。在越来越激烈的市场竞争中，电池作为新能源汽车最关键、成本最高的部分，已经成为各大企业竞争的核心。
+      - zh: 在市政府的规划和支持下，临江近年来吸引了二十多家为恒能电池配套的零部件企业，初步形成了从原材料采购、电池生产到旧电池回收利用的完整供应链。市经信局有关负责人说，这条产业链不仅为本地创造了一万多个就业岗位，也推动了临江这座传统工业城市的转型升级。
+      - zh: 不过，业内人士也指出，电池行业的增速去年已经有所放慢，原材料价格的变化和一些国家的贸易政策都可能影响企业的利润。对此，恒能电池表示，今年将把营收的8%左右投入研发，重点突破新一代电池在安全和成本方面的问题，并计划在三年内实现上市。
+    checked: [恒, 立, 王, 业, 经, 局, 创, 一代, 部件, 于, 亚, 人士, 有限, 额]
+    glosses:
+      - [王立新, "Wáng Lìxīn", "Wang Lixin (a fictional chief executive)"]
+      - [恒能电池, "Héngnéng Diànchí", "Hengneng Battery (a fictional company)"]
+      - [有限公司, "yǒuxiàn gōngsī", "limited company, Ltd"]
+      - [经济和信息化局, "jīngjì hé xìnxīhuà jú", "Bureau of Economy and Information Technology"]
+      - [经信局, "Jīngxìnjú", "(short for the above)"]
+      - [了解, "liǎojiě", "to learn, to find out"]
+      - [作为, "zuòwéi", "as"]
+      - [创下, "chuàngxià", "to set (a record)"]
+      - [历史, "lìshǐ", "history"]
+      - [历史新高, "lìshǐ xīngāo", "an all-time high"]
+      - [成立于, "chénglì yú", "founded in"]
+      - [高新区, "gāoxīnqū", "high-tech zone"]
+      - [产品, "chǎnpǐn", "product"]
+      - [动力电池, "dònglì diànchí", "traction battery (for a vehicle)"]
+      - [接受, "jiēshòu", "to give (an interview)"]
+      - [采访, "cǎifǎng", "interview"]
+      - [表示, "biǎoshì", "to state"]
+      - [随着, "suízhe", "along with, as"]
+      - [普及, "pǔjí", "to spread, to become common"]
+      - [海外, "hǎiwài", "overseas"]
+      - [需求, "xūqiú", "demand"]
+      - [订单, "dìngdān", "order (for goods)"]
+      - [生产线, "shēngchǎnxiàn", "production line"]
+      - [几乎, "jīhū", "almost"]
+      - [销售额, "xiāoshòu'é", "sales (in money)"]
+      - [近, "jìn", "nearly"]
+      - [四分之一, "sì fēn zhī yī", "a quarter"]
+      - [欧洲, "Ōuzhōu", "Europe"]
+      - [东南亚, "Dōngnányà", "South-East Asia"]
+      - [降低, "jiàngdī", "to lower"]
+      - [运输, "yùnshū", "transport"]
+      - [考虑, "kǎolǜ", "to consider"]
+      - [建设, "jiànshè", "to build"]
+      - [近年来, "jìnnián lái", "in recent years"]
+      - [之一, "zhī yī", "one of"]
+      - [根据, "gēnjù", "according to"]
+      - [中国汽车工业协会, "Zhōngguó Qìchē Gōngyè Xiéhuì", "the China Association of Automobile Manufacturers"]
+      - [销量, "xiāoliàng", "sales volume"]
+      - [总销量, "zǒng xiāoliàng", "total sales"]
+      - [激烈, "jīliè", "fierce"]
+      - [政府, "zhèngfǔ", "government"]
+      - [吸引, "xīyǐn", "to attract"]
+      - [零部件, "língbùjiàn", "components, parts"]
+      - [初步, "chūbù", "initially, in its first stage"]
+      - [原材料, "yuáncáiliào", "raw materials"]
+      - [利用, "lìyòng", "use"]
+      - [完整, "wánzhěng", "complete"]
+      - [有关, "yǒuguān", "relevant"]
+      - [负责人, "fùzérén", "person in charge, official"]
+      - [本地, "běndì", "local"]
+      - [就业岗位, "jiùyè gǎngwèi", "jobs"]
+      - [推动, "tuīdòng", "to drive, to push forward"]
+      - [传统, "chuántǒng", "traditional"]
+      - [工业, "gōngyè", "industry"]
+      - [业内人士, "yènèi rénshì", "people in the industry"]
+      - [指出, "zhǐchū", "to point out"]
+      - [有所, "yǒusuǒ", "somewhat, to some extent"]
+      - [放慢, "fàngmàn", "to slow down"]
+      - [政策, "zhèngcè", "policy"]
+      - [对此, "duì cǐ", "in response to this"]
+      - [投入, "tóurù", "to put into, to invest in"]
+      - [重点, "zhòngdiǎn", "with a focus on"]
+      - [新一代, "xīn yí dài", "new generation"]
+      - [方面, "fāngmiàn", "respect, area"]
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "What is the main news in the first paragraph?"}
+        options: ["The company's revenue rose by 32% last year.", "The company was founded last year.",
+                  "The company will go public this year."]
+        answer: 0
+      - id: r1-q2
+        type: select_word
+        prompt: {en: "「作为本市新能源汽车产业链的龙头企业」 What is the head noun of this phrase?"}
+        tokens: [作为, 本市, 新能源汽车, 产业链的, 龙头企业]
+        answer: 4
+      - id: r1-q3
+        type: multiple_choice
+        prompt: {en: "According to the chief executive, why did orders increase?"}
+        options: ["NEVs spread quickly in China and demand abroad kept growing.",
+                  "Battery prices fell sharply.", "The company opened a factory abroad."]
+        answer: 0
+        explanation: {en: "「随着新能源汽车在国内市场的快速普及和海外需求的不断增长」: two nouns made from verbs, 普及 and 增长."}
+      - id: r1-q4
+        type: true_false
+        statement: {en: "In 2024, new energy vehicles made up more than 40% of new car sales in China."}
+        answer: true
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "What has Linjiang gained from the battery industry, according to the city official?"}
+        options: ["over 10,000 jobs and a push to modernise its old industries", "a new university", "lower prices"]
+        answer: 0
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "What risks do people in the industry point to?"}
+        options: ["slower growth, raw material prices and trade policies", "a shortage of workers", "too much competition from Linjiang"]
+        answer: 0
+
+  - id: r2
+    kind: article
+    genre: "Company profile"
+    title: {zh: 青禾智能公司简介, en: "Company profile: Qinghe Intelligent"}
+    source: "Written for the course. The company is fictional."
+    before: |
+      A company profile (公司简介) is written by the company about itself, so it is positive: read it for
+      the facts (what it makes, when and by whom it was founded, how big it is) and notice what it admits
+      it cannot yet do.
+    lines:
+      - {zh: 杭州青禾智能科技有限公司简介, heading: true}
+      - zh: 杭州青禾智能科技有限公司（以下简称“青禾智能”）是一家专门为茶农研发采茶机器人和茶园管理软件的初创企业，成立于2019年，总部位于浙江省杭州市。
+      - figure:
+          type: table
+          title: 表1　青禾智能基本情况
+          columns: [项目, 内容]
+          rows:
+            - [成立时间, 2019年]
+            - [总部, 浙江省杭州市]
+            - [员工, 180多人]
+            - [主要产品, 采茶机器人、茶园管理平台]
+            - [用户, 3000多户茶农、50多家茶叶企业]
+      - {zh: 创办, heading: true}
+      - zh: 公司由两位在浙江读完博士的年轻学者共同创办。创始人之一、总裁李明远出生在一个茶农家庭，从小就看到父母在采茶季节每天工作十几个小时，却常常因为找不到采茶工人而不得不让最好的茶叶留在树上。“我们想用人工智能和大数据，帮茶农解决最难的问题。”他说。
+      - {zh: 产品与技术, heading: true}
+      - zh: 青禾智能的核心产品“青禾一号”采茶机器人配置了高清摄像头和公司自主研发的人工智能芯片，能通过算法识别茶树上符合标准的嫩芽，并像人手一样把它们轻轻地摘下来。目前，机器人每小时的采摘量大约相当于两个熟练工人，但是在要求最高的名优茶上，它的准确率还不够高，这是公司下一步需要突破的关键问题。
+      - zh: 此外，公司开发的茶园管理平台利用大数据，为用户提供天气、病虫害和市场价格等信息，目前已有浙江、福建、云南等地的三千多户茶农和五十多家茶叶企业在使用。
+      - {zh: 团队与合作, heading: true}
+      - zh: 目前，公司共有员工一百八十多人，其中研发人员占百分之六十以上。公司与浙江多所高校和农业科研机构建立了合作关系，已经获得了四十多项专利。2023年，“青禾一号”被选为浙江省农业机器人示范项目，在省内十几个茶叶产区进行了试用。
+      - {zh: 融资与发展, heading: true}
+      - zh: 2024年，青禾智能完成了1.2亿元的融资，估值超过10亿元，投资方包括多家知名投资机构。公司的发展战略是先在国内的茶叶领域站稳脚跟，再把技术推广到水果、蔬菜等其他农产品领域，并计划在东南亚等海外市场开展运营。
+    checked: [禾, 青, 李明, 工, 用人, 优, 害, 虫, 产, 方, 校, 清, 之, 有限, 亚, 率, 量, 项]
+    glosses:
+      - [而, "ér", "and so (written)"]
+      - [青禾智能, "Qīnghé Zhìnéng", "Qinghe Intelligent (a fictional company)"]
+      - [李明远, "Lǐ Míngyuǎn", "Li Mingyuan (a fictional founder)"]
+      - [有限公司, "yǒuxiàn gōngsī", "limited company, Ltd"]
+      - [简介, "jiǎnjiè", "profile, brief introduction"]
+      - [专门, "zhuānmén", "specially"]
+      - [采茶, "cǎi chá", "to pick tea"]
+      - [茶园, "cháyuán", "tea garden"]
+      - [成立于, "chénglì yú", "founded in"]
+      - [项目, "xiàngmù", "item"]
+      - [员工, "yuángōng", "staff, employees"]
+      - [主要, "zhǔyào", "main"]
+      - [产品, "chǎnpǐn", "product"]
+      - [户, "hù", "(measure word for households)"]
+      - [茶叶, "cháyè", "tea (leaves)"]
+      - [共同, "gòngtóng", "jointly"]
+      - [创始人, "chuàngshǐrén", "founder"]
+      - [之一, "zhī yī", "one of"]
+      - [季节, "jìjié", "season"]
+      - [却, "què", "but"]
+      - [工人, "gōngrén", "worker"]
+      - [不得不, "bùdébù", "to have to"]
+      - [用, "yòng", "with, using"]
+      - [配置, "pèizhì", "to be equipped with"]
+      - [高清, "gāoqīng", "high-definition"]
+      - [摄像头, "shèxiàngtóu", "camera"]
+      - [自主, "zìzhǔ", "independently, in-house"]
+      - [识别, "shíbié", "to recognise, to identify"]
+      - [茶树, "cháshù", "tea bush"]
+      - [符合, "fúhé", "to meet, to conform to"]
+      - [嫩芽, "nènyá", "tender bud"]
+      - [人手, "rénshǒu", "a human hand"]
+      - [摘, "zhāi", "to pick"]
+      - [采摘量, "cǎizhāi liàng", "amount picked"]
+      - [相当于, "xiāngdāng yú", "to be equal to"]
+      - [熟练, "shúliàn", "skilled"]
+      - [名优茶, "míngyōu chá", "famous high-quality tea"]
+      - [准确率, "zhǔnquè lǜ", "accuracy"]
+      - [此外, "cǐwài", "in addition"]
+      - [提供, "tígōng", "to provide"]
+      - [病虫害, "bìngchónghài", "pests and diseases"]
+      - [福建, "Fújiàn", "Fujian"]
+      - [云南, "Yúnnán", "Yunnan"]
+      - [团队, "tuánduì", "team"]
+      - [人员, "rényuán", "staff"]
+      - [百分之六十, "bǎi fēn zhī liùshí", "sixty per cent"]
+      - [高校, "gāoxiào", "universities"]
+      - [建立, "jiànlì", "to establish"]
+      - [获得, "huòdé", "to obtain"]
+      - [项, "xiàng", "(measure word for patents, projects)"]
+      - [专利, "zhuānlì", "patent"]
+      - [选为, "xuǎnwéi", "to be chosen as"]
+      - [示范项目, "shìfàn xiàngmù", "pilot project"]
+      - [产区, "chǎnqū", "producing area"]
+      - [进行, "jìnxíng", "to carry out"]
+      - [试用, "shìyòng", "trial"]
+      - [投资方, "tóuzīfāng", "investor"]
+      - [包括, "bāokuò", "to include"]
+      - [站稳脚跟, "zhànwěn jiǎogēn", "to gain a firm foothold"]
+      - [推广, "tuīguǎng", "to extend, to spread"]
+      - [蔬菜, "shūcài", "vegetables"]
+      - [东南亚, "Dōngnányà", "South-East Asia"]
+      - [海外, "hǎiwài", "overseas"]
+      - [开展, "kāizhǎn", "to launch, to carry out"]
+    exercises:
+      - id: r2-q1
+        type: select_word
+        prompt: {en: "「青禾智能是一家专门为茶农研发采茶机器人和茶园管理软件的初创企业」 What is the head noun after 一家?"}
+        tokens: [青禾智能, 是, 一家, 专门, 为茶农, 研发, 采茶机器人和茶园管理软件的, 初创企业]
+        answer: 7
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "Why did the founder want to build tea-picking robots?"}
+        options: ["His parents often could not find pickers, so the best tea was left unpicked.",
+                  "He studied robotics abroad.", "Tea farmers asked the government for robots."]
+        answer: 0
+      - id: r2-q3
+        type: true_false
+        statement: {en: "The robot is already better than skilled workers at picking the finest teas."}
+        answer: false
+        explanation: {en: "「在要求最高的名优茶上，它的准确率还不够高」: not yet accurate enough for the finest teas."}
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "What does the management platform offer users?"}
+        options: ["information on weather, pests and diseases, and market prices", "robots for hire", "online sales of tea"]
+        answer: 0
+      - id: r2-q5
+        type: sentence_order
+        prompt: {en: "Put the company's strategy in order."}
+        sentences: ["Establish itself in tea in China.", "Extend the technology to fruit and vegetables.",
+                    "Start operating abroad, e.g. in South-East Asia."]
+
+  - id: r3
+    kind: article
+    genre: "Explanatory article"
+    title: {zh: 什么是数字经济？, en: "What is the digital economy?"}
+    source: "Written for the course. The definition is from the G20 Digital Economy Development and Cooperation Initiative (Hangzhou, 2016); the figures are from the China Academy of Information and Communications Technology."
+    before: |
+      This article quotes a famous long definition and then takes it apart for you. Read the definition
+      once, then read the article's explanation, then go back to the definition.
+    lines:
+      - {zh: 什么是数字经济？, heading: true}
+      - zh: 在今天的中国，用手机付钱、在网上买菜、通过视频开会，已经成了很多人日常生活的一部分。这些变化的背后，是一种新的经济形态——数字经济。
+      - zh: 2016年在杭州举行的二十国集团峰会上，各国通过的一份文件对数字经济作了这样的定义：“数字经济是指以使用数字化的知识和信息作为关键生产要素、以现代信息网络作为重要载体、以信息通信技术的有效使用作为效率提升和经济结构优化的重要推动力的一系列经济活动。”
+      - zh: 这句话很长，但它的主干其实很简单：“数字经济是指……一系列经济活动”。中间的三个“以……作为……”说明了这些活动的三个特点：数据和信息是最关键的生产要素，网络是载体，信息技术是推动经济发展的力量。
+      - zh: 数字经济一般包括两个部分。一是数字产业化，也就是软件、芯片、电信、电子商务等以数字技术为核心的行业本身；二是产业数字化，也就是农业、工业和服务业等传统行业利用数字技术提高效率，比如工厂用机器人和大数据管理生产，农民通过网络平台把农产品卖到全国，小企业通过跨境电子商务把商品卖到国外。在中国，后者的规模远远大于前者。
+      - figure:
+          type: line
+          title: 图1　中国数字经济规模占GDP的比重
+          unit: "%"
+          x: [2019年, 2020年, 2021年, 2022年, 2023年]
+          values: [36.2, 38.6, 39.8, 41.5, 42.8]
+          source: 中国信息通信研究院
+      - zh: 近年来，中国数字经济发展很快。据中国信息通信研究院的报告，2023年中国数字经济规模达到53.9万亿元，占国内生产总值的比重为42.8%。在全球市值最高的公司中，也有很多是数字企业。无论是国有企业还是民营企业，都在加快数字化转型。
+      - zh: 不过，数字经济的发展也带来了新的问题。很多专家认为，数字经济不能代替实体经济，而应该与实体经济深度融合。此外，不少老年人不会使用智能手机，在生活中遇到了困难；个人信息的保护、平台企业的竞争规则以及外卖骑手等新就业人群的权益，也都需要法律和政策来规范。这些问题解决得好不好，将影响数字经济的前景。
+    checked: [业, 主, 作]
+    glosses:
+      - [以, "yǐ", "with (written)"]
+      - [作为, "zuòwéi", "as"]
+      - [无论, "wúlùn", "whether, no matter"]
+      - [视频, "shìpín", "video"]
+      - [日常, "rìcháng", "everyday"]
+      - [背后, "bèihòu", "behind"]
+      - [形态, "xíngtài", "form"]
+      - [举行, "jǔxíng", "to hold"]
+      - [二十国集团, "Èrshí Guó Jítuán", "the Group of Twenty (G20)"]
+      - [峰会, "fēnghuì", "summit"]
+      - [文件, "wénjiàn", "document"]
+      - [作, "zuò", "to make"]
+      - [定义, "dìngyì", "definition"]
+      - [以⋯⋯作为⋯⋯, "yǐ … zuòwéi …", "with … as …"]
+      - [数字化, "shùzìhuà", "digital; digitised"]
+      - [生产要素, "shēngchǎn yàosù", "factor of production"]
+      - [现代, "xiàndài", "modern"]
+      - [信息, "xìnxī", "information"]
+      - [载体, "zàitǐ", "carrier, vehicle"]
+      - [信息通信技术, "xìnxī tōngxìn jìshù", "information and communication technology (ICT)"]
+      - [有效, "yǒuxiào", "effective"]
+      - [效率, "xiàolǜ", "efficiency"]
+      - [提升, "tíshēng", "raising, improvement"]
+      - [结构, "jiégòu", "structure"]
+      - [优化, "yōuhuà", "optimisation"]
+      - [推动力, "tuīdònglì", "driving force"]
+      - [一系列, "yíxìliè", "a series of"]
+      - [主干, "zhǔgàn", "trunk, core (of a sentence)"]
+      - [特点, "tèdiǎn", "feature"]
+      - [数据, "shùjù", "data"]
+      - [力量, "lìliang", "force"]
+      - [包括, "bāokuò", "to include"]
+      - [数字产业化, "shùzì chǎnyèhuà", "the digital sector (lit. digital technology becoming an industry)"]
+      - [芯片, "xīnpiàn", "chip"]
+      - [电信, "diànxìn", "telecommunications"]
+      - [以⋯⋯为核心, "yǐ … wéi héxīn", "with … at its core"]
+      - [本身, "běnshēn", "itself"]
+      - [产业数字化, "chǎnyè shùzìhuà", "the digitisation of industries"]
+      - [农业, "nóngyè", "agriculture"]
+      - [工业, "gōngyè", "industry"]
+      - [服务业, "fúwùyè", "the service sector"]
+      - [传统, "chuántǒng", "traditional"]
+      - [商品, "shāngpǐn", "goods"]
+      - [后者, "hòuzhě", "the latter"]
+      - [规模, "guīmó", "scale"]
+      - [远远, "yuǎnyuǎn", "far"]
+      - [前者, "qiánzhě", "the former"]
+      - [近年来, "jìnnián lái", "in recent years"]
+      - [据, "jù", "according to"]
+      - [中国信息通信研究院, "Zhōngguó Xìnxī Tōngxìn Yánjiūyuàn", "the China Academy of Information and Communications Technology"]
+      - [研究, "yánjiū", "research"]
+      - [万亿, "wànyì", "trillion"]
+      - [国内生产总值, "guónèi shēngchǎn zǒngzhí", "gross domestic product (GDP)"]
+      - [比重, "bǐzhòng", "share, proportion"]
+      - [全球, "quánqiú", "global"]
+      - [无论⋯⋯还是⋯⋯, "wúlùn … háishi …", "whether … or …"]
+      - [数字化转型, "shùzìhuà zhuǎnxíng", "digital transformation"]
+      - [代替, "dàitì", "to replace"]
+      - [而, "ér", "but rather"]
+      - [深度融合, "shēndù rónghé", "to integrate deeply"]
+      - [此外, "cǐwài", "in addition"]
+      - [遇到, "yùdào", "to meet with"]
+      - [个人信息, "gèrén xìnxī", "personal information"]
+      - [保护, "bǎohù", "protection"]
+      - [平台企业, "píngtái qǐyè", "platform companies"]
+      - [规则, "guīzé", "rules"]
+      - [以及, "yǐjí", "as well as"]
+      - [外卖骑手, "wàimài qíshǒu", "food-delivery riders"]
+      - [就业, "jiùyè", "employment"]
+      - [人群, "rénqún", "group of people"]
+      - [权益, "quányì", "rights and interests"]
+      - [法律, "fǎlǜ", "law"]
+      - [政策, "zhèngcè", "policy"]
+      - [规范, "guīfàn", "to regulate"]
+    exercises:
+      - id: r3-q1
+        type: select_word
+        prompt: {en: "「数字经济是指以……作为……、以……作为……、以……作为……的一系列经济活动」 What is the head noun of the whole definition?"}
+        tokens: [数字经济, 是指, 以……作为……、, 以……作为……、, 以……作为……的, 一系列, 经济活动]
+        answer: 6
+        checked: [以, 作为]
+      - id: r3-q2
+        type: matching
+        prompt: {en: "In the definition, what plays each role?"}
+        pairs:
+          - ["key factor of production", "digital knowledge and information"]
+          - ["carrier", "modern information networks"]
+          - ["driving force", "information and communication technology"]
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "Which is an example of 产业数字化 (the digitisation of industries)?"}
+        options: ["a farmer selling produce through an online platform", "a company that designs chips",
+                  "a software company"]
+        answer: 0
+      - id: r3-q4
+        type: multiple_choice
+        prompt: {en: "What share of China's GDP did the digital economy reach in 2023?"}
+        options: ["42.8%", "53.9%", "36.2%"]
+        answer: 0
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "Which problem does the last paragraph NOT mention?"}
+        options: ["unemployment among programmers", "older people who cannot use smartphones",
+                  "the rights of delivery riders"]
+        answer: 0

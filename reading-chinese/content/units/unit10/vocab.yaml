@@ -1,0 +1,322 @@
+# Unit 10 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 法院和官司, en: "Courts and lawsuits"}
+    words:
+      - {word: 法院, pinyin: fǎyuàn, pos: n., en: "court (of law)",
+         example: {zh: 这件事最后由法院决定。, en: "In the end the court decided the matter."}}
+      - {word: 法庭, pinyin: fǎtíng, pos: n., en: "courtroom; tribunal",
+         example: {zh: 记者不能在法庭里拍照。, en: "Reporters may not take photos in the courtroom."}, checked: [拍照]}
+      - {word: 法官, pinyin: fǎguān, pos: n., en: "judge",
+         example: {zh: 法官认真听了双方的意见。, en: "The judge listened carefully to both sides."}}
+      - {word: 律师, pinyin: lǜshī, pos: n., en: "lawyer",
+         example: {zh: 签合同以前，最好请律师看一下。, en: "Before signing a contract, it's best to have a lawyer look at it."}, checked: [签]}
+      - {word: 起诉, pinyin: qǐsù, pos: v., en: "to sue, to bring a case (against)",
+         example: {zh: 他把那家公司起诉到了法院。, en: "He took the company to court."}}
+      - {word: 原告, pinyin: yuángào, pos: n., en: "plaintiff",
+         example: {zh: 原告要求对方赔偿损失。, en: "The plaintiff demanded compensation for the losses."}}
+      - {word: 被告, pinyin: bèigào, pos: n., en: "defendant",
+         example: {zh: 被告不同意原告的说法。, en: "The defendant disagreed with the plaintiff's account."}, checked: [意]}
+      - {word: 官司, pinyin: guānsi, pos: n., en: "lawsuit (打官司: to go to court)",
+         example: {zh: 为了这件小事打官司，不值得。, en: "It isn't worth going to court over something so small."}, checked: [打官司, 值得, 不值得, 小事]}
+      - {word: 纠纷, pinyin: jiūfēn, pos: n., en: "dispute",
+         example: {zh: 双方的纠纷最后通过协商解决了。, en: "In the end the two sides settled their dispute through negotiation."}}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [法院, "court"]
+          - [法官, "judge"]
+          - [律师, "lawyer"]
+          - [原告, "plaintiff"]
+          - [被告, "defendant"]
+          - [纠纷, "dispute"]
+
+  - id: v2
+    title: {zh: 违法和处罚, en: "Breaking the law and penalties"}
+    words:
+      - {word: 违法, pinyin: wéifǎ, pos: "v./adj.", en: "to break the law; illegal",
+         example: {zh: 在这里停车是违法的。, en: "Parking here is illegal."}}
+      - {word: 犯罪, pinyin: fànzuì, pos: "v./n.", en: "to commit a crime; crime",
+         example: {zh: 盗版软件在很多国家是犯罪。, en: "Pirating software is a crime in many countries."}, checked: [软件]}
+      - {word: 罪, pinyin: zuì, pos: n., en: "crime, offence; guilt",
+         example: {zh: 法院认为他没有罪。, en: "The court found him not guilty."}}
+      - {word: 罚, pinyin: fá, pos: v., en: "to punish, to fine",
+         example: {zh: 他开车太快，被罚了两百元。, en: "He was fined 200 yuan for speeding."}}
+      - {word: 没收, pinyin: mòshōu, pos: v., en: "to confiscate",
+         example: {zh: 警察没收了他卖的盗版书。, en: "The police confiscated the pirated books he was selling."}, checked: [警察]}
+      - {word: 赔, pinyin: péi, pos: v., en: "to compensate, to pay for (damage)",
+         example: {zh: 你把书弄坏了，要赔。, en: "You damaged the book, so you'll have to pay for it."}, checked: [弄坏, 弄, 坏]}
+      - {word: 损失, pinyin: sǔnshī, pos: "n./v.", en: "loss; to lose",
+         example: {zh: 这次大雨给农民造成了很大的损失。, en: "The heavy rain caused farmers great losses."}, checked: [造成]}
+      - {word: 承担, pinyin: chéngdān, pos: v., en: "to bear, to take on (responsibility, costs)",
+         example: {zh: 谁违约，谁就要承担责任。, en: "Whoever breaches the contract bears the responsibility."}, checked: [违约]}
+      - {word: 纪律, pinyin: jìlǜ, pos: n., en: "discipline, rules of conduct",
+         example: {zh: 每个单位都有自己的纪律。, en: "Every organisation has its own rules of conduct."}}
+      - {word: 处分, pinyin: chǔfèn, pos: "n./v.", en: "disciplinary action; to discipline",
+         example: {zh: 他考试作弊，受到了学校的处分。, en: "He cheated in an exam and was disciplined by the university."}, checked: [作弊]}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [犯罪, "to commit a crime"]
+          - [没收, "to confiscate"]
+          - [赔, "to pay compensation"]
+          - [损失, "loss"]
+          - [承担, "to bear (costs, responsibility)"]
+          - [处分, "disciplinary action"]
+      - id: v2-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "他违反了学校的{1}，受到了{2}。"
+        answers: {1: [纪律], 2: [处分]}
+        word_bank: [纪律, 处分, 损失]
+
+  - id: v3
+    title: {zh: 法律和权利, en: "Law and rights"}
+    words:
+      - {word: 法律, pinyin: fǎlǜ, pos: n., en: "law",
+         example: {zh: 每个人都要遵守法律。, en: "Everyone must obey the law."}, checked: [遵守]}
+      - {word: 法制, pinyin: fǎzhì, pos: n., en: "legal system; rule by law",
+         example: {zh: 这个国家的法制越来越完善。, en: "The country's legal system is becoming more and more complete."}, checked: [完善]}
+      - {word: 依照, pinyin: yīzhào, pos: prep., en: "in accordance with",
+         example: {zh: 依照规定，访问学者要先提出申请。, en: "Under the rules, visiting scholars must apply first."}, checked: [规定, 访问学者]}
+      - {word: 依据, pinyin: yījù, pos: "prep./n.", en: "on the basis of; basis, grounds",
+         example: {zh: 你这么说，有什么依据？, en: "What grounds do you have for saying that?"}}
+      - {word: 权利, pinyin: quánlì, pos: n., en: "right (that a person has)",
+         example: {zh: 受访者有权利拒绝回答问题。, en: "Interviewees have the right to refuse to answer questions."}, checked: [受访者, 拒绝]}
+      - {word: 权力, pinyin: quánlì, pos: n., en: "power, authority",
+         example: {zh: 法律对政府的权力有明确的限制。, en: "The law clearly limits the government's powers."}, checked: [明确, 限制]}
+      - {word: 人权, pinyin: rénquán, pos: n., en: "human rights",
+         example: {zh: 隐私权是一项基本人权。, en: "Privacy is a basic human right."}, checked: [隐私权, 项, 基本]}
+      - {word: 义务, pinyin: yìwù, pos: n., en: "duty, obligation",
+         example: {zh: 公民有权利，也有义务。, en: "Citizens have rights, and also duties."}, checked: [公民]}
+      - {word: 职责, pinyin: zhízé, pos: n., en: "duty, responsibility (of a post)",
+         example: {zh: 保护学生的安全是学校的职责。, en: "Keeping students safe is the university's responsibility."}}
+      - {word: 制约, pinyin: zhìyuē, pos: "v./n.", en: "to restrict, to check; constraint",
+         example: {zh: 经费不足制约了研究的发展。, en: "Lack of funds has held back the research."}, checked: [研究, 经费, 不足]}
+      - {word: 约束, pinyin: yuēshù, pos: "v./n.", en: "to bind, to restrain; restraint",
+         example: {zh: 合同对双方都有约束力。, en: "The contract is binding on both parties."}, checked: [约束力]}
+    exercises:
+      - id: v3-q1
+        type: multiple_choice
+        prompt: {en: "「权利」 and 「权力」 sound the same. Which sentence uses 「权力」 correctly?"}
+        options: ["法律限制了政府的权力。", "每个人都有受教育的权力。", "受访者有拒绝回答的权力。"]
+        answer: 0
+        explanation: {en: "「权力」 is power held by an authority; 「权利」 is a right that a person has: 受教育的权利, 拒绝回答的权利."}
+        checked: [限制, 受, 受访者, 拒绝]
+      - id: v3-q2
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [义务, "obligation"]
+          - [职责, "responsibility of a post"]
+          - [依据, "grounds"]
+          - [约束, "to bind"]
+          - [人权, "human rights"]
+
+  - id: v4
+    title: {zh: 合同和协议, en: "Contracts and agreements"}
+    words:
+      - {word: 合同, pinyin: hétong, pos: n., en: "contract",
+         example: {zh: 我们和出版社签了一份合同。, en: "We signed a contract with the publisher."}, checked: [签, 出版社]}
+      - {word: 协议, pinyin: xiéyì, pos: n., en: "agreement",
+         example: {zh: 两所大学签订了合作研究协议。, en: "The two universities signed a research collaboration agreement."}, checked: [研究, 所]}
+      - {word: 签订, pinyin: qiāndìng, pos: v., en: "to sign, to conclude (an agreement)",
+         example: {zh: 协议签订以后，项目就可以开始了。, en: "Once the agreement is signed, the project can begin."}, checked: [项目]}
+      - {word: 签字, pinyin: qiānzì, pos: v., en: "to sign (one's name)",
+         example: {zh: 请在这里签字。, en: "Please sign here."}}
+      - {word: 约定, pinyin: yuēdìng, pos: "v./n.", en: "to agree on; what has been agreed",
+         example: {zh: 我们约定每个月见一次面。, en: "We agreed to meet once a month."}, checked: [面]}
+      - {word: 甲, pinyin: jiǎ, pos: n., en: "the first (in a series); Party A (甲方)",
+         example: {zh: 合同里的“甲方”一般是出钱的一方。, en: "In a contract, Party A is usually the party that pays."}, checked: [甲方, 方]}
+      - {word: 乙, pinyin: yǐ, pos: n., en: "the second (in a series); Party B (乙方)",
+         example: {zh: 甲、乙双方都同意这个方案。, en: "Both Party A and Party B agree to this plan."}}
+      - {word: 期限, pinyin: qīxiàn, pos: n., en: "time limit, term",
+         example: {zh: 合同的期限是三年。, en: "The contract runs for three years."}}
+      - {word: 变更, pinyin: biàngēng, pos: "v./n.", en: "to alter, to change (formally); change",
+         example: {zh: 会议的时间有变更，请注意。, en: "Please note that the time of the meeting has changed."}}
+      - {word: 解除, pinyin: jiěchú, pos: v., en: "to terminate (a contract), to remove",
+         example: {zh: 公司解除了和他的合同。, en: "The company terminated his contract."}}
+      - {word: 终止, pinyin: zhōngzhǐ, pos: v., en: "to end, to terminate",
+         example: {zh: 因为经费问题，项目提前终止了。, en: "The project ended early because of funding problems."}, checked: [经费, 项目, 提前]}
+      - {word: 无效, pinyin: wúxiào, pos: adj., en: "invalid, void; ineffective",
+         example: {zh: 没有签字的合同是无效的。, en: "An unsigned contract is invalid."}}
+      - {word: 转让, pinyin: zhuǎnràng, pos: v., en: "to transfer (rights, property)",
+         example: {zh: 他把这项专利转让给了一家公司。, en: "He transferred the patent to a company."}, checked: [项]}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [签订, "to conclude (an agreement)"]
+          - [约定, "to agree on"]
+          - [期限, "term, time limit"]
+          - [变更, "to alter"]
+          - [解除, "to terminate"]
+          - [无效, "invalid"]
+      - id: v4-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "双方在合同里{1}，合同的{2}是两年。"
+        answers: {1: [约定], 2: [期限]}
+        word_bank: [约定, 期限, 转让]
+
+  - id: v5
+    title: {zh: 隐私和知识产权, en: "Privacy and intellectual property"}
+    words:
+      - {word: 隐私, pinyin: yǐnsī, pos: n., en: "privacy; private matters",
+         example: {zh: 研究人员要保护受访者的隐私。, en: "Researchers must protect interviewees' privacy."}, checked: [研究, 受访者]}
+      - {word: 收集, pinyin: shōují, pos: v., en: "to collect, to gather",
+         example: {zh: 我们通过问卷收集数据。, en: "We collect data through questionnaires."}, checked: [问卷]}
+      - {word: 储存, pinyin: chǔcún, pos: v., en: "to store",
+         example: {zh: 这些数据储存在学校的电脑里。, en: "The data are stored on the university's computers."}}
+      - {word: 保密, pinyin: bǎomì, pos: v., en: "to keep secret, to keep confidential",
+         example: {zh: 受访者的名字要保密。, en: "Interviewees' names must be kept confidential."}, checked: [受访者]}
+      - {word: 侵犯, pinyin: qīnfàn, pos: v., en: "to infringe, to violate",
+         example: {zh: 偷看别人的手机，是侵犯隐私。, en: "Looking at someone else's phone is an invasion of privacy."}, checked: [偷看, 偷]}
+      - {word: 专利, pinyin: zhuānlì, pos: n., en: "patent",
+         example: {zh: 这项技术已经申请了专利。, en: "A patent has been applied for on this technology."}, checked: [项]}
+      - {word: 商标, pinyin: shāngbiāo, pos: n., en: "trademark",
+         example: {zh: 没有授权，不能使用别人的商标。, en: "You may not use someone else's trademark without authorisation."}, checked: [授权]}
+      - {word: 正版, pinyin: zhèngbǎn, pos: "adj./n.", en: "genuine, licensed (software, books)",
+         example: {zh: 学校的电脑都用正版软件。, en: "The university's computers all run licensed software."}, checked: [软件]}
+      - {word: 盗版, pinyin: dàobǎn, pos: "n./adj.", en: "pirated copy; pirated",
+         example: {zh: 盗版书虽然便宜，但是侵犯了作者的权利。, en: "Pirated books are cheap, but they infringe the author's rights."}, checked: [作者]}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [隐私, "privacy"]
+          - [储存, "to store"]
+          - [保密, "to keep confidential"]
+          - [侵犯, "to infringe"]
+          - [专利, "patent"]
+          - [盗版, "pirated"]
+
+  - id: v6
+    title: {zh: 申请和审查, en: "Applications and review"}
+    words:
+      - {word: 申请, pinyin: shēnqǐng, pos: "v./n.", en: "to apply (for); application",
+         example: {zh: 她申请了去中国访问一年。, en: "She applied to spend a year visiting China."}, checked: [访问]}
+      - {word: 审查, pinyin: shěnchá, pos: "v./n.", en: "to examine, to review; review",
+         example: {zh: 研究计划要先经过伦理审查。, en: "Research plans must first pass an ethics review."}, checked: [研究, 伦理]}
+      - {word: 撤销, pinyin: chèxiāo, pos: v., en: "to revoke, to cancel",
+         example: {zh: 他的论文抄袭，学位被撤销了。, en: "His thesis was plagiarised, and his degree was revoked."}, checked: [论文, 抄袭, 学位]}
+      - {word: 证书, pinyin: zhèngshū, pos: n., en: "certificate",
+         example: {zh: 申请材料里要有学位证书的复印件。, en: "The application must include a copy of your degree certificate."}, checked: [材料, 学位, 复印件]}
+      - {word: 主管, pinyin: zhǔguǎn, pos: "v./n.", en: "to be in charge of; person in charge, (主管部门) department responsible",
+         example: {zh: 这件事由哪个部门主管？, en: "Which department is in charge of this?"}, checked: [部门]}
+      - {word: 负责人, pinyin: fùzérén, pos: n., en: "person in charge, head",
+         example: {zh: 项目负责人要在协议上签字。, en: "The project leader must sign the agreement."}, checked: [项目]}
+    exercises:
+      - id: v6-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [申请, "to apply"]
+          - [审查, "to review"]
+          - [撤销, "to revoke"]
+          - [证书, "certificate"]
+          - [负责人, "person in charge"]
+
+theme:
+  - {word: 条款, pinyin: tiáokuǎn, en: "clause, provision"}
+  - {word: 条例, pinyin: tiáolì, en: "regulations"}
+  - {word: 生效, pinyin: shēngxiào, en: "to take effect"}
+  - {word: 授权, pinyin: shòuquán, en: "to authorise; authorisation"}
+  - {word: 泄露, pinyin: xièlòu, en: "to leak, to disclose"}
+  - {word: 当事人, pinyin: dāngshìrén, en: "party (to a case or a matter), the person concerned"}
+  - {word: 予以, pinyin: yǔyǐ, en: "(formal; + verb) to give, to apply"}
+  - {word: 擅自, pinyin: shànzì, en: "without permission"}
+  - {word: 违约, pinyin: wéiyuē, en: "to breach a contract"}
+  - {word: 行政, pinyin: xíngzhèng, en: "administration; administrative"}
+  - {word: 应当, pinyin: yīngdāng, en: "shall, should"}
+  - {word: 批准, pinyin: pīzhǔn, en: "to approve"}
+  - {word: 成果, pinyin: chéngguǒ, en: "results, outcome (of research)"}
+  - {word: 归属, pinyin: guīshǔ, en: "to belong to; ownership"}
+  - {word: 抄袭, pinyin: chāoxí, en: "to plagiarise"}
+  - {word: 款, pinyin: kuǎn, en: "paragraph (of a legal article)"}
+  - {word: 知识产权, pinyin: zhīshi chǎnquán, en: "intellectual property"}
+  - {word: 版权, pinyin: bǎnquán, en: "copyright"}
+  - {word: 著作权, pinyin: zhùzuòquán, en: "copyright (legal term)"}
+  - {word: 个人信息, pinyin: gèrén xìnxī, en: "personal information"}
+  - {word: 备案, pinyin: bèi'àn, en: "to register with the authorities"}
+  - {word: 处理者, pinyin: chǔlǐzhě, en: "(data) handler"}
+  - {word: 不得, pinyin: bùdé, en: "must not"}
+  - {word: 违约金, pinyin: wéiyuējīn, en: "penalty for breach of contract"}
+  - {word: 甲方, pinyin: jiǎfāng, en: "Party A (in a contract)"}
+  - {word: 乙方, pinyin: yǐfāng, en: "Party B (in a contract)"}
+  - {word: 刑事, pinyin: xíngshì, en: "criminal (law)"}
+  - {word: 民事, pinyin: mínshì, en: "civil (law)"}
+  - {word: 罚金, pinyin: fájīn, en: "fine (criminal penalty)"}
+  - {word: 本法, pinyin: běn fǎ, en: "this law"}
+  - {word: 前款, pinyin: qián kuǎn, en: "the preceding paragraph"}
+  - {word: 依法追究, pinyin: yīfǎ zhuījiū, en: "to be held liable according to law"}
+  - {word: 法律责任, pinyin: fǎlǜ zérèn, en: "legal liability"}
+  - {word: 敏感个人信息, pinyin: mǐngǎn gèrén xìnxī, en: "sensitive personal information"}
+  - {word: 访问学者, pinyin: fǎngwèn xuézhě, en: "visiting scholar"}
+  - {word: 保密协议, pinyin: bǎomì xiéyì, en: "confidentiality agreement"}
+  - {word: 学术不端, pinyin: xuéshù bùduān, en: "academic misconduct"}
+
+word_building:
+  intro: |
+    Three characters run through legal and contract language: 「权」 (right, power), 「法」 (law,
+    method) and 「费」 (fee, cost; to spend).
+  morphemes:
+    - morpheme: 权
+      pinyin: quán
+      meaning: "right; power, authority"
+      explanation: |
+        「权」 is what someone is entitled to (「权利」, 「人权」, 「有权⋯⋯」: to have the right to …)
+        or the power they hold (「权力」). In law it forms many compounds: 「知识产权」, 「著作权」,
+        「隐私权」, 「授权」 (to give someone a right: to authorise).
+      examples:
+        - [权利, quánlì, "right"]
+        - [权力, quánlì, "power"]
+        - [授权, shòuquán, "to authorise"]
+        - [版权, bǎnquán, "copyright"]
+        - [有权, yǒuquán, "to have the right to"]
+    - morpheme: 法
+      pinyin: fǎ
+      meaning: "law; method, way"
+      explanation: |
+        「法」 is the law (「法律」, 「法院」, 「违法」, 「依法」) and also a method (「方法」, 「办法」,
+        「看法」). In legal texts 「本法」 means "this law", and a law's name ends in 「法」:
+        「个人信息保护法」, 「著作权法」.
+      examples:
+        - [违法, wéifǎ, "illegal"]
+        - [依法, yīfǎ, "according to law"]
+        - [本法, běn fǎ, "this law"]
+        - [宪法, xiànfǎ, "constitution"]
+        - [办法, bànfǎ, "method; measures (a type of regulation)"]
+    - morpheme: 费
+      pinyin: fèi
+      meaning: "fee, cost; to spend"
+      explanation: |
+        「费」 is money paid for something: 「学费」, 「经费」, 「交通费」. It comes after the thing
+        paid for. As a verb it means to use up: 「费时间」, 「浪费」 (to waste).
+      examples:
+        - [费用, fèiyòng, "cost, expenses"]
+        - [经费, jīngfèi, "funds"]
+        - [免费, miǎnfèi, "free of charge"]
+        - [住宿费, zhùsùfèi, "accommodation costs"]
+        - [浪费, làngfèi, "to waste"]
+  exercises:
+    - id: wb-q1
+      type: multiple_choice
+      prompt: {en: "「这种做法太费时间了。」 What does 费 mean here?"}
+      options: ["to take up, to use up", "a fee", "a right"]
+      answer: 0
+      checked: [做法]
+    - id: wb-q2
+      type: gap_fill
+      prompt: {en: "Fill in the gaps."}
+      text: "未经作者{1}，不得使用他的照片；这样做是{2}的。"
+      answers: {1: [授权], 2: [违法]}
+      word_bank: [授权, 违法, 免费]
+      checked: [作者, 未经]

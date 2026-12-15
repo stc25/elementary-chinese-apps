@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Vocabulary review{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/review.js') }}" defer></script>{% endblock %}
+{% block content %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ url_for('main.dashboard') }}">My course</a> ›
+  {% if only_unit %}<a href="{{ url_for('main.vocab', n=only_unit) }}">Unit {{ only_unit }} vocabulary</a> › {% endif %}Review
+</nav>
+<h1><span class="eyebrow">Vocabulary</span> Review{% if only_unit %}: Unit {{ only_unit }}{% endif %}</h1>
+<p class="lead">Look at each word and try to recall its meaning and pronunciation, then check and say how
+  well you knew it. Words you find hard come back sooner.</p>
+
+<div class="review" data-review data-cards-url="{{ cards_url }}">
+  <p class="review__progress small" data-progress aria-live="polite">Loading…</p>
+
+  <section class="card review-card" data-card hidden aria-label="Flashcard">
+    <span class="tag" data-new hidden>New word</span>
+    <p class="review-card__word" lang="zh-Hans" data-word></p>
+
+    <div class="review-card__back" data-back hidden>
+      <p class="review-card__reading">
+        <button type="button" class="play" data-play-word>
+          <span class="visually-hidden">Play the word</span><span aria-hidden="true">▶</span></button>
+        <span class="pinyin" data-pinyin></span>
+      </p>
+      <p class="review-card__meaning"><span class="word__pos" data-pos></span> <span data-meaning></span></p>
+      <div class="word__example" data-example>
+        <button type="button" class="play play--small" data-play-example>
+          <span class="visually-hidden">Play the example</span><span aria-hidden="true">▶</span></button>
+        <div>
+          <p class="word__example-zh" data-example-zh></p>
+          <p class="word__example-en small" data-example-en></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card__actions">
+      <button type="button" class="button" data-reveal>Show answer <kbd>Space</kbd></button>
+      <div class="grades" data-grades hidden role="group" aria-label="How well did you know it?">
+        <button type="button" class="grade grade--again" data-grade="again"><span>Again</span><small data-preview="again"></small></button>
+        <button type="button" class="grade grade--hard" data-grade="hard"><span>Hard</span><small data-preview="hard"></small></button>
+        <button type="button" class="grade grade--good" data-grade="good"><span>Good</span><small data-preview="good"></small></button>
+        <button type="button" class="grade grade--easy" data-grade="easy"><span>Easy</span><small data-preview="easy"></small></button>
+      </div>
+    </div>
+    <p class="small review-card__keys">Keys: <kbd>Space</kbd> show answer, <kbd>1</kbd>–<kbd>4</kbd> Again, Hard, Good, Easy.</p>
+  </section>
+
+  <section class="card review-done" data-done hidden tabindex="-1">
+    <h2>All done for now</h2>
+    <p data-done-text></p>
+    <p><a class="button" href="{{ url_for('main.dashboard') }}">Back to my course</a></p>
+  </section>
+  <p class="llm-status" data-status role="status"></p>
+</div>
+{% endblock %}

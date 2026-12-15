@@ -1,0 +1,294 @@
+sets:
+  - id: v1
+    title: {zh: 味道和口味, en: "Tastes and flavours"}
+    words:
+      - word: 口味
+        pinyin: kǒuwèi
+        pos: n.
+        en: "taste; flavour; (personal) preference in food"
+        example: {zh: 每个地方的人，口味都不一样。, en: "People in every region have different tastes."}
+      - word: 酸
+        pinyin: suān
+        pos: adj.
+        en: sour
+        example: {zh: 这个汤有点儿酸，你放醋了吗？, en: "This soup is a bit sour. Did you put vinegar in it?"}
+      - word: 辣
+        pinyin: là
+        pos: adj.
+        en: "hot (spicy)"
+        example: {zh: 四川菜很辣，我第一次吃的时候喝了很多水。, en: "Sichuan food is very hot. The first time I ate it I drank lots of water."}
+      - word: 咸
+        pinyin: xián
+        pos: adj.
+        en: salty
+        example: {zh: 北方菜一般比南方菜咸一点儿。, en: "Northern dishes are usually a bit saltier than southern ones."}
+      - word: 苦
+        pinyin: kǔ
+        pos: adj.
+        en: bitter
+        example: {zh: 这种茶刚喝的时候有点儿苦，后来就甜了。, en: "This tea tastes a bit bitter at first, then sweet."}
+      - word: 鲜
+        pinyin: xiān
+        pos: adj.
+        en: "fresh; savoury, full of flavour"
+        example: {zh: 这条鱼是今天早上买的，特别鲜。, en: "This fish was bought this morning. It's really fresh and tasty."}
+      - word: 淡
+        pinyin: dàn
+        pos: adj.
+        en: "light (in taste); not salty; weak (tea)"
+        example: {zh: 医生让他吃得淡一点儿，少放酱油。, en: "The doctor told him to eat less salty food and use less salt."}
+      - word: 浓
+        pinyin: nóng
+        pos: adj.
+        en: "strong; thick; rich (in flavour)"
+        example: {zh: 这杯咖啡太浓了，我晚上会睡不着。, en: "This coffee is too strong. I won't be able to sleep tonight."}
+      - word: 酸甜苦辣
+        pinyin: suān-tián-kǔ-là
+        pos: n.
+        en: "all the flavours; (fig.) the joys and sorrows of life"
+        example: {zh: 在这家饭馆，你可以尝到酸甜苦辣各种味道。, en: "At this restaurant you can taste every kind of flavour."}
+      - word: 食欲
+        pinyin: shíyù
+        pos: n.
+        en: appetite
+        example: {zh: 天气太热，我一点儿食欲也没有。, en: "It's so hot that I have no appetite at all."}
+      - word: 尝
+        pinyin: cháng
+        pos: v.
+        en: "to taste; to try (food)"
+        example: {zh: 你尝尝这个菜，看看咸不咸。, en: "Try this dish and see whether it's too salty."}
+      - word: 品尝
+        pinyin: pǐncháng
+        pos: v.
+        en: "to taste; to savour (formal)"
+        example: {zh: 来杭州旅游的人都想品尝一下这里的名菜。, en: "Visitors to Hangzhou all want to try its famous dishes."}
+      - word: 地道
+        pinyin: dìdào
+        pos: adj.
+        en: "authentic; genuine"
+        example: {zh: 这家饭馆的川菜很地道，老板是四川人。, en: "The Sichuan food in this restaurant is authentic: the owner is from Sichuan."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {en: "Match the tastes with their meanings."}
+        pairs: [[酸, sour], [辣, "hot (spicy)"], [咸, salty], [苦, bitter], [淡, "light, not salty"]]
+
+  - id: v2
+    title: {zh: 做菜, en: "Cooking"}
+    words:
+      - word: 厨师
+        pinyin: chúshī
+        pos: n.
+        en: "cook; chef"
+        example: {zh: 他做了三十年厨师，最会做的是鱼。, en: "He has been a chef for thirty years. Fish is his speciality."}
+      - word: 原料
+        pinyin: yuánliào
+        pos: n.
+        en: "ingredients; raw material"
+        example: {zh: 做好菜，第一步是买好的原料。, en: "The first step to a good dish is buying good ingredients."}
+      - word: 炒
+        pinyin: chǎo
+        pos: v.
+        en: stir-fry
+        example: {zh: 中国人做菜最常用的方法是炒。, en: "The most common way of cooking in China is stir-frying."}
+      - word: 煮
+        pinyin: zhǔ
+        pos: v.
+        en: boil
+        example: {zh: 饺子煮好了，快来吃吧！, en: "The dumplings are cooked. Come and eat!"}
+      - word: 蒸
+        pinyin: zhēng
+        pos: v.
+        en: steam
+        example: {zh: 广东人喜欢蒸鱼，这样鱼的味道最鲜。, en: "Cantonese people like to steam fish: it keeps the fish full of flavour."}
+      - word: 炸
+        pinyin: zhà
+        pos: v.
+        en: deep-fry
+        example: {zh: 炸的东西很香，可是不能多吃。, en: "Fried food smells good, but you shouldn't eat too much of it."}
+      - word: 烧
+        pinyin: shāo
+        pos: v.
+        en: "to cook; to braise; to heat; to burn"
+        example: {zh: 我妈妈红烧肉烧得特别好。, en: "My mother cooks really good red-braised pork."}
+      - word: 锅
+        pinyin: guō
+        pos: n.
+        en: "pot; pan; wok"
+        example: {zh: 先把锅烧热，再放油。, en: "Heat the wok first, then add the oil."}
+      - word: 醋
+        pinyin: cù
+        pos: n.
+        en: vinegar
+        example: {zh: 吃饺子的时候，北方人喜欢放一点儿醋。, en: "Northerners like to add a little vinegar when they eat dumplings."}
+      - word: 酱油
+        pinyin: jiàngyóu
+        pos: n.
+        en: soy sauce
+        example: {zh: 这个菜的颜色这么红，是因为放了酱油。, en: "This dish is so red because it has soy sauce in it."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {en: "Match the cooking methods with their meanings."}
+        pairs: [[炒, stir-fry], [煮, boil], [蒸, steam], [炸, deep-fry]]
+
+  - id: v3
+    title: {zh: 吃的和喝的, en: "Food and drink"}
+    words:
+      - word: 粮食
+        pinyin: liángshi
+        pos: n.
+        en: "grain; food crops"
+        example: {zh: 中国北方的粮食主要是小麦，南方是大米。, en: "The main crop in northern China is wheat; in the south it is rice."}
+      - word: 大米
+        pinyin: dàmǐ
+        pos: n.
+        en: rice (uncooked)
+        example: {zh: 我们去超市买了一袋大米。, en: "We went to the supermarket and bought a bag of rice."}
+      - word: 小麦
+        pinyin: xiǎomài
+        pos: n.
+        en: wheat
+        example: {zh: 馒头和饺子都是用小麦做的。, en: "Noodles and steamed buns are both made from wheat."}
+      - word: 馒头
+        pinyin: mántou
+        pos: n.
+        en: steamed bun
+        example: {zh: 他早饭常常吃两个馒头，喝一碗粥。, en: "For breakfast he often has two steamed buns and a bowl of rice porridge."}
+      - word: 粥
+        pinyin: zhōu
+        pos: n.
+        en: "rice porridge; congee"
+        example: {zh: 生病的时候，喝一碗热粥会舒服一点儿。, en: "When you're ill, a bowl of hot porridge makes you feel a bit better."}
+      - word: 蔬菜
+        pinyin: shūcài
+        pos: n.
+        en: vegetables
+        example: {zh: 多吃蔬菜对身体好。, en: "Eating plenty of vegetables is good for you."}
+      - word: 豆腐
+        pinyin: dòufu
+        pos: n.
+        en: tofu
+        example: {zh: 用豆腐可以做很多菜，又便宜又好吃。, en: "Tofu can be cooked in many ways, and it's cheap and tasty."}
+      - word: 海鲜
+        pinyin: hǎixiān
+        pos: n.
+        en: seafood
+        example: {zh: 住在海边的人常常吃海鲜。, en: "People who live by the sea often eat seafood."}
+      - word: 烤鸭
+        pinyin: kǎoyā
+        pos: n.
+        en: roast duck
+        example: {zh: 到了北京，一定要尝尝北京烤鸭。, en: "When you're in Beijing, you must try Peking duck."}
+      - word: 小吃
+        pinyin: xiǎochī
+        pos: n.
+        en: "snack; street food"
+        example: {zh: 晚上，街上有很多卖小吃的，又便宜又好吃。, en: "The night market has lots of street food, cheap and tasty."}
+      - word: 茶叶
+        pinyin: cháyè
+        pos: n.
+        en: tea leaves
+        example: {zh: 这是我从杭州带回来的茶叶，送给你。, en: "These are tea leaves I brought back from Hangzhou. They're for you."}
+      - word: 白酒
+        pinyin: báijiǔ
+        pos: n.
+        en: "baijiu (Chinese spirit)"
+        example: {zh: 他不喝白酒，觉得白酒太辣了。, en: "He doesn't drink baijiu: he finds it too fiery."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {en: "Match the foods with their meanings."}
+        pairs: [[馒头, steamed bun], [粥, rice porridge], [海鲜, seafood], [豆腐, tofu], [小麦, wheat]]
+
+  - id: v4
+    title: {zh: 饮食与文化, en: "Food and culture"}
+    words:
+      - word: 饮食
+        pinyin: yǐnshí
+        pos: n.
+        en: "food and drink; diet; eating habits"
+        example: {zh: 中国人很讲究饮食，觉得吃饭非常重要。, en: "Chinese people care a lot about food and see eating as an important matter."}
+      - word: 餐饮
+        pinyin: cānyǐn
+        pos: n.
+        en: "catering; the restaurant trade"
+        example: {zh: 她在一家餐饮公司工作，常常很晚才下班。, en: "She works for a catering company and often finishes late."}
+      - word: 讲究
+        pinyin: jiǎngjiu
+        pos: v. / adj.
+        en: "to be particular about; to pay great attention to; refined"
+        example: {zh: 中国人做菜很讲究火候。, en: "Chinese cooks pay great attention to controlling the heat."}
+      - word: 风俗
+        pinyin: fēngsú
+        pos: n.
+        en: "custom; tradition"
+        example: {zh: 春节吃饺子是北方的风俗。, en: "Eating dumplings at Spring Festival is a northern custom."}
+      - word: 宴会
+        pinyin: yànhuì
+        pos: n.
+        en: "banquet; dinner party"
+        example: {zh: 学校为外国客人开了一个欢迎宴会。, en: "The school held a welcome banquet for the foreign guests."}
+      - word: 好客
+        pinyin: hàokè
+        pos: adj.
+        en: hospitable
+        example: {zh: 中国人很好客，常常请朋友到家里吃饭。, en: "Chinese people are very hospitable and often invite friends home for a meal."}
+      - word: 消化
+        pinyin: xiāohuà
+        pos: v.
+        en: digest
+        example: {zh: 晚饭吃得太多，很难消化。, en: "If you eat too much at dinner, it's hard to digest."}
+      - word: 热量
+        pinyin: rèliàng
+        pos: n.
+        en: "calories; heat"
+        example: {zh: 炸的东西热量很高。, en: "Fried food is high in calories."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs: [[讲究, "to be particular about"], [风俗, custom], [好客, hospitable], [热量, calories], [宴会, banquet]]
+
+recognition:
+  - {word: 菜系, pinyin: càixì, en: "regional cuisine", text: r1}
+  - {word: 鲁菜, pinyin: Lǔcài, en: "Shandong cuisine", text: r1}
+  - {word: 川菜, pinyin: Chuāncài, en: "Sichuan cuisine", text: r1}
+  - {word: 粤菜, pinyin: Yuècài, en: "Cantonese cuisine", text: r1}
+  - {word: 淮扬菜, pinyin: Huáiyángcài, en: "Huaiyang cuisine (Jiangsu)", text: r1}
+  - {word: 浙菜, pinyin: Zhècài, en: "Zhejiang cuisine", text: r1}
+  - {word: 火候, pinyin: huǒhou, en: "control of the heat (in cooking)", text: r1}
+  - {word: 麻辣, pinyin: málà, en: "numbing and hot (Sichuan flavour)", text: r1}
+  - {word: 辣椒, pinyin: làjiāo, en: "chilli pepper", text: r1}
+  - {word: 花椒, pinyin: huājiāo, en: "Sichuan pepper", text: r1}
+  - {word: 回锅肉, pinyin: huíguōròu, en: "twice-cooked pork", text: r1}
+  - {word: 腊肉, pinyin: làròu, en: "cured pork", text: r1}
+  - {word: 清淡, pinyin: qīngdàn, en: "light (not oily or strongly flavoured)", text: r1}
+  - {word: 调料, pinyin: tiáoliào, en: "seasoning", text: r1}
+  - {word: 鲜嫩, pinyin: xiānnèn, en: "fresh and tender", text: r1}
+  - {word: 刀工, pinyin: dāogōng, en: "knife skills (in cooking)", text: r1}
+  - {word: 东坡肉, pinyin: Dōngpōròu, en: "Dongpo pork (braised pork belly)", text: r1}
+  - {word: 西湖醋鱼, pinyin: Xīhú cùyú, en: "West Lake fish in vinegar sauce", text: r1}
+  - {word: 主食, pinyin: zhǔshí, en: "staple food", text: r1}
+  - {word: 色香味, pinyin: sè xiāng wèi, en: "colour, aroma and taste", text: r1}
+  - {word: 龙井, pinyin: Lóngjǐng, en: "Longjing (Dragon Well) tea", text: r2}
+  - {word: 炖, pinyin: dùn, en: "to stew; to simmer", text: r2}
+  - {word: 油腻, pinyin: yóunì, en: "oily; greasy", text: r2}
+  - {word: 茶馆, pinyin: cháguǎn, en: "teahouse", text: r2}
+  - {word: 美食家, pinyin: měishíjiā, en: "gourmet; food lover", text: r2}
+  - {word: 佳肴, pinyin: jiāyáo, en: "fine dish; delicacy", text: r2}
+  - {word: 习俗, pinyin: xísú, en: "custom; convention", text: r3}
+  - {word: 节俭, pinyin: jiéjiǎn, en: "thrifty; frugal", text: r3}
+  - {word: 宴席, pinyin: yànxí, en: "banquet; feast", text: r3}
+  - {word: 胃口, pinyin: wèikǒu, en: "appetite", text: r3}
+  - {word: 劝酒, pinyin: quànjiǔ, en: "to urge someone to drink", text: r3}
+  - {word: 均衡, pinyin: jūnhéng, en: "balanced", text: r3}
+  - {word: 素食, pinyin: sùshí, en: "vegetarian food", text: r3}
+  - {word: 招待, pinyin: zhāodài, en: "to receive (guests); to entertain", text: r3}
+  - {word: 餐具, pinyin: cānjù, en: "tableware", text: r3}
+  - {word: 文人, pinyin: wénrén, en: "man of letters; scholar", text: x1}
+  - {word: 贬, pinyin: biǎn, en: "to demote (an official)", text: x1}
+  - {word: 茶艺, pinyin: cháyì, en: "the art of tea", text: l2}
+  - {word: 发酵, pinyin: fājiào, en: "to ferment", text: l2}
+  - {word: 乌龙茶, pinyin: wūlóngchá, en: "oolong tea", text: l2}
+  - {word: 普洱, pinyin: pǔ'ěr, en: "Pu'er tea", text: l2}

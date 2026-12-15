@@ -1,0 +1,142 @@
+points:
+  - code: 四45
+    title: {zh: 首先⋯⋯，其次⋯⋯, en: "首先⋯⋯，其次⋯⋯: first …, second …"}
+    structure: 首先 + point 1，其次 + point 2（，最后 + point 3）
+    explanation: |
+      「首先」 introduces the first and most important point, 「其次」 the second. They organise reasons,
+      features or rules, and are typical of explanations and articles. A third point is often introduced
+      with 「最后」 or 「另外」.
+
+      Compare 「首先⋯⋯，然后⋯⋯」 (review below): 「然后」 is about **time** (first do this, then do that),
+      while 「其次」 is about **order of importance** (the first point, the second point).
+
+      - 「做好菜，首先要有好原料，其次要讲究火候。」 (two conditions, in order of importance)
+      - 「首先把锅烧热，然后放油。」 (two steps in time)
+    examples:
+      - {zh: 粤菜的特点，首先是原料鲜，其次是口味清淡。, en: "Cantonese cuisine is known, first, for fresh ingredients and, second, for light flavours."}
+      - {zh: 去中国朋友家吃饭，首先不要晚到，其次最好带一点儿小礼物。, en: "When you eat at a Chinese friend's home, first be on time; second, it's best to bring a small gift."}
+      - {zh: 我喜欢这家饭馆，首先因为菜地道，其次因为不太贵。, en: "I like this restaurant, first because the food is authentic, and second because it isn't too expensive."}
+    exercises:
+      - id: g-四45-p1
+        type: gap_fill
+        text: "选饭馆的时候，{1}要看菜好不好吃，{2}要看贵不贵。"
+        answers: {1: [首先], 2: [其次]}
+        word_bank: [首先, 其次, 然后]
+      - id: g-四45-p2
+        type: multiple_choice
+        prompt: {en: "Which word fits? 先把豆腐切好，____再放到锅里。"}
+        options: [然后, 其次, 首先]
+        answer: 0
+        explanation: {en: "These are two steps in time, so 然后 is the natural choice. 其次 lists points by importance."}
+      - id: g-四45-p3
+        type: word_order
+        tokens: [做川菜, 首先, 要, 有, 辣椒和花椒]
+        translation: {en: "To cook Sichuan food, first you need chillies and Sichuan pepper."}
+
+  - code: 五43
+    title: {zh: 跟⋯⋯相比；A + 形容词 + B + 数量, en: "Comparing: 跟⋯⋯相比 'compared with'; A + adjective + B + amount"}
+    structure: 跟 B 相比，A ⋯⋯ ｜ A + adjective + B + amount（她高我五厘米）
+    explanation: |
+      **跟⋯⋯相比** ("compared with …") sets up a comparison at the start of a sentence, as in written and
+      formal speech. The comment that follows often has 「更」, 「比较」 or 「⋯⋯得多」:
+
+      - 「跟川菜相比，粤菜清淡得多。」 Compared with Sichuan food, Cantonese food is much lighter.
+
+      You can also say 「A跟B相比，⋯⋯」 or use 「和」 instead of 「跟」.
+
+      **A + adjective + B + amount** is a short pattern for exact differences, mostly with age, height and
+      time: 「他大我三岁。」 (He is three years older than me.) It means the same as 「他比我大三岁。」 but
+      is shorter and more colloquial. Only a few adjectives are used this way (大, 小, 高, 早, 晚, 多, 少).
+    examples:
+      - {zh: 跟北方相比，南方人吃米饭更多。, en: "Compared with the north, people in the south eat more rice."}
+      - {zh: 跟以前相比，现在的年轻人更讲究饮食健康。, en: "Compared with the past, young people now pay more attention to healthy eating."}
+      - {zh: 这家饭馆的烤鸭跟那家相比，一点儿也不差。, en: "The roast duck here is just as good as at that restaurant."}
+      - {zh: 我姐姐大我五岁，她做菜比我好得多。, en: "My sister is five years older than me, and she cooks much better than I do."}
+    exercises:
+      - id: g-五43-p1
+        type: gap_fill
+        text: "{1}上海菜{2}，杭州菜不那么甜。"
+        answers: {1: [跟, 和], 2: [相比]}
+      - id: g-五43-p2
+        type: word_order
+        tokens: [跟, 川菜, 相比, 粤菜, 清淡, 得多]
+        alternatives:
+          - [粤菜, 跟, 川菜, 相比, 清淡, 得多]
+        translation: {en: "Compared with Sichuan food, Cantonese food is much lighter."}
+      - id: g-五43-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence means 'He arrived ten minutes earlier than me'?"}
+        options: [他早我十分钟到。, 他十分钟早我到。, 他跟我早十分钟。]
+        answer: 0
+
+  - code: 四05
+    title: {zh: 格外、极、极其, en: "格外, 极, 极其: especially, extremely"}
+    structure: 格外 / 极 / 极其 + adjective（or verb of feeling）
+    explanation: |
+      These three adverbs make an adjective stronger, like 「非常」 or 「特别」, but each has its own flavour:
+
+      - 「格外」 means "especially, more than usual": something stands out in a particular situation.
+        「下雪以后，西湖格外美。」 (more beautiful than usual)
+      - 「极」 means "extremely" and is used before short adjectives: 「极好」「极少」「极难」. In speech it is
+        also used after the adjective with 了: 「好吃极了」.
+      - 「极其」 is the most formal: "extremely, exceptionally". It usually goes before two-syllable words:
+        「极其讲究」「极其重要」.
+
+      None of them is used in negative sentences: say 「不太好」, not ~~「极不好」~~ in normal speech.
+    examples:
+      - {zh: 冬天喝一碗热粥，觉得格外舒服。, en: "In winter, a bowl of hot porridge feels especially good."}
+      - {zh: 这道菜做起来极难，只有老厨师会做。, en: "This dish is extremely hard to make: only experienced chefs can do it."}
+      - {zh: 淮扬菜对刀工的要求极其讲究。, en: "Huaiyang cuisine is extremely demanding about knife skills."}
+      - {zh: 他做的红烧肉好吃极了。, en: "The red-braised pork he makes is absolutely delicious."}
+    exercises:
+      - id: g-四05-p1
+        type: gap_fill
+        text: "今天是春节，饭馆里的人{1}多。"
+        answers: {1: [格外, 特别]}
+        word_bank: [格外, 极其, 不]
+      - id: g-四05-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence is natural Chinese?"}
+        options: [这个问题极其重要。, 这个问题重要极其。, 这个问题极其不重要。]
+        answer: 0
+
+  - code: 四03
+    focus: 袋、根、批
+    title: {zh: 量词：袋、根、批, en: "Measure words 袋, 根, 批"}
+    structure: 数词 + 袋 / 根 / 批 + 名词
+    explanation: |
+      - 「袋」 (bag): things in a bag or packet: 「一袋大米」「两袋茶叶」.
+      - 「根」 (long, thin things): 「一根筷子」「一根面条」「一根香蕉」.
+      - 「批」 (batch, group): goods or people arriving together: 「一批原料」「一批客人」「第一批学生」.
+
+      Remember: chopsticks come in pairs, 「一双筷子」, but one chopstick is 「一根筷子」.
+    examples:
+      - {zh: 我从超市买了一袋大米和两袋茶叶。, en: "I bought a bag of rice and two bags of tea from the supermarket."}
+      - {zh: 他每天早上吃一根香蕉。, en: "He eats a banana every morning."}
+      - {zh: 饭馆每天早上进一批新的海鲜。, en: "Every morning the restaurant gets a new batch of seafood."}
+    exercises:
+      - id: g-四03-p1
+        type: gap_fill
+        text: "桌子上只有一{1}筷子，还少一{2}。"
+        answers: {1: [根], 2: [根]}
+        word_bank: [根, 袋, 批]
+      - id: g-四03-p2
+        type: gap_fill
+        text: "今天来了一{1}外国客人，厨师们忙极了。"
+        answers: {1: [批]}
+        word_bank: [根, 袋, 批]
+
+reviews:
+  - code: 三64
+    note: |
+      「首先⋯⋯，然后⋯⋯」 gives steps **in time**, as in recipes and instructions. Add 「再」 or 「最后」 for
+      more steps.
+    examples:
+      - {zh: 首先把肉洗干净，然后放到锅里煮。, en: "First wash the meat, then put it in the pot to boil."}
+  - code: 三58
+    note: |
+      To compare how something is done, use 「A比B + 动词 + 得 + 形容词」 or 「A + 动词 + 得 + 比B + 形容词」.
+      「A不比B + 形容词」 means "A is no more … than B".
+    examples:
+      - {zh: 我妈妈做菜比我做得好。, en: "My mother cooks better than I do."}
+      - {zh: 这家的饺子不比那家贵。, en: "The dumplings here are no more expensive than at that place."}

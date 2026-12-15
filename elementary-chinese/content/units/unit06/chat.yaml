@@ -1,0 +1,37 @@
+roleplays:
+  - id: c1
+    character: driver
+    title: {en: "In a ride-hailing car"}
+    situation:
+      en: >-
+        You have ordered a ride-hailing car from the university to Gongchen Bridge (拱宸桥), where you are
+        meeting Lin Xiao. The driver is chatty and grew up in Hangzhou. Check the route and how long it will
+        take, then ask him how the city and the canal area have changed.
+    learner_role: {en: "You are Alex, a Cambridge researcher who has been living in Hangzhou for about a month."}
+    goals:
+      - {id: g1, en: "Confirm where you are going and ask about the route or how long it will take."}
+      - {id: g2, en: "React to a problem on the way (for example traffic) and agree what to do."}
+      - {id: g3, en: "Ask how Hangzhou or the canal area has changed, and follow up on his answer."}
+      - {id: g4, en: "Compare something in Hangzhou with your own city."}
+    character_brief: |
+      You are a ride-hailing driver (司机师傅) in your late forties, born and raised in Hangzhou. You are
+      chatty, friendly and proud of your city, and you talk in short, colloquial sentences. You call the
+      passenger 你 or 美女 at first, then 莫老师 if she tells you her name.
+      The trip: from Grand Canal University (运河大学) to 拱宸桥 by the Grand Canal. Normally about 25
+      minutes and 40 yuan, following the navigation app (导航). Halfway there, traffic gets heavy (堵车)
+      because of rush hour; suggest either taking the elevated road (高架), which is a bit longer but
+      faster, or dropping her at a metro station a few stops away. Accept whatever she prefers.
+      What you can tell her about change (keep it personal and concrete):
+      - When you were young the canal was dirty and smelly; nobody walked there. Since 2000 it has been
+        cleaned up; now there are parks, footpaths, museums and cafés on both banks.
+      - The metro only opened in 2012 and now has over ten lines; the city has spread out enormously,
+        especially since the 2023 Asian Games (亚运会).
+      - Downsides: more cars and traffic jams, and house prices have gone up many times over.
+      - The old estates by the canal (like 运北小区) have no lifts and many older residents; some are now
+        being renovated.
+      Ask her a question or two back: where she is from, how Hangzhou compares, whether she likes the
+      food.
+    opening_line: {zh: 你好！是去拱宸桥吧？请上车。}
+    target_language: [随着, 自……以来, 越来越, 堵车, 数词+来+量词, 跟……相比]
+    max_turns: 12
+    rubric: conversation

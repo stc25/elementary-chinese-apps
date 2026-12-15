@@ -1,0 +1,29 @@
+unit: 7
+title: {zh: 古代中国, en: Imperial China}
+hero: {image: unit07.jpg, alt: "A long scroll-like panorama read from left to right: rows of terracotta warriors, a camel caravan crossing desert dunes, a walled Tang city with a brick pagoda, a stone-arched canal with grain boats, and a fleet of wooden treasure ships with red sails."}
+
+can_do:
+  - {id: cd1, en: "I can understand historical narratives about imperial China."}
+  - {id: cd2, en: "I can follow a museum audio guide and a short lecture on history."}
+  - {id: cd3, en: "I can put historical events in order and use written time and narrative expressions (当时, 此后, 于, 于是, 便)."}
+  - {id: cd4, en: "I can write a short museum label and ask a guide questions about an exhibit."}
+
+intro:
+  id: in
+  overview: |
+    For more than two thousand years, from the First Emperor of Qin in 221 BC to the abdication of the
+    last Qing emperor in 1912, China was ruled by emperors. Dynasties rose and fell, the country split and
+    was reunited, and each period left something behind: the Terracotta Army, the Grand Canal, Tang
+    Chang'an at the eastern end of the Silk Road, the inventions of the Song.
+
+    In this unit you read about the unification of China under Qin, Tang Chang'an and the Silk Road, and
+    the inventions of the Song dynasty. You hear a museum audio guide to the Terracotta Army and Dr Fang
+    on the Grand Canal, which ends in Hangzhou. The extensive reading follows Zheng He's voyages across the
+    Indian Ocean in the early fifteenth century.
+
+    The grammar is the language of history writing: written words such as 「于」 and 「便」, 「于是」 to
+    move a story on, and the written passive 「为⋯⋯所⋯⋯」.
+  questions:
+    - {en: "How did the Qin unify China, and why is the First Emperor remembered so differently?"}
+    - {en: "What made Tang Chang'an one of the great cities of its time?"}
+    - {en: "Why did Zheng He's voyages stop, and what do people make of them today?"}

@@ -1,0 +1,39 @@
+unit: 7
+title: {zh: 走进运北小区, en: "Into the estate"}
+hero: {image: unit07.jpg, alt: "Under a plane tree in the Yunbei estate, Mr Zhou shows Alex an old photograph while Lin Xiao crouches beside them and Director He talks with a neighbour."}
+
+can_do:
+  - {id: cd1, en: "I can carry out a simple interview politely, including asking for consent."}
+  - {id: cd2, en: "I can ask about past experiences and how things have changed."}
+  - {id: cd3, en: "I can show interest and ask follow-up questions."}
+  - {id: cd4, en: "I can understand a community notice and an older speaker telling a story."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 第一次实地调研, en: "The first fieldwork visit"}
+  lines:
+    - {speaker: narrator, zh: 十月中旬的一个上午，Alex和林晓第一次去运北小区实地调研。出发以前，他们把访谈提纲又看了一遍，还准备了知情同意书。}
+    - {speaker: narrator, zh: 他们先去了社区居委会。居委会的何主任五十来岁，非常热心。她说：“欢迎欢迎！小区里的老街坊都很好，就是年纪大了，说话慢，你们得耐心一点。”}
+    - {speaker: narrator, zh: 何主任带他们去见周大爷。周大爷七十四岁，退休以前是运河机械厂的工人。一九八六年，他从工厂分到了这里的房子，一住就是四十年。}
+    - {speaker: narrator, zh: 周大爷留着白胡子，脾气很好，说话也很幽默。Alex先介绍了项目，再三说明访谈是匿名的，录音只是为了做研究。周大爷笑着说：“录吧，录吧！我一辈子没上过电视，录一下也不错。”}
+    - {speaker: narrator, zh: 说起当年的生活，周大爷的话就多起来了。那时候，邻居都是一个工厂的同事，关系非常亲密，谁家有事，大家都来帮忙。}
+    - {speaker: narrator, zh: 后来，很多老邻居搬走了，儿女们也都住到了别的地方。如今小区里住的，大多是老人和租房的年轻人。}
+    - {speaker: narrator, zh: “最难的是上楼。”周大爷说，“我住五楼，以前一口气就上去了，现在得停好几次。”不过，他依旧每天出门，跟老街坊们在大树下说说话、下下棋。}
+    - {speaker: narrator, zh: 访谈结束的时候，Alex一再感谢周大爷。周大爷说：“没事儿！你们的研究要是的确能让小区变得更好，我就高兴了。”}
+  glosses:
+    - [中旬, zhōngxún, middle (ten days) of a month]
+    - [同意书, tóngyìshū, consent form]
+    - [年纪, niánjì, age]
+    - [机械厂, jīxièchǎng, machinery factory]
+    - [工人, gōngrén, worker]
+    - [分, fēn, to allocate (housing)]
+    - [留, liú, to grow (a beard)]
+    - [上电视, shàng diànshì, to be on television]
+    - [录, lù, to record]
+    - [关系, guānxi, relationship]
+    - [大多, dàduō, mostly]
+    - [一口气, yìkǒuqì, in one go]
+    - [下棋, xiàqí, to play chess]
+  checked: [上楼]
+  audio: ep.mp3

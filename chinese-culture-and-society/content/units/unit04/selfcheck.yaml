@@ -1,0 +1,39 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs: [[郊区, suburbs], [回收, "to recycle"], [趋势, trend], [户口, "household registration"]]
+  - id: s-q2
+    type: multiple_choice
+    prompt: {en: "How do you say 2/3 in Chinese?"}
+    options: [三分之二, 二分之三, 三二分]
+    answer: 0
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "Prices went from 10 to 20 yuan. Which sentence is correct?"}
+    options: [价格翻了一番。, 价格翻了两番。, 价格增长到一倍。]
+    answer: 0
+  - id: s-q4
+    type: gap_fill
+    text: "人口从五百万增长{1}了八百万。"
+    answers: {1: [到]}
+    word_bank: [到, 了, 倍]
+  - id: s-q5
+    type: word_order
+    tokens: [那条河, 被, 工厂, 污染, 了]
+    translation: {en: "That river was polluted by a factory."}
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "Which phrase means 'about thirty years old'?"}
+    options: [三十来岁, 三十岁来, 来三十岁]
+    answer: 0
+  - id: s-q7
+    type: true_false
+    statement: {zh: 上海的生活垃圾有四类。}
+    answer: true
+  - id: s-q8
+    type: multiple_choice
+    prompt: {en: "上有天堂，下有苏杭 praises which cities?"}
+    options: [苏州和杭州, 上海和杭州, 北京和上海]
+    answer: 0

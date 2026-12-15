@@ -1,0 +1,143 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 外国学者报到须知, en: "Registration notice for foreign scholars"}
+    lines:
+      - zh: 国际处公告：外国学者报到须知
+      - zh: 欢迎各位外国学者来到运河大学！请大家根据下面的程序办理报到手续。
+      - zh: 一、住宿登记：根据规定，所有外国人入境以后，必须在二十四小时以内办住宿登记。住在学校宿舍的学者，由国际处统一办理；住在校外的，请自己去附近的派出所。
+      - zh: 二、报到：请带上护照、签证、邀请函和两张照片，到国际处填写《外国学者登记表》。护照和签证请另外提供复印件。
+      - zh: 三、居留许可：报到以后，国际处将帮大家申请居留许可，共需要十五个工作日。在这期间，护照暂时由公安局保管，请不要安排出国旅行。
+      - zh: 四、校园卡：报到当天可以领取校园卡。校园卡可以在食堂吃饭、在图书馆借书。第一次办卡免费，卡找不到了再办需要交二十元。
+      - zh: 五、请遵守宿舍规则：宿舍内一律禁止做饭。
+      - zh: 办事时间：周一至周五，上午8:30—11:30，下午2:00—5:00。地址：行政楼201室。
+    glosses:
+      - [报到, bàodào, to report for duty; register on arrival]
+      - [须知, xūzhī, notes; information (for people who need to know)]
+      - [办理, bànlǐ, to handle; to deal with (formal)]
+      - [住宿, zhùsù, accommodation]
+      - [统一, tǒngyī, together; centrally]
+      - [校外, xiàowài, off campus]
+      - [派出所, pàichūsuǒ, local police station]
+      - [填写, tiánxiě, to fill in (formal)]
+      - [工作日, gōngzuòrì, working day]
+      - [期间, qījiān, period; during]
+      - [公安局, gōng'ānjú, public security bureau (police)]
+      - [保管, bǎoguǎn, to keep; to look after]
+      - [当天, dàngtiān, the same day]
+      - [领取, lǐngqǔ, to collect]
+      - [至, zhì, to; until (formal)]
+      - [行政楼, xíngzhènglóu, administration building]
+      - [室, shì, room]
+    pinyin_overrides: {当天: dàng tiān}
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "Who arranges the accommodation registration for scholars living in university accommodation?"}
+        options: [国际处, 学者自己, 宿舍的老师]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 报到的时候还要交护照和签证的复印件。}
+        answer: true
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 申请居留许可的时候，可以出国旅行。}
+        answer: false
+        explanation: {en: "Point 3: the passport is kept by the police during this time, so 请不要安排出国旅行."}
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "How much does it cost to replace a lost campus card?"}
+        options: [二十元, 免费, 十五元]
+        answer: 0
+      - id: r1-q5
+        type: true_false
+        statement: {zh: 国际处周六上午也办事。}
+        answer: false
+
+  - id: r2
+    kind: article
+    title: {zh: 怎样开始用手机付钱, en: "How to start paying by phone"}
+    lines:
+      - zh: 第一步：在手机里下载支付宝，用中国的手机号注册。
+      - zh: 第二步：设置登录密码和付款密码。付款密码共六位数字，请不要告诉别人。
+      - zh: 第三步：实名认证。外国用户可以用护照实名认证。根据系统的提示，拍一张护照的照片，再填写姓名和护照号码。
+      - zh: 第四步：绑定银行卡。假如还没有中国的银行账户，也可以暂时绑定外国的银行卡。
+      - zh: 第五步：扫码付款。买东西的时候，打开支付宝，扫商店的二维码，或者让工作人员扫你的付款码。
+      - zh: 注意：用外国银行卡付款，有时会收一点服务费。
+    glosses:
+      - [设置, shèzhì, to set (up)]
+      - [付款, fùkuǎn, to pay]
+      - [位, wèi, (measure word for digits)]
+      - [提示, tíshì, prompt; instruction (on screen)]
+      - [拍, pāi, to take (a photo)]
+      - [填写, tiánxiě, to fill in (formal)]
+      - [绑定, bǎngdìng, to link (a card to an account)]
+      - [服务费, fúwùfèi, service charge]
+      - [扫, sǎo, to scan]
+      - [付款码, fùkuǎnmǎ, payment code]
+    exercises:
+      - id: r2-q1
+        type: sentence_order
+        prompt: {en: "Put the steps in order."}
+        sentences: [下载支付宝并注册, 设置密码, 用护照实名认证, 绑定银行卡, 扫码付款]
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "What can foreign users use for real-name verification?"}
+        options: [护照, 签证, 校园卡]
+        answer: 0
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 付款密码是八位数字。}
+        answer: false
+      - id: r2-q4
+        type: true_false
+        statement: {zh: 没有中国的银行账户，就无法用支付宝。}
+        answer: false
+        explanation: {en: "Step 4: you can link a foreign bank card for the time being (暂时绑定外国的银行卡)."}
+
+  - id: r3
+    kind: notice
+    title: {zh: 开户申请表, en: "Account application form"}
+    lines:
+      - zh: 个人开户申请表（带*的必须填写）
+      - zh: "*姓名：Alex Morgan　　中文名：莫安"
+      - zh: "*国籍：英国　　*证件类型：护照"
+      - zh: "*证件号码："
+      - zh: "*手机号码：13800001234"
+      - zh: "*联系地址：杭州市运河大学访问学者宿舍3号楼205室"
+      - zh: "*工作单位：运河大学　　职业：研究人员"
+      - zh: "*申请人签字：　　　　日期："
+    glosses:
+      - [个人, gèrén, individual; personal]
+      - [填写, tiánxiě, to fill in (formal)]
+      - [国籍, guójí, nationality]
+      - [证件, zhèngjiàn, (identity) document]
+      - [类型, lèixíng, type]
+      - [联系, liánxì, contact]
+      - [单位, dānwèi, work unit; employer]
+      - [职业, zhíyè, occupation]
+      - [人员, rényuán, staff; personnel]
+      - [申请人, shēnqǐngrén, applicant]
+      - [室, shì, room]
+    exercises:
+      - id: r3-q1
+        type: matching
+        prompt: {en: "Match the parts of the form with their meanings."}
+        pairs:
+          - [国籍, "nationality"]
+          - [证件类型, "type of ID document"]
+          - [证件号码, "ID document number"]
+          - [联系地址, "contact address"]
+          - [工作单位, "employer"]
+          - [职业, "occupation"]
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "Which line has Alex not filled in yet, although it is required?"}
+        options: [证件号码, 中文名, 职业]
+        answer: 0
+        explanation: {en: "证件号码 is marked * (required) and is still empty. 中文名 and 职业 are filled in, and are optional."}
+      - id: r3-q3
+        type: gap_fill
+        text: "Alex的工作单位是{1}，她住在{2}号楼。"
+        answers: {1: [运河大学], 2: ["3", 三]}

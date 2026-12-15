@@ -1,0 +1,28 @@
+unit: 3
+title: {zh: 到了杭州, en: "Arriving in Hangzhou"}
+hero: {image: unit03.jpg, alt: "Lin Xiao greets Alex in a brightly lit airport arrivals hall at night and lifts one of her suitcases off the trolley."}
+
+can_do:
+  - {id: cd1, en: "I can deal with official procedures such as registering and opening a bank account."}
+  - {id: cd2, en: "I can understand and fill in a simple form."}
+  - {id: cd3, en: "I can ask someone to explain or repeat something."}
+  - {id: cd4, en: "I can write a short message about what I have done and what is still to do."}
+
+episode:
+  id: ep
+  kind: narrative
+  title: {zh: 手续真多, en: "So much paperwork"}
+  lines:
+    - {speaker: narrator, zh: 八月二十八号晚上，飞机晚点了一个小时，十点才降落。林晓已经在机场等着她了。}
+    - {speaker: narrator, zh: 林晓帮她把两个大箱子放进车里，把她送到了学校的临时宿舍。宿舍不大，但是很干净，网络也很快。}
+    - {speaker: narrator, zh: 第二天，林晓告诉她：“根据规定，外国人到了以后，二十四小时以内得办住宿登记。不过你住在学校，国际处会帮你办。”}
+    - {speaker: narrator, zh: 三十号上午，Alex去国际处找赵老师。她填了好几张表，又交了护照和照片的复印件。赵老师说，居留许可要等三个星期左右。}
+    - {speaker: narrator, zh: 下午，林晓带她去办手机卡。办卡得实名认证，要用护照。她选了一个每个月一百块钱的套餐。}
+    - {speaker: narrator, zh: 有了中国的手机号，她就可以去银行开户了。可是银行说，只有护照还不够，还需要学校开的工作证明。}
+    - {speaker: narrator, zh: 林晓说：“既然今天来不及了，我们就明天再来吧。”}
+    - {speaker: narrator, zh: 晚上，Alex在宿舍里想：来了才两天，就办了这么多手续！还好有林晓帮忙。}
+  glosses:
+    - [住宿, zhùsù, accommodation]
+    - [手机卡, shǒujīkǎ, SIM card]
+    - [证明, zhèngmíng, certificate; proof]
+  audio: ep.mp3

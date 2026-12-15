@@ -1,0 +1,241 @@
+points:
+  - code: 四31
+    title: {zh: 由……组成, en: "由……组成: to be made up of"}
+    structure: A + 由 + parts + 组成
+    explanation: |
+      「由……组成」 says what a group or a whole **consists of**. The whole comes first, the parts go
+      between 「由」 and 「组成」:
+
+      - 「课题组由五个人组成。」 (The research group is made up of five people.)
+      - 「问卷由三个部分组成。」 (The questionnaire consists of three parts.)
+
+      It is common when describing teams, committees, documents and structures. 「是……的」 is often
+      added for emphasis: 「这个小组是由三个硕士生组成的。」 Similar words from the vocabulary are
+      「分为」 (*divided into*, from the whole down) and 「构成」 (*make up*, from the parts up):
+      「老人构成了居民的一大部分。」
+    examples:
+      - {zh: 我们课题组由五个人组成。, en: "Our research group is made up of five people."}
+      - {zh: 这份问卷由三个部分组成，一共二十个问题。, en: "This questionnaire consists of three parts, with twenty questions in all."}
+      - {zh: 运北小区是由二十多座楼组成的。, en: "The Yunbei estate is made up of more than twenty buildings."}
+    exercises:
+      - id: g-四31-p1
+        type: word_order
+        tokens: [课题组, 由, 五个人, 组成]
+        translation: {en: "The research group is made up of five people."}
+      - id: g-四31-p2
+        type: gap_fill
+        text: "这份问卷{1}三个部分{2}。"
+        answers: {1: [由], 2: [组成, 构成]}
+        word_bank: [由, 组成, 把, 分为]
+      - id: g-四31-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [这个小组由三个硕士生组成。, 三个硕士生由这个小组组成。, 这个小组组成由三个硕士生。]
+        answer: 0
+
+  - code: 四43
+    title: {zh: 不是……，而是……, en: "不是……，而是……: not … but …"}
+    structure: 不是 + A，而是 + B
+    explanation: |
+      「不是……，而是……」 rejects one idea and puts the right one in its place: *it isn't A, it's B*. It
+      is very useful for correcting a misunderstanding politely, or for disagreeing without sounding
+      negative:
+
+      - 「我不是反对这个方案，而是觉得可以先采访居民。」 (It's not that I'm against this plan; I just
+        think we could interview residents first.)
+      - 「问题不是时间不够，而是样本太小。」 (The problem isn't a lack of time, it's that the sample is
+        too small.)
+
+      「而是」 is more formal than just 「是」 and makes the contrast clear. The two parts should be
+      parallel: two reasons, two people, two actions.
+    examples:
+      - {zh: 我不是不想参加，而是那天要去小区考察。, en: "It's not that I don't want to come; I have to visit the estate that day."}
+      - {zh: 负责数据的不是小王，而是小张。, en: "The person in charge of the data isn't Xiao Wang, it's Xiao Zhang."}
+      - {zh: 问题不是时间不够，而是样本太小。, en: "The problem isn't a lack of time, it's that the sample is too small."}
+    exercises:
+      - id: g-四43-p1
+        type: gap_fill
+        text: "我{1}反对这个方案，{2}觉得可以先采访居民。"
+        answers: {1: [不是], 2: [而是]}
+        word_bank: [不是, 而是, 虽然, 但是]
+      - id: g-四43-p2
+        type: word_order
+        tokens: [负责, 数据的, 不是, 小王, 而是, 小张]
+        translation: {en: "The person in charge of the data isn't Xiao Wang, it's Xiao Zhang."}
+      - id: g-四43-p3
+        type: multiple_choice
+        prompt: {en: "You want to disagree politely with a plan. Which sentence works best?"}
+        options: [我不是反对，而是有一点担心样本的问题。, 这个方案不对。, 我不赞成，你们再想想吧。]
+        answer: 0
+
+  - code: 四44
+    title: {zh: 既……，又 / 也……, en: "既……，又 / 也……: both … and …"}
+    structure: 既 + A，又 / 也 + B
+    explanation: |
+      「既……，又……」 says that two things are **both** true, often two good (or two bad) qualities. It is
+      a little more formal than 「又……又……」:
+
+      - 「这个方案既能节约时间，又能得到更多的数据。」 (This plan both saves time and gets more data.)
+      - 「林晓既是博士生，也是项目的联系人。」 (Lin Xiao is both a PhD student and the project's contact
+        person.)
+
+      Both 「既」 and 「又 / 也」 go **before the verb or adjective** in their clause. With 「也」 the
+      second part often adds a different kind of fact; with 「又」 the two parts are usually of the same
+      kind.
+    examples:
+      - {zh: 这个方案既能节约时间，又能得到更多的数据。, en: "This plan both saves time and gets us more data."}
+      - {zh: 陈教授既是林晓的导师，也是项目的负责人。, en: "Prof. Chen is both Lin Xiao's supervisor and the project leader."}
+      - {zh: 采访居民既有意思，又很累。, en: "Interviewing residents is both interesting and tiring."}
+    exercises:
+      - id: g-四44-p1
+        type: gap_fill
+        text: "小张做事{1}快{2}认真。"
+        answers: {1: [既], 2: [又]}
+        word_bank: [既, 又, 不是, 而是]
+      - id: g-四44-p2
+        type: word_order
+        tokens: [陈教授, 既是, 林晓的, 导师, 也是, 项目的, 负责人]
+        translation: {en: "Prof. Chen is both Lin Xiao's supervisor and the project leader."}
+      - id: g-四44-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [这个办法既简单，又有效。, 既这个办法简单，又有效。, 这个办法既简单，有效又。]
+        answer: 0
+
+  - code: 四19
+    title: {zh: 并、以及, en: "并, 以及: and (formal)"}
+    structure: verb + 并 + verb ｜ A、B 以及 C
+    explanation: |
+      Chinese has several words for *and*, depending on what is being joined.
+
+      - 「并」 joins two **verbs or verb phrases**, often two steps done one after the other. It is formal
+        and common in reports and minutes: 「会议讨论并通过了调研方案。」 (The meeting discussed and
+        approved the research plan.)
+      - 「以及」 joins **nouns** in a list, usually before the last item, like *as well as*:
+        「陈教授、林晓以及两位硕士生」.
+
+      Remember that 「和」 normally joins nouns, not verbs or clauses: you can't say ~~我们讨论和通过了方案~~.
+      In speech, people simply put the two verbs next to each other or use 「然后」.
+    examples:
+      - {zh: 会议讨论并通过了调研方案。, en: "The meeting discussed and approved the research plan."}
+      - {zh: 小张会统计数据，并在下次组会上汇报。, en: "Xiao Zhang will analyse the data and report at the next group meeting."}
+      - {zh: 参加组会的有陈教授、林晓以及两位硕士生。, en: "At the group meeting were Prof. Chen, Lin Xiao and two master's students."}
+    exercises:
+      - id: g-四19-p1
+        type: gap_fill
+        text: "会议讨论{1}通过了调研方案。"
+        answers: {1: [并]}
+        word_bank: [并, 和, 以及]
+      - id: g-四19-p2
+        type: gap_fill
+        text: "问卷由林晓、小王{1}小张一起设计。"
+        answers: {1: [以及, 和]}
+        word_bank: [以及, 并, 而是]
+      - id: g-四19-p3
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [我们会分析数据，并写出报告。, 我们会分析数据，以及写出报告。, 我们会分析数据和写出报告。]
+        answer: 0
+        explanation: {en: "并 joins verb phrases. 以及 and 和 join nouns."}
+
+  - code: 五11
+    title: {zh: 由, en: "由: by (who is responsible)"}
+    structure: task + 由 + person + (来) + verb
+    explanation: |
+      「由」 introduces the person or body **responsible** for doing something. The task comes first, then
+      「由」 + the person, then the verb:
+
+      - 「问卷由林晓和小王设计。」 (The questionnaire will be designed by Lin Xiao and Xiao Wang.)
+      - 「数据统计由小张负责。」 (Xiao Zhang is responsible for the statistics.)
+      - 「这个问题由你来回答吧。」 (You answer this question.)
+
+      It is the natural way to describe a division of labour in meetings, plans and minutes. Unlike
+      「被」, it doesn't suggest that anything unpleasant happens: it simply says whose job it is.
+    examples:
+      - {zh: 问卷由林晓和小王设计。, en: "The questionnaire will be designed by Lin Xiao and Xiao Wang."}
+      - {zh: 会议纪要由小张来写。, en: "Xiao Zhang will write the minutes."}
+      - {zh: 采访居民的工作主要由Alex承担。, en: "The interviews with residents will mainly be done by Alex."}
+    exercises:
+      - id: g-五11-p1
+        type: word_order
+        tokens: [数据统计, 由, 小张, 负责]
+        translation: {en: "Xiao Zhang is responsible for the statistics."}
+      - id: g-五11-p2
+        type: gap_fill
+        text: "会议纪要{1}小张来写。"
+        answers: {1: [由]}
+        word_bank: [由, 被, 把]
+      - id: g-五11-p3
+        type: multiple_choice
+        prompt: {en: "What does 采访工作由Alex负责 mean?"}
+        options: ["Alex is in charge of the interviews.", "Alex was interviewed.", "Alex is responsible for the questionnaire."]
+        answer: 0
+
+  - code: 四41
+    title: {zh: 兼语句（2）, en: "Praising someone for something; calling someone something"}
+    structure: 表扬 / 批评 + person + verb phrase ｜ 叫 / 称 / 选 + person + 做 / 为 / 当 + role
+    explanation: |
+      In these sentences one person is the **object** of the first verb and the **subject** of what
+      follows.
+
+      - Praising or criticising someone *for* something: 「陈教授表扬小张数据整理得很好。」 (Prof. Chen
+        praised Xiao Zhang for sorting out the data so well.) 「导师批评他不按时交报告。」
+      - Calling, choosing or appointing someone *as* something: 「大家都叫他陈老师。」 「课题组选林晓当联系人。」
+        (The group chose Lin Xiao as contact person.) 「称……为……」 is formal: 「大家称他为城市规划专家。」
+
+      English often adds *for* or *as*; Chinese just puts the second verb phrase straight after the person.
+    examples:
+      - {zh: 陈教授表扬小张数据整理得很好。, en: "Prof. Chen praised Xiao Zhang for sorting out the data so well."}
+      - {zh: 课题组选林晓当联系人。, en: "The research group chose Lin Xiao as contact person."}
+      - {zh: 学生们都叫陈教授“陈老师”。, en: "The students all call Prof. Chen 'Chen laoshi'."}
+    exercises:
+      - id: g-四41-p1
+        type: word_order
+        tokens: [课题组, 选, 林晓, 当, 联系人]
+        translation: {en: "The research group chose Lin Xiao as contact person."}
+      - id: g-四41-p2
+        type: multiple_choice
+        prompt: {en: "What does 导师表扬他汇报得很清楚 mean?"}
+        options: ["His supervisor praised him for giving a clear report.", "He praised his supervisor's clear report.", "His supervisor asked him to report clearly."]
+        answer: 0
+      - id: g-四41-p3
+        type: gap_fill
+        text: "大家都{1}他“陈老师”。"
+        answers: {1: [叫, 称]}
+        word_bank: [叫, 让, 被]
+
+  - code: 四72
+    title: {zh: X就是了, en: "……就是了: just …, that's all"}
+    structure: verb phrase + 就是了
+    explanation: |
+      「就是了」 at the end of a sentence means *just do X, that's all there is to it*. It makes a
+      suggestion or promise sound simple and reassuring:
+
+      - 「有问题直接问我就是了。」 (If you have questions, just ask me.)
+      - 「你放心，我按时交就是了。」 (Don't worry, I'll hand it in on time, that's all.)
+      - 「就按莫老师说的办就是了。」 (Let's just do it the way Dr Mo says.)
+
+      It is spoken and informal. Used to a superior it can sound a little impatient, so say it with care.
+    examples:
+      - {zh: 有问题直接问我就是了。, en: "If you have any questions, just ask me."}
+      - {zh: 你放心，我下个星期一以前交就是了。, en: "Don't worry, I'll hand it in before next Monday, that's all."}
+      - {zh: 就按莫老师说的办就是了。, en: "Let's just do it the way Dr Mo says."}
+    exercises:
+      - id: g-四72-p1
+        type: word_order
+        tokens: [有问题, 直接, 问我, 就是了]
+        translation: {en: "If you have questions, just ask me."}
+      - id: g-四72-p2
+        type: multiple_choice
+        prompt: {en: "Lin Xiao says 你别担心，问卷我来改就是了。 What does he mean?"}
+        options: ["Don't worry, I'll just revise the questionnaire myself.", "Don't worry, the questionnaire is already finished.", "Don't worry, you can revise the questionnaire."]
+        answer: 0
+
+reviews:
+  - code: 三20
+    note: |
+      You already know 「由」 meaning *from* a place or a starting point: 「由南门进」, 「由下周开始」. Compare
+      「由」 *by* (五11, above), which says who is responsible: 「问卷由林晓设计」.
+    examples:
+      - {zh: 去运北小区考察，我们由学校东门出发。, en: "For the visit to the Yunbei estate, we'll set off from the university's east gate."}
+      - {zh: 组会由下个星期开始，改到星期二上午。, en: "From next week, the group meeting moves to Tuesday mornings."}

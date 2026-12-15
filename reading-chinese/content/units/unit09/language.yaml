@@ -1,0 +1,199 @@
+points:
+  - beyond: "要 / 应 / 须 / 不得"
+    focus: 要、应、须、不得
+    title: {zh: 公文里的“必须”和“不准”, en: "Must and must not: 要, 应, 须, 不得"}
+    structure: 主体 + 要 / 应（当）/ 须 / 不得 + 动作
+    checked: [经, 业, 主, 方, 可, 噪音]
+    explanation: |
+      Official texts express obligation and prohibition with a small set of words. In order of
+      formality and strength:
+
+      | Word | Meaning | Typical use |
+      |---|---|---|
+      | 要 | shall, must | notices and reports: 「各区要高度重视」 |
+      | 应 / 应当 | shall, should | rules and laws: 「施工单位应制定安全措施」 |
+      | 须 / 必须 | must (strict) | conditions: 「方案须经三分之二以上的业主同意」 |
+      | 不得 | shall not, may not | 「不得未经居民同意擅自开工」 |
+      | 禁止 | it is forbidden to | 「禁止在道路⋯⋯随意倾倒生活垃圾」 |
+      | 可以 / 可 | may | permission: 「有条件的小区可以⋯⋯」 |
+
+      In everyday Chinese, 「要」 also means "want" and "will"; in an official text it nearly always
+      means "must". 「应」 in a law is a legal duty, not just advice.
+
+      「不得」 (bùdé) is not the same as 「不得不」 (have no choice but to). 「方可」 (only then may)
+      often follows a condition: 「须经业主同意后方可实施」.
+    examples:
+      - {zh: 改造方案须经业主同意后方可实施。, en: "A renovation plan may only be carried out after the owners have agreed to it."}
+      - {zh: 施工期间不得在夜间进行噪音较大的作业。, en: "During construction, noisy work may not be done at night."}
+    exercises:
+      - id: l1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [应当, "shall"]
+          - [不得, "may not"]
+          - [禁止, "it is forbidden to"]
+          - [可以, "may"]
+        checked: [应当, 禁止]
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "「收集、运输单位不得将已经分类的生活垃圾混合收集。」 What does this mean?"}
+        options: ["Collectors may not mix waste that has been sorted.", "Collectors have to mix the waste.", "Collectors may decide whether to mix it."]
+        answer: 0
+        checked: [收集, 运输, 分类, 生活垃圾, 混合]
+      - id: l1-q3
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "图书馆里{1}大声说话；借书{2}带学生证。"
+        answers: {1: [不得], 2: [须]}
+        word_bank: [不得, 须, 可]
+        checked: [大声, 借书, 学生证, 可]
+
+  - beyond: "加强 / 推进 / 加以 / 予以 / 给予 + two-syllable verb"
+    focus: 加以、予以、给予
+    title: {zh: 加以、予以、给予, en: "Formal verbs with a verb as object: 加以, 予以, 给予"}
+    structure: 对 + 对象 + 加以 / 予以 + 双音节动词; 给予 + 对象 + 双音节动词
+    checked: [表彰]
+    explanation: |
+      Official Chinese likes to turn an action into a noun and put a "light" verb in front of it.
+      「加以」, 「予以」 and 「给予」 have little meaning of their own: the real meaning is in the
+      **two-syllable verb that follows**.
+
+      | Pattern | Example | Plain meaning |
+      |---|---|---|
+      | 对 X 加以 + verb | 对安全隐患及时加以修复 | repair the hazards promptly |
+      | 对 X 予以 + verb | 对工作不力的，予以通报批评 | criticise them in a circulated notice |
+      | 给予 X + verb/noun | 给予补助, 给予表彰 | subsidise, commend |
+
+      The verb after 加以 and 予以 must have **two syllables**: 「加以解决」, never 「加以解」. The
+      object usually comes first, with 对: 「对这些问题加以解决」 = 「解决这些问题」.
+
+      Similar formal verbs: 「加强」 (strengthen) + noun (加强管理), 「推进」 (push forward) + noun
+      (推进改造), 「进行」 (carry out) + verb (进行调查). Read through to the word after them.
+    examples:
+      - {zh: 对这些问题，我们将认真加以解决。, en: "We will resolve these problems conscientiously."}
+      - {zh: 对做出显著成绩的单位和个人，给予表彰。, en: "Organisations and individuals who achieve outstanding results will be commended."}
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "「对存在安全隐患的楼道及时加以修复。」 What is to be done to the stairwells?"}
+        options: ["repair them", "inspect them", "close them"]
+        answer: 0
+        checked: [存在, 隐患, 楼道, 及时]
+      - id: l2-q2
+        type: select_word
+        prompt: {en: "Which word carries the real meaning?"}
+        tokens: [对工作不力的，, 予以, 通报批评]
+        answer: 2
+        checked: [不力, 通报, 批评, 予以]
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "Which one is correct?"}
+        options: [对这个问题加以研究, 对这个问题加以研, 加以研究这个问题]
+        answer: 0
+        checked: [研究, 研]
+
+  - beyond: "enumeration: 一是⋯⋯二是⋯⋯; 一、（一）、1."
+    title: {zh: 列举和编号, en: "Listing and numbering"}
+    checked: []
+    explanation: |
+      Official texts number everything. The levels always come in the same order:
+
+      | Level | Form | Example |
+      |---|---|---|
+      | 1 | 一、二、三、 | 一、总体要求 |
+      | 2 | （一）（二）（三） | （一）基础类改造 |
+      | 3 | 1. 2. 3. | 1. 加强居民参与 |
+      | 4 | （1）（2）（3） | |
+
+      Laws and measures use articles instead: 「第一条」, 「第二条」 …, sometimes grouped into chapters
+      (「第一章」).
+
+      **Inside a paragraph**, points are listed with 「一是⋯⋯二是⋯⋯三是⋯⋯」 ("first … second …
+      third …"), separated by semicolons (；). Each 是 is followed by a whole clause: 「一是稳步推进城市
+      更新，⋯⋯；二是大力推进乡村振兴，⋯⋯」. Other listing words: 「首先⋯⋯其次⋯⋯」, 「一方面⋯⋯另一方面⋯⋯」.
+
+      The semicolon (；) is the key to long official sentences: it separates items of equal weight,
+      each with its own subject or verb. Read up to each ； as a unit.
+    examples:
+      - {zh: 我们着力做好以下几方面工作：一是推进城市更新；二是推进乡村振兴；三是推进生态文明建设。, en: "We focused on the following areas of work: first, urban renewal; second, rural revitalisation; third, building an ecological civilisation."}
+    exercises:
+      - id: l3-q1
+        type: sentence_order
+        prompt: {en: "Put the numbering levels in order, from the highest to the lowest."}
+        sentences: ["一、", "（一）", "1.", "（1）"]
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {en: "In Text 2, how many areas of work does the 2025 review list with 一是⋯⋯?"}
+        options: ["three", "two", "five"]
+        answer: 0
+
+  - beyond: "number abbreviations: 三农, 双减, 一带一路, 十四五"
+    title: {zh: 数字缩略语, en: "Number abbreviations"}
+    checked: [官, 之, 局]
+    explanation: |
+      Chinese policy language packs whole programmes into a number and a character or two. The pattern
+      is always **number + the shared element**: the number says how many items there are, the other
+      character(s) what they have in common.
+
+      | Abbreviation | Full form | Meaning |
+      |---|---|---|
+      | 三农 | 农业、农村、农民 | agriculture, villages, farmers |
+      | 双减 | 减轻作业负担和校外培训负担 | less homework and private tutoring (2021) |
+      | 一带一路 | 丝绸之路经济带和21世纪海上丝绸之路 | the Belt and Road Initiative |
+      | 十四五 | 第十四个五年规划（2021–2025） | the 14th Five-Year Plan |
+      | 十五五 | 第十五个五年规划（2026–2030） | the 15th Five-Year Plan |
+      | 两会 | 全国人民代表大会和全国政协会议 | the "two sessions" in March |
+
+      When you meet a new one, look for a sentence nearby that spells it out, or search for it: such
+      abbreviations are always explained somewhere. Many local governments make their own (「三改一拆」,
+      「五水共治」 in Zhejiang), so don't expect to find them all in a dictionary.
+    examples:
+      - {zh: 2025年是“十四五”规划的收官之年，2026年是“十五五”规划的开局之年。, en: "2025 was the final year of the 14th Five-Year Plan, and 2026 is the first year of the 15th."}
+    exercises:
+      - id: l4-q1
+        type: matching
+        prompt: {en: "Match the abbreviations with their meanings."}
+        pairs:
+          - [三农, "agriculture, villages and farmers"]
+          - [双减, "less homework and tutoring"]
+          - [十五五, "the 2026–30 plan"]
+          - [一带一路, "the Belt and Road Initiative"]
+        checked: [双减]
+      - id: l4-q2
+        type: multiple_choice
+        prompt: {en: "Zhejiang's 「五水共治」 programme deals with five kinds of …"}
+        options: ["water problems", "rivers in one city", "water companies"]
+        answer: 0
+        checked: [五水共治, 共, 治]
+
+  - code: 六37
+    focus: 为了、而
+    title: {zh: 为了⋯⋯而⋯⋯, en: "In order to: 为了⋯⋯而⋯⋯"}
+    structure: 为了 + 目的 + 而 + 动作
+    checked: [工程, 而]
+    explanation: |
+      「为了A而B」 means "to do B in order to achieve A". 「而」 links the purpose to the action and is
+      typical of written Chinese.
+
+      In official texts the purpose often comes first, in the opening line or the first article:
+      「为了加强生活垃圾分类管理，⋯⋯制定本办法」. In speeches and reports it often closes a paragraph:
+      「为建设现代化美丽临江**而**努力奋斗！」 (「为」 = 「为了」).
+
+      The pattern is also used to criticise: 「为了争取补助而规划了太多硬体」 suggests the purpose was the
+      wrong one.
+    examples:
+      - {zh: 他为了这次比赛而努力了很久。, en: "He worked hard for a long time for this competition."}
+      - {zh: 有些社区为了争取补助而规划了太多工程。, en: "Some communities planned too many projects just to get subsidies."}
+    exercises:
+      - id: l5-q1
+        type: multiple_choice
+        prompt: {en: "「为了这么一件小事而生气，不值得。」 What is the speaker saying?"}
+        options: ["It isn't worth getting angry over something so small.", "He got angry for no reason.", "Small things are important."]
+        answer: 0
+        checked: [值得, 不值得, 这么, 小事]
+      - id: l5-q2
+        type: word_order
+        prompt: {en: "Put the words in order: 'We are working hard to build a liveable city.'"}
+        tokens: [我们, 为了, 建设宜居城市, 而, 努力]
+        checked: [建设宜居城市, 宜居, 而]

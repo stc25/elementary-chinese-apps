@@ -1,0 +1,14 @@
+texts:
+  - id: e1
+    kind: article
+    script: trad
+    title: {zh: 夜市, en: "Night markets"}
+    lines:
+      - zh: 臺灣的夜市很有名，晚上許多人到夜市吃小吃。
+    exercises:
+      - id: e1-q1
+        type: true_false
+        statement: {en: "Night markets are busy in the evening."}
+        answer: true
+        focus: [gist]
+        units: [1]

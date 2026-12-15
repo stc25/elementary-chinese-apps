@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, feedback_panel, privacy_note %}
+{% block title %}Unit {{ n }} writing{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/llm.js') }}" defer></script>{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Writing</span> Write and get feedback</h1>
+
+{% for task in tasks %}
+{% set done = progress.get(task.id) %}
+<section class="unit-section" id="{{ task.id }}" aria-labelledby="{{ task.id }}-title">
+  <h2 id="{{ task.id }}-title">{{ task.title.en }}
+    {% if done and done.score is not none %}<span class="tag tag--done">Best: {{ (done.score * 100) | round | int }}%</span>{% endif %}</h2>
+  <div class="card task">
+    {% if task.situation %}<div class="task__situation">{{ task.situation | bilingual }}</div>{% endif %}
+    <p><strong>Task.</strong> {{ task.task.en }}</p>
+    {% if task.task.zh %}<p class="zh-text task__zh">{{ task.task.zh | zh }}</p>{% endif %}
+    <p class="small">Length: {{ task.length.min }}–{{ task.length.max }} Chinese characters.</p>
+    {% if task.target_language %}
+    <p class="small">Try to use:</p>
+    <ul class="chips" lang="zh-Hans">{% for t in task.target_language %}<li>{{ t }}</li>{% endfor %}</ul>
+    {% endif %}
+  </div>
+
+  <form class="writing" data-writing data-feedback-url="{{ url_for('main.writing_feedback', n=n, task_id=task.id) }}"
+        data-store-key="ec-writing-{{ n }}-{{ task.id }}" data-min="{{ task.length.min }}" data-max="{{ task.length.max }}">
+    <label for="{{ task.id }}-text" class="writing__label">Your text</label>
+    <textarea id="{{ task.id }}-text" class="writing__text" lang="zh-Hans" rows="10" maxlength="{{ max_text }}"
+              aria-describedby="{{ task.id }}-count {{ task.id }}-privacy" spellcheck="false"></textarea>
+    <p class="writing__count small" id="{{ task.id }}-count" data-count aria-live="polite"></p>
+    <div id="{{ task.id }}-privacy">{{ privacy_note() }}</div>
+    <div class="exercise__actions">
+      <button type="submit" class="button" data-submit>Get feedback</button>
+    </div>
+    <p class="llm-status" data-status role="status"></p>
+  </form>
+
+  {{ feedback_panel(task.id ~ "-feedback") }}
+
+  {% if task.model_answer %}
+  <section class="card model-answer" data-model-answer hidden aria-labelledby="{{ task.id }}-model-title">
+    <h3 id="{{ task.id }}-model-title">A model answer</h3>
+    <div class="zh-text" data-model-lines></div>
+  </section>
+  {% endif %}
+</section>
+{% endfor %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

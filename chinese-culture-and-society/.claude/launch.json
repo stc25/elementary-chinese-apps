@@ -1,0 +1,33 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "culture",
+      "runtimeExecutable": ".venv/bin/flask",
+      "runtimeArgs": [
+        "--app",
+        "wsgi",
+        "run",
+        "--debug",
+        "--port",
+        "5051"
+      ],
+      "port": 5051
+    },
+    {
+      "name": "culture-fixtures",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "CONTENT_DIR=tests/fixtures/content",
+        ".venv/bin/flask",
+        "--app",
+        "wsgi",
+        "run",
+        "--debug",
+        "--port",
+        "5052"
+      ],
+      "port": 5052
+    }
+  ]
+}

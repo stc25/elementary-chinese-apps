@@ -1,0 +1,223 @@
+points:
+  - code: 四21
+    title: {zh: 似的, en: "似的: as if, like"}
+    structure: 像 / 好像 / 跟 + noun / clause + 似的 ｜ adjective + 得 + 像……似的
+    explanation: |
+      「似的」 (pronounced *shìde*) comes at the **end** of a comparison and means *like* or *as if*. It is
+      often paired with 「像」, 「好像」 or 「跟」 at the start:
+
+      - 「美得像画儿似的」 (as beautiful as a painting)
+      - 「她高兴得跟孩子似的。」 (She was as happy as a child.)
+      - 「他好像什么都知道似的。」 (He acts as if he knew everything.)
+
+      A 「似的」 phrase can describe a noun with 「的」 (「像画儿似的风景」) or a verb with 「地」 (「像
+      孩子似的笑了」). In speech 「似的」 is very common; 「一样」 works in the same way: 「像画儿一样」.
+    examples:
+      - {zh: 晚上的古镇美得像画儿似的。, en: "At night the old town is as beautiful as a painting."}
+      - {zh: 蓝花布挂得高高的，像河水似的。, en: "The blue cloth hung high, like a river."}
+      - {zh: 莉娜好像来过好几次似的，什么都知道。, en: "Lena seemed to know everything, as if she'd been here many times."}
+    exercises:
+      - id: g-四21-p1
+        type: gap_fill
+        text: "晚上的小河美得{1}画儿{2}。"
+        answers: {1: [像, 跟], 2: [似的, 一样]}
+        word_bank: [像, 似的, 着, 来]
+      - id: g-四21-p2
+        type: word_order
+        tokens: [她, 高兴得, 跟, 孩子, 似的]
+        translation: {en: "She was as happy as a child."}
+
+  - code: 五18
+    title: {zh: A着A着, en: "V着V着: while doing, …"}
+    structure: verb + 着 + verb + 着，(就 / 竟然) + unexpected event
+    explanation: |
+      Repeating 「verb + 着」 means **while you were in the middle of doing something**, something else
+      happened, often without your noticing or planning it:
+
+      - 「走着走着，我们就迷路了。」 (We were walking along and got lost.)
+      - 「两个人说着说着，竟然争论起来了。」 (As they talked, they ended up arguing.)
+
+      The second part often has 「就」, 「竟然」 or a change with 「了」 or 「起来」. Only one-syllable
+      verbs are used: 「看着看着」, 「听着听着」, 「想着想着」.
+    examples:
+      - {zh: 两个人说着说着，竟然争论起来了。, en: "As they talked, the two of them ended up arguing."}
+      - {zh: 走着走着，我们就到了一座小桥上。, en: "We walked on and found ourselves on a little bridge."}
+      - {zh: 她看着看着，笑了起来。, en: "As she watched, she started to laugh."}
+    exercises:
+      - id: g-五18-p1
+        type: gap_fill
+        text: "我们走{1}走{2}，就迷路了。"
+        answers: {1: [着], 2: [着]}
+        word_bank: [着, 了, 过]
+      - id: g-五18-p2
+        type: multiple_choice
+        prompt: {en: "What does 她听着听着就睡着了 mean?"}
+        options: ["She fell asleep while listening.", "She listened and listened but couldn't sleep.", "She listened carefully before going to sleep."]
+        answer: 0
+
+  - code: 五17
+    title: {zh: A来A去, en: "V来V去: over and over, back and forth"}
+    structure: verb + 来 + verb + 去
+    explanation: |
+      「verb + 来 + verb + 去」 describes an action **repeated many times**, or movement **back and forth**:
+
+      - 「Alex拍来拍去，怎么拍都觉得不够。」 (Alex took photo after photo and still felt it wasn't enough.)
+      - 「孩子们在院子里跑来跑去。」 (The children ran around the courtyard.)
+      - 「我想来想去，还是决定去乌镇。」 (After thinking it over and over, I decided to go to Wuzhen.)
+
+      It often suggests that the repetition **leads nowhere new**: 「说来说去，还是那几句话」 (however
+      much he talks, it's the same old thing).
+    examples:
+      - {zh: Alex拍来拍去，怎么拍都觉得不够。, en: "Alex took photo after photo, but it never felt like enough."}
+      - {zh: 我想来想去，还是决定住民宿。, en: "After thinking it over and over, I decided to stay in a guesthouse."}
+      - {zh: 卖的东西看来看去都差不多。, en: "However much you look, the things on sale are all much the same."}
+    exercises:
+      - id: g-五17-p1
+        type: gap_fill
+        text: "我想{1}想{2}，还是决定坐高铁去。"
+        answers: {1: [来], 2: [去]}
+        word_bank: [来, 去, 着, 了]
+      - id: g-五17-p2
+        type: word_order
+        tokens: [孩子们, 在, 院子里, 跑来跑去]
+        translation: {en: "The children are running around the courtyard."}
+
+  - code: 四23
+    title: {zh: 大A大B, en: "大A大B: on a big scale"}
+    structure: 大 + verb / adjective / noun + 大 + verb / adjective / noun
+    explanation: |
+      「大A大B」 combines two related words with 「大」 to mean **in a big way, excessively**. It is a fixed
+      set of expressions, often a little critical:
+
+      - 「大吃大喝」 to eat and drink lavishly
+      - 「大红大绿」 loud, garish colours
+      - 「大鱼大肉」 rich food, lots of meat and fish
+      - 「大起大落」 big ups and downs
+
+      Learn them as set phrases rather than making new ones.
+    examples:
+      - {zh: 过节的时候，大家都喜欢大吃大喝。, en: "At festivals, everyone likes to eat and drink to excess."}
+      - {zh: 这些新房子的颜色大红大绿，跟古镇的风格不太符合。, en: "These new buildings are painted in loud colours that don't fit the old town's style."}
+      - {zh: 每天大鱼大肉，对身体不好。, en: "Eating rich food every day isn't good for you."}
+    exercises:
+      - id: g-四23-p1
+        type: multiple_choice
+        prompt: {en: "What does 大吃大喝 mean?"}
+        options: ["to eat and drink lavishly", "to eat a big breakfast", "to drink only water"]
+        answer: 0
+      - id: g-四23-p2
+        type: gap_fill
+        text: "这些商店的颜色大{1}大{2}，一点儿也不像古镇。"
+        answers: {1: [红], 2: [绿]}
+        word_bank: [红, 绿, 吃, 喝]
+
+  - code: 五36
+    title: {zh: 程度补语（2）, en: "Degree complements (2): 要命, 不得了, 死了, 坏了"}
+    structure: adjective / verb + 得 + 要命 / 不得了 ｜ adjective + 死了 / 坏了 / 透了
+    explanation: |
+      You know 「好极了」 and 「好得很」. In speech, Chinese uses stronger complements to say something is
+      **extremely** so:
+
+      - 「得要命」 (to death), 「得不得了」 (incredibly): 「街上挤得要命。」 「她高兴得不得了。」
+      - 「死了」, 「坏了」: 「累死了！」 「饿坏了。」 These usually go with **unpleasant** feelings.
+        「死了」 is very casual and exaggerated; it does not mean anyone is dying.
+      - 「透了」 (through and through) is mostly negative: 「糟糕透了」 (absolutely awful).
+
+      These are informal: use them when talking or in a relaxed blog, not in a formal report.
+    examples:
+      - {zh: 东栅的老街上挤得要命。, en: "The old street in Dongzha was incredibly crowded."}
+      - {zh: 走了一天，我们都累死了。, en: "After walking all day, we were dead tired."}
+      - {zh: 看到这么美的风景，Alex高兴得不得了。, en: "Seeing such beautiful scenery, Alex was absolutely delighted."}
+    exercises:
+      - id: g-五36-p1
+        type: gap_fill
+        text: "走了一天，我们都累{1}了。"
+        answers: {1: [死, 坏]}
+        word_bank: [死, 要命, 很]
+      - id: g-五36-p2
+        type: gap_fill
+        text: "节假日的古镇挤得{1}。"
+        answers: {1: [要命, 不得了, 很]}
+        word_bank: [要命, 死了, 极]
+      - id: g-五36-p3
+        type: multiple_choice
+        prompt: {en: "Where would 累死了 be appropriate?"}
+        options: ["in a WeChat message to a friend", "in a report for Prof. Chen", "in a formal email to the district office"]
+        answer: 0
+
+  - code: 四73
+    title: {zh: 还X呢, en: "还X呢: and you call that an X?"}
+    structure: 还 + noun / description + 呢，+ evidence that it doesn't live up to it
+    explanation: |
+      「还 + X + 呢」 is an **ironic** remark: something (or someone) is supposed to be X, but doesn't
+      deserve the name.
+
+      - 「这还古镇呢？卖的东西跟别的地方都一样。」 (Call this an old town? The things on sale are the
+        same as everywhere else.)
+      - 「还导游呢，连这个都不知道！」 (Some guide! He doesn't even know that!)
+
+      The evidence usually follows. Be careful: it is critical and can sound rude, so use it with
+      friends or about things rather than people. (Don't confuse it with 「还早呢」, *it's still early*.)
+    examples:
+      - {zh: 这还古镇呢？到处都是咖啡店。, en: "Call this an old town? There are coffee shops everywhere."}
+      - {zh: 还民宿呢，跟一般的酒店没什么不同。, en: "Some guesthouse! It's no different from an ordinary hotel."}
+    exercises:
+      - id: g-四73-p1
+        type: multiple_choice
+        prompt: {en: "What does 还水乡呢，连条船都没有 mean?"}
+        options: ["Call this a water town? There isn't even a boat.", "This is still a water town, even without boats.", "The water town still has boats."]
+        answer: 0
+      - id: g-四73-p2
+        type: gap_fill
+        text: "这{1}古镇{2}？卖的东西跟别的地方都一样。"
+        answers: {1: [还], 2: [呢]}
+        word_bank: [还, 呢, 也, 吗]
+
+  - code: 四74
+    title: {zh: 你X你的吧, en: "你X你的吧: you carry on (with your …)"}
+    structure: 你 + verb + 你的（+ noun）吧
+    explanation: |
+      「你 + verb + 你的 + 吧」 tells someone to **carry on with what they are doing** and not worry about
+      you. It is friendly and informal:
+
+      - 「你拍你的照片吧，我去喝杯茶。」 (You carry on with your photos; I'll go and have some tea.)
+      - 「你忙你的吧，我自己看看。」 (You get on with your work; I'll just look around.)
+
+      It can also end an argument good-naturedly, as Lena does: each person does their own thing. With a
+      stressed or impatient tone it can sound dismissive.
+    examples:
+      - {zh: 好了好了，你拍你的照片吧，我去尝尝三白酒。, en: "All right, all right, you carry on with your photos; I'm going to try the Sanbai wine."}
+      - {zh: 你忙你的吧，不用陪我。, en: "Get on with your work; you don't need to keep me company."}
+    exercises:
+      - id: g-四74-p1
+        type: word_order
+        tokens: [你, 忙, 你的, 吧, 我, 自己, 看看]
+        translation: {en: "You get on with your work; I'll just look around myself."}
+      - id: g-四74-p2
+        type: gap_fill
+        text: "你拍{1}照片吧，我去那边看看。"
+        answers: {1: [你的]}
+        word_bank: [你的, 我的, 着]
+
+reviews:
+  - code: 三19
+    note: |
+      Attitude adverbs for travel stories: 「简直」 (simply, practically), 「果然」 (just as expected),
+      「根本」 (at all, with a negative), 「反正」 (anyway), 「确实」 (really).
+    examples:
+      - {zh: 这里简直像画儿一样。, en: "It's simply like a painting here."}
+      - {zh: 大家都说乌镇很美，果然不错。, en: "Everyone said Wuzhen was beautiful, and sure enough it was."}
+  - code: 二70
+    note: |
+      「verb + 着」 for a continuing state, very common in descriptions: 「河两边住着很多人家。」
+      「院子里挂着蓝花布。」 「门开着。」
+    examples:
+      - {zh: 院子里挂着一条条蓝花布。, en: "Strips of blue cloth were hanging in the courtyard."}
+      - {zh: 她穿着一件红衣服。, en: "She was wearing red."}
+  - code: 三47
+    note: |
+      Direction complements with extended meanings: 「verb + 出来」 (to make out, to come up with),
+      「verb + 起来」 (to start; when it comes to), 「verb + 下来」 (to remain, to be kept).
+    examples:
+      - {zh: 这个办法是谁想出来的？, en: "Who came up with this idea?"}
+      - {zh: 这些故事是怎么流传下来的？, en: "How have these stories been handed down?"}

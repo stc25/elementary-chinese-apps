@@ -1,0 +1,22 @@
+sessions:
+  - id: tu1
+    title: {en: "Taking apart the definition of the digital economy"}
+    text: r3
+    focus: {en: "Finding the core of the G20 definition and reading its three parallel phrases."}
+    opening:
+      en: "Let's work through the long definition of the digital economy in Text 3. First, what are the subject and the main verb of the sentence in the quotation marks?"
+    questions:
+      - "What are the subject and the main verb of the definition? (数字经济 是指)"
+      - "What is the head noun of the whole definition, the word right after the last 的? (一系列经济活动)"
+      - "The description has three parts. What separates them, and what pattern does each one use? (、; 以A作为B)"
+      - "What is A and what is B in each of the three 以A作为B phrases?"
+      - "How would you put the definition into English? Where does 'economic activities' go?"
+      - "The article then names two parts of the digital economy. What is the difference between 数字产业化 and 产业数字化?"
+    goals:
+      - {id: g1, en: "Core: 数字经济是指⋯⋯一系列经济活动, the digital economy means a range of economic activities."}
+      - {id: g2, en: "Three parallel phrases separated by 、, each 以A作为B ('with A as B')."}
+      - {id: g3, en: "Digital knowledge and information as the key factor of production; modern information networks as the carrier; effective use of ICT as the driving force for efficiency and better economic structure."}
+      - {id: g4, en: "In English the head comes first: 'economic activities that use … as …'."}
+      - {id: g5, en: "数字产业化 = digital industries themselves (software, chips, telecoms); 产业数字化 = traditional industries using digital technology; the second is much larger in China."}
+    rubric: tutor
+    max_turns: 10

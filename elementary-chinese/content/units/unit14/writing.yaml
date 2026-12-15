@@ -1,0 +1,19 @@
+tasks:
+  - id: w1
+    title: {en: "Abstract of the paper in Chinese"}
+    situation: {en: "The paper for 《城市与社区》 (story, Reading 1, Listening 1) needs a Chinese abstract of about 300 characters. Use the team's findings from Units 12 and 13."}
+    task:
+      en: >-
+        Write the abstract. Say what the paper studies and why it matters, how the data was collected,
+        the two or three main findings (with figures), and the main recommendation or contribution. Mention
+        a limitation briefly. Use a formal, impersonal academic style (本文……), not "I".
+      zh: 写论文的中文摘要（三百字左右）：说明本文研究什么、为什么重要，数据是怎么收集的，两三个主要的发现（要有数据），以及主要的建议或贡献。可以简单地提一下研究的不足。要用正式的学术语言，比如“本文……”，不要用“我”。
+    length: {min: 240, max: 380}
+    rubric: report
+    target_language: [试图, 因而, 从而, 依据, 然而, 加以, 进行, 一旦]
+    model_answer:
+      zh: |-
+        居民是老旧小区改造的主体，然而居民参与的程度往往不高。本文以杭州运北小区为案例，试图回答一个问题：居民为什么愿意参与，却很少真正参与？
+        研究依据三百二十六份问卷和十八位居民的深入访谈，并对两次居民议事会进行了观察。研究发现：第一，七成以上的居民愿意参与改造，但参加过议事会的只有百分之二十二，二者之间存在明显的差距；第二，不同群体的参与差别很大，租房居民参加过议事会的只有百分之六；第三，信息不够公开、会议时间不合适，是居民不参与的主要原因。
+        本文认为，应该建立更灵活的协商机制，比如利用微信群公开信息、在晚上和周末开议事会，从而让更多居民参与进来。由于研究只依据一个小区的数据，因而结论还需要在更多的小区加以证实。
+        关键词：老旧小区改造；居民参与；协商机制；案例研究

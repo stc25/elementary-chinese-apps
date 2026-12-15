@@ -1,0 +1,32 @@
+unit: 15
+title: {zh: 中国与世界, en: China and the world}
+hero: {image: unit15.jpg, alt: "A young woman reads poetry by the river in Cambridge, with a faint Chinese landscape blending into the sky."}
+
+can_do:
+  - {id: cd1, en: "I can understand texts about China's historical and present-day links with the world."}
+  - {id: cd2, en: "I can follow a short lecture on the history of science and a radio programme about a modern poem."}
+  - {id: cd3, en: "I can sum up and conclude with 总之, 此外 and 拿⋯⋯来说, and give emphasis with 是⋯⋯的."}
+  - {id: cd4, en: "I can write a short reflection on what I have learned about China."}
+
+intro:
+  id: in
+  overview: |
+    China has never been as closed as its old image suggests. Silk, tea, porcelain and paper travelled west
+    along the Silk Roads and the sea routes; Buddhism, new crops and, later, Western science came east.
+    Today China is the largest trading partner of more than a hundred countries, tens of millions of people
+    of Chinese descent live around the world, and China's relations with the United States, Europe and its
+    neighbours are among the most important questions of our time.
+
+    The readings go from the ancient Silk Road to the Belt and Road Initiative, look at Chinese communities
+    abroad, from Chinatowns to students, and tell the story of Chinese studies at Cambridge, from Thomas
+    Wade to Joseph Needham. The extensive reading is Xu Zhimo's poem 《再别康桥》 ("Saying Goodbye to
+    Cambridge Again"), with the story of his time in Cambridge. You hear a lecture on Needham's great work
+    and a radio programme in which Mr Gao reads the poem.
+
+    This is the last unit before the review. The grammar helps you sum up and conclude: 「总之」, 「此外」,
+    「拿⋯⋯来说」, 「是⋯⋯的」 for emphasis, and the formal 「同」 and 「与」. At the end you look back
+    on the course and on what has surprised you about China.
+  questions:
+    - {en: "What Chinese inventions or products have shaped the world you live in?"}
+    - {en: "Is there a Chinese community in your town, and how long has it been there?"}
+    - {en: "Looking back on this course, what has surprised you most about China?"}

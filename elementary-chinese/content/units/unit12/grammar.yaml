@@ -1,0 +1,236 @@
+points:
+  - code: 四45
+    title: {zh: 首先……，其次……, en: "首先……，其次……: firstly, secondly"}
+    structure: 首先，… 其次，… 再次 / 另外，… 最后，…
+    explanation: |
+      「首先」 and 「其次」 number the **points of an argument** in order of importance. They are more formal
+      than 「第一、第二」 and typical of presentations and reports:
+
+      - 「首先，老人的比例很高；其次，租房的居民参与很少。」
+
+      For a third point use 「再次」 (formal) or 「另外」, and finish with 「最后」. Compare 「首先……，
+      然后……」 (review below), which gives steps **in time**, not points in an argument.
+    examples:
+      - {zh: 首先，小区里老人的比例很高；其次，租房的居民很少参与。, en: "Firstly, the proportion of older people on the estate is high; secondly, tenants rarely take part."}
+      - {zh: 我想讲三点：首先是背景，其次是主要的发现，最后是建议。, en: "I'd like to make three points: first the background, then the main findings, and finally our recommendations."}
+    exercises:
+      - id: g-四45-p1
+        type: sentence_order
+        prompt: {en: "Put the parts of the presentation outline in order."}
+        sentences: [我今天想讲三个方面。, 首先，介绍一下课题的背景。, 其次，展示问卷调查的结果。, 最后，提出几点建议。]
+      - id: g-四45-p2
+        type: gap_fill
+        text: "{1}，老人的比例很高；{2}，租房的居民很少参与。"
+        answers: {1: [首先], 2: [其次]}
+        word_bank: [首先, 其次, 总之, 可见]
+
+  - code: 四20
+    title: {zh: 此外、总之, en: "此外, 总之: in addition; in short"}
+    structure: …。此外，+ another point ｜ …。总之，+ summary
+    explanation: |
+      Two linking words for longer texts and talks:
+
+      - 「此外」 *in addition, besides* adds **another point** of the same kind. It is more formal than
+        「另外」: 「此外，我们还访谈了十八位居民。」
+      - 「总之」 *in short, all in all* introduces a **summary** of what has been said, usually at the
+        end: 「总之，居民愿意参与，但是缺少机会。」
+
+      Both usually stand at the start of a sentence, followed by a comma.
+    examples:
+      - {zh: 我们一共得到了三百二十六份问卷。此外，还访谈了十八位居民。, en: "We collected 326 questionnaires. In addition, we interviewed eighteen residents."}
+      - {zh: 总之，居民愿意参与，但是缺少机会和信息。, en: "In short, residents are willing to take part but lack the opportunity and the information."}
+    exercises:
+      - id: g-四20-p1
+        type: gap_fill
+        text: "我们做了问卷调查。{1}，还访谈了十八位居民。"
+        answers: {1: [此外, 另外]}
+        word_bank: [此外, 总之, 即使]
+      - id: g-四20-p2
+        type: gap_fill
+        text: "{1}，居民的参与意识增强了，但是参与的机会还不多。"
+        answers: {1: [总之]}
+        word_bank: [总之, 此外, 首先]
+
+  - code: 四56
+    title: {zh: ……，可见……, en: "……，可见……: which shows that"}
+    structure: evidence / data，可见 + conclusion
+    explanation: |
+      「可见」 draws a **conclusion from evidence** you have just given: *this shows that, so we can see
+      that*. It is very common when commenting on data:
+
+      - 「只有两成的居民参加过议事会，可见参与的比例还很低。」
+
+      The evidence comes first, then 「可见」 and the conclusion. Compare 「看来」 (Unit 10), which is more
+      conversational and less certain.
+    examples:
+      - {zh: 只有两成的居民参加过议事会，可见参与的比例还很低。, en: "Only 20% of residents have attended a council meeting, which shows that participation is still low."}
+      - {zh: 七成的人愿意参与，可见居民并不是不关心小区的事。, en: "70% are willing to take part, so residents clearly do care about the estate."}
+    exercises:
+      - id: g-四56-p1
+        type: gap_fill
+        text: "七成的居民说愿意参与，{1}大家都很关心小区的事。"
+        answers: {1: [可见]}
+        word_bank: [可见, 即使, 此外]
+      - id: g-四56-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence uses 可见 correctly?"}
+        options: [租房的人只有百分之六参加过议事会，可见他们的参与很少。, 可见租房的人很多，他们参加议事会。, 租房的人很多，可见吗？]
+        answer: 0
+
+  - code: 五51
+    title: {zh: 即使……，也……, en: "即使……，也……: even if"}
+    structure: 即使 + (hypothetical) condition，(主语) 也 + result
+    explanation: |
+      「即使」 means *even if*: the result stays the same **whatever the condition**. The second clause
+      needs 「也」:
+
+      - 「即使数据再好，讲不清楚，也没有用。」 (Even if the data is excellent, it's no use if you can't
+        explain it clearly.)
+      - 「即使时间不多，也要把主要的发现讲清楚。」
+
+      「即使」 is a little more formal than 「就是……也……」. Compare 「尽管」 (Unit 10), which introduces a
+      **real fact**, while 「即使」 is usually **hypothetical**.
+    examples:
+      - {zh: 即使数据再好，讲不清楚，也没有用。, en: "Even if the data is excellent, it's no use if you can't explain it clearly."}
+      - {zh: 即使只有十分钟，我们也要讲清楚主要的发现。, en: "Even if we only have ten minutes, we must make the main findings clear."}
+    exercises:
+      - id: g-五51-p1
+        type: gap_fill
+        text: "{1}时间不够，你{2}要把建议讲清楚。"
+        answers: {1: [即使], 2: [也]}
+        word_bank: [即使, 也, 尽管, 就]
+      - id: g-五51-p2
+        type: multiple_choice
+        prompt: {en: "Which sentence means 'Even if the leaders are busy, they will read the report'?"}
+        options: [即使领导很忙，也会看这个报告。, 尽管领导很忙，所以会看这个报告。, 即使领导很忙，就会看这个报告。]
+        answer: 0
+
+  - code: 五52
+    title: {zh: ……，为的是……, en: "……，为的是……: in order to, the purpose being"}
+    structure: action，为的是 + purpose
+    explanation: |
+      「为的是」 comes **after** an action and gives its **purpose**: *the point being to, in order to*.
+
+      - 「我们把数据做成图表，为的是让大家一看就懂。」 (We turned the data into charts so that
+        everyone could understand it at a glance.)
+
+      It is similar to 「是为了」: 「这样做是为了……」. 「为的是」 puts the purpose at the end, where it
+      gets more emphasis. Compare 「为了……」, which comes **before** the action.
+    examples:
+      - {zh: 我们把数据做成图表，为的是让大家一看就懂。, en: "We turned the data into charts so that everyone could understand it at a glance."}
+      - {zh: 我们先访谈居民，再设计问卷，为的是让问题更符合居民的情况。, en: "We interviewed residents before designing the questionnaire, so that the questions would better fit residents' situation."}
+    exercises:
+      - id: g-五52-p1
+        type: word_order
+        tokens: [我们, 做了, 图表, 为的是, 让大家, 一看就懂]
+        translation: {en: "We made charts so that everyone could understand at a glance."}
+      - id: g-五52-p2
+        type: gap_fill
+        text: "开头先感谢各位领导，{1}给大家留下好的印象。"
+        answers: {1: [为的是, 是为了]}
+        word_bank: [为的是, 可见, 即使]
+
+  - code: 四33
+    title: {zh: 在……上/下/中, en: "在……上/下/中: in terms of, under, in"}
+    structure: 在 + noun + 上 / 下 / 中
+    explanation: |
+      With abstract nouns, 「在……上 / 下 / 中」 doesn't describe physical position:
+
+      - 「在……上」 *in terms of, as regards*: 「在费用上」 (as regards cost), 「在结构上」 (in structure).
+      - 「在……下」 *under (conditions or help)*: 「在陈教授的帮助下」 (with Prof. Chen's help),
+        「在这种情况下」 (in this situation).
+      - 「在……中」 *in, during (a process or group)*: 「在调查中」 (in the survey), 「在居民中」 (among
+        residents).
+
+      The phrase usually comes at the start of the sentence or before the verb.
+    examples:
+      - {zh: 在陈教授的帮助下，Alex改好了报告。, en: "With Professor Chen's help, Alex finished revising the report."}
+      - {zh: 在调查中，我们发现租房的居民很少参与。, en: "In the survey, we found that tenants rarely take part."}
+      - {zh: 这个报告在结构上还可以再改一改。, en: "The structure of this report could still be improved."}
+    exercises:
+      - id: g-四33-p1
+        type: gap_fill
+        text: "{1}林晓的帮助{2}，Alex做好了幻灯片。"
+        answers: {1: [在], 2: [下]}
+        word_bank: [在, 下, 上, 中]
+      - id: g-四33-p2
+        type: gap_fill
+        text: "在调查{1}，我们发现老人的比例很高。"
+        answers: {1: [中]}
+        word_bank: [中, 下, 上]
+      - id: g-四33-p3
+        type: multiple_choice
+        prompt: {en: "What does 在费用上 mean?"}
+        options: ["as regards cost", "on top of the cost", "under the cost"]
+        answer: 0
+
+  - beyond: 之所以……是因为……
+    title: {zh: 之所以……是因为……, en: "之所以……是因为……: the reason why … is that …"}
+    structure: (subject) 之所以 + result，是因为 + reason
+    explanation: |
+      This pattern puts the **result first** and the **reason second**, giving the reason extra weight. It
+      is not in the HSK Level 1–5 lists, but it is very common in academic talks and writing:
+
+      - 「租房的居民之所以很少参与，是因为他们觉得自己不是业主。」 (The reason tenants rarely take
+        part is that they feel they are not owners.)
+
+      Compare the usual order with 「因为……所以……」. Use 「之所以……是因为……」 when the result is
+      already known and you want to **explain** it.
+    examples:
+      - {zh: 租房的居民之所以很少参与，是因为他们觉得自己不是业主。, en: "The reason tenants rarely take part is that they feel they aren't owners."}
+      - {zh: 我们之所以选运北小区，是因为这里的问题很有代表性。, en: "We chose the Yunbei estate because its problems are very typical."}
+    exercises:
+      - id: g-zsy-p1
+        type: gap_fill
+        text: "我们{1}选运北小区，{2}这里的老人比例很高。"
+        answers: {1: [之所以], 2: [是因为]}
+        word_bank: [之所以, 是因为, 所以, 因为]
+      - id: g-zsy-p2
+        type: word_order
+        tokens: [他们, 之所以, 不参与, 是因为, 没有, 时间]
+        translation: {en: "The reason they don't take part is that they don't have time."}
+
+  - beyond: 进行 / 加以 + disyllabic verb
+    title: {zh: 进行／加以 + 双音节动词, en: "进行 / 加以 + verb: formal verb frames"}
+    structure: 进行 + two-syllable verb (as object) ｜ 对 + object + 加以 + two-syllable verb
+    explanation: |
+      Formal Chinese often uses an "empty" verb before a **two-syllable action verb**:
+
+      - 「进行」 *carry out*: 「进行调查」 (carry out a survey), 「进行分析」, 「进行讨论」. The object
+        usually comes first with 「对」: 「我们对数据进行了分析。」
+      - 「加以」 *apply*: 「对这些问题加以研究」 (study these problems). It is even more formal and often
+        appears in recommendations: 「应该加以重视」 (should be taken seriously).
+
+      The verb after them must have **two syllables** and cannot take its own object: say 「对数据进行
+      分析」, not ~~进行分析数据~~. In conversation, just use the verb: 「我们分析了数据。」
+    examples:
+      - {zh: 我们对三百二十六份问卷进行了分析。, en: "We analysed 326 questionnaires."}
+      - {zh: 租房居民的问题，应该加以重视。, en: "The problems of tenants should be taken seriously."}
+      - {zh: 十月，课题组在运北小区进行了调查。, en: "In October, the team carried out a survey on the Yunbei estate."}
+    exercises:
+      - id: g-jx-p1
+        type: multiple_choice
+        prompt: {en: "Which sentence is correct?"}
+        options: [我们对数据进行了分析。, 我们进行了分析数据。, 我们进行分析了数据。]
+        answer: 0
+        explanation: {en: "After 进行 the verb has no object of its own; put the object before it with 对."}
+      - id: g-jx-p2
+        type: gap_fill
+        text: "这个问题应该{1}重视。"
+        answers: {1: [加以]}
+        word_bank: [加以, 进行, 为的是]
+
+reviews:
+  - code: 三64
+    note: |
+      「首先……，然后……」 gives **steps in time order**: 「首先介绍背景，然后展示数据。」 Compare 「首先……
+      其次……」 above, which lists points of an argument.
+    examples:
+      - {zh: 首先写大纲，然后做幻灯片，最后练习。, en: "First write the outline, then make the slides, and finally practise."}
+  - code: 三30
+    note: |
+      Linking words you know, useful in a talk: 「并且」 (and also), 「不仅……而且……」 (not only … but also),
+      「另外」 (besides), 「因此」 (therefore), 「由于」 (because of), 「只有……才……」 (only if).
+    examples:
+      - {zh: 由于时间不多，因此我只讲三点。, en: "Because time is limited, I'll make only three points."}
+      - {zh: 只有居民真正参与，改造才能成功。, en: "Only if residents really take part can renovation succeed."}

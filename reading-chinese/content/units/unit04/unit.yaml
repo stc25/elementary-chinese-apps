@@ -1,0 +1,35 @@
+unit: 4
+title: {zh: 科普文章, en: "Popular science"}
+hero:
+  image: unit04.jpg
+  alt: "In a science museum, a father and daughter read an information panel about the climate beside a large globe, while a school group looks at a display behind them."
+
+can_do:
+  - {id: cd1, en: "I can follow a popular-science text on health or the environment and find its main finding."}
+  - {id: cd2, en: "I can guess the meaning of a new word from its parts and from the context, and check my guess."}
+  - {id: cd3, en: "I can recognise how a text defines a term (是指, 即, 称为, 所谓) and links causes and effects (由于, 因此, 从而, 导致)."}
+  - {id: cd4, en: "I can explain the main finding of a Chinese article to a non-specialist in English."}
+
+intro:
+  id: in
+  genre: "Popular-science articles and museum panels"
+  theme: "Health and the environment: sleep, diet, air, climate"
+  skill: "Guessing unknown words from their parts and from context"
+  overview: |
+    Popular science (科普, short for 「科学普及」) is written for readers who are not experts, so it does
+    two things all the time: it **explains terms**, and it **links causes to effects**. Both have fixed
+    wording. Once you can spot 「是指」, 「所谓」 or 「也就是说」, the definition that follows tells you
+    what a new word means; once you can spot 「由于」, 「因此」 or 「导致」, you can follow the argument
+    even when some words are new.
+
+    Science vocabulary is also unusually transparent. Many terms are built from familiar parts:
+    「维生素」 (vitamin) has 「素」 "basic element", 「二氧化碳」 is literally "two-oxygen-ised carbon".
+    And radicals help: 「月」 on the left often marks a body part (「肌」, 「脏」, 「脑」), 「疒」 an
+    illness.
+
+    This unit's texts are about health and the environment: diet, air pollution, the climate and,
+    in the long text, why we sleep.
+  questions:
+    - {en: "How do popular-science texts tell you what a technical term means?"}
+    - {en: "What can the parts of 新陈代谢 (metabolism) or 微生物 (microorganism) tell you?"}
+    - {en: "How would you check a guess at a word's meaning without a dictionary?"}

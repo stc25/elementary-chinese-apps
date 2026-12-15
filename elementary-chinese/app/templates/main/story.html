@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "main/_macros.html" import breadcrumbs, part_nav, audio_player, text_lines, glossary %}
+{% block title %}Unit {{ n }} story{% endblock %}
+{% block content %}
+{{ breadcrumbs(n, part_label) }}
+<h1><span class="eyebrow">Story</span>
+  <span lang="zh-Hans">{{ episode.title.zh }}</span> · {{ episode.title.en }}</h1>
+
+{% if episode.audio %}
+<section class="card">
+  <h2 class="visually-hidden">Listen</h2>
+  {{ audio_player("episode-audio", url_for('main.audio', n=n, filename=episode.audio)) }}
+</section>
+{% endif %}
+
+<article class="card">
+  {{ text_lines(episode, cast) }}
+</article>
+
+{% if episode.glosses %}<section class="card">{{ glossary(episode.glosses) }}</section>{% endif %}
+
+{{ part_nav(n, prev_part, next_part) }}
+{% endblock %}

@@ -1,0 +1,122 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 议事会上, en: "At the residents' meeting"}
+    lines:
+      - {speaker: he, zh: 各位邻居，下午好！今天请大家来，是想听听大家对加装电梯的意见。先说一下费用：一部电梯大概要六十万，政府补贴二十万，剩下的四十万由业主分摊。一楼不出钱，楼层越高，出得越多。}
+      - {speaker: zhou, zh: 我先说两句。我住五楼，今年七十四了。我老伴儿腿不好，一个月也下不了几次楼。拿我们家来说，电梯不是方便不方便的问题，是能不能出门的问题。尽管我们要出不少钱，但是我们愿意。}
+      - {speaker: ma, zh: 周大爷，您家的困难我理解，我也同情。可是我家住一楼，电梯就装在我家窗户前面。在我看来，电梯对一楼一点好处也没有：挡阳光，有噪音，甚至晚上都睡不好。好处都是楼上的，代价却都是我们的。}
+      - {speaker: feng, zh: 我说说我的顾虑。我们家住二楼，平时走楼梯就行，很少会用电梯。可是按这个方案，二楼也要出钱。我和老伴儿都退休了，这笔钱对我们来说是个负担。我觉得不太公正。}
+      - {speaker: xiaoyang, zh: 我是租房的，不是业主，不知道能不能说两句？我住六楼，每天搬东西、拿快递都很累。一般来说，有电梯的房子租金也高一点，对业主来说也是好事啊。}
+      - {speaker: ma, zh: 小伙子，你说得轻松。房子是你的吗？你住两年就走了，我们可是要一直住下去的。}
+      - {speaker: he, zh: 好，好，大家别着急。邻居是邻居，意见是意见。马师傅的顾虑很实际，冯阿姨说的也有道理。我建议，下个星期请设计师再来一次，看看电梯能不能换个位置，少挡一点阳光。费用分摊的办法，我们也再算一算。大家看怎么样？}
+      - {speaker: zhou, zh: 我同意。马师傅，您有什么要求，尽管提，我们楼上的可以多出一点。}
+      - {speaker: ma, zh: 那……看了设计再说吧。}
+    glosses:
+      - [各位, gèwèi, everyone (polite)]
+      - [政府, zhèngfǔ, government]
+      - [补贴, bǔtiē, to subsidise]
+      - [剩下, shèngxià, remaining]
+      - [老伴儿, lǎobànr, (elderly) husband or wife]
+      - [下楼, xià lóu, to go downstairs]
+      - [窗户, chuānghu, window]
+      - [挡, dǎng, to block]
+      - [阳光, yángguāng, sunlight]
+      - [噪音, zàoyīn, noise]
+      - [楼梯, lóutī, stairs]
+      - [按, àn, according to]
+      - [方案, fāng'àn, plan]
+      - [快递, kuàidì, parcels; delivery]
+      - [租金, zūjīn, rent]
+      - [小伙子, xiǎohuǒzi, young man]
+      - [轻松, qīngsōng, easy; light]
+      - [实际, shíjì, real; practical]
+      - [道理, dàolǐ, sense; reason]
+      - [设计师, shèjìshī, designer]
+      - [位置, wèizhi, position]
+      - [尽管提, jǐnguǎn tí, feel free to raise]
+      - [设计, shèjì, design]
+    audio: l1.mp3
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {en: "How much will the residents pay in total?"}
+        options: [四十万, 六十万, 二十万]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {en: "For Old Mr Zhou, what is the lift really about?"}
+        options: [老伴儿能不能出门, 房子能不能卖得更贵, 电梯快不快]
+        answer: 0
+      - id: l1-q3
+        type: multiple_choice
+        prompt: {en: "Which is NOT one of Master Ma's concerns?"}
+        options: [费用太高, 挡阳光, 有噪音]
+        answer: 0
+        explanation: {en: "The ground floor doesn't pay, so cost isn't Master Ma's concern."}
+      - id: l1-q4
+        type: true_false
+        statement: {zh: 冯阿姨觉得二楼也要出钱不太公正。}
+        answer: true
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {en: "Why does Master Ma brush aside Xiao Yang's point?"}
+        options: [小杨是租房的，以后会搬走, 小杨住在一楼, 小杨年纪太大]
+        answer: 0
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {en: "What does Director He propose?"}
+        options: [请设计师再来，看看能不能换个位置, 马上投票, 不装电梯了]
+        answer: 0
+
+  - id: l2
+    kind: dialogue
+    title: {zh: 会后, en: "After the meeting"}
+    lines:
+      - {speaker: linxiao, zh: 怎么样？今天的会你都听懂了吗？}
+      - {speaker: alex, zh: 大部分都懂了。我把每个人的意见都记下来了。你看我总结得对不对。}
+      - {speaker: linxiao, zh: 你说。}
+      - {speaker: alex, zh: 一般来说，楼层越高的人，越支持装电梯。拿周大爷来说，他觉得电梯关系到老人能不能出门。}
+      - {speaker: alex, zh: 一楼的马师傅却反对。在他看来，电梯对一楼没有好处，还会挡阳光、有噪音。二楼的冯阿姨主要是担心费用，觉得不公正。}
+      - {speaker: linxiao, zh: 对。还有那个租房的年轻人呢？}
+      - {speaker: alex, zh: 他支持装电梯，可是马师傅认为他不是业主，以后会搬走，所以他的意见不那么重要。这一点我觉得挺有意思：租房的人有没有说话的权利？}
+      - {speaker: linxiao, zh: 这个问题好！可以写进报告里。你觉得今天的会开得怎么样？}
+      - {speaker: alex, zh: 尽管大家意见不同，甚至有时候说话很直接，但是没有人指责别人。何主任也很会协商，没有让大家马上投票。}
+      - {speaker: linxiao, zh: 是啊。看来这件事一两次会议解决不了，我们下次还得来。}
+    glosses:
+      - [大部分, dà bùfen, most (of it)]
+      - [总结, zǒngjié, to sum up]
+      - [支持, zhīchí, to support]
+      - [关系到, guānxi dào, to concern; to affect]
+      - [反对, fǎnduì, to oppose]
+      - [挡, dǎng, to block]
+      - [阳光, yángguāng, sunlight]
+      - [噪音, zàoyīn, noise]
+      - [主要, zhǔyào, mainly]
+      - [挺, tǐng, quite]
+      - [直接, zhíjiē, direct; blunt]
+    audio: l2.mp3
+    exercises:
+      - id: l2-q1
+        type: true_false
+        statement: {zh: Alex把每个人的意见都记下来了。}
+        answer: true
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {en: "According to Alex's summary, who generally supports the lift most?"}
+        options: [住得高的人, 住一楼的人, 租房的人]
+        answer: 0
+      - id: l2-q3
+        type: multiple_choice
+        prompt: {en: "What question does Alex find interesting for the report?"}
+        options: [租房的人有没有说话的权利, 电梯要多少钱, 什么时候再开会]
+        answer: 0
+      - id: l2-q4
+        type: true_false
+        statement: {zh: Alex觉得会上有人指责别人。}
+        answer: false
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {en: "What does Lin Xiao conclude?"}
+        options: [这件事一两次会议解决不了, 下次会议就能投票了, 他们不用再来了]
+        answer: 0

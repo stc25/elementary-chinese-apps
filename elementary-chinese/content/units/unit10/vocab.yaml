@@ -1,0 +1,321 @@
+# Unit 10 vocabulary: 60 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 看法和心情, en: "Views and attitudes"}
+    words:
+      - word: 立场
+        pinyin: lìchǎng
+        pos: n.
+        en: position, standpoint
+        example: {zh: 每个人的立场不一样，看法也不一样。, en: "Everyone's position is different, so their views differ too."}
+      - word: 说法
+        pinyin: shuōfa
+        pos: n.
+        en: way of putting it; version, claim
+        example: {zh: 关于电梯的费用，有好几种说法。, en: "There are several versions going round about what the lift will cost."}
+      - word: 看待
+        pinyin: kàndài
+        pos: v.
+        en: to regard, to view
+        example: {zh: 你怎么看待这个问题？, en: "How do you see this issue?"}
+      - word: 心态
+        pinyin: xīntài
+        pos: n.
+        en: attitude, frame of mind
+        example: {zh: 周大爷心态很好，什么事都想得开。, en: "Old Mr Zhou has a great attitude; nothing gets him down."}
+      - word: 消极
+        pinyin: xiāojí
+        pos: adj.
+        en: negative, passive
+        example: {zh: 有的居民对这件事态度很消极，不愿意参加讨论。, en: "Some residents are very negative about it and won't join the discussion."}
+      - word: 意识
+        pinyin: yìshi
+        pos: v./n.
+        en: to realise; awareness
+        example: {zh: 我这才意识到，一楼的居民也有自己的困难。, en: "Only then did I realise that the ground-floor residents have their own difficulties."}
+      - word: 同情
+        pinyin: tóngqíng
+        pos: v.
+        en: to sympathise with
+        example: {zh: 大家都很同情周大爷一家。, en: "Everyone feels for Old Mr Zhou and his family."}
+      - word: 可怜
+        pinyin: kělián
+        pos: adj.
+        en: pitiful, poor (thing)
+        example: {zh: 老人每天爬五楼，真可怜。, en: "Old people climbing five floors every day; it's really sad."}
+      - word: 无奈
+        pinyin: wúnài
+        pos: adj.
+        en: helpless, having no choice
+        example: {zh: 马师傅很无奈地说：“我能怎么办呢？”, en: "Master Ma said helplessly, \"What can I do?\""}
+      - word: 为难
+        pinyin: wéinán
+        pos: adj./v.
+        en: awkward, in a difficult position; to make things difficult for
+        example: {zh: 两边都是老邻居，何主任觉得很为难。, en: "Both sides are old neighbours, so Director He is in an awkward position."}
+      - word: 估计
+        pinyin: gūjì
+        pos: v.
+        en: to estimate, to reckon
+        example: {zh: 我估计这件事开一次会解决不了。, en: "I reckon this won't be settled in one meeting."}
+      - word: 猜测
+        pinyin: cāicè
+        pos: v./n.
+        en: to guess, to speculate; guess
+        example: {zh: 这只是我的猜测，还要问问大家。, en: "This is only my guess; we'll need to ask everyone."}
+
+  - id: v2
+    title: {zh: 争议和协商, en: "Disagreement and negotiation"}
+    words:
+      - word: 争议
+        pinyin: zhēngyì
+        pos: n.
+        en: dispute, controversy
+        example: {zh: 加装电梯在很多小区都有争议。, en: "Retrofitting lifts is controversial on many estates."}
+      - word: 冲突
+        pinyin: chōngtū
+        pos: n./v.
+        en: conflict; to clash
+        example: {zh: 大家意见不同，但是没有发生冲突。, en: "People disagreed, but there was no open conflict."}
+      - word: 矛盾
+        pinyin: máodùn
+        pos: n./adj.
+        en: contradiction, tension; conflicted
+        example: {zh: 高层和低层的居民有一些矛盾。, en: "There's some tension between residents on the upper and lower floors."}
+      - word: 指责
+        pinyin: zhǐzé
+        pos: v.
+        en: to criticise, to blame
+        example: {zh: 有意见可以说，但是不要指责别人。, en: "You can voice disagreement, but don't attack other people."}
+      - word: 反映
+        pinyin: fǎnyìng
+        pos: v.
+        en: to report (a problem to someone); to reflect
+        example: {zh: 居民可以把问题反映给居委会。, en: "Residents can report problems to the residents' committee."}
+      - word: 说服
+        pinyin: shuōfú
+        pos: v.
+        en: to persuade, to convince
+        example: {zh: 周大爷想说服马师傅，可是没成功。, en: "Old Mr Zhou tried to persuade Master Ma, but didn't succeed."}
+      - word: 协商
+        pinyin: xiéshāng
+        pos: v.
+        en: to consult, to negotiate
+        example: {zh: 这件事需要大家坐下来好好协商。, en: "Everyone needs to sit down and talk this through properly."}
+      - word: 妥协
+        pinyin: tuǒxié
+        pos: v./n.
+        en: to compromise; compromise
+        example: {zh: 两边都妥协一点，问题就好解决了。, en: "If both sides give a little, the problem will be easy to solve."}
+      - word: 投票
+        pinyin: tóupiào
+        pos: v.
+        en: to vote
+        example: {zh: 下次开会的时候，大家投票决定。, en: "At the next meeting, everyone will vote on it."}
+      - word: 达成
+        pinyin: dáchéng
+        pos: v.
+        en: to reach (an agreement)
+        example: {zh: 讨论了三次，大家终于达成了一致。, en: "After three discussions, everyone finally reached agreement."}
+      - word: 协议
+        pinyin: xiéyì
+        pos: n.
+        en: agreement
+        example: {zh: 业主们签了一份协议。, en: "The homeowners signed an agreement."}
+      - word: 彼此
+        pinyin: bǐcǐ
+        pos: pron.
+        en: each other, one another
+        example: {zh: 邻居要彼此理解。, en: "Neighbours should try to understand each other."}
+      - word: 统一
+        pinyin: tǒngyī
+        pos: v./adj.
+        en: to unify; unified, consistent
+        example: {zh: 大家的意见还不统一。, en: "People's views still aren't united."}
+
+  - id: v3
+    title: {zh: 小区和居民, en: "The estate and its residents"}
+    words:
+      - word: 议事会
+        pinyin: yìshìhuì
+        pos: n.
+        en: (residents') council meeting
+        example: {zh: 小区每个月开一次居民议事会。, en: "The estate holds a residents' council meeting once a month."}
+      - word: 业主
+        pinyin: yèzhǔ
+        pos: n.
+        en: homeowner, property owner
+        example: {zh: 租房的人不是业主，不能投票。, en: "Tenants aren't homeowners, so they can't vote."}
+      - word: 群众
+        pinyin: qúnzhòng
+        pos: n.
+        en: the public, ordinary people
+        example: {zh: 居委会要多听听群众的意见。, en: "The residents' committee should listen more to what ordinary people think."}
+      - word: 群体
+        pinyin: qúntǐ
+        pos: n.
+        en: group (of people)
+        example: {zh: 老人是小区里最大的一个群体。, en: "Older people are the largest group on the estate."}
+      - word: 楼层
+        pinyin: lóucéng
+        pos: n.
+        en: floor, storey
+        example: {zh: 住在不同楼层的人，需要也不一样。, en: "People living on different floors have different needs."}
+      - word: 加装电梯
+        pinyin: jiāzhuāng diàntī
+        pos: phr.
+        en: to retrofit a lift (to an existing building)
+        example: {zh: 杭州已经有很多老楼加装了电梯。, en: "Many old buildings in Hangzhou have already had lifts fitted."}
+      - word: 老龄化
+        pinyin: lǎolínghuà
+        pos: n.
+        en: ageing (of a population)
+        example: {zh: 老龄化是很多老小区都要面对的问题。, en: "Ageing is a problem many old estates have to face."}
+      - word: 设置
+        pinyin: shèzhì
+        pos: v.
+        en: to set up, to install
+        example: {zh: 小区里设置了几个休息的地方。, en: "A few places to sit and rest have been set up on the estate."}
+      - word: 共享
+        pinyin: gòngxiǎng
+        pos: v.
+        en: to share (use in common)
+        example: {zh: 电梯是整个单元共享的。, en: "The lift is shared by the whole stairwell."}
+      - word: 分享
+        pinyin: fēnxiǎng
+        pos: v.
+        en: to share (experience, information)
+        example: {zh: 别的小区的居民来分享了他们的经验。, en: "Residents from another estate came to share their experience."}
+      - word: 权利
+        pinyin: quánlì
+        pos: n.
+        en: right(s)
+        example: {zh: 每个业主都有发表意见的权利。, en: "Every homeowner has the right to give their opinion."}
+      - word: 义务
+        pinyin: yìwù
+        pos: n.
+        en: duty, obligation
+        example: {zh: 保护小区的环境是每个居民的义务。, en: "Looking after the estate is every resident's duty."}
+
+  - id: v4
+    title: {zh: 费用和利益, en: "Costs and interests"}
+    words:
+      - word: 费用
+        pinyin: fèiyòng
+        pos: n.
+        en: cost, expenses
+        example: {zh: 加装一部电梯的费用大约是几十万元。, en: "Fitting one lift costs several hundred thousand yuan."}
+      - word: 成本
+        pinyin: chéngběn
+        pos: n.
+        en: (production) cost
+        example: {zh: 电梯以后的维修也有成本。, en: "Maintaining the lift afterwards also has a cost."}
+      - word: 支出
+        pinyin: zhīchū
+        pos: n./v.
+        en: expenditure; to pay out
+        example: {zh: 对退休老人来说，这是一笔不小的支出。, en: "For retired people, this is no small expense."}
+      - word: 分摊
+        pinyin: fēntān
+        pos: v.
+        en: to share (costs)
+        example: {zh: 另外一部分钱由各家分摊。, en: "The rest of the money is split between the households."}
+      - word: 负担
+        pinyin: fùdān
+        pos: n./v.
+        en: burden; to bear (a cost)
+        example: {zh: 对冯阿姨来说，这笔钱是一个负担。, en: "For Auntie Feng, this money is a burden."}
+      - word: 赞助
+        pinyin: zànzhù
+        pos: v./n.
+        en: to sponsor; sponsorship
+        example: {zh: 一家公司愿意赞助小区的活动。, en: "A company is willing to sponsor the estate's activities."}
+      - word: 利益
+        pinyin: lìyì
+        pos: n.
+        en: interest(s), benefit
+        example: {zh: 要考虑每一家的利益。, en: "Every household's interests need to be considered."}
+      - word: 代价
+        pinyin: dàijià
+        pos: n.
+        en: price, cost (what you give up)
+        example: {zh: 为了别人方便，一楼的代价最大。, en: "The ground floor pays the highest price for everyone else's convenience."}
+      - word: 公正
+        pinyin: gōngzhèng
+        pos: adj.
+        en: fair, just
+        example: {zh: 大家都觉得这个办法比较公正。, en: "Everyone thinks this arrangement is quite fair."}
+      - word: 原则
+        pinyin: yuánzé
+        pos: n.
+        en: principle
+        example: {zh: 我们的原则是：大家的事大家商量。, en: "Our principle is: everyone's business is decided by everyone."}
+      - word: 符合
+        pinyin: fúhé
+        pos: v.
+        en: to fit, to conform to, to meet (requirements)
+        example: {zh: 这个方案符合大多数居民的利益。, en: "This plan is in the interests of most residents."}
+      - word: 维护
+        pinyin: wéihù
+        pos: v.
+        en: to safeguard, to protect; to maintain
+        example: {zh: 居委会要维护每个居民的权利。, en: "The residents' committee has to protect every resident's rights."}
+
+  - id: v5
+    title: {zh: 判断和连接, en: "Judging and linking"}
+    words:
+      - word: 看来
+        pinyin: kànlái
+        pos: adv.
+        en: it seems, it looks as if
+        example: {zh: 看来今天决定不了了。, en: "It looks as if nothing will be decided today."}
+      - word: 一般来说
+        pinyin: yìbān lái shuō
+        pos: phr.
+        en: generally speaking
+        example: {zh: 一般来说，住得越高，越需要电梯。, en: "Generally speaking, the higher you live, the more you need a lift."}
+      - word: 甚至
+        pinyin: shènzhì
+        pos: adv./conj.
+        en: even, so much so that
+        example: {zh: 有的老人一个月甚至都不下一次楼。, en: "Some old people don't even go downstairs once a month."}
+      - word: 尽管
+        pinyin: jǐnguǎn
+        pos: conj.
+        en: although, even though
+        example: {zh: 尽管有不同意见，但是大家都很有礼貌。, en: "Although there were different opinions, everyone was very polite."}
+      - word: 却
+        pinyin: què
+        pos: adv.
+        en: but, yet (contrast)
+        example: {zh: 楼上的人很高兴，一楼的人却很担心。, en: "The people upstairs were pleased, but those on the ground floor were worried."}
+      - word: 难免
+        pinyin: nánmiǎn
+        pos: adj.
+        en: hard to avoid, bound to happen
+        example: {zh: 这么多人一起讨论，有争议是难免的。, en: "With so many people discussing it, disagreement is inevitable."}
+      - word: 认定
+        pinyin: rèndìng
+        pos: v.
+        en: to be convinced, to firmly believe; to determine
+        example: {zh: 马师傅认定电梯对一楼没有好处。, en: "Master Ma is convinced the lift will do the ground floor no good."}
+      - word: 视为
+        pinyin: shìwéi
+        pos: v.
+        en: to regard as, to treat as (formal)
+        example: {zh: 不来开会的业主，会被视为没有意见。, en: "Homeowners who don't come to the meeting will be treated as having no objection."}
+      - word: 正如
+        pinyin: zhèngrú
+        pos: conj.
+        en: just as
+        example: {zh: 正如何主任说的，有不同的想法很正常。, en: "Just as Director He said, it's normal to have different ideas."}
+      - word: 无疑
+        pinyin: wúyí
+        pos: adv.
+        en: undoubtedly, beyond doubt
+        example: {zh: 电梯无疑会给老人带来很大的方便。, en: "A lift would undoubtedly make life much easier for older residents."}
+      - word: 顾虑
+        pinyin: gùlǜ
+        pos: n.
+        en: misgivings, worries
+        example: {zh: 冯阿姨有什么顾虑，可以说出来。, en: "If Auntie Feng has any worries, she can say so."}

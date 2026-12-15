@@ -1,0 +1,301 @@
+texts:
+  - id: e1
+    kind: news
+    genre: "Taiwan county government press release (新聞稿)"
+    title: {zh: 南溪縣農村再生成果展登場　青年返鄉為社區帶來新活力, en: "Rural regeneration exhibition opens in Nanxi County: young people returning home bring new life to communities"}
+    script: trad
+    source: "Written for the course in the style of a Taiwan local government press release. Nanxi County, its officials and its figures are fictional; the Rural Regeneration Act (農村再生條例, 2010) and the Ministry of Agriculture are real."
+    before: |
+      A press release from a Taiwan county government, in traditional characters. Press releases start
+      with the date (in 民國 years) and the issuing office, and put the news in the first paragraph. As
+      you read, compare the policy with Linjiang's renovation programme: who plans, who pays, and how do
+      residents take part?
+    lines:
+      - zh: 發佈日期：114年11月20日　發佈單位：南溪縣政府農業處
+      - {zh: 南溪縣農村再生成果展登場　青年返鄉為社區帶來新活力, heading: true}
+      - zh: 南溪縣政府今（20）日在縣立文化中心舉辦「農村再生成果展」，展出全縣38個農村社區推動農村再生的成果。縣長林振宏在開幕時表示，農村再生最重要的精神是「由下而上」：不是政府替社區決定要做什麼，而是由社區居民自己討論、自己規劃，政府則提供專業輔導和經費支持。
+      - zh: 根據民國99年公布施行的《農村再生條例》，農村社區可以由居民組成的團體提出「農村再生計畫」，經縣政府審查通過後，再向中央申請補助。南溪縣自101年起推動這項工作，至今已有38個社區的計畫獲得核定，縣府與農業部累計投入經費約新臺幣6億元，完成老屋修繕、閒置空間活化、生態池營造及社區道路改善等工程三百多項。
+      - zh: 縣府農業處處長陳美玲指出，過去農村建設多半由政府規劃、包商施工，完工後卻常常因為沒有人管理而荒廢。農村再生則要求社區先參加培根計畫課程，學習如何盤點在地資源、凝聚共識，再提出計畫。「社區從一開始就參與，做出來的東西才會有人用、有人顧。」她說。
+      - zh: 以位於山邊的竹林社區為例，社區居民利用閒置的舊碾米廠，改造成共享廚房和小型展覽空間，每週舉辦一次小農市集；社區裡的老人家則擔任導覽員，帶遊客認識稻田和傳統農具。社區發展協會理事長表示，過去村裡只剩下老人和小孩，現在假日常常有遊客來，「大家比以前更有精神了」。
+      - zh: 青年返鄉是今年成果展的另一個重點。近年來，縣府推出「青年返鄉創業輔導計畫」，提供創業課程、專家諮詢及最高新臺幣50萬元的創業補助，已協助60多位青年回到家鄉。今年32歲的黃志傑原本在臺北的科技公司擔任工程師，三年前回到老家，和父母一起種植有機稻米，並透過網路直接賣給消費者。「剛回來的時候，鄰居都覺得我是不是在臺北混不下去了。」他笑著說，現在他不但穩定經營自己的品牌，還和社區合作開設農事體驗課程，每年吸引上千名學生來插秧、割稻。
+      - zh: 不過，也有學者提醒，農村再生不能只看完成了多少工程。長期關注農村發展的南溪大學教授吳建國認為，有些社區為了爭取補助而規劃了太多硬體，完工後卻缺少維護的人力和經費；也有社區因為居民意見不同，計畫遲遲無法推動。「補助結束以後，社區能不能靠自己繼續經營下去，才是真正的考驗。」他建議縣府在核定計畫時，更重視後續的管理和人才培養。
+      - zh: 林振宏表示，人口老化和人口外流是臺灣許多農村共同面對的挑戰，單靠硬體建設無法解決。縣府未來將結合長照據點、數位服務和交通接駁，讓農村不只「美麗」，也更「宜居」。明年縣府預計再輔導10個社區提出農村再生計畫，並擴大青年返鄉創業補助的名額。
+      - zh: 成果展即日起至12月7日在縣立文化中心展出，開放時間為每天上午9時至下午5時，歡迎民眾免費參觀。
+      - zh: 新聞聯絡人：南溪縣政府農業處　農村發展科
+    glosses:
+      - [溪, "xī", "stream (南溪: Nanxi, a fictional county)"]
+      - [處, "chù", "department (農業處: agriculture department)"]
+      - [展, "zhǎn", "exhibition"]
+      - [登, "dēng", "(登場) to open, to appear"]
+      - [返, "fǎn", "to return (返鄉: to return home)"]
+      - [活力, "huólì", "vitality"]
+      - [今, "jīn", "today (今（20）日: today, the 20th)"]
+      - [立, "lì", "(縣立) county-run"]
+      - [展出, "zhǎnchū", "to put on show"]
+      - [林振宏, "Lín Zhènhóng", "Lin Zhenhong (a fictional county head)"]
+      - [開幕, "kāimù", "to open (an exhibition)"]
+      - [而, "ér", "(由下而上) from … to …"]
+      - [替, "tì", "for, on behalf of"]
+      - [而是, "ér shì", "but rather"]
+      - [則, "zé", "on the other hand"]
+      - [提供, "tígōng", "to provide"]
+      - [輔導, "fǔdǎo", "guidance, coaching"]
+      - [根據, "gēnjù", "according to"]
+      - [民, "mín", "(民國) Republic of China (years counted from 1912)"]
+      - [施行, "shīxíng", "to come into force"]
+      - [條例, "tiáolì", "act, regulations"]
+      - [經, "jīng", "after"]
+      - [審查, "shěnchá", "to review, to examine"]
+      - [申請, "shēnqǐng", "to apply for"]
+      - [自, "zì", "from, since"]
+      - [項, "xiàng", "(measure word for items)"]
+      - [獲得, "huòdé", "to obtain"]
+      - [核, "hé", "(核定) to approve"]
+      - [定, "dìng", "(核定) to approve"]
+      - [府, "fǔ", "(縣府) county government"]
+      - [累計, "lěijì", "in total"]
+      - [幣, "bì", "(新臺幣) New Taiwan dollar"]
+      - [屋, "wū", "house"]
+      - [繕, "shàn", "(修繕) to repair"]
+      - [閒, "xián", "(閒置) idle, unused"]
+      - [置, "zhì", "(閒置) idle, unused"]
+      - [空間, "kōngjiān", "space"]
+      - [池, "chí", "pond (生態池: wildlife pond)"]
+      - [營造, "yíngzào", "to create"]
+      - [工程, "gōngchéng", "project, works"]
+      - [處處, "chùchù", "(處處長 = 處長) department head"]
+      - [陳, "Chén", "(陳美玲) Chen Meiling (a fictional official)"]
+      - [玲, "líng", "(陳美玲) Chen Meiling"]
+      - [多半, "duōbàn", "mostly"]
+      - [商, "shāng", "(包商) contractor"]
+      - [工, "gōng", "(施工) to build; (完工) to complete"]
+      - [卻, "què", "but, yet"]
+      - [荒, "huāng", "(荒廢) to fall into disuse"]
+      - [廢, "fèi", "(荒廢) to fall into disuse"]
+      - [培, "péi", "(培根計畫) Taiwan's rural community training programme"]
+      - [根, "gēn", "root (培根: to strengthen the roots)"]
+      - [盤, "pán", "(盤點) to take stock of"]
+      - [凝聚, "níngjù", "to build (agreement), to bring together"]
+      - [共識, "gòngshí", "consensus"]
+      - [參與, "cānyù", "to take part"]
+      - [顧, "gù", "to look after"]
+      - [以, "yǐ", "(以⋯⋯為例) take … as an example"]
+      - [竹林, "zhúlín", "bamboo grove (竹林社區: a fictional community)"]
+      - [例, "lì", "example"]
+      - [碾, "niǎn", "(碾米廠) rice mill"]
+      - [廚房, "chúfáng", "kitchen"]
+      - [小型, "xiǎoxíng", "small"]
+      - [展覽, "zhǎnlǎn", "exhibition"]
+      - [農, "nóng", "(小農) small farmer"]
+      - [集, "jí", "(市集) market"]
+      - [老人家, "lǎorenjia", "old people"]
+      - [導覽, "dǎolǎn", "guided tour (Taiwan)"]
+      - [稻, "dào", "rice (plant)"]
+      - [田, "tián", "field"]
+      - [農具, "nóngjù", "farm tools"]
+      - [協會, "xiéhuì", "association"]
+      - [理事, "lǐshì", "(理事長) chair (of an association)"]
+      - [剩下, "shèngxià", "to be left"]
+      - [孩, "hái", "child"]
+      - [假日, "jiàrì", "holiday, weekend"]
+      - [另, "lìng", "another"]
+      - [近年來, "jìnnián lái", "in recent years"]
+      - [諮詢, "zīxún", "advice, consultation"]
+      - [協助, "xiézhù", "to help"]
+      - [志傑, "Zhìjié", "(黃志傑) Huang Zhijie (a fictional farmer)"]
+      - [原本, "yuánběn", "originally"]
+      - [年前, "nián qián", "years ago"]
+      - [老家, "lǎojiā", "home town"]
+      - [有機, "yǒujī", "organic"]
+      - [透過, "tòuguò", "through, via (Taiwan)"]
+      - [鄰居, "línjū", "neighbour"]
+      - [混, "hùn", "(混不下去) to be unable to get by"]
+      - [著, "zhe", "(verb suffix, Taiwan form of 著)"]
+      - [穩定, "wěndìng", "steadily"]
+      - [開設, "kāishè", "to set up, to offer (a course)"]
+      - [吸引, "xīyǐn", "to attract"]
+      - [插, "chā", "(插秧) to plant rice seedlings"]
+      - [秧, "yāng", "rice seedling"]
+      - [割, "gē", "to cut (割稻: to harvest rice)"]
+      - [提醒, "tíxǐng", "to warn, to remind"]
+      - [吳, "Wú", "(吳建國) Wu Jianguo (a fictional professor)"]
+      - [人力, "rénlì", "manpower"]
+      - [遲遲, "chíchí", "slow to, long delayed"]
+      - [無法, "wúfǎ", "unable to"]
+      - [後續, "hòuxù", "follow-up"]
+      - [老化, "lǎohuà", "ageing"]
+      - [挑戰, "tiǎozhàn", "challenge"]
+      - [單, "dān", "only (單靠: relying only on)"]
+      - [未來, "wèilái", "future"]
+      - [駁, "bó", "(接駁) shuttle (transport)"]
+      - [擴大, "kuòdà", "to expand"]
+      - [名額, "míng'é", "number of places"]
+      - [至, "zhì", "to, until"]
+      - [午, "wǔ", "(上午, 下午) morning, afternoon"]
+      - [民眾, "mínzhòng", "the public"]
+      - [免費, "miǎnfèi", "free of charge"]
+      - [聯絡, "liánluò", "contact (Taiwan)"]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "What does the county head mean by 「由下而上」?"}
+        options: ["Residents discuss and plan; the government gives advice and funding.", "The central government decides everything.", "Projects are built from the ground floor up."]
+        answer: 0
+        checked: [由下而上]
+      - id: e1-q2
+        type: sentence_order
+        prompt: {en: "Put the steps of rural regeneration in order."}
+        sentences: ["residents take training courses", "the community drafts a plan", "the county government reviews it", "central funding is applied for"]
+      - id: e1-q3
+        type: multiple_choice
+        prompt: {en: "Why, according to Chen Meiling, did earlier rural projects often fail?"}
+        options: ["Nobody looked after them once they were built.", "They were too expensive.", "The villagers were against them."]
+        answer: 0
+      - id: e1-q4
+        type: true_false
+        statement: {en: "Huang Zhijie's neighbours were at first proud that he had come home."}
+        answer: false
+        explanation: {en: "They wondered whether he had failed to make it in Taipei (「在臺北混不下去了」)."}
+      - id: e1-q5
+        type: multiple_choice
+        prompt: {en: "What is the 「民國114年」 in the date line?"}
+        options: ["2025", "2014", "1925"]
+        answer: 0
+        checked: [民國]
+
+  - id: e2
+    kind: article
+    genre: "Policy explainer (政策解读) in a city newspaper"
+    title: {zh: 老旧小区改造，你关心的问题都在这里, en: "Renovating old compounds: answers to your questions"}
+    source: "Written for the course in the style of a Chinese newspaper policy explainer. The city and the official are fictional; the definition of an old compound and the three types of renovation follow the State Council's 2020 guidance."
+    before: |
+      Newspapers often explain a new policy in question-and-answer form (政策解读), turning official
+      language into plain language. This one explains the notice in Text 1. As you read, notice how
+      much easier it is than the notice itself, and what it adds: the hard cases.
+    lines:
+      - {zh: 老旧小区改造，你关心的问题都在这里, heading: true}
+      - zh: （本报记者　周宁）今年，我市将改造老旧小区120个。哪些小区可以改？改什么？钱从哪里来？居民要做什么？记者就居民最关心的几个问题，采访了市住房和城乡建设局的有关负责人。
+      - zh: 问：什么样的小区算“老旧小区”？
+      - zh: 答：根据国务院办公厅2020年印发的指导意见，老旧小区是指城市或县城建成年代较早、失养失修失管、配套设施不完善、居民改造意愿强烈的住宅小区。我市重点改造2000年底以前建成的小区。需要说明的是，老旧小区改造不是拆了重建，而是在原有基础上进行修缮和提升，居民不需要搬走。
+      - zh: 问：具体改什么？
+      - zh: 答：改造内容分为三类。基础类是“必须改”的，比如更换老化的水管、电线和燃气管道，修复漏水的屋顶；完善类是“应该改”的，比如加装电梯、增加停车位、建设无障碍坡道；提升类是“可以改”的，比如建设养老服务站、托育点和社区食堂。每个小区改什么，最终由居民商量决定。
+      - zh: 问：改造的钱从哪里来？居民要不要出钱？
+      - zh: 答：原则上是“政府补一点、单位出一点、居民掏一点”。基础类改造的费用主要由政府承担；加装电梯这样的项目，直接受益的是楼里的居民，所以除了政府每台补助20万元以外，其余部分由这栋楼的居民协商分摊，一般楼层越高，出得越多。此外，水、电、气等专业单位也要承担管线改造的部分费用。
+      - zh: 问：加装电梯，低层住户不同意怎么办？
+      - zh: 答：这是改造中最常见的难题。一楼住户用不上电梯，还可能受到采光和噪音的影响。我们的做法是充分协商：社区组织召开楼栋会议，请设计单位现场讲解方案，必要时请第三方调解。不少楼栋最后的办法是由高层住户对低层住户给予一定的补偿。总之，政府不会强行推进，要在居民之间形成共识。
+      - zh: 问：居民可以怎样参与？
+      - zh: 答：参与的方式有很多。改造前，居民可以通过问卷和议事会提出需求；方案公示期间，可以提出意见；施工期间，可以参加居民监督小组，监督工程质量和施工安全；改造完成后，还可以参与小区的日常管理。我们希望居民从“旁观者”变成“参与者”，因为小区是大家共同的家。
+      - zh: 问：改造要多长时间？施工期间生活受影响怎么办？
+      - zh: 答：一个小区的改造一般需要四到八个月。开工前，施工单位须在小区内公示施工时间和联系电话；施工期间，不得在夜间进行噪音较大的作业，停水、停电须提前通知。居民遇到问题，可以直接向居民监督小组或社区反映。
+      - zh: 问：怎么知道我家小区在不在今年的改造名单里？
+      - zh: 答：今年的改造计划确定以后，各区会在政府网站和小区公告栏公布名单。不在名单里的小区，如果居民改造的愿望比较强，可以通过社区向区里提出申请，列入明后年的计划。
+      - zh: 问：改造以后，小区由谁来管理？
+      - zh: 答：改造只是第一步，长效管理更重要。对于没有物业的小区，我们鼓励由社区牵头成立业主委员会，引入物业服务，或者由居民自我管理，避免出现“一年新、两年旧、三年回到老样子”的情况。
+    glosses:
+      - [宁, "Níng", "(周宁) Zhou Ning (a fictional reporter)"]
+      - [小区, "xiǎoqū", "residential compound"]
+      - [局, "jú", "bureau"]
+      - [负责人, "fùzérén", "person in charge"]
+      - [答, "dá", "answer"]
+      - [根据, "gēnjù", "according to"]
+      - [办公, "bàngōng", "(办公厅) general office"]
+      - [厅, "tīng", "(办公厅) general office"]
+      - [失, "shī", "lack of (失养失修失管: unmaintained, unrepaired, unmanaged)"]
+      - [意愿, "yìyuàn", "wish"]
+      - [拆, "chāi", "to pull down"]
+      - [而是, "ér shì", "but rather"]
+      - [原有, "yuányǒu", "original, existing"]
+      - [缮, "shàn", "(修缮) to repair"]
+      - [分为, "fēnwéi", "to be divided into"]
+      - [更换, "gēnghuàn", "to replace"]
+      - [老化, "lǎohuà", "worn out"]
+      - [水管, "shuǐguǎn", "water pipe"]
+      - [电线, "diànxiàn", "electric wiring"]
+      - [燃气, "ránqì", "gas"]
+      - [管道, "guǎndào", "pipe"]
+      - [漏, "lòu", "to leak"]
+      - [屋顶, "wūdǐng", "roof"]
+      - [电梯, "diàntī", "lift"]
+      - [停车位, "tíngchēwèi", "parking space"]
+      - [坡, "pō", "(坡道) ramp"]
+      - [托, "tuō", "(托育) childcare"]
+      - [育, "yù", "(托育) childcare"]
+      - [食堂, "shítáng", "canteen"]
+      - [最终, "zuìzhōng", "in the end"]
+      - [要不, "yào bu", "(要不要) whether or not"]
+      - [掏, "tāo", "to pay (out of one's pocket)"]
+      - [承担, "chéngdān", "to bear (costs)"]
+      - [项目, "xiàngmù", "item, project"]
+      - [受益, "shòuyì", "to benefit"]
+      - [其余, "qíyú", "the rest"]
+      - [栋, "dòng", "(measure word for buildings)"]
+      - [摊, "tān", "(分摊) to share (costs)"]
+      - [住户, "zhùhù", "resident"]
+      - [意, "yì", "meaning"]
+      - [采, "cǎi", "(采光) daylight"]
+      - [噪音, "zàoyīn", "noise"]
+      - [充分, "chōngfèn", "fully"]
+      - [组织, "zǔzhī", "to organise"]
+      - [讲解, "jiǎngjiě", "to explain"]
+      - [方, "fāng", "(第三方) third party"]
+      - [调解, "tiáojiě", "to mediate"]
+      - [高层, "gāocéng", "high floor"]
+      - [补偿, "bǔcháng", "compensation"]
+      - [强行, "qiángxíng", "by force"]
+      - [之间, "zhījiān", "among, between"]
+      - [共识, "gòngshí", "consensus"]
+      - [参与, "cānyù", "to take part"]
+      - [问卷, "wènjuàn", "questionnaire"]
+      - [议, "yì", "(议事会) residents' council"]
+      - [公示, "gōngshì", "public display (for comment)"]
+      - [工程, "gōngchéng", "works, project"]
+      - [质量, "zhìliàng", "quality"]
+      - [旁观, "pángguān", "(旁观者) onlooker"]
+      - [开工, "kāigōng", "to start work"]
+      - [停电, "tíngdiàn", "power cut"]
+      - [遇到, "yùdào", "to meet with"]
+      - [反映, "fǎnyìng", "to report (a problem)"]
+      - [栏, "lán", "(公告栏) noticeboard"]
+      - [申请, "shēnqǐng", "application"]
+      - [列入, "lièrù", "to include in"]
+      - [明, "míng", "(明后年) next year or the year after"]
+      - [长效, "chángxiào", "long-term"]
+      - [对于, "duìyú", "as for"]
+      - [鼓励, "gǔlì", "to encourage"]
+      - [牵头, "qiāntóu", "to take the lead"]
+      - [业, "yè", "(业主委员会) owners' committee"]
+      - [主, "zhǔ", "(业主) owner"]
+      - [委员会, "wěiyuánhuì", "committee"]
+      - [引入, "yǐnrù", "to bring in"]
+      - [避免, "bìmiǎn", "to avoid"]
+    exercises:
+      - id: e2-q1
+        type: true_false
+        statement: {en: "Residents have to move out while their compound is renovated."}
+        answer: false
+        explanation: {en: "「老旧小区改造不是拆了重建⋯⋯居民不需要搬走」."}
+      - id: e2-q2
+        type: matching
+        prompt: {en: "Match the type of renovation with how the official describes it."}
+        pairs:
+          - [基础类, "must be done"]
+          - [完善类, "should be done"]
+          - [提升类, "may be done"]
+        checked: [基础类, 完善类, 提升类, 类]
+      - id: e2-q3
+        type: multiple_choice
+        prompt: {en: "Who pays for a new lift?"}
+        options: ["a 200,000-yuan government subsidy, and the building's residents share the rest",
+                  "the government pays for everything", "the ground-floor residents"]
+        answer: 0
+      - id: e2-q4
+        type: multiple_choice
+        prompt: {en: "How are disputes with ground-floor residents usually settled?"}
+        options: ["by consultation, sometimes with compensation from residents on higher floors",
+                  "the government decides", "the lift is not built"]
+        answer: 0
+      - id: e2-q5
+        type: multiple_choice
+        prompt: {en: "What does 「一年新、两年旧、三年回到老样子」 warn against?"}
+        options: ["renovated compounds falling back into disrepair without management", "renovating too quickly", "building new compounds every year"]
+        answer: 0

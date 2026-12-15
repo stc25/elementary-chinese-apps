@@ -1,0 +1,104 @@
+texts:
+  - id: r1
+    kind: notice
+    title: {zh: 居委会公告栏, en: "The residents' committee notice board"}
+    lines:
+      - zh: 运北社区居委会公告栏
+      - zh: 一、健康服务：本周六上午九点到十一点，社区医院的医生来小区，免费给六十岁以上的老人量血压。地点：居委会活动室。
+      - zh: 二、重阳节慰问：10月18日（星期日）是重阳节，居委会将看望小区里八十岁以上的长寿老人。欢迎热心居民一起参加。
+      - zh: 三、调研通知：运河大学课题组将在本小区进行访谈和问卷调查，了解居民对小区改造的意见。访谈是匿名的，自愿参加。请大家热心支持。联系人：何主任。
+      - zh: 四、提醒：请大家把垃圾分类放好。电动车不能在楼道里充电。
+      - zh: 五、好人好事：3号楼的钱大妈时常帮一个人住的李大爷买菜、打扫房间，已经坚持了三年。社区表扬钱大妈热心助人。
+    glosses:
+      - [公告栏, gōnggàolán, notice board]
+      - [量血压, liáng xuèyā, to take (someone's) blood pressure]
+      - [活动室, huódòngshì, activity room]
+      - [重阳节, Chóngyángjié, Double Ninth Festival (a day for honouring older people)]
+      - [进行, jìnxíng, to carry out]
+      - [了解, liǎojiě, to find out about]
+      - [改造, gǎizào, renewal]
+      - [自愿, zìyuàn, voluntary]
+      - [提醒, tíxǐng, reminder]
+      - [分类, fēnlèi, to sort]
+      - [楼道, lóudào, stairwell; corridor]
+      - [充电, chōngdiàn, to charge (a battery)]
+      - [好人好事, hǎorén hǎoshì, good deeds]
+      - [坚持, jiānchí, to keep up]
+      - [助人, zhùrén, to help others]
+    pinyin_overrides: {量血压: liáng xuè yā}
+    exercises:
+      - id: r1-q1
+        type: multiple_choice
+        prompt: {en: "Who can have their blood pressure taken on Saturday?"}
+        options: [六十岁以上的老人, 所有的居民, 八十岁以上的老人]
+        answer: 0
+      - id: r1-q2
+        type: true_false
+        statement: {zh: 重阳节那天，居委会要去看望八十岁以上的老人。}
+        answer: true
+      - id: r1-q3
+        type: true_false
+        statement: {zh: 课题组的访谈要写上居民的名字。}
+        answer: false
+        explanation: {en: "Notice 3: the interviews are anonymous (匿名)."}
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "What are residents asked not to do?"}
+        options: [在楼道里给电动车充电, 在活动室开会, 帮邻居买菜]
+        answer: 0
+      - id: r1-q5
+        type: multiple_choice
+        prompt: {en: "Why is Auntie Qian praised?"}
+        options: [她三年来时常帮李大爷, 她参加了重阳节慰问, 她帮课题组做访谈]
+        answer: 0
+
+  - id: r2
+    kind: notice
+    title: {zh: 访谈提纲, en: "Interview guide"}
+    lines:
+      - zh: 运北小区居民访谈提纲（第一阶段）
+      - zh: 访谈以前：介绍自己和项目；说明访谈是匿名的，自愿参加，可以随时停止；征求录音的同意；请对方签知情同意书。
+      - zh: 一、基本情况：您今年多大年纪？在小区住了多少年？家里有几口人？
+      - zh: 二、过去的生活：您是什么时候、怎么搬到这里来的？当年的小区是什么样子？您跟邻居的关系怎么样？
+      - zh: 三、变化：这些年小区有哪些变化？您觉得哪些变化好，哪些不好？
+      - zh: 四、现在的需要：您生活中最大的困难是什么？您希望小区有哪些改善？
+      - zh: 五、参与：如果小区要改造，您愿意参加讨论吗？您希望用什么方式发表意见？
+      - zh: 注意：问题不要太长；多听少说；对方说得不清楚的时候，可以问：“您能具体说说吗？”每次访谈不超过一个小时。
+    glosses:
+      - [随时, suíshí, at any time]
+      - [自愿, zìyuàn, voluntary]
+      - [签, qiān, to sign]
+      - [同意书, tóngyìshū, consent form]
+      - [基本, jīběn, basic]
+      - [年纪, niánjì, age]
+      - [关系, guānxi, relationship]
+      - [参与, cānyù, participation]
+      - [改造, gǎizào, renewal]
+      - [愿意, yuànyì, to be willing]
+      - [方式, fāngshì, way; method]
+      - [具体, jùtǐ, in detail; specifically]
+      - [超过, chāoguò, to exceed]
+    exercises:
+      - id: r2-q1
+        type: sentence_order
+        prompt: {en: "Put the parts of the interview in order."}
+        sentences: [说明访谈是匿名的, 问基本情况, 问过去的生活, 问小区的变化, 问现在的需要]
+      - id: r2-q2
+        type: true_false
+        statement: {zh: 居民同意以后，访谈可以录音。}
+        answer: true
+      - id: r2-q3
+        type: true_false
+        statement: {zh: 居民开始访谈以后，就不能停止了。}
+        answer: false
+        explanation: {en: "The guide says participants can stop at any time (可以随时停止)."}
+      - id: r2-q4
+        type: multiple_choice
+        prompt: {en: "What should the interviewer say if an answer isn't clear?"}
+        options: [您能具体说说吗？, 我听不懂。, 我们问下一个问题吧。]
+        answer: 0
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "How long should an interview last at most?"}
+        options: [一个小时, 半个小时, 两个小时]
+        answer: 0

@@ -1,0 +1,223 @@
+texts:
+  - id: l1
+    kind: news
+    title: {zh: 财经新闻：去年的经济数据, en: "Business news: last year's economic figures"}
+    audio: l1.mp3
+    lines:
+      - {speaker: zhoujing, zh: 各位听众，晚上好，欢迎收听《财经晚报》，我是周静。今天上午，国家统计局公布了2024年全年的经济数据。下面我们来看几个主要的指标。}
+      - {speaker: zhoujing, zh: 首先是经济总量。初步计算，2024年全国国内生产总值达到了一百三十四万九千多亿元，按不变价格计算，比上年增长百分之五点零，完成了年初定下的“百分之五左右”的目标。从季度来看，前三个季度增速放慢，第四季度增速回升到了百分之五点四。}
+      - {speaker: zhoujing, zh: 第二是消费。全年社会消费品零售总额接近四十九万亿元，比上年增长百分之三点五。其中，网上零售额继续增长：实物商品网上零售额超过了十三万亿元，同比增长百分之六点五，占社会消费品零售总额的比例达到了百分之二十六点八。也就是说，消费者每花四块钱买东西，就有一块多钱是在网上花的。}
+      - {speaker: zhoujing, zh: 第三是外贸。全年货物进出口总额达到了四十三万八千多亿元，比上年增长百分之五。其中，出口增长百分之七点一，进口增长百分之二点三，外贸顺差进一步扩大。中国的制造业规模已经连续十多年是世界第一，有完整的产业链和供应链。电动汽车、锂电池和太阳能电池这“新三样”，成了出口的新亮点。不过，专家也提醒，一些国家提高了对中国商品的关税，明年外贸面对的不确定性比较大。}
+      - {speaker: zhoujing, zh: 第四是物价和就业。全年居民消费价格比上年上涨了百分之零点二，物价总体比较平稳，不过也有经济学家担心，物价长期过低，说明需求不足。全国城镇调查失业率平均为百分之五点一。}
+      - {speaker: zhoujing, zh: 第五是收入。全国居民人均可支配收入四万一千多元，比上年增长百分之五点三。城镇居民的人均收入是五万四千多元，农村居民是两万三千多元，城乡收入差距继续缩小，不过城镇居民的收入仍然是农村居民的两倍多。}
+      - {speaker: zhoujing, zh: 最后是人口。年末全国人口十四亿零八百多万人，比上年末减少了一百三十九万人，这是人口连续第三年减少。六十岁及以上的人口已经占总人口的百分之二十二。}
+      - {speaker: zhoujing, zh: 总的来看，去年中国经济总体平稳，可是也面对不少困难：房地产市场仍然低迷，消费需求不够强，外部环境也比较复杂。对于今年的经济前景，有的专家比较乐观，认为新的产业会带动经济增长；也有专家指出，中国居民的储蓄一直很高，大家有钱也不敢花；要真正提高消费，就必须增加居民收入，同时用更多的财政资金完善养老、医疗等社会福利，从而让老百姓“敢花钱”。好，以上是今天的财经新闻，感谢收听。}
+    pinyin_overrides: {财经晚报: Cái jīng Wǎn bào, 初步: chū bù, 不变价格: bú biàn jià gé, 季度: jì dù, 回升: huí shēng, 零售总额: líng shòu zǒng é, 零售额: líng shòu é, 实物: shí wù, 占社会: zhàn shè huì, 锂电池: lǐ diàn chí, 新三样: xīn sān yàng, 不确定性: bú què dìng xìng, 可支配收入: kě zhī pèi shōu rù, 人均: rén jūn, 居民: jū mín, 年末: nián mò, 六十岁及以上: liù shí suì jí yǐ shàng, 完善: wán shàn, 敢花钱: gǎn huā qián, 一百三十九万: yì bǎi sān shí jiǔ wàn, 占总人口: zhàn zǒng rén kǒu}
+    glosses:
+      - [财经, cáijīng, "finance and economics"]
+      - [国家统计局, Guójiā Tǒngjìjú, "the National Bureau of Statistics"]
+      - [公布, gōngbù, "to publish"]
+      - [数据, shùjù, data]
+      - [初步, chūbù, "preliminary"]
+      - [不变价格, búbiàn jiàgé, "constant prices"]
+      - [增长, zēngzhǎng, "to grow"]
+      - [目标, mùbiāo, target]
+      - [季度, jìdù, quarter]
+      - [回升, huíshēng, "to pick up again"]
+      - [消费品, xiāofèipǐn, "consumer goods"]
+      - [零售, língshòu, retail]
+      - [实物商品, shíwù shāngpǐn, "physical goods"]
+      - [比例, bǐlì, proportion]
+      - [货物, huòwù, goods]
+      - [出口, chūkǒu, "to export"]
+      - [扩大, kuòdà, "to widen"]
+      - [电动汽车, diàndòng qìchē, "electric car"]
+      - [锂电池, lǐ diànchí, "lithium battery"]
+      - [太阳能电池, tàiyángnéng diànchí, "solar cell"]
+      - [亮点, liàngdiǎn, "highlight"]
+      - [专家, zhuānjiā, expert]
+      - [不确定性, búquèdìngxìng, uncertainty]
+      - [物价, wùjià, prices]
+      - [就业, jiùyè, employment]
+      - [居民消费价格, jūmín xiāofèi jiàgé, "consumer prices (CPI)"]
+      - [平稳, píngwěn, stable]
+      - [需求, xūqiú, demand]
+      - [不足, bùzú, insufficient]
+      - [城镇调查失业率, chéngzhèn diàochá shīyèlǜ, "surveyed urban unemployment rate"]
+      - [平均, píngjūn, average]
+      - [人均, rénjūn, "per capita"]
+      - [可支配收入, kězhīpèi shōurù, "disposable income"]
+      - [城乡, chéngxiāng, "town and country"]
+      - [缩小, suōxiǎo, "to narrow"]
+      - [年末, niánmò, "end of the year"]
+      - [连续, liánxù, "in a row"]
+      - [及, jí, and]
+      - [房地产, fángdìchǎn, "property; real estate"]
+      - [外部, wàibù, external]
+      - [乐观, lèguān, optimistic]
+      - [完善, wánshàn, "to improve"]
+      - [养老, yǎnglǎo, "old-age care; pensions"]
+      - [医疗, yīliáo, "medical care"]
+      - [老百姓, lǎobǎixìng, "ordinary people"]
+    checked: [多年, 年初定, 四季, 总额, 零售额, 进出口, 三样, 提醒, 担心, 万一, 多元, 减少, 关于]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: 2024年中国经济增长了多少？}
+        options: [百分之五点零, 百分之三点五, 百分之七点一]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {zh: 实物商品网上零售额占社会消费品零售总额的比例是多少？}
+        options: [百分之二十六点八, 百分之六点五, 百分之五十]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 2024年中国的进口比出口增长得快。}
+        answer: false
+      - id: l1-q4
+        type: matching
+        prompt: {zh: 把指标和数字连起来。}
+        pairs: [[居民消费价格上涨, 百分之零点二], [城镇调查失业率, 百分之五点一], [人均可支配收入增长, 百分之五点三]]
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {zh: 关于人口，新闻里说了什么？}
+        options: [人口连续第三年减少, 人口增加了一百多万, 六十岁以上的人只占百分之二]
+        answer: 0
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {zh: 有的专家认为，怎样才能让老百姓“敢花钱”？}
+        options: [增加居民收入，完善养老、医疗等社会福利, 提高物价, 减少出口]
+        answer: 0
+
+  - id: l2
+    kind: lecture
+    title: {zh: 方博士讲座：从计划经济到市场经济, en: "Dr Fang's lecture: from planned economy to market economy"}
+    audio: l2.mp3
+    lines:
+      - {speaker: fang, zh: 同学们好。今天我们讲一个大题目：中国是怎样从计划经济走向市场经济的。我先问大家一个问题：在座的有没有人见过粮票？没有吧？可是在1993年以前，很多中国人买米、买面，除了钱以外，还要用粮票。这就是计划经济的一个标志。}
+      - {speaker: fang, zh: 1949年以后，中国学习苏联的模式，实行计划经济。从1953年开始，国家制定“五年计划”，生产什么、生产多少、卖多少钱，都由国家决定。城市里的人大多在国有企业工作，叫“单位”；单位不但发工资，还分房子，办学校和医院。这种制度在短时间内建立了中国的工业基础，可是也有很大的问题：效率低，商品短缺，干多干少一个样，大家缺少积极性。}
+      - {speaker: fang, zh: 改革是从农村开始的。1978年冬天，安徽小岗村的十八户农民偷偷地签了一份协议，把集体的土地分到各家各户去种，交够了国家的，剩下的都是自己的。第二年，小岗村就大丰收了。后来，这种做法叫作“家庭联产承包责任制”，很快推广到了全国。同一年年底，党的十一届三中全会决定把工作重点转移到经济建设上来，这就是“改革开放”的开始。}
+      - {speaker: fang, zh: 八十年代，城市里也开始改革：允许个体户和私营企业存在，设立经济特区，吸引外资。不过，那时候实行的是“价格双轨制”：同一种商品，有国家定的计划价格，也有市场价格。有的人利用两种价格之间的差距赚钱，引起了很多不满。改革走得并不顺利，也出现过通货膨胀、经济过热的问题。}
+      - {speaker: fang, zh: 1992年是一个转折点。那年春天，邓小平到南方视察，发表了一系列讲话，说计划和市场都只是经济手段，“社会主义也有市场”。同年，中共十四大确定了“社会主义市场经济”的目标。从此，市场的作用越来越大，大部分商品的价格开始由供求决定。九十年代后期，很多国有企业亏损严重，政府进行了大规模的改革，几千万工人“下岗”，这是一个很痛苦的过程。2001年，中国加入世界贸易组织，此后很快成了“世界工厂”。}
+      - {speaker: fang, zh: 那么，今天的中国经济，究竟是计划经济还是市场经济呢？官方的说法是“中国特色社会主义市场经济”：价格主要由市场决定，民营企业贡献了一半以上的税收和大部分城镇就业；可是，国有企业仍然控制着能源、金融、电信等重要行业，政府也通过产业政策引导投资。}
+      - {speaker: fang, zh: 对这种模式，学者的看法很不一样。有人认为，政府的作用是中国经济快速发展的重要原因，比如修建高铁、发展新能源产业；也有人认为，政府管得太多，会影响效率和公平竞争，民营企业需要更多的信心和保护。还有一些西方国家批评中国的产业补贴，认为这造成了不公平的国际竞争；中国方面则认为，这是正常的发展政策。这些争论，今天仍在继续。下次课，我们来讨论中国经济面临的几个挑战。下课！}
+    pinyin_overrides: {在座: zài zuò, 粮票: liáng piào, 苏联: Sū lián, 模式: mó shì, 单位: dān wèi, 短缺: duǎn quē, 干多干少一个样: gàn duō gàn shǎo yí ge yàng, 积极性: jī jí xìng, 安徽: Ān huī, 小岗村: Xiǎo gǎng cūn, 十八户: shí bā hù, 签了一份: qiān le yí fèn, 协议: xié yì, 集体: jí tǐ, 交够了: jiāo gòu le, 丰收: fēng shōu, 家庭联产承包责任制: jiā tíng lián chǎn chéng bāo zé rèn zhì, 十一届三中全会: Shí yī jiè Sān Zhōng Quán huì, 个体户: gè tǐ hù, 价格双轨制: jià gé shuāng guǐ zhì, 转折点: zhuǎn zhé diǎn, 一系列: yí xì liè, 中共十四大: Zhōng gòng Shí sì Dà, 亏损: kuī sǔn, 下岗: xià gǎng, 世界贸易组织: Shì jiè Mào yì Zǔ zhī, 贡献: gòng xiàn, 电信: diàn xìn, 补贴: bǔ tiē, 经济过热: jīng jì guò rè, 引导: yǐn dǎo, 能源: néng yuán, 面临: miàn lín}
+    glosses:
+      - [讲座, jiǎngzuò, lecture]
+      - [计划经济, jìhuà jīngjì, "planned economy"]
+      - [在座, zàizuò, "present (here)"]
+      - [粮票, liángpiào, "grain coupon"]
+      - [面, miàn, flour]
+      - [标志, biāozhì, sign]
+      - [苏联, Sūlián, "the Soviet Union"]
+      - [模式, móshì, model]
+      - [实行, shíxíng, "to implement"]
+      - [制定, zhìdìng, "to draw up"]
+      - [单位, dānwèi, "work unit"]
+      - [分, fēn, "to allocate"]
+      - [制度, zhìdù, system]
+      - [建立, jiànlì, "to establish"]
+      - [基础, jīchǔ, foundation]
+      - [效率, xiàolǜ, efficiency]
+      - [短缺, duǎnquē, shortage]
+      - [干多干少一个样, gàn duō gàn shǎo yí ge yàng, "you get the same whether you work more or less"]
+      - [缺少, quēshǎo, "to lack"]
+      - [积极性, jījíxìng, "motivation"]
+      - [改革, gǎigé, reform]
+      - [安徽, Ānhuī, Anhui]
+      - [小岗村, Xiǎogǎng cūn, "Xiaogang village"]
+      - [农民, nóngmín, farmer]
+      - [签, qiān, "to sign"]
+      - [协议, xiéyì, agreement]
+      - [集体, jítǐ, collective]
+      - [剩下, shèngxià, "to be left over"]
+      - [丰收, fēngshōu, "bumper harvest"]
+      - [家庭联产承包责任制, jiātíng liánchǎn chéngbāo zérènzhì, "household responsibility system"]
+      - [推广, tuīguǎng, "to extend"]
+      - [党, dǎng, "the (Communist) Party"]
+      - [十一届三中全会, Shíyī jiè Sān Zhōng Quánhuì, "the Third Plenum of the 11th Central Committee (Dec 1978)"]
+      - [重点, zhòngdiǎn, focus]
+      - [转移, zhuǎnyí, "to shift"]
+      - [改革开放, gǎigé kāifàng, "reform and opening up"]
+      - [允许, yǔnxǔ, "to allow"]
+      - [个体户, gètǐhù, "self-employed small business"]
+      - [存在, cúnzài, "to exist"]
+      - [设立, shèlì, "to set up"]
+      - [经济特区, jīngjì tèqū, "special economic zone"]
+      - [吸引, xīyǐn, "to attract"]
+      - [价格双轨制, jiàgé shuāngguǐzhì, "dual-track pricing"]
+      - [利用, lìyòng, "to exploit"]
+      - [不满, bùmǎn, discontent]
+      - [顺利, shùnlì, smooth]
+      - [经济过热, jīngjì guòrè, "overheating economy"]
+      - [转折点, zhuǎnzhédiǎn, "turning point"]
+      - [视察, shìchá, "to inspect"]
+      - [发表, fābiǎo, "to deliver (a speech)"]
+      - [一系列, yíxìliè, "a series of"]
+      - [手段, shǒuduàn, means]
+      - [社会主义, shèhuìzhǔyì, socialism]
+      - [中共十四大, Zhōnggòng Shísì Dà, "the 14th Party Congress (1992)"]
+      - [确定, quèdìng, "to fix; to confirm"]
+      - [作用, zuòyòng, role]
+      - [亏损, kuīsǔn, "to make a loss"]
+      - [严重, yánzhòng, serious]
+      - [规模, guīmó, scale]
+      - [下岗, xiàgǎng, "to be laid off"]
+      - [痛苦, tòngkǔ, painful]
+      - [过程, guòchéng, process]
+      - [加入, jiārù, "to join"]
+      - [世界贸易组织, Shìjiè Màoyì Zǔzhī, "the World Trade Organization"]
+      - [官方, guānfāng, official]
+      - [说法, shuōfǎ, "way of putting it"]
+      - [贡献, gòngxiàn, "to contribute"]
+      - [税收, shuìshōu, "tax revenue"]
+      - [就业, jiùyè, employment]
+      - [控制, kòngzhì, "to control"]
+      - [能源, néngyuán, energy]
+      - [电信, diànxìn, telecommunications]
+      - [政策, zhèngcè, policy]
+      - [引导, yǐndǎo, "to guide"]
+      - [修建, xiūjiàn, "to build"]
+      - [高铁, gāotiě, "high-speed rail"]
+      - [新能源, xīn néngyuán, "new energy"]
+      - [公平, gōngpíng, fair]
+      - [竞争, jìngzhēng, competition]
+      - [西方, Xīfāng, "the West"]
+      - [补贴, bǔtiē, subsidy]
+      - [造成, zàochéng, "to cause"]
+      - [国际, guójì, international]
+      - [方面, fāngmiàn, side]
+      - [正常, zhèngcháng, normal]
+      - [面临, miànlín, "to face"]
+      - [挑战, tiǎozhàn, challenge]
+    checked: [有没有, 大多, 办学, 办学校, 八户, 各户, 同一, 国家定, 之间, 引起, 同年, 后期, 政府, 大规模, 方面则, 争论, 关于]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: 在计划经济时期，生产什么、生产多少由谁决定？}
+        options: [国家, 企业自己, 消费者]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {zh: 方博士说，计划经济有什么问题？}
+        options: [效率低，商品短缺，大家缺少积极性, 工厂太多了, 工资太高了]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 中国的改革是从城市的国有企业开始的。}
+        answer: false
+      - id: l2-q4
+        type: matching
+        prompt: {zh: 把年份和事情连起来。}
+        pairs: [[1978年, 小岗村农民签协议], [1992年, 确定社会主义市场经济的目标], [2001年, 加入世界贸易组织]]
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {zh: “价格双轨制”带来了什么问题？}
+        options: [有人利用两种价格的差距赚钱，引起不满, 商品价格都一样了, 粮票取消了]
+        answer: 0
+      - id: l2-q6
+        type: multiple_choice
+        prompt: {zh: 关于今天中国的经济模式，方博士介绍了什么？}
+        options: [不同的学者和国家有不同的看法, 大家都认为它是完美的, 大家都认为它是计划经济]
+        answer: 0

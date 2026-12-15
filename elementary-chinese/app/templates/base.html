@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{% endblock %}{% if self.title() %} · {% endif %}Elementary Chinese</title>
+  <link rel="icon" href="{{ url_for('static', filename='img/lc-mark.png') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+  {% if csrf_token is defined %}<meta name="csrf-token" content="{{ csrf_token() }}"><meta name="csrf-url" content="{{ url_for('csrf_token_refresh') }}">{% endif %}
+  <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+  {% block scripts %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="{{ url_for('main.dashboard') }}">
+        <img class="site-header__uni" src="{{ url_for('static', filename='img/cambridge-logo.png') }}"
+             alt="University of Cambridge" width="178" height="38">
+        <span class="site-header__divider" aria-hidden="true"></span>
+        <span class="site-header__course">
+          <span class="site-header__dept">Language Centre</span>
+          <span class="site-header__title">Elementary Chinese</span>
+        </span>
+      </a>
+      {% if current_user.is_authenticated %}
+      <nav class="site-nav" aria-label="Main">
+        <a href="{{ url_for('main.dashboard') }}">My course</a>
+        <button type="button" class="pinyin-toggle" data-pinyin-toggle aria-pressed="true">Pinyin: on</button>
+        <form method="post" action="{{ url_for('auth.logout') }}" class="site-nav__logout">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <button type="submit" class="link-button">Sign out</button>
+        </form>
+      </nav>
+      {% endif %}
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+      <div class="flashes" role="status">
+        {% for category, message in messages %}
+        <p class="flash flash--{{ category }}">{{ message }}</p>
+        {% endfor %}
+      </div>
+      {% endif %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <img src="{{ url_for('static', filename='img/lc-mark.png') }}" alt="" width="36" height="50">
+      <p>© {{ copyright_year }} Language Centre, University of Cambridge. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

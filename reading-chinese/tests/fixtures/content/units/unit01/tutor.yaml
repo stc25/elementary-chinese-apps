@@ -1,0 +1,14 @@
+sessions:
+  - id: tu1
+    title: {en: "The library notice"}
+    text: r1
+    focus: {en: "Find the key information in the notice."}
+    opening: {en: "Let's read the notice together. Look at the heading 图书馆开放时间调整通知: what is the notice about?"}
+    questions:
+      - "What is the notice about?"
+      - "When is the library closed, and why?"
+    goals:
+      - {id: g1, en: "The library is closed from 1 to 3 May."}
+      - {id: g2, en: "The reason is equipment repairs."}
+    rubric: tutor
+    max_turns: 8

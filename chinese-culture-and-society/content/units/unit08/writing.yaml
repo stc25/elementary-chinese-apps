@@ -1,0 +1,23 @@
+tasks:
+  - id: w1
+    title: {en: "Describe a painting or a piece of calligraphy", zh: 介绍一幅画或者一幅书法作品}
+    situation:
+      en: >-
+        A Chinese art website invites readers to send in a short piece about a work of art they like, for a
+        column called 「我最喜欢的一幅作品」 ("The work I like best").
+      zh: 一个中文艺术网站请读者写一篇短文，介绍一幅自己喜欢的作品，栏目叫“我最喜欢的一幅作品”。
+    task:
+      en: >-
+        Choose a painting or a piece of calligraphy, Chinese or not, that you have seen or can look at
+        online. Say what it is and who made it, describe what you see (subject, colours, composition,
+        details), and say why you like it. Use at least one stacked description before a noun, and one of
+        以⋯⋯为⋯⋯, 可见 or 看起来 / 看上去.
+      zh: 选一幅你看过的画或者书法作品（中国的、外国的都可以）。说说它是什么、是谁的作品，描写一下你看到的东西（题材、色彩、构图、细节），再说说你为什么喜欢它。至少用一个多项定语，再用“以⋯⋯为⋯⋯”“可见”或者“看起来／看上去”。
+    length: {min: 120, max: 200}
+    rubric: response
+    target_language: [幅, 以⋯⋯为⋯⋯, 可见, 看起来, 风格, 色彩, 层次, 细节, 欣赏, 独特, 想象]
+    model_answer:
+      zh: |-
+        我最喜欢的一幅作品是英国画家透纳的《雨、蒸汽和速度》。这幅画以一列在雨中过桥的火车为题材，画于1844年，现在收藏在伦敦的国家美术馆。
+        画面上的色彩以黄色和灰色为主，天空、河水和雨好像混在一起，看上去有点儿模糊。可是仔细看，你会发现很多细节：黑色的火车头从右边冲过来，前面还有一只小小的兔子在跑。
+        我喜欢这幅画，是因为它不只画出了火车的样子，还画出了速度的感觉。有意思的是，它跟中国山水画一样，也给人留下了很多想象的空间。

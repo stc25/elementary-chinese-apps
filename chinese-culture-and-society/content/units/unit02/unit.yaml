@@ -1,0 +1,32 @@
+unit: 2
+title: {zh: 家庭与社会, en: Family and society}
+hero: {image: unit02.jpg, alt: "Three generations make dumplings at the Spring Festival table in a small flat: a grandmother shows a girl how to pleat a dumpling while her parents roll the wrappers."}
+
+can_do:
+  - {id: cd1, en: "I can understand texts about family life and how it is changing."}
+  - {id: cd2, en: "I can follow a radio phone-in and an older person's memories of family life."}
+  - {id: cd3, en: "I can describe changes over time and make concessions (although …, still …)."}
+  - {id: cd4, en: "I can compare family customs in China and in my own country."}
+
+intro:
+  id: in
+  overview: |
+    For centuries the ideal Chinese family was a large one: several generations under one roof
+    (「四世同堂」), held together by respect for the old and duty towards parents (「孝」). In a few decades
+    much of this has changed. Most people now live in cities, families are small, many young people
+    marry late or not at all, and China's population is ageing fast. Yet family ties are still strong:
+    grandparents often raise their grandchildren, and adult children are expected to care for their
+    parents.
+
+    In this unit you read about the change from large families to small ones, visit the "matchmaking
+    corner" in a city park, where parents look for partners for their children, and follow an online
+    discussion about parents who urge their children to marry (「催婚」). You hear a radio phone-in on the
+    same topic, and Mr Gao remembers how family life has changed in his lifetime. The extensive reading
+    is a short story about a grandmother who moves to the city to look after her grandson.
+
+    The grammar helps you describe change (「随着」「越来越」), make concessions (「尽管」「虽⋯⋯，但⋯⋯」) and link
+    ideas in written Chinese (「并」「以及」).
+  questions:
+    - {en: "Why have Chinese families become smaller, and what problems has this brought?"}
+    - {en: "Why do many parents worry so much about whether their children marry?"}
+    - {en: "Who looks after older people, in China and in your own country?"}

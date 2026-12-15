@@ -1,0 +1,171 @@
+points:
+  - beyond: "位于 / 始建于 / 以⋯⋯著称 / 被誉为"
+    title: {zh: 百科条目的固定说法, en: "Set phrases of entries: 位于, 始建于, 以⋯⋯著称, 被誉为"}
+    checked: [位于, 始建于, 以, 著称, 被, 誉为, 被誉为, 称为, 闻名, 丝绸, 长城, 苏州, 园林, 人间天堂, 故宫, 世界, 上, 东方, 威尼斯, 水城, 自古, 现, 现存, 宫殿, 古代]
+    explanation: |
+      The first sentence of an entry is built from a few written verbs. Each one answers a question:
+
+      | Phrase | Answers | Example |
+      |---|---|---|
+      | 「A位于B」 | Where is it? | 「杭州位于中国东南沿海」 |
+      | 「A始建于B」 | When was it first built? | 「大运河始建于公元前486年」 |
+      | 「A以B著称」 | What is it known for? | 「杭州以西湖著称」 |
+      | 「A以B闻名」 | (the same) | 「苏州以园林闻名」 |
+      | 「A被誉为B」 | What is it hailed as? | 「杭州被誉为“人间天堂”」 |
+      | 「A被称为B」 | What is it called? | 「被称为一部“百科全书式”的著作」 |
+
+      In 「以⋯⋯著称」 the thing it is known for goes **between** 以 and 著称. After 「被誉为」 and 「被称为」
+      the name or title is often in quotation marks.
+    examples:
+      - {zh: 苏州位于江苏省南部，以园林著称，被誉为“东方威尼斯”。, en: "Suzhou is in the south of Jiangsu, is known for its gardens and is hailed as the 'Venice of the East'."}
+      - {zh: 故宫始建于1406年，是世界上现存最大的古代宫殿建筑群。, en: "The Forbidden City was first built in 1406 and is the largest surviving ancient palace complex in the world."}
+    exercises:
+      - id: l1-q1
+        type: matching
+        prompt: {en: "Which question does each phrase answer?"}
+        pairs:
+          - [位于, "Where is it?"]
+          - [始建于, "When was it first built?"]
+          - [以⋯⋯著称, "What is it known for?"]
+          - [被誉为, "What is it hailed as?"]
+      - id: l1-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "西湖{1}杭州市西部，{2}美丽的风景{3}。"
+        answers: {1: [位于], 2: [以], 3: [著称, 闻名]}
+        word_bank: [位于, 以, 著称, 始建于]
+        checked: [风景, 美丽, 杭州市]
+      - id: l1-q3
+        type: word_order
+        prompt: {en: "\"Hangzhou is hailed as 'paradise on earth'.\""}
+        tokens: [杭州, 被誉为, “人间天堂”]
+
+  - code: 六13
+    title: {zh: 于, en: "于: in, at, from (written)"}
+    structure: Verb + 于 + time / place
+    checked: [于, 出生于, 毕业于, 成立于, 逝世于, 位于, 始建于, 生于, 创办于, 来自, 出生, 毕业, 成立, 大熊猫, 西南, 地区, 生活于, 出版社]
+    explanation: |
+      「于」 is the written equivalent of 「在」 or 「从」. In entries it follows a verb and introduces a
+      **time** or a **place**:
+
+      | Spoken | Written |
+      |---|---|
+      | 他是1031年出生的 | 他**出生于**1031年 |
+      | 她在剑桥大学毕业 | 她**毕业于**剑桥大学 |
+      | 出版社是1534年创办的 | 出版社**创办于**1534年 |
+      | 学校在杭州 | 学校**位于**杭州 |
+
+      Learn 「于」 with its verbs: 「位于」, 「始建于」, 「出生于」, 「毕业于」, 「成立于」, 「创办于」,
+      「逝世于」. The phrase with 于 comes **after** the verb, where spoken Chinese puts 在 **before** it.
+    examples:
+      - {zh: 他出生于1995年。, en: "He was born in 1995."}
+      - {zh: 大熊猫主要生活于中国西南地区。, en: "Giant pandas live mainly in south-west China."}
+      - {zh: 剑桥大学出版社创办于1534年。, en: "Cambridge University Press was founded in 1534."}
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {en: "「她毕业于北京大学。」 What does the sentence say?"}
+        options: ["She graduated from Peking University.", "She works at Peking University.", "She will study at Peking University."]
+        answer: 0
+        checked: [北京大学]
+      - id: l2-q2
+        type: word_order
+        prompt: {en: "\"Shen Kuo was born in 1031.\""}
+        tokens: [沈括, 出生, 于, 1031年]
+      - id: l2-q3
+        type: select_word
+        prompt: {en: "「沈括逝世于1095年」 Which word introduces the time?"}
+        tokens: [沈括, 逝世, 于, 1095年]
+        answer: 2
+
+  - beyond: "为 (wéi) and 系 = 是"
+    title: {zh: 书面语的“是”：为、系, en: "'To be' in written Chinese: 为 (wéi) and 系"}
+    checked: [研究, 史, 科学史, 为, 系, 多为, 即, 乃, 首都, 平原, 山区, 主要, 冬季, 夏季, 雨季]
+    explanation: |
+      Entries often replace 「是」 with a written word:
+
+      | Word | Use | Example |
+      |---|---|---|
+      | 「为」 (wéi) | is, are; very common in descriptions and figures | 「东部为平原」, 「面积为16850平方公里」 |
+      | 「多为」 | are mostly | 「西部多为山区」 |
+      | 「系」 (xì) | is (formal; often in definitions and official texts) | 「沈括系北宋科学家」 |
+
+      Read 「为」 as **wéi** when it links two nouns like 是. It is **wèi** ("for") when it comes before
+      a person or purpose and the verb comes later: 「为皇帝修建」 (built for the emperor).
+
+      「系」 as "is" is very formal; in other texts 「系」 is a university department: 「中文系」.
+    examples:
+      - {zh: 杭州的地形西高东低，西部多为山区，东部为平原。, en: "Hangzhou's terrain is high in the west and low in the east: the west is mostly mountains, the east is plain."}
+      - {zh: 李约瑟系英国学者，长期研究中国科学史。, en: "Joseph Needham was a British scholar who long studied the history of Chinese science."}
+    exercises:
+      - id: l3-q1
+        type: multiple_choice
+        prompt: {en: "「北京为中国首都。」 How do you read 为 here, and what does it mean?"}
+        options: ["wéi: is", "wèi: for", "wéi: to do"]
+        answer: 0
+      - id: l3-q2
+        type: multiple_choice
+        prompt: {en: "「这座宫是为皇帝修建的。」 How do you read 为 here?"}
+        options: ["wèi: for", "wéi: is"]
+        answer: 0
+      - id: l3-q3
+        type: multiple_choice
+        prompt: {en: "「该校学生多为本科生。」 What does the sentence say?"}
+        options: ["Most of the students are undergraduates.", "There are many undergraduates.", "Only undergraduates may apply."]
+        answer: 0
+        checked: [该校, 本科生]
+
+  - code: 四31
+    title: {zh: 由⋯⋯组成, en: "Made up of: 由⋯⋯组成"}
+    structure: A由B组成
+    checked: [由, 组成, 构成, 部分, 学院, 个, 道, 选择题, 写作题, 试卷, 文章]
+    explanation: |
+      「A由B组成」 says what A is made up of. B is the parts, and often has a number:
+      「剑桥大学由31所学院组成」. You will also meet 「由⋯⋯构成」 with the same meaning.
+
+      With 「是⋯⋯的」 it gives a little more weight: 「这张试卷是由十道选择题和一道写作题组成的」.
+    examples:
+      - {zh: 这篇文章由三个部分组成。, en: "This article is made up of three parts."}
+      - {zh: 剑桥大学由31所学院组成。, en: "The University of Cambridge is made up of 31 colleges."}
+    exercises:
+      - id: l4-q1
+        type: word_order
+        prompt: {en: "\"An encyclopedia entry is made up of several parts.\""}
+        tokens: [百科条目, 由, 几个部分, 组成]
+        checked: [百科, 条目]
+      - id: l4-q2
+        type: multiple_choice
+        prompt: {en: "「一夜的睡眠由几个循环组成。」 (Unit 4) What are the parts?"}
+        options: ["several cycles", "one night", "sleep"]
+        answer: 0
+
+  - code: 五11
+    title: {zh: 由, en: "由: by (who does something)"}
+    structure: 由 + person / body + verb
+    checked: [来回, 答, 出版社, 由, 负责, 班长, 回答, 来, 管理, 政府, 国王, 学校, 题, 道]
+    explanation: |
+      「由」 before a person or an organisation says **who** does or is responsible for something:
+      「这件事情由班长负责」. Entries use it for who founded, built or runs something:
+
+      - 「三一学院由英国国王亨利八世创立。」
+      - 「大运河的这一段由隋朝修建。」
+      - 「博物馆由大学管理。」
+
+      Compare 「被」: 「被」 tends to stress that something happened **to** the subject; 「由」 stresses
+      **who is responsible**. It is common in rules and notices too: 「由学校负责」.
+    examples:
+      - {zh: 这道题由你来回答吧。, en: "You answer this question."}
+      - {zh: 剑桥大学出版社由大学管理。, en: "Cambridge University Press is run by the University."}
+    exercises:
+      - id: l5-q1
+        type: multiple_choice
+        prompt: {en: "「这座博物馆由一位学者创办。」 Who founded the museum?"}
+        options: ["a scholar", "the government", "the museum itself"]
+        answer: 0
+      - id: l5-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gap."}
+        text: "这个科研项目{1}陈教授负责。"
+        answers: {1: [由]}
+        word_bank: [由, 于, 为]
+        checked: [项目, 陈, 于]

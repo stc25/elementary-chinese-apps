@@ -1,0 +1,119 @@
+texts:
+  - id: e1
+    kind: article
+    genre: "A feature article (timed reading)"
+    title: {zh: 运河：流动的遗产, en: "Timed text: the Grand Canal, a living heritage"}
+    source: "Written for the course. The general facts about the Grand Canal follow standard reference works; Linjiang and its residents are fictional."
+    before: |
+      **Timed reading.** Start the timer, read the text once for the main ideas without stopping to look
+      words up, and stop the timer when you reach the end. Then answer the gist questions and write the
+      English summary (the next part of the unit).
+
+      Aim for the main point of each section. You do not need every detail.
+    lines:
+      - {zh: 运河：流动的遗产, heading: true}
+      - zh: 在中国，大运河常常和长城一起被称为古代最伟大的工程。不过，与长城不同，大运河至今仍在使用：每天都有大量货船在运河上来来往往，沿岸的城市也仍然依靠它供水、排水和发展旅游。正因为如此，许多学者把大运河称为一份“活着的”或“流动的”遗产。
+      - {zh: 两千五百年的工程, heading: true}
+      - zh: 大运河并不是一次修成的。早在公元前五世纪的春秋时期，吴国就开凿了一段运河，用来运送军队和粮食。七世纪初，隋朝把各地的运河连接起来，形成了以洛阳为中心、南到杭州、北到今天北京附近的运河网。元朝定都北京以后，又对运河进行了截弯取直，基本形成了今天京杭大运河的走向，全长约一千八百公里。在铁路出现以前的一千多年里，南方的粮食、丝绸和茶叶主要通过运河运往北方，运河沿岸也因此出现了一批繁荣的商业城市。2014年，中国大运河被列入《世界遗产名录》。
+      - {zh: 保护还是利用？, heading: true}
+      - zh: 成为世界遗产以后，如何对待大运河，引起了不同的看法。一些文物保护专家认为，应当尽量保持运河和沿岸建筑的原貌，严格限制新的建设，否则遗产的历史价值就会受到损害。另一些人则认为，运河本来就是为了使用而修建的，如果只把它当作博物馆里的展品，反而失去了它最重要的意义。在他们看来，关键不是要不要利用，而是怎样合理地利用。
+      - zh: 近年来，越来越多的城市试图在两者之间找到平衡。以临江为例，市政府在改造运河老街时，没有把老房子全部拆掉重建，而是在专家的指导下，先对每一栋建筑的历史价值进行评估，再和居民一起讨论改造方案。价值较高的老房子按原样修复，其他房子则在保持外观的前提下改善内部设施。老街上原有的茶馆、理发店和杂货店大多保留了下来，同时也增加了一些书店和小型博物馆。
+      - {zh: 运河与居民, heading: true}
+      - zh: 在临江，人们对这种做法的评价不完全一致。有的老居民说，老街比以前干净、方便了，“住着舒服，还是老邻居”；也有人担心，游客越来越多，房租不断上涨，原来的小店迟早会被连锁店代替。一位研究运河文化的学者指出，运河的价值不仅在于古老的河道和建筑，也在于沿岸居民世世代代形成的生活方式；如果居民都搬走了，运河即使保存得再完整，也只剩下一个空壳。
+      - zh: 由此可见，保护大运河不只是文物部门的事情，也是每一个生活在运河边的人的事情。一条流动了两千五百年的河，需要的不是被“冻结”在过去，而是在新的时代里继续流动下去。
+    glosses:
+      - [货, "huò", "goods (货船: cargo ship)"]
+      - [来往, "láiwǎng", "to come and go"]
+      - [沿岸, "yán'àn", "along the banks"]
+      - [依靠, "yīkào", "to rely on"]
+      - [供, "gōng", "to supply (供水: water supply)"]
+      - [如此, "rúcǐ", "so"]
+      - [春秋, "Chūnqiū", "the Spring and Autumn period (770–476 BC)"]
+      - [吴, "Wú", "the state of Wu"]
+      - [凿, "záo", "to dig (开凿)"]
+      - [运送, "yùnsòng", "to transport"]
+      - [连接, "liánjiē", "to connect"]
+      - [附近, "fùjìn", "near"]
+      - [定, "dìng", "to fix (定都: to make the capital)"]
+      - [截, "jié", "to cut (截弯取直: to straighten bends)"]
+      - [弯, "wān", "bend"]
+      - [多年, "duō nián", "many years"]
+      - [丝绸, "sīchóu", "silk"]
+      - [茶叶, "cháyè", "tea"]
+      - [运, "yùn", "to transport"]
+      - [批, "pī", "(measure word: a number of)"]
+      - [原, "yuán", "original"]
+      - [貌, "mào", "appearance (原貌: original state)"]
+      - [限制, "xiànzhì", "to limit"]
+      - [另, "lìng", "other"]
+      - [当作, "dàngzuò", "to treat as"]
+      - [展, "zhǎn", "exhibit (展品)"]
+      - [品, "pǐn", "item"]
+      - [看来, "kànlái", "(在他们看来) in their view"]
+      - [要不, "yào bu", "(要不要) whether or not"]
+      - [而是, "ér shì", "but rather"]
+      - [近年来, "jìn nián lái", "in recent years"]
+      - [试图, "shìtú", "to try"]
+      - [之间, "zhījiān", "between"]
+      - [例, "lì", "example"]
+      - [拆, "chāi", "to pull down"]
+      - [栋, "dòng", "(measure word for buildings)"]
+      - [样, "yàng", "(原样) original form"]
+      - [外观, "wàiguān", "exterior"]
+      - [内部, "nèibù", "interior"]
+      - [原有, "yuányǒu", "original"]
+      - [馆, "guǎn", "(茶馆) teahouse"]
+      - [杂, "zá", "(杂货店) general store"]
+      - [大多, "dàduō", "mostly"]
+      - [小型, "xiǎoxíng", "small"]
+      - [邻居, "línjū", "neighbour"]
+      - [担心, "dānxīn", "to worry"]
+      - [迟早, "chízǎo", "sooner or later"]
+      - [连锁店, "liánsuǒdiàn", "chain store"]
+      - [代替, "dàitì", "to replace"]
+      - [研究, "yánjiū", "to research"]
+      - [世, "shì", "(世世代代) generation after generation"]
+      - [世代, "shìdài", "generations"]
+      - [剩下, "shèngxia", "to be left"]
+      - [壳, "ké", "shell"]
+      - [冻结, "dòngjié", "to freeze"]
+    exercises:
+      - id: e1-q1
+        type: multiple_choice
+        prompt: {en: "Why do scholars call the Grand Canal a 'living' or 'flowing' heritage?"}
+        options: ["Unlike the Great Wall, it is still in use: for shipping, water and tourism.", "Because the water in it flows quickly.", "Because it was built over a short time."]
+        answer: 0
+        focus: [gist]
+        units: [4, 5]
+        structures: ["是指 / 即 / 称为 / 所谓 / 也就是说"]
+      - id: e1-q2
+        type: sentence_order
+        prompt: {en: "Put the stages in the history of the canal in order."}
+        sentences: [吴国开凿了一段运河, 隋朝把各地的运河连接起来, 元朝定都北京以后截弯取直, 大运河被列入《世界遗产名录》]
+        focus: [gist, scanning]
+        units: [5]
+        checked: [吴国, 开凿, 段, 运河, 隋朝, 各地, 连接, 元朝, 定都, 截弯取直, 列入, 世界遗产名录]
+      - id: e1-q3
+        type: multiple_choice
+        prompt: {en: "What are the two views in 「保护还是利用？」?"}
+        options: ["Keep the canal as it was and limit new building, or use it sensibly because it was built to be used.", "Close the canal, or widen it.", "Build more museums, or more shops."]
+        answer: 0
+        focus: [argument]
+        units: [7, 12]
+        structures: ["则 in contrast", 五31]
+      - id: e1-q4
+        type: multiple_choice
+        prompt: {en: "What did Linjiang do with the old street?"}
+        options: ["It assessed each building with experts and residents: valuable houses were restored, others improved inside, and most old shops kept.", "It pulled down all the old houses and rebuilt the street.", "It left the street untouched."]
+        answer: 0
+        focus: [gist, detail]
+        units: [6, 7]
+        structures: [四43]
+      - id: e1-q5
+        type: multiple_choice
+        prompt: {en: "What does the scholar quoted in the last section argue?"}
+        options: ["The canal's value lies also in the residents' way of life; without them it would be an empty shell.", "Tourists are the canal's main value.", "Only the old buildings matter."]
+        answer: 0
+        focus: [argument]
+        units: [7, 12]
+        structures: ["reporting others: 指出 / 认为 / 提出 / 强调"]

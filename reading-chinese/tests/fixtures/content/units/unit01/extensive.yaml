@@ -1,0 +1,16 @@
+texts:
+  - id: e1
+    kind: article
+    script: trad
+    title: {zh: 臺灣的夜市, en: "Night markets in Taiwan"}
+    source: "Course text."
+    lines:
+      - zh: 臺灣的夜市很有名。
+      - zh: 晚上，許多人到夜市吃小吃、買東西。
+    glosses:
+      - [夜市, yèshì, night market]
+    exercises:
+      - id: e1-q1
+        type: true_false
+        statement: {en: "Night markets are open in the morning."}
+        answer: false

@@ -1,0 +1,32 @@
+tasks:
+  - id: t1
+    title: {en: "The key figures as bullet points"}
+    text: r1
+    task:
+      en: |
+        A colleague is comparing population and income in several Chinese cities and asks you for the key
+        figures from the Linjiang statistical bulletin (Text 1). Write **6–8 bullet points** in English.
+
+        Give each figure with its unit, and say what it is compared with (year on year, percentage points…).
+        Convert 万 and 亿 into English numbers.
+    length: {min: 50, max: 160}
+    rubric: extract
+    key_points:
+      - {id: k1, en: "Resident population about 10.37 million (1036.5万) at the end of 2026, up 42,000 on the previous year; registered population 8.62 million."}
+      - {id: k2, en: "Urbanisation rate 78.4%, up 0.6 percentage points."}
+      - {id: k3, en: "Births 68,000 (6.57‰), deaths 79,000 (7.63‰): natural growth -1.06‰."}
+      - {id: k4, en: "Aged 60+: 2.705 million, 26.1% of residents; 65+: 19.1%."}
+      - {id: k5, en: "Disposable income per person 68,520 yuan, up 4.8%; urban 75,960 (+4.3%), rural 41,630 (+6.2%); urban–rural ratio 1.82."}
+      - {id: k6, en: "GDP 1.528 trillion yuan (15,280亿), up 5.2%; spending per person 42,180 yuan (+5.1%); primary school intake down 7.3%."}
+    model_answer:
+      en: |
+        Linjiang, 2026 (statistics bureau bulletin):
+
+        - GDP: 1.528 trillion yuan (15,280亿元), up 5.2% at constant prices; 147,000 yuan per person.
+        - Resident population: 10.365 million at year end (1036.5万), up 42,000; registered (户籍) population 8.62 million.
+        - Urbanisation rate: 78.4%, up 0.6 percentage points.
+        - Births 68,000 (6.57‰), deaths 79,000 (7.63‰): natural growth rate -1.06‰, so the population grew only through people moving in.
+        - Ageing: 2.705 million people aged 60+ (26.1% of residents); 65+ 19.1%.
+        - Disposable income per person: 68,520 yuan, up 4.8%; urban 75,960 yuan (+4.3%), rural 41,630 yuan (+6.2%); urban–rural ratio 1.82 (down 0.04).
+        - Spending per person: 42,180 yuan, up 5.1% year on year; housing 22.4% of it.
+        - Education: 386,000 students in higher education (+2.7%), gross enrolment rate 68.5%; primary school intake 89,000, down 7.3%.

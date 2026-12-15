@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}My course{% endblock %}
+{% block content %}
+<img class="hero hero--landing" src="{{ url_for('static', filename='img/hero/landing.jpg') }}"
+     alt="A river in an English university town flows into a canal in Hangzhou, where Alex and Lin Xiao stand talking on a stone arch bridge, with residential blocks and green hills beyond." width="1600" height="533" fetchpriority="high">
+<h1>Welcome, {{ current_user.display_name }}</h1>
+<p class="lead">Follow Dr Alex Morgan, a Cambridge postdoc, through a year on a research project in Hangzhou.
+  Each unit takes about ten hours.</p>
+
+<section class="card review-panel" aria-labelledby="review-panel-title">
+  <div>
+    <h2 id="review-panel-title">Vocabulary review</h2>
+    {% if review.due or review.new %}
+    {% set due_text = review.due ~ (" word" if review.due == 1 else " words") ~ " to review" %}
+    {% set new_text = review.new ~ (" new word" if review.new == 1 else " new words") ~ " to learn" %}
+    <p>Today: {% if review.due and review.new %}{{ due_text }} and {{ new_text }}{% elif review.due %}{{ due_text }}{% else %}{{ new_text }}{% endif %}.</p>
+    {% elif review.learning %}
+    <p>Nothing due today. You are learning {{ review.learning }} words: come back tomorrow.</p>
+    {% else %}
+    <p>Words from a unit join your review once you start the unit.</p>
+    {% endif %}
+  </div>
+  {% if review.due or review.new %}<a class="button" href="{{ url_for('main.review') }}">Start review</a>{% endif %}
+</section>
+
+<ol class="unit-grid">
+  {% for u in units %}
+  <li class="unit-card{% if not u.available %} unit-card--locked{% endif %}">
+    <span class="unit-card__number">Unit {{ u.unit }}</span>
+    <span class="unit-card__zh" lang="zh-Hans">{{ u.title_zh }}</span>
+    <span class="unit-card__en">{{ u.title_en }}</span>
+    {% if u.available %}
+      <span class="progress">
+        <progress max="100" value="{{ u.percent }}" aria-label="Unit {{ u.unit }} progress">{{ u.percent }}%</progress>
+        <span class="progress__label">{{ u.percent }}% complete</span>
+      </span>
+      <a class="unit-card__link" href="{{ url_for('main.unit', n=u.unit) }}">
+        <span class="visually-hidden">Open unit {{ u.unit }}: {{ u.title_en }}</span>
+      </a>
+    {% else %}
+      <span class="unit-card__status">Coming soon</span>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ol>
+{% endblock %}

@@ -1,0 +1,10 @@
+tasks:
+  - id: t1
+    title: {en: "Summarise the notice"}
+    text: r1
+    task: {en: "Summarise the notice in English."}
+    length: {min: 15, max: 50}
+    rubric: summary
+    key_points:
+      - {id: k1, en: "Everyone entering the laboratory must follow the safety rules."}
+    model_answer: {en: "Everyone who enters the laboratory must follow the safety rules."}

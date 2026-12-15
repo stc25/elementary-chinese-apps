@@ -1,0 +1,300 @@
+# Unit 14 vocabulary. Core words (sets) join spaced-repetition review; theme words are glossed in the texts.
+
+sets:
+  - id: v1
+    title: {zh: 思想和经典, en: "Thought and the classics"}
+    words:
+      - {word: 哲学, pinyin: zhéxué, pos: n., en: "philosophy",
+         example: {zh: 她在大学学的是中国哲学。, en: "She studied Chinese philosophy at university."}}
+      - {word: 经典, pinyin: jīngdiǎn, pos: "n./adj.", en: "classic(s), canonical text; classic",
+         example: {zh: 《论语》是儒家最重要的经典之一。, en: "The Analects is one of the most important Confucian classics."}, checked: [论语, 儒家, 之一]}
+      - {word: 成语, pinyin: chéngyǔ, pos: n., en: "set phrase, idiom (usually four characters)",
+         example: {zh: 很多成语都来自古代的故事。, en: "Many chengyu come from ancient stories."}, checked: [古代]}
+      - {word: 含义, pinyin: hányì, pos: n., en: "meaning, implication",
+         example: {zh: 这个成语的含义今天已经变了。, en: "The meaning of this chengyu has changed today."}}
+      - {word: 比喻, pinyin: bǐyù, pos: "n./v.", en: "metaphor, comparison; to compare (figuratively)",
+         example: {zh: “守株待兔”比喻不努力、只想碰运气。, en: "'Waiting by the stump for a hare' is a figure for not making an effort and hoping for luck."}, checked: [守株待兔, 碰, 运气]}
+      - {word: 古人, pinyin: gǔrén, pos: n., en: "the ancients, people of old",
+         example: {zh: 古人说：“温故而知新。”, en: "The ancients said: 'Review the old and learn the new.'"}, checked: [温故而知新]}
+      - {word: 历史, pinyin: lìshǐ, pos: n., en: "history",
+         example: {zh: 《史记》记录了三千年的历史。, en: "The Records of the Grand Historian covers three thousand years of history."}, checked: [史记, 记录]}
+      - {word: 理, pinyin: lǐ, pos: n., en: "reason, principle (道理: reason; 理论: theory)",
+         example: {zh: 这句话说得很有理。, en: "That remark is very reasonable."}}
+    exercises:
+      - id: v1-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [哲学, "philosophy"]
+          - [经典, "classic"]
+          - [成语, "set phrase, idiom"]
+          - [含义, "meaning"]
+          - [比喻, "metaphor"]
+          - [古人, "the ancients"]
+
+  - id: v2
+    title: {zh: 思考和认识, en: "Thinking and knowing"}
+    words:
+      - {word: 智慧, pinyin: zhìhuì, pos: n., en: "wisdom",
+         example: {zh: 这些古老的故事里有很多智慧。, en: "There is a lot of wisdom in these old stories."}, checked: [古老]}
+      - {word: 思考, pinyin: sīkǎo, pos: "v./n.", en: "to think deeply, to reflect; reflection",
+         example: {zh: 学习要和思考结合起来。, en: "Learning must be combined with reflection."}}
+      - {word: 怀疑, pinyin: huáiyí, pos: "v./n.", en: "to doubt, to suspect; doubt",
+         example: {zh: 他怀疑这句话不是孔子说的。, en: "He doubts that Confucius said this."}, checked: [孔子]}
+      - {word: 疑问, pinyin: yíwèn, pos: n., en: "question, doubt",
+         example: {zh: 读完以后，我还有几个疑问。, en: "After reading it I still have a few questions."}}
+      - {word: 真相, pinyin: zhēnxiàng, pos: n., en: "the truth (of a matter), the real facts",
+         example: {zh: 历史的真相往往很复杂。, en: "The truth of history is often complicated."}}
+      - {word: 启发, pinyin: qǐfā, pos: "v./n.", en: "to inspire, to enlighten; inspiration, insight",
+         example: {zh: 这本书对我的研究很有启发。, en: "This book gave me many insights for my research."}, checked: [研究]}
+      - {word: 教训, pinyin: jiàoxùn, pos: "n./v.", en: "lesson (learnt from experience); to lecture",
+         example: {zh: 我们要从历史中吸取教训。, en: "We should learn lessons from history."}, checked: [吸取]}
+      - {word: 信念, pinyin: xìnniàn, pos: n., en: "conviction, belief",
+         example: {zh: 他一生坚持自己的信念。, en: "He held to his convictions all his life."}, checked: [一生]}
+      - {word: 天才, pinyin: tiāncái, pos: n., en: "genius, gift",
+         example: {zh: 司马迁是一位天才的历史学家。, en: "Sima Qian was a historian of genius."}, checked: [司马迁, 位]}
+    exercises:
+      - id: v2-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [智慧, "wisdom"]
+          - [怀疑, "to doubt"]
+          - [真相, "the truth"]
+          - [启发, "insight"]
+          - [教训, "lesson"]
+          - [信念, "conviction"]
+      - id: v2-q2
+        type: gap_fill
+        prompt: {en: "Fill in the gaps."}
+        text: "只学习不{1}，就会糊涂；读这些故事，可以得到很多{2}。"
+        answers: {1: [思考], 2: [启发]}
+        word_bank: [思考, 启发, 怀疑]
+        checked: [糊涂]
+
+  - id: v3
+    title: {zh: 品德, en: "Character and virtue"}
+    words:
+      - {word: 道德, pinyin: dàodé, pos: n., en: "morality, ethics",
+         example: {zh: 儒家很重视个人的道德。, en: "Confucianism places great weight on personal morality."}, checked: [儒家, 重视]}
+      - {word: 修养, pinyin: xiūyǎng, pos: n., en: "self-cultivation; accomplishment, refinement",
+         example: {zh: 他是一位很有修养的学者。, en: "He is a very cultivated scholar."}, checked: [位, 学者]}
+      - {word: 品质, pinyin: pǐnzhì, pos: n., en: "character, quality (of a person or product)",
+         example: {zh: 诚实是一种重要的品质。, en: "Honesty is an important quality."}}
+      - {word: 忠心, pinyin: zhōngxīn, pos: n., en: "loyalty",
+         example: {zh: 他对国家很有忠心。, en: "He was very loyal to his country."}}
+      - {word: 诚实, pinyin: chéngshí, pos: adj., en: "honest",
+         example: {zh: 知道就是知道，不知道就是不知道，这是诚实的态度。, en: "Saying you know when you know and that you don't when you don't is an honest attitude."}, checked: [不知]}
+      - {word: 谦虚, pinyin: qiānxū, pos: adj., en: "modest",
+         example: {zh: 他很谦虚，常说自己知道得太少。, en: "He is very modest and often says he knows too little."}}
+      - {word: 善良, pinyin: shànliáng, pos: adj., en: "kind-hearted, good",
+         example: {zh: 孟子认为人的本性是善良的。, en: "Mencius believed that human nature is good."}, checked: [孟子, 本性]}
+      - {word: 高尚, pinyin: gāoshàng, pos: adj., en: "noble, lofty",
+         example: {zh: 他们把这种行为看作高尚的品德。, en: "They regarded this behaviour as a noble virtue."}, checked: [行为, 看作, 品德]}
+      - {word: 勇气, pinyin: yǒngqì, pos: n., en: "courage",
+         example: {zh: 承认错误需要勇气。, en: "It takes courage to admit a mistake."}}
+      - {word: 真诚, pinyin: zhēnchéng, pos: adj., en: "sincere, genuine",
+         example: {zh: 朋友之间要真诚。, en: "Friends should be sincere with each other."}, checked: [之间]}
+      - {word: 坚定, pinyin: jiāndìng, pos: "adj./v.", en: "firm, steadfast; to strengthen",
+         example: {zh: 他的态度很坚定。, en: "His attitude was very firm."}}
+    exercises:
+      - id: v3-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [修养, "self-cultivation"]
+          - [忠心, "loyalty"]
+          - [诚实, "honest"]
+          - [谦虚, "modest"]
+          - [善良, "kind-hearted"]
+          - [勇气, "courage"]
+
+  - id: v4
+    title: {zh: 待人和礼, en: "Treating others: rites and respect"}
+    words:
+      - {word: 尊重, pinyin: zūnzhòng, pos: v., en: "to respect",
+         example: {zh: 和而不同，就是尊重不同的意见。, en: "Harmony without uniformity means respecting different views."}, checked: [和而不同]}
+      - {word: 尊敬, pinyin: zūnjìng, pos: "v./adj.", en: "to respect, to honour (someone senior)",
+         example: {zh: 学生们都很尊敬这位老师。, en: "The students all hold this teacher in great respect."}, checked: [位]}
+      - {word: 礼, pinyin: lǐ, pos: n., en: "rites, ritual, propriety; courtesy; gift",
+         example: {zh: 孔子很重视“礼”。, en: "Confucius attached great importance to ritual propriety."}, checked: [孔子, 重视]}
+      - {word: 礼貌, pinyin: lǐmào, pos: "n./adj.", en: "manners; polite",
+         example: {zh: 见到老人要有礼貌。, en: "You should be polite to older people."}}
+      - {word: 仪式, pinyin: yíshì, pos: n., en: "ceremony, ritual",
+         example: {zh: 每年秋天，这里都举行纪念孔子的仪式。, en: "Every autumn a ceremony in honour of Confucius is held here."}, checked: [举行, 纪念, 孔子]}
+      - {word: 忍, pinyin: rěn, pos: v., en: "to bear, to endure; to hold back",
+         example: {zh: 他忍了很久，终于说出了心里的话。, en: "He held back for a long time before he finally said what was on his mind."}}
+      - {word: 忍受, pinyin: rěnshòu, pos: v., en: "to endure, to put up with",
+         example: {zh: 司马迁忍受了巨大的痛苦，写完了《史记》。, en: "Sima Qian endured great suffering to finish his history."}, checked: [司马迁, 巨大, 痛苦, 史记, 完了]}
+      - {word: 适当, pinyin: shìdàng, pos: adj., en: "appropriate, suitable",
+         example: {zh: 引用古文要适当，不要太多。, en: "Quote classical texts where appropriate, not too much."}, checked: [引用, 古文]}
+      - {word: 平衡, pinyin: pínghéng, pos: "n./adj./v.", en: "balance; balanced; to balance",
+         example: {zh: 中庸的意思是保持平衡，不走极端。, en: "The Mean means keeping a balance and avoiding extremes."}, checked: [中庸, 保持, 极端]}
+    exercises:
+      - id: v4-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [尊重, "to respect"]
+          - [礼, "rites, propriety"]
+          - [仪式, "ceremony"]
+          - [忍受, "to endure"]
+          - [适当, "appropriate"]
+          - [平衡, "balance"]
+
+  - id: v5
+    title: {zh: 宗教和信仰, en: "Religion and belief"}
+    words:
+      - {word: 宗教, pinyin: zōngjiào, pos: n., en: "religion",
+         example: {zh: 儒家是不是一种宗教，学者们看法不同。, en: "Scholars disagree about whether Confucianism is a religion."}, checked: [儒家, 学者]}
+      - {word: 佛教, pinyin: Fójiào, pos: n., en: "Buddhism",
+         example: {zh: 佛教在汉代传入中国。, en: "Buddhism reached China in the Han dynasty."}, checked: [汉代, 传入]}
+      - {word: 道教, pinyin: Dàojiào, pos: n., en: "Daoism (the religion)",
+         example: {zh: 道教是中国本土的宗教。, en: "Daoism is China's native religion."}, checked: [本土]}
+      - {word: 寺, pinyin: sì, pos: n., en: "(Buddhist) temple, monastery",
+         example: {zh: 杭州的灵隐寺很有名。, en: "Lingyin Temple in Hangzhou is very famous."}}
+      - {word: 佛, pinyin: fó, pos: n., en: "Buddha",
+         example: {zh: 寺里有一座很大的佛像。, en: "There is a very large statue of the Buddha in the temple."}, checked: [佛像]}
+      - {word: 神, pinyin: shén, pos: "n./adj.", en: "god, spirit; magical, amazing",
+         example: {zh: 古人相信山上住着神。, en: "The ancients believed that gods lived on the mountain."}}
+      - {word: 神话, pinyin: shénhuà, pos: n., en: "myth, mythology",
+         example: {zh: 这个成语来自一个古代神话。, en: "This chengyu comes from an ancient myth."}, checked: [古代]}
+      - {word: 天堂, pinyin: tiāntáng, pos: n., en: "heaven, paradise",
+         example: {zh: 人们常说：“上有天堂，下有苏杭。”, en: "People often say: 'Above there is heaven; below there are Suzhou and Hangzhou.'"}, checked: [苏杭]}
+      - {word: 心灵, pinyin: xīnlíng, pos: n., en: "heart, soul, mind",
+         example: {zh: 读经典可以让心灵安静下来。, en: "Reading the classics can calm the mind."}}
+      - {word: 命, pinyin: mìng, pos: n., en: "life; fate (命运); order (命令)",
+         example: {zh: 他相信人的命是可以改变的。, en: "He believed a person's fate can be changed."}}
+      - {word: 宇宙, pinyin: yǔzhòu, pos: n., en: "universe, cosmos",
+         example: {zh: 古人用“天”来说宇宙和自然。, en: "The ancients used 'heaven' to speak of the cosmos and nature."}}
+      - {word: 境界, pinyin: jìngjiè, pos: n., en: "state, level (of attainment); realm",
+         example: {zh: 这首诗表现了很高的境界。, en: "The poem expresses a very high state of mind."}, checked: [首, 诗]}
+      - {word: 人间, pinyin: rénjiān, pos: n., en: "the human world",
+         example: {zh: 神话里的神常常来到人间。, en: "In myths the gods often come down to the human world."}}
+      - {word: 无限, pinyin: wúxiàn, pos: adj., en: "infinite, boundless",
+         example: {zh: 宇宙是无限的吗？, en: "Is the universe infinite?"}}
+    exercises:
+      - id: v5-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [宗教, "religion"]
+          - [佛教, "Buddhism"]
+          - [寺, "temple"]
+          - [神话, "myth"]
+          - [宇宙, "universe"]
+          - [境界, "state, level of attainment"]
+
+  - id: v6
+    title: {zh: 天下和治理, en: "The realm and government"}
+    words:
+      - {word: 天下, pinyin: tiānxià, pos: n., en: "all under heaven, the world; the realm, China",
+         example: {zh: 古人认为，修身是治理天下的基础。, en: "The ancients believed that cultivating oneself was the basis of governing the realm."}, checked: [修身, 治理]}
+      - {word: 国王, pinyin: guówáng, pos: n., en: "king",
+         example: {zh: 那时中国有很多国家，每个国家都有国王。, en: "At that time China had many states, each with its king."}}
+      - {word: 治, pinyin: zhì, pos: v., en: "to govern; to treat (an illness); to control (a river)",
+         example: {zh: 孟子认为，治国要以民为本。, en: "Mencius held that governing a state must put the people first."}, checked: [孟子, 以民为本]}
+      - {word: 稳定, pinyin: wěndìng, pos: "adj./v.", en: "stable; to stabilise",
+         example: {zh: 国家稳定，人民才能安居乐业。, en: "Only when the country is stable can people live and work in peace."}, checked: [安居乐业]}
+    exercises:
+      - id: v6-q1
+        type: matching
+        prompt: {en: "Match the words with their meanings."}
+        pairs:
+          - [天下, "all under heaven"]
+          - [国王, "king"]
+          - [治, "to govern"]
+          - [稳定, "stable"]
+
+theme:
+  - {word: 君子, pinyin: jūnzǐ, en: "gentleman, a person of virtue (Confucian ideal)"}
+  - {word: 小人, pinyin: xiǎorén, en: "petty person (the opposite of 君子)"}
+  - {word: 儒家, pinyin: Rújiā, en: "Confucianism, the Confucian school"}
+  - {word: 寓意, pinyin: yùyì, en: "implied meaning, moral (of a story)"}
+  - {word: 引用, pinyin: yǐnyòng, en: "to quote, to cite"}
+  - {word: 曰, pinyin: yuē, en: "to say (classical)"}
+  - {word: 矣, pinyin: yǐ, en: "(classical particle of completion, = 了)"}
+  - {word: 故, pinyin: gù, en: "therefore; old (classical)"}
+  - {word: 中庸, pinyin: zhōngyōng, en: "the doctrine of the Mean; moderation"}
+  - {word: 典故, pinyin: diǎngù, en: "literary allusion"}
+  - {word: 出处, pinyin: chūchù, en: "source (of a quotation)"}
+  - {word: 原文, pinyin: yuánwén, en: "original text"}
+  - {word: 译文, pinyin: yìwén, en: "translation"}
+  - {word: 仁, pinyin: rén, en: "benevolence, humaneness (Confucian)"}
+  - {word: 义, pinyin: yì, en: "righteousness"}
+  - {word: 孝, pinyin: xiào, en: "filial piety"}
+  - {word: 圣人, pinyin: shèngrén, en: "sage"}
+  - {word: 万物, pinyin: wànwù, en: "all things"}
+  - {word: 道家, pinyin: Dàojiā, en: "Daoism (as a school of thought)"}
+  - {word: 法家, pinyin: Fǎjiā, en: "Legalism"}
+  - {word: 诸子百家, pinyin: zhūzǐ bǎijiā, en: "the Hundred Schools of Thought"}
+  - {word: 论语, pinyin: Lúnyǔ, en: "the Analects (of Confucius)"}
+  - {word: 孟子, pinyin: Mèngzǐ, en: "Mencius; the book Mencius"}
+  - {word: 史记, pinyin: Shǐjì, en: "Records of the Grand Historian"}
+  - {word: 子曰, pinyin: zǐ yuē, en: "the Master said"}
+  - {word: 何, pinyin: hé, en: "what; why (classical)"}
+  - {word: 哉, pinyin: zāi, en: "(classical exclamatory particle)"}
+  - {word: 古为今用, pinyin: gǔ wéi jīn yòng, en: "make the past serve the present"}
+  - {word: 天人合一, pinyin: tiān rén hé yī, en: "unity of heaven and humankind"}
+  - {word: 以人为本, pinyin: yǐ rén wéi běn, en: "people-centred"}
+  - {word: 注疏, pinyin: zhùshū, en: "commentary (on a classic)"}
+
+word_building:
+  intro: |
+    Three characters at the centre of Chinese thought also build everyday words: 「道」 (way, principle;
+    to say), 「德」 (virtue) and 「心」 (heart, mind).
+  morphemes:
+    - morpheme: 道
+      pinyin: dào
+      meaning: "way, road; principle, the Way; to say"
+      explanation: |
+        「道」 is a road (「街道」), a method (「门道」) and a principle (「道理」). In philosophy it is the Way:
+        「道家」 (Daoists), 「道教」 (Daoism), 「得道者多助」 (he who has the Way has many helpers). In early
+        modern and classical prose it also means "to say": 「说道」, 「问道」.
+      examples:
+        - [道理, dàoli, "reason, principle"]
+        - [道德, dàodé, "morality"]
+        - [道家, Dàojiā, "Daoism (school of thought)"]
+        - [知道, zhīdào, "to know"]
+        - [说道, shuōdào, "to say (in narrative)"]
+    - morpheme: 德
+      pinyin: dé
+      meaning: "virtue, moral character"
+      explanation: |
+        「德」 is virtue, moral power: 「道德」 (morality), 「品德」 (moral character), 「美德」 (a virtue). 「德治」
+        is rule by virtue, the Confucian ideal, as opposed to 「法治」 (rule by law). In Unit 13 you met
+        「德先生」, where 德 is short for 德谟克拉西, "democracy": a sound loan, not "virtue".
+      examples:
+        - [道德, dàodé, "morality"]
+        - [品德, pǐndé, "moral character"]
+        - [美德, měidé, "virtue"]
+        - [德治, dézhì, "rule by virtue"]
+        - [公德, gōngdé, "public morality"]
+    - morpheme: 心
+      pinyin: xīn
+      meaning: "heart, mind"
+      explanation: |
+        「心」 is both heart and mind: Chinese does not separate feeling from thinking here. 「心灵」 (the
+        soul), 「心理」 (psychology), 「忠心」 (loyalty), 「良心」 (conscience). Mencius's 「恻隐之心」 is the
+        heart that cannot bear to see others suffer.
+      examples:
+        - [心灵, xīnlíng, "soul, mind"]
+        - [心理, xīnlǐ, "psychology, state of mind"]
+        - [忠心, zhōngxīn, "loyalty"]
+        - [良心, liángxīn, "conscience"]
+        - [用心, yòngxīn, "attentively"]
+  exercises:
+    - id: wb-q1
+      type: matching
+      prompt: {en: "Match the words with their meanings."}
+      pairs:
+        - [道理, "reason, principle"]
+        - [品德, "moral character"]
+        - [良心, "conscience"]
+        - [德治, "rule by virtue"]
+    - id: wb-q2
+      type: multiple_choice
+      prompt: {en: "「他心理压力很大。」 What does 心理 mean here?"}
+      options: ["state of mind (he is under great psychological pressure)", "heart disease", "loyalty"]
+      answer: 0
+      checked: [心理, 压力]

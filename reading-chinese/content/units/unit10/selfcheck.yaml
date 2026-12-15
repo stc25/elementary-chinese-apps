@@ -1,0 +1,51 @@
+ratings: [cd1, cd2, cd3, cd4]
+quiz:
+  - id: s-q1
+    type: sentence_order
+    prompt: {en: "Put the units of a law in order, from the largest to the smallest."}
+    sentences: [章, 条, 款, 项]
+    checked: [章, 款, 项]
+  - id: s-q2
+    type: matching
+    prompt: {en: "Match the words with the English drafting terms."}
+    pairs:
+      - [应当, "shall"]
+      - [可以, "may"]
+      - [不得, "shall not"]
+  - id: s-q3
+    type: multiple_choice
+    prompt: {en: "「申请人未按时提交材料的，视为放弃申请。」 What happens if the applicant is late?"}
+    options: ["The application is treated as withdrawn.", "The deadline is extended.", "The applicant is fined."]
+    answer: 0
+    checked: [申请人, 提交, 视为, 视, 放弃]
+  - id: s-q4
+    type: multiple_choice
+    prompt: {en: "「法律另有规定的除外。」 What does this phrase do?"}
+    options: ["It makes an exception where another law says otherwise.", "It adds a new duty.", "It defines a term."]
+    answer: 0
+    checked: [另有, 除外]
+  - id: s-q5
+    type: multiple_choice
+    prompt: {en: "「本办法所称学生，是指本校在读的本科生和研究生。」 What kind of sentence is this?"}
+    options: ["a definition", "a prohibition", "a penalty"]
+    answer: 0
+    checked: [本办法, 办法, 所称, 本校, 在读, 本科生, 研究生]
+  - id: s-q6
+    type: multiple_choice
+    prompt: {en: "What is a 「处理者」?"}
+    options: ["a person or organisation that handles (data)", "a judge", "a dispute"]
+    answer: 0
+  - id: s-q7
+    type: multiple_choice
+    prompt: {en: "「甲方应当依照合同约定支付费用。」 What must Party A do?"}
+    options: ["pay the costs as agreed in the contract", "change the contract", "end the contract"]
+    answer: 0
+    checked: [支付, 费用]
+  - id: s-q8
+    type: matching
+    prompt: {en: "Match the words with their meanings."}
+    pairs:
+      - [侵犯, "to infringe"]
+      - [撤销, "to revoke"]
+      - [纠纷, "dispute"]
+      - [违约, "to breach a contract"]

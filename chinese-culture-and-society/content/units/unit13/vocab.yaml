@@ -1,0 +1,275 @@
+sets:
+  - id: v1
+    title: {zh: 企业和市场, en: "Companies and markets"}
+    words:
+      - word: 企业
+        pinyin: qǐyè
+        pos: n.
+        en: "company; enterprise"
+        example: {zh: 他在一家大企业工作。, en: "He works for a large company."}
+      - word: 行业
+        pinyin: hángyè
+        pos: n.
+        en: "industry; trade; sector"
+        example: {zh: 这几年，快递行业发展得很快。, en: "The delivery industry has grown fast in recent years."}
+      - word: 产业
+        pinyin: chǎnyè
+        pos: n.
+        en: "industry (as a whole)"
+        example: {zh: 茶叶是这个地方最重要的产业。, en: "Tea is the most important industry here."}
+      - word: 销售
+        pinyin: xiāoshòu
+        pos: v./n.
+        en: "to sell; sales"
+        example: {zh: 这家公司的东西主要在网上销售。, en: "This company sells its goods mainly online."}
+      - word: 进口
+        pinyin: jìnkǒu
+        pos: v.
+        en: "to import"
+        example: {zh: 中国从国外进口了很多牛肉。, en: "China imports a lot of beef from abroad."}
+      - word: 外资
+        pinyin: wàizī
+        pos: n.
+        en: "foreign capital; foreign investment"
+        example: {zh: 八十年代，深圳吸引了很多外资。, en: "In the 1980s Shenzhen attracted a lot of foreign investment."}
+      - word: 上市
+        pinyin: shàngshì
+        pos: v.
+        en: "to go public (on the stock market); to go on sale"
+        example: {zh: 这家公司去年在香港上市了。, en: "This company listed in Hong Kong last year."}
+      - word: 快递
+        pinyin: kuàidì
+        pos: n.
+        en: "express delivery; parcel"
+        example: {zh: 你的快递到了，在门口。, en: "Your parcel has arrived; it's at the door."}
+      - word: 消费者
+        pinyin: xiāofèizhě
+        pos: n.
+        en: consumer
+        example: {zh: 现在的消费者越来越重视健康。, en: "Consumers today care more and more about health."}
+      - word: 成本
+        pinyin: chéngběn
+        pos: n.
+        en: cost
+        example: {zh: 在网上卖东西，成本比开商店低。, en: "Selling online costs less than running a shop."}
+      - word: 利润
+        pinyin: lìrùn
+        pos: n.
+        en: profit
+        example: {zh: 今年公司的利润比去年高了一倍。, en: "This year the company's profit is double last year's."}
+    exercises:
+      - id: v1-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[企业, "company"], [行业, "industry; sector"], [进口, "to import"], [成本, "cost"], [利润, "profit"]]
+
+  - id: v2
+    title: {zh: 金融和财富, en: "Finance and wealth"}
+    words:
+      - word: 投资
+        pinyin: tóuzī
+        pos: v./n.
+        en: "to invest; investment"
+        example: {zh: 他把钱投资在一家小公司里。, en: "He invested his money in a small company."}
+      - word: 收益
+        pinyin: shōuyì
+        pos: n.
+        en: "earnings; return (on investment)"
+        example: {zh: 这种投资风险小，可是收益也不高。, en: "This kind of investment is low-risk, but the return is low too."}
+      - word: 资本
+        pinyin: zīběn
+        pos: n.
+        en: capital
+        example: {zh: 开一家公司需要一定的资本。, en: "You need a certain amount of capital to start a company."}
+      - word: 资产
+        pinyin: zīchǎn
+        pos: n.
+        en: assets
+        example: {zh: 很多中国家庭的资产主要是房子。, en: "For many Chinese families, their main asset is their home."}
+      - word: 贷款
+        pinyin: dàikuǎn
+        pos: n./v.
+        en: "loan; to borrow (from a bank)"
+        example: {zh: 他们从银行贷款买了房子。, en: "They took out a bank loan to buy a flat."}
+      - word: 存款
+        pinyin: cúnkuǎn
+        pos: n.
+        en: "savings; deposit"
+        example: {zh: 中国人一向喜欢把钱存在银行里，存款很多。, en: "Chinese people have always liked to keep money in the bank, and savings are high."}
+      - word: 股票
+        pinyin: gǔpiào
+        pos: n.
+        en: "shares; stock"
+        example: {zh: 他买了一些这家公司的股票。, en: "He bought some shares in this company."}
+      - word: 金融
+        pinyin: jīnróng
+        pos: n.
+        en: finance
+        example: {zh: 上海是中国的金融中心。, en: "Shanghai is China's financial centre."}
+      - word: 汇率
+        pinyin: huìlǜ
+        pos: n.
+        en: "exchange rate"
+        example: {zh: 今天人民币对美元的汇率是多少？, en: "What's today's exchange rate between the renminbi and the dollar?"}
+      - word: 税
+        pinyin: shuì
+        pos: n.
+        en: tax
+        example: {zh: 买房子要交很多税。, en: "You pay a lot of tax when you buy a home."}
+      - word: 财富
+        pinyin: cáifù
+        pos: n.
+        en: wealth
+        example: {zh: 改革开放以来，社会的财富增加了很多。, en: "Since reform and opening, society's wealth has grown enormously."}
+      - word: 破产
+        pinyin: pòchǎn
+        pos: v.
+        en: "to go bankrupt"
+        example: {zh: 这家公司借了很多钱，最后破产了。, en: "This company borrowed a lot of money and in the end went bankrupt."}
+    exercises:
+      - id: v2-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[投资, "to invest"], [贷款, "loan"], [存款, "savings"], [汇率, "exchange rate"], [破产, "to go bankrupt"]]
+
+  - id: v3
+    title: {zh: 数字和趋势, en: "Figures and trends"}
+    words:
+      - word: 上涨
+        pinyin: shàngzhǎng
+        pos: v.
+        en: "to rise (of prices)"
+        example: {zh: 今年的房租上涨了不少。, en: "Rents have gone up quite a bit this year."}
+      - word: 跌
+        pinyin: diē
+        pos: v.
+        en: "to fall; to drop"
+        example: {zh: 这几年，很多城市的房价跌了。, en: "House prices have fallen in many cities in recent years."}
+      - word: 指数
+        pinyin: zhǐshù
+        pos: n.
+        en: index
+        example: {zh: 今天上海的股票指数上涨了百分之一。, en: "The Shanghai stock index rose one per cent today."}
+      - word: 指标
+        pinyin: zhǐbiāo
+        pos: n.
+        en: "target; indicator"
+        example: {zh: 收入是一个很重要的经济指标。, en: "Income is a very important economic indicator."}
+      - word: 总量
+        pinyin: zǒngliàng
+        pos: n.
+        en: "total amount; aggregate"
+        example: {zh: 中国的经济总量是世界第二。, en: "China's economy is the second largest in the world."}
+      - word: 总体
+        pinyin: zǒngtǐ
+        pos: n./adv.
+        en: "overall; on the whole"
+        example: {zh: 今年的经济总体上还不错。, en: "On the whole, the economy has done reasonably well this year."}
+      - word: 前景
+        pinyin: qiánjǐng
+        pos: n.
+        en: "prospects; outlook"
+        example: {zh: 很多人觉得这个行业的前景很好。, en: "Many people think this industry has good prospects."}
+      - word: 差距
+        pinyin: chājù
+        pos: n.
+        en: "gap; disparity"
+        example: {zh: 城市和农村的收入差距还很大。, en: "The income gap between town and country is still large."}
+      - word: 利益
+        pinyin: lìyì
+        pos: n.
+        en: "interest; benefit"
+        example: {zh: 新的规定要保护消费者的利益。, en: "The new rules are meant to protect consumers' interests."}
+    exercises:
+      - id: v3-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[上涨, "to rise"], [跌, "to fall"], [指数, "index"], [差距, "gap"], [前景, "prospects"]]
+
+  - id: v4
+    title: {zh: 工作和收入, en: "Work and income"}
+    words:
+      - word: 失业
+        pinyin: shīyè
+        pos: v.
+        en: "to be unemployed; to lose one's job"
+        example: {zh: 工厂关门以后，很多工人失业了。, en: "After the factory closed, many workers lost their jobs."}
+      - word: 求职
+        pinyin: qiúzhí
+        pos: v.
+        en: "to look for a job"
+        example: {zh: 每年六月，很多大学生都在忙着求职。, en: "Every June, many university students are busy looking for jobs."}
+      - word: 招聘
+        pinyin: zhāopìn
+        pos: v.
+        en: "to recruit; to advertise for (staff)"
+        example: {zh: 这家公司正在招聘会说中文的员工。, en: "This company is recruiting staff who speak Chinese."}
+      - word: 岗位
+        pinyin: gǎngwèi
+        pos: n.
+        en: "post; position (job)"
+        example: {zh: 这个岗位有三百多个人报名。, en: "More than three hundred people applied for this post."}
+      - word: 白领
+        pinyin: báilǐng
+        pos: n.
+        en: "white-collar worker; office worker"
+        example: {zh: 很多白领每天要坐一个小时的地铁去上班。, en: "Many office workers spend an hour on the underground getting to work."}
+      - word: 薪水
+        pinyin: xīnshui
+        pos: n.
+        en: "salary; pay"
+        example: {zh: 这份工作薪水不高，可是不太累。, en: "This job isn't well paid, but it isn't very tiring."}
+      - word: 赚钱
+        pinyin: zhuànqián
+        pos: v.
+        en: "to make money"
+        example: {zh: 他开了一家网上商店，很赚钱。, en: "He opened an online shop, and it makes a lot of money."}
+      - word: 福利
+        pinyin: fúlì
+        pos: n.
+        en: "benefits; welfare"
+        example: {zh: 这家公司的福利很好，有很多假期。, en: "This company has very good benefits, with lots of holidays."}
+    exercises:
+      - id: v4-m1
+        type: matching
+        prompt: {zh: 把词语和意思连起来。}
+        pairs: [[失业, "to be unemployed"], [招聘, "to recruit"], [岗位, "post (job)"], [薪水, "salary"], [福利, "benefits"]]
+
+recognition:
+  - {word: 市场经济, pinyin: shìchǎng jīngjì, en: "market economy", text: r1}
+  - {word: 私营, pinyin: sīyíng, en: "privately run", text: r1}
+  - {word: 外贸, pinyin: wàimào, en: "foreign trade", text: r2}
+  - {word: 顺差, pinyin: shùnchā, en: "(trade) surplus", text: l1}
+  - {word: 关税, pinyin: guānshuì, en: "customs duty; tariff", text: r1}
+  - {word: 熙熙攘攘, pinyin: xīxī rǎngrǎng, en: "bustling; busy with people coming and going", text: r1}
+  - {word: 物流, pinyin: wùliú, en: "logistics", text: r2}
+  - {word: 财经, pinyin: cáijīng, en: "finance and economics", text: l1}
+  - {word: 财政, pinyin: cáizhèng, en: "public finance", text: l1}
+  - {word: 储蓄, pinyin: chǔxù, en: "savings; to save", text: l1}
+  - {word: 供求, pinyin: gōngqiú, en: "supply and demand", text: l2}
+  - {word: 股市, pinyin: gǔshì, en: "stock market", text: r1}
+  - {word: 雇主, pinyin: gùzhǔ, en: "employer", text: r3}
+  - {word: 雇员, pinyin: gùyuán, en: "employee", text: r3}
+  - {word: 行情, pinyin: hángqíng, en: "market conditions", text: r3}
+  - {word: 低迷, pinyin: dīmí, en: "sluggish; depressed (market)", text: l1}
+  - {word: 双十一, pinyin: Shuāng Shíyī, en: "Singles' Day (11 November) shopping festival", text: r2}
+  - {word: 光棍节, pinyin: Guānggùn Jié, en: "Singles' Day", text: r2}
+  - {word: 网购, pinyin: wǎnggòu, en: "online shopping", text: r2}
+  - {word: 躺平, pinyin: tǎngpíng, en: "'lying flat'; opting out of the rat race", text: r3}
+  - {word: 打工人, pinyin: dǎgōngrén, en: "(slang) worker; wage slave", text: r3}
+  - {word: 九九六, pinyin: jiǔ jiǔ liù, en: "'996' (working 9 a.m. to 9 p.m., six days a week)", text: r3}
+  - {word: 乡村振兴, pinyin: xiāngcūn zhènxīng, en: "rural revitalisation", text: x1}
+  - {word: 脱贫, pinyin: tuōpín, en: "to escape poverty", text: x1}
+  - {word: 扶贫, pinyin: fúpín, en: "poverty alleviation", text: x1}
+  - {word: 国内生产总值, pinyin: guónèi shēngchǎn zǒngzhí, en: "gross domestic product (GDP)", text: r1}
+  - {word: 同比, pinyin: tóngbǐ, en: "year on year", text: r2}
+  - {word: 增速, pinyin: zēngsù, en: "growth rate", text: r2}
+  - {word: 通货膨胀, pinyin: tōnghuò péngzhàng, en: "inflation", text: l2}
+  - {word: 民营企业, pinyin: mínyíng qǐyè, en: "private enterprise", text: r1}
+  - {word: 国有企业, pinyin: guóyǒu qǐyè, en: "state-owned enterprise", text: l2}
+  - {word: 中国特色社会主义, pinyin: Zhōngguó tèsè shèhuìzhǔyì, en: "socialism with Chinese characteristics", text: l2}
+  - {word: 世界工厂, pinyin: shìjiè gōngchǎng, en: "workshop of the world", text: l2}
+  - {word: 制造业, pinyin: zhìzàoyè, en: "manufacturing industry", text: l1}
+  - {word: 产业链, pinyin: chǎnyèliàn, en: "industrial chain", text: l1}
+  - {word: 供应链, pinyin: gōngyìngliàn, en: "supply chain", text: l1}
+  - {word: 电子商务, pinyin: diànzǐ shāngwù, en: "e-commerce", text: r2}

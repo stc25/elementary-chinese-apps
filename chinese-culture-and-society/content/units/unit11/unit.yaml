@@ -1,0 +1,33 @@
+unit: 11
+title: {zh: 二十世纪的中国, en: China in the 20th century}
+hero: {image: unit11.jpg, alt: "Mr Gao sits at a wooden table holding an old family photograph, with objects from across the century beside him: papers, an enamel mug, a black-and-white television, a cassette player and a smartphone."}
+
+can_do:
+  - {id: cd1, en: "I can understand historical overviews of key moments in 20th-century China."}
+  - {id: cd2, en: "I can follow personal memories and a short lecture about the past."}
+  - {id: cd3, en: "I can use 自从, (自)⋯⋯以来, 在⋯⋯下, 一旦⋯⋯就⋯⋯ and 一向, 依旧, 仍旧 to talk about history."}
+  - {id: cd4, en: "I can summarise a historical period in a short paragraph."}
+
+intro:
+  id: in
+  overview: |
+    In 1900 China was an empire ruled by the Qing dynasty; by 2000 it was a republic with the world's
+    largest population and one of its fastest-growing economies. In between came revolution, the fall of
+    the emperor, warlords, invasion by Japan, civil war, the founding of the People's Republic in 1949,
+    the planned economy, political campaigns, and from 1978 the policy of "reform and opening". Few
+    countries have changed so much in one century, and almost every Chinese family has stories about it.
+
+    The readings cover three turning points: the 1911 Revolution, the May Fourth Movement of 1919 and the
+    switch from classical to vernacular Chinese, and the reforms that began in 1978. The extensive reading
+    tells one family's century through four objects. You hear Mr Gao remember daily life in the 1970s and
+    1980s, and Dr Fang lecture on the war against Japan. Some events, such as the famine after the Great
+    Leap Forward and the Cultural Revolution, are still painful and debated; the texts say what is
+    generally agreed and present different views.
+
+    From this unit on, instructions are mostly in Chinese. The grammar is the language of historical
+    narrative: 「自从」 and 「以来」 for periods of time, 「在⋯⋯下」 for conditions and influences,
+    「一旦⋯⋯就⋯⋯」, and the adverbs 「一向」, 「依旧」 and 「仍旧」.
+  questions:
+    - {en: "Why did the empire fall in 1911, and what replaced it?"}
+    - {en: "Why did writers in 1919 want to stop writing in classical Chinese?"}
+    - {en: "How did daily life in China change between the 1970s and the 2000s?"}

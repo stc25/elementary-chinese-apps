@@ -1,0 +1,316 @@
+# Unit 13 vocabulary: 59 words in five themed sets.
+sets:
+  - id: v1
+    title: {zh: 政府部门, en: "Government and its departments"}
+    words:
+      - word: 政府
+        pinyin: zhèngfǔ
+        pos: n.
+        en: government
+        example: {zh: 老小区改造，政府出一部分钱，居民出一部分钱。, en: "For renovating old estates, the government pays part and residents pay part."}
+      - word: 区政府
+        pinyin: qū zhèngfǔ
+        pos: n.
+        en: district government
+        example: {zh: 区政府很重视老小区的改造。, en: "The district government takes the renovation of old estates very seriously."}
+      - word: 住建局
+        pinyin: zhùjiànjú
+        pos: n.
+        en: housing and urban-rural development bureau
+        example: {zh: 加装电梯的事，要问区住建局。, en: "For questions about lifts, ask the district housing bureau."}
+      - word: 官方
+        pinyin: guānfāng
+        pos: adj./n.
+        en: official; the authorities
+        example: {zh: 这是官方公布的数据。, en: "These are the officially published figures."}
+      - word: 局长
+        pinyin: júzhǎng
+        pos: n.
+        en: director (of a bureau)
+        example: {zh: 郑局长听了汇报，觉得很有意思。, en: "Director Zheng listened to the presentation and found it very interesting."}
+      - word: 领导
+        pinyin: lǐngdǎo
+        pos: n./v.
+        en: leader, official; to lead
+        example: {zh: 汇报的时候，几位领导都在认真地听。, en: "During the presentation, the officials were all listening carefully."}
+      - word: 部门
+        pinyin: bùmén
+        pos: n.
+        en: department
+        example: {zh: 这件事需要好几个部门一起解决。, en: "This needs several departments to sort it out together."}
+      - word: 职务
+        pinyin: zhíwù
+        pos: n.
+        en: post, duties
+        example: {zh: 请问您现在担任什么职务？, en: "May I ask what your current position is?"}
+      - word: 职位
+        pinyin: zhíwèi
+        pos: n.
+        en: position (in an organisation)
+        example: {zh: 刘科长的职位不算高，可是很多事都要经过他。, en: "Section Chief Liu's position isn't very senior, but a lot goes through him."}
+      - word: 职能
+        pinyin: zhínéng
+        pos: n.
+        en: function, role (of an organisation)
+        example: {zh: 居委会和街道的职能不一样。, en: "The residents' committee and the sub-district office have different functions."}
+      - word: 顾问
+        pinyin: gùwèn
+        pos: n.
+        en: adviser, consultant
+        example: {zh: 方工是区里改造项目的顾问。, en: "Engineer Fang is an adviser on the district's renovation project."}
+      - word: 委托
+        pinyin: wěituō
+        pos: v.
+        en: to entrust, to commission
+        example: {zh: 区里委托课题组写一份建议书。, en: "The district has commissioned the team to write a set of recommendations."}
+
+  - id: v2
+    title: {zh: 政策和改革, en: "Policy and reform"}
+    words:
+      - word: 政策
+        pinyin: zhèngcè
+        pos: n.
+        en: policy
+        example: {zh: 关于加装电梯，杭州有专门的政策。, en: "Hangzhou has specific policies on retrofitting lifts."}
+      - word: 方针
+        pinyin: fāngzhēn
+        pos: n.
+        en: guiding principle, policy
+        example: {zh: “居民参与”是这次改造的一个重要方针。, en: "Resident participation is an important guiding principle of this renovation."}
+      - word: 法规
+        pinyin: fǎguī
+        pos: n.
+        en: laws and regulations
+        example: {zh: 改造必须符合有关的法规。, en: "Renovation must comply with the relevant regulations."}
+      - word: 治理
+        pinyin: zhìlǐ
+        pos: v./n.
+        en: to govern, to manage; governance
+        example: {zh: 社区治理需要居民的参与。, en: "Community governance needs residents to take part."}
+      - word: 改革
+        pinyin: gǎigé
+        pos: v./n.
+        en: to reform; reform
+        example: {zh: 住房改革以后，很多人买了自己的房子。, en: "After the housing reform, many people bought their own homes."}
+      - word: 推行
+        pinyin: tuīxíng
+        pos: v.
+        en: to carry out, to implement (a policy)
+        example: {zh: 区里准备在全区推行这个办法。, en: "The district plans to introduce this approach across the whole district."}
+      - word: 实施
+        pinyin: shíshī
+        pos: v.
+        en: to implement, to put into effect
+        example: {zh: 这个计划明年三月开始实施。, en: "This plan will be put into effect next March."}
+      - word: 推广
+        pinyin: tuīguǎng
+        pos: v.
+        en: to promote, to spread (more widely)
+        example: {zh: 如果试点成功，就可以在别的小区推广。, en: "If the pilot succeeds, it can be rolled out to other estates."}
+      - word: 试点
+        pinyin: shìdiǎn
+        pos: n./v.
+        en: pilot (scheme); to run a pilot
+        example: {zh: 运北小区可能会成为改造的试点。, en: "The Yunbei estate may become a pilot for the renovation."}
+      - word: 引导
+        pinyin: yǐndǎo
+        pos: v.
+        en: to guide, to lead
+        example: {zh: 居委会要引导居民好好协商。, en: "The residents' committee should guide residents to talk things through properly."}
+      - word: 倡导
+        pinyin: chàngdǎo
+        pos: v.
+        en: to advocate, to promote (an idea)
+        example: {zh: 我们倡导“大家的事大家商量”。, en: "We advocate \"everyone's business is discussed by everyone\"."}
+      - word: 提倡
+        pinyin: tíchàng
+        pos: v.
+        en: to encourage, to recommend
+        example: {zh: 社区提倡居民用微信群反映问题。, en: "The community encourages residents to raise problems in the WeChat group."}
+
+  - id: v3
+    title: {zh: 计划和评估, en: "Plans and evaluation"}
+    words:
+      - word: 号召
+        pinyin: hàozhào
+        pos: v./n.
+        en: to call on (people to act); appeal
+        example: {zh: 居委会号召大家都来参加议事会。, en: "The residents' committee called on everyone to come to the council meeting."}
+      - word: 前景
+        pinyin: qiánjǐng
+        pos: n.
+        en: prospects
+        example: {zh: 这个项目的前景很好。, en: "This project has very good prospects."}
+      - word: 前提
+        pinyin: qiántí
+        pos: n.
+        en: precondition, premise
+        example: {zh: 居民同意，是加装电梯的前提。, en: "Residents' agreement is a precondition for retrofitting a lift."}
+      - word: 预期
+        pinyin: yùqī
+        pos: v./n.
+        en: to expect, to anticipate; expectation
+        example: {zh: 试点的结果比预期的还好。, en: "The results of the pilot were even better than expected."}
+      - word: 期望
+        pinyin: qīwàng
+        pos: n./v.
+        en: hope, expectation; to hope
+        example: {zh: 居民对这次改造的期望很高。, en: "Residents have high hopes for this renovation."}
+      - word: 评估
+        pinyin: pínggū
+        pos: v./n.
+        en: to assess, to evaluate; assessment
+        example: {zh: 一年以后，我们要对试点的效果进行评估。, en: "After a year, we'll evaluate how the pilot has worked."}
+      - word: 考核
+        pinyin: kǎohé
+        pos: v./n.
+        en: to assess (performance); appraisal
+        example: {zh: 居民是不是满意，也是考核的一部分。, en: "Whether residents are satisfied is also part of the appraisal."}
+      - word: 可行性
+        pinyin: kěxíngxìng
+        pos: n.
+        en: feasibility
+        example: {zh: 晚上开议事会的可行性还需要研究。, en: "The feasibility of evening council meetings still needs looking into."}
+      - word: 建议书
+        pinyin: jiànyìshū
+        pos: n.
+        en: written recommendations, proposal
+        example: {zh: 课题组要在三月以前交建议书。, en: "The team has to submit its recommendations before March."}
+      - word: 投资
+        pinyin: tóuzī
+        pos: v./n.
+        en: to invest; investment
+        example: {zh: 区里今年投资了不少钱改造老小区。, en: "The district has invested a lot this year in renovating old estates."}
+      - word: 投入
+        pinyin: tóurù
+        pos: v./n.
+        en: to put in (money, effort); input
+        example: {zh: 这个试点需要投入很多时间和人。, en: "This pilot will need a lot of time and people."}
+      - word: 资源
+        pinyin: zīyuán
+        pos: n.
+        en: resources
+        example: {zh: 社区的资源不多，要用在最需要的地方。, en: "The community's resources are limited and must go where they're needed most."}
+
+  - id: v4
+    title: {zh: 机遇和挑战, en: "Opportunities and challenges"}
+    words:
+      - word: 机遇
+        pinyin: jīyù
+        pos: n.
+        en: opportunity
+        example: {zh: 老小区改造对设计公司来说是一个新的机遇。, en: "Renovating old estates is a new opportunity for design firms."}
+      - word: 挑战
+        pinyin: tiǎozhàn
+        pos: n./v.
+        en: challenge; to challenge
+        example: {zh: 老龄化给城市带来了很大的挑战。, en: "Ageing poses a big challenge for cities."}
+      - word: 面临
+        pinyin: miànlín
+        pos: v.
+        en: to face, to be confronted with
+        example: {zh: 很多老小区面临同样的问题。, en: "Many old estates face the same problems."}
+      - word: 收益
+        pinyin: shōuyì
+        pos: n.
+        en: gains, benefit, return
+        example: {zh: 加装电梯以后，高层居民的收益最大。, en: "Once a lift is installed, residents on the upper floors gain the most."}
+      - word: 促进
+        pinyin: cùjìn
+        pos: v.
+        en: to promote, to boost
+        example: {zh: 议事会可以促进邻居之间的沟通。, en: "Council meetings can improve communication between neighbours."}
+      - word: 维持
+        pinyin: wéichí
+        pos: v.
+        en: to maintain, to keep up
+        example: {zh: 改造以后，谁来维持小区的环境？, en: "After the renovation, who will keep the estate in good order?"}
+      - word: 突破
+        pinyin: tūpò
+        pos: v./n.
+        en: to break through; breakthrough
+        example: {zh: 这次试点在居民参与上有了新的突破。, en: "The pilot achieved a breakthrough in resident participation."}
+      - word: 针对
+        pinyin: zhēnduì
+        pos: v.
+        en: to target, to be aimed at
+        example: {zh: 我们针对租房居民提出了一条建议。, en: "We made one recommendation aimed specifically at tenants."}
+      - word: 依据
+        pinyin: yījù
+        pos: prep./n.
+        en: on the basis of; basis
+        example: {zh: 依据调查的结果，我们提出了四条建议。, en: "On the basis of the survey results, we made four recommendations."}
+      - word: 回避
+        pinyin: huíbì
+        pos: v.
+        en: to avoid, to evade
+        example: {zh: 碰到难回答的问题，不要回避。, en: "When you get a difficult question, don't dodge it."}
+      - word: 敏感
+        pinyin: mǐngǎn
+        pos: adj.
+        en: sensitive
+        example: {zh: 费用是一个比较敏感的问题。, en: "Cost is a rather sensitive issue."}
+      - word: 保留意见
+        pinyin: bǎoliú yìjiàn
+        pos: phr.
+        en: to have reservations
+        example: {zh: 刘科长对这条建议保留意见。, en: "Section Chief Liu has reservations about this recommendation."}
+
+  - id: v5
+    title: {zh: 会议和交际, en: "Meetings, contacts and hedging"}
+    words:
+      - word: 交际
+        pinyin: jiāojì
+        pos: v./n.
+        en: to socialise; social contact
+        example: {zh: 会后的交际也是工作的一部分。, en: "Socialising after the meeting is part of the job too."}
+      - word: 主办
+        pinyin: zhǔbàn
+        pos: v.
+        en: to host, to organise (an event)
+        example: {zh: 这次会议由区住建局主办。, en: "This meeting is hosted by the district housing bureau."}
+      - word: 承办
+        pinyin: chéngbàn
+        pos: v.
+        en: to undertake, to run (an event for an organiser)
+        example: {zh: 会议由运河大学承办。, en: "The meeting is being run by Grand Canal University."}
+      - word: 会谈
+        pinyin: huìtán
+        pos: n./v.
+        en: talks; to hold talks
+        example: {zh: 双方的会谈进行得很顺利。, en: "The talks between the two sides went smoothly."}
+      - word: 几乎
+        pinyin: jīhū
+        pos: adv.
+        en: almost, nearly
+        example: {zh: 汇报以前，她几乎一夜没睡。, en: "She barely slept the night before the presentation."}
+      - word: 似乎
+        pinyin: sìhū
+        pos: adv.
+        en: it seems, as if
+        example: {zh: 郑局长似乎对这个建议很感兴趣。, en: "Director Zheng seemed very interested in this recommendation."}
+      - word: 未必
+        pinyin: wèibì
+        pos: adv.
+        en: not necessarily
+        example: {zh: 一个小区的情况，未必能代表全区。, en: "The situation on one estate may not represent the whole district."}
+      - word: 说不定
+        pinyin: shuō bu dìng
+        pos: adv.
+        en: perhaps, maybe
+        example: {zh: 说不定明年别的小区也会来学习。, en: "Maybe other estates will come to learn from it next year."}
+      - word: 然而
+        pinyin: rán'ér
+        pos: conj.
+        en: however
+        example: {zh: 这个想法很好，然而实施起来不容易。, en: "It's a good idea; however, it won't be easy to put into practice."}
+      - word: 哪怕
+        pinyin: nǎpà
+        pos: conj.
+        en: even if
+        example: {zh: 哪怕只有一个人反对，也要听听他的意见。, en: "Even if only one person objects, we should hear what they have to say."}
+      - word: 毕竟
+        pinyin: bìjìng
+        pos: adv.
+        en: after all
+        example: {zh: 别太着急，毕竟这只是一个试点。, en: "Don't worry too much; after all, it's only a pilot."}

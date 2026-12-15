@@ -1,0 +1,188 @@
+texts:
+  - id: l1
+    kind: dialogue
+    title: {zh: 高老师回忆七八十年代的生活, en: "Mr Gao remembers daily life in the 1970s and 1980s"}
+    audio: l1.mp3
+    lines:
+      - {speaker: yeqing, zh: 高老师，您好！今天我们想请您谈谈七十年代、八十年代的日常生活。现在的年轻人对那个时候已经不太了解了。}
+      - {speaker: gao, zh: 是啊，我孙子听我讲过去的事，就跟听故事似的。七十年代我在内蒙古的农村劳动，七十年代末回到北京，考上了师范学院，毕业以后在一所中学教书，一个月工资四十多块钱。那时候物价很低，一斤大米一毛多钱，可是买东西光有钱不行，还得有票：粮票、油票、布票、肉票，什么都要票。一个人一年的布票，只够做一身衣服。所以那时候有一句话，叫“新三年，旧三年，缝缝补补又三年”。}
+      - {speaker: yeqing, zh: 一件衣服要穿九年！那买东西是不是要排队？}
+      - {speaker: gao, zh: 当然要排队。过年的时候，为了买一点儿肉、一点儿带鱼，天不亮就要去排。我记得有一年春节前，我排了三个小时，排到我的时候，肉卖完了。我回家的时候，心里那个难过啊！不过，那时候邻居之间关系特别好。谁家有困难，大家都来帮忙；谁家做了好吃的，也给邻居送一碗。}
+      - {speaker: yeqing, zh: 那时候年轻人结婚，最想要的是什么？}
+      - {speaker: gao, zh: 那时候讲究“三大件”：自行车、缝纫机、手表。我1982年结婚的时候，攒了两年的钱，又托朋友弄到一张自行车票，才买了一辆“永久”牌自行车。那辆车我一直骑到九十年代。到了八十年代后期，“三大件”变成了电视机、冰箱、洗衣机。}
+      - {speaker: yeqing, zh: 您家的第一台电视机是什么时候买的？}
+      - {speaker: gao, zh: 1983年。一台十二寸的黑白电视机，花了四百多块钱，差不多是我一年的工资。那是我们那栋楼的第一台电视机。每天晚上，邻居们都搬着小板凳来我家看。那一年的除夕，中央电视台第一次办春节联欢晚会，我家小小的屋子里坐了二十多个人，大人孩子一边看一边笑，那个热闹啊！后来播香港的电视剧《霍元甲》，整栋楼的孩子每天准时来报到。}
+      - {speaker: yeqing, zh: 您觉得改革开放以后，生活上最大的变化是什么？}
+      - {speaker: gao, zh: 最大的变化，就是东西多了，选择多了。1993年，粮票取消了。买东西不用排队了，自由市场上什么都有。年轻人可以自己选择工作，可以做生意，也可以出国。当然，问题也有，比如物价涨得快，有一阵子，我们老师的工资跟不上物价，有的老师下海做生意去了。不过我一向觉得，教书是我最喜欢的事，所以一直教到退休。}
+      - {speaker: yeqing, zh: 回顾这几十年，您有什么想跟年轻人说的？}
+      - {speaker: gao, zh: 我想说，现在的好日子来得不容易。年轻人不一定要过苦日子，可是要知道，你们的父母和爷爷奶奶那一代，是怎么一步一步走过来的。}
+    pinyin_overrides: {还得有票: hái děi yǒu piào, 一毛多钱: yì máo duō qián, 缝缝补补: féng féng bǔ bǔ, 那个难过啊: nà ge nán guò a, 三大件: sān dà jiàn, 缝纫机: féng rèn jī, 攒了: zǎn le, 永久: Yǒng jiǔ, 十二寸: shí èr cùn, 小板凳: xiǎo bǎn dèng, 除夕: chú xī, 霍元甲: Huò Yuán jiǎ, 报到: bào dào, 有一阵子: yǒu yí zhèn zi, 下海: xià hǎi, 一向: yí xiàng, 一栋楼: yí dòng lóu, 那栋楼: nà dòng lóu, 整栋楼: zhěng dòng lóu, 一身衣服: yì shēn yī fu}
+    glosses:
+      - [孙子, sūnzi, grandson]
+      - [内蒙古, Nèi Měnggǔ, "Inner Mongolia"]
+      - [师范学院, shīfàn xuéyuàn, "teachers' college"]
+      - [工资, gōngzī, "wages; salary"]
+      - [斤, jīn, "jin (half a kilogram)"]
+      - [毛, máo, "ten fen (a tenth of a yuan)"]
+      - [光, guāng, "only; just"]
+      - [票, piào, "coupon"]
+      - [新三年，旧三年，缝缝补补又三年, "xīn sān nián, jiù sān nián, féngféng bǔbǔ yòu sān nián", "three years new, three years old, three more years darned and patched"]
+      - [排队, páiduì, "to queue"]
+      - [带鱼, dàiyú, "ribbonfish"]
+      - [讲究, jiǎngjiu, "to set great store by"]
+      - [三大件, sān dà jiàn, "the 'three big items'"]
+      - [缝纫机, féngrènjī, "sewing machine"]
+      - [攒, zǎn, "to save (money)"]
+      - [托, tuō, "to ask (someone to do something)"]
+      - [弄到, nòngdào, "to get hold of"]
+      - [永久, Yǒngjiǔ, "Forever (bicycle brand)"]
+      - [牌, pái, brand]
+      - [寸, cùn, "inch"]
+      - [栋, dòng, "(measure word for buildings)"]
+      - [板凳, bǎndèng, "wooden stool"]
+      - [除夕, chúxī, "New Year's Eve (lunar)"]
+      - [中央电视台, Zhōngyāng Diànshìtái, "China Central Television (CCTV)"]
+      - [春节联欢晚会, Chūnjié Liánhuān Wǎnhuì, "the Spring Festival Gala"]
+      - [播, bō, "to broadcast"]
+      - [霍元甲, Huò Yuánjiǎ, "Huo Yuanjia (1983 TV series)"]
+      - [准时, zhǔnshí, "on time"]
+      - [报到, bàodào, "to report for duty; to turn up"]
+      - [取消, qǔxiāo, "to abolish"]
+      - [自由市场, zìyóu shìchǎng, "free market"]
+      - [一阵子, yízhènzi, "a while"]
+      - [跟不上, gēn bu shàng, "can't keep up with"]
+      - [下海, xiàhǎi, "to go into business"]
+      - [退休, tuìxiū, "to retire"]
+    checked: [了解, 在内, 在内蒙, 年代末, 毕业, 一身, 一句话, 缝缝, 完了, 之间, 后期, 冰箱, 黑白, 热闹, 选择, 做生意, 物价涨, 不容, 不容易, 多年, 质量, 一届, 年夜饭]
+    exercises:
+      - id: l1-q1
+        type: multiple_choice
+        prompt: {zh: 七十年代买东西，除了钱以外，还需要什么？}
+        options: [各种票, 单位的介绍信, 外国的钱]
+        answer: 0
+      - id: l1-q2
+        type: multiple_choice
+        prompt: {zh: “新三年，旧三年，缝缝补补又三年”说明了什么？}
+        options: [那时候布很少，一件衣服要穿很多年, 那时候的衣服质量很差, 那时候人们不喜欢新衣服]
+        answer: 0
+      - id: l1-q3
+        type: true_false
+        statement: {zh: 高老师说，七十年代邻居之间的关系不太好。}
+        answer: false
+      - id: l1-q4
+        type: matching
+        prompt: {zh: 把年代和“三大件”连起来。}
+        pairs: [[七八十年代初, 自行车、缝纫机、手表], [八十年代后期, 电视机、冰箱、洗衣机]]
+      - id: l1-q5
+        type: multiple_choice
+        prompt: {zh: 1983年除夕，高老师家里为什么坐了二十多个人？}
+        options: [大家来看第一届春节联欢晚会, 高老师请邻居吃年夜饭, 楼里开会]
+        answer: 0
+      - id: l1-q6
+        type: multiple_choice
+        prompt: {zh: 高老师为什么没有“下海”？}
+        options: [他一向最喜欢教书, 他没有钱, 学校不让他走]
+        answer: 0
+
+  - id: l2
+    kind: monologue
+    title: {zh: 方博士讲座：中国的抗日战争, en: "Dr Fang's lecture: China's war against Japan"}
+    audio: l2.mp3
+    lines:
+      - {speaker: fang, zh: 同学们好！今天我们讲中国的抗日战争。在中国，人们常说“十四年抗战”或者“八年抗战”。为什么有两种说法呢？因为日本对中国的侵略，是一步一步扩大的。}
+      - {speaker: fang, zh: 1931年9月18日，日本军队在沈阳附近制造了一个事件，然后以此为借口，很快占领了中国东北。第二年，日本在东北建立了一个“满洲国”，让清朝最后一个皇帝溥仪当了这个国家的领袖，可是真正的权力在日本人手里。这就是“十四年抗战”的开始。}
+      - {speaker: fang, zh: 1937年7月7日，在北京附近的卢沟桥，中日两国军队发生了冲突。此后，战争在全国爆发，这就是“八年抗战”的开始。日本原来以为几个月就能打败中国，可是中国人的抵抗比他们想象的强得多。上海的一场战役，打了三个月，双方伤亡都非常大。同年12月，日军占领了当时的首都南京，在几个星期里杀害了大量平民和放下武器的士兵，这就是南京大屠杀。被杀害的人数，中国官方的说法是三十万以上，各国学者的估计有一些差别，但是这场屠杀是确实发生过的，这一点没有争议。}
+      - {speaker: fang, zh: 在共同的危机面前，此前一直在打内战的国民党和共产党，同意第二次合作，一起抗日。一般认为，国民党的军队在正面战场上打了大部分的大战役；共产党的军队主要在日军占领区的后方打游击战，动员了大量农民。两党在战争中的作用到底各有多大，今天海峡两岸的说法仍旧不完全一样，历史学家也一直在讨论。}
+      - {speaker: fang, zh: 战争给中国带来了巨大的灾难。中国军人和平民的死亡人数，一般估计在一千四百万到两千万之间，还有几千万人失去了家园，成了难民。很多大学，比如北京大学、清华大学和南开大学，一起搬到了云南昆明，成立了西南联合大学。在非常艰苦的条件下，这所大学培养出了很多后来有名的科学家和学者。}
+      - {speaker: fang, zh: 1941年12月，日本偷袭珍珠港，美国和英国对日本宣战，中国的抗战成了世界反法西斯战争的一部分。1945年8月，美国在广岛和长崎投下原子弹，苏联也对日本宣战。8月15日，日本宣布投降。}
+      - {speaker: fang, zh: 抗战胜利了，可是和平没有持续多久。第二年，国共两党的内战全面爆发。1949年10月1日，中华人民共和国成立；国民党政府退到了台湾。今天，这场战争仍旧影响着东亚国家之间的关系。好，下一次课，我们讲1949年以后的历史。请大家读一下第五章。}
+    pinyin_overrides: {占领了当时: zhàn lǐng le dāng shí, 沈阳: Shěn yáng, 以此为借口: yǐ cǐ wéi jiè kǒu, 满洲国: Mǎn zhōu guó, 溥仪: Pǔ yí, 卢沟桥: Lú gōu Qiáo, 战役: zhàn yì, 南京大屠杀: Nán jīng Dà Tú shā, 屠杀: tú shā, 正面战场: zhèng miàn zhàn chǎng, 游击战: yóu jī zhàn, 海峡两岸: hǎi xiá liǎng àn, 难民: nàn mín, 南开大学: Nán kāi Dà xué, 昆明: Kūn míng, 西南联合大学: Xī nán Lián hé Dà xué, 偷袭: tōu xí, 珍珠港: Zhēn zhū Gǎng, 法西斯: fǎ xī sī, 广岛: Guǎng dǎo, 长崎: Cháng qí, 原子弹: yuán zǐ dàn, 投降: tóu xiáng, 仍旧: réng jiù, 首都南京: shǒu dū Nán jīng}
+    glosses:
+      - [扩大, kuòdà, "to expand"]
+      - [沈阳, Shěnyáng, Shenyang]
+      - [制造, zhìzào, "to create; to stage"]
+      - [事件, shìjiàn, incident]
+      - [借口, jièkǒu, pretext]
+      - [占领, zhànlǐng, "to occupy"]
+      - [东北, Dōngběi, "the North-East (Manchuria)"]
+      - [满洲国, Mǎnzhōuguó, "Manchukuo"]
+      - [溥仪, Pǔyí, "Puyi, the last emperor"]
+      - [权力, quánlì, power]
+      - [卢沟桥, Lúgōu Qiáo, "the Marco Polo Bridge"]
+      - [冲突, chōngtū, clash]
+      - [战役, zhànyì, "battle; campaign"]
+      - [双方, shuāngfāng, "both sides"]
+      - [首都, shǒudū, capital]
+      - [杀害, shāhài, "to kill; to murder"]
+      - [平民, píngmín, civilians]
+      - [武器, wǔqì, weapons]
+      - [士兵, shìbīng, soldiers]
+      - [南京大屠杀, Nánjīng Dà Túshā, "the Nanjing Massacre"]
+      - [屠杀, túshā, massacre]
+      - [官方, guānfāng, official]
+      - [确实, quèshí, "really; indeed"]
+      - [争议, zhēngyì, dispute]
+      - [国民党, Guómíndǎng, "the Nationalist Party (KMT)"]
+      - [共产党, Gòngchǎndǎng, "the Communist Party"]
+      - [合作, hézuò, "to cooperate"]
+      - [抗日, kàng Rì, "to resist Japan"]
+      - [正面战场, zhèngmiàn zhànchǎng, "the main front"]
+      - [占领区, zhànlǐngqū, "occupied area"]
+      - [后方, hòufāng, "behind the lines"]
+      - [游击战, yóujīzhàn, "guerrilla war"]
+      - [作用, zuòyòng, role]
+      - [海峡两岸, hǎixiá liǎng'àn, "both sides of the Taiwan Strait"]
+      - [巨大, jùdà, enormous]
+      - [军人, jūnrén, "soldiers; servicemen"]
+      - [死亡, sǐwáng, death]
+      - [家园, jiāyuán, home]
+      - [难民, nànmín, refugees]
+      - [南开大学, Nánkāi Dàxué, "Nankai University"]
+      - [昆明, Kūnmíng, Kunming]
+      - [西南联合大学, Xī'nán Liánhé Dàxué, "National Southwestern Associated University"]
+      - [培养, péiyǎng, "to train; to educate"]
+      - [偷袭, tōuxí, "to attack by surprise"]
+      - [珍珠港, Zhēnzhū Gǎng, "Pearl Harbor"]
+      - [宣战, xuānzhàn, "to declare war"]
+      - [反法西斯, fǎn fǎxīsī, "anti-fascist"]
+      - [广岛, Guǎngdǎo, Hiroshima]
+      - [长崎, Chángqí, Nagasaki]
+      - [投下, tóuxià, "to drop"]
+      - [原子弹, yuánzǐdàn, "atomic bomb"]
+      - [苏联, Sūlián, "the Soviet Union"]
+      - [投降, tóuxiáng, "to surrender"]
+      - [持续, chíxù, "to last"]
+      - [退, tuì, "to retreat"]
+      - [东亚, Dōngyà, "East Asia"]
+      - [章, zhāng, chapter]
+    checked: [是公历, 说法, 附近, 手里, 打败, 同年, 日军, 南京, 国学, 估计, 差别, 此前, 两党, 历史, 和平民, 之间, 清华, 国共, 政府, 农历, 是公, 公历, 关于, 是否, 两岸, 了仗]
+    exercises:
+      - id: l2-q1
+        type: multiple_choice
+        prompt: {zh: 为什么有“十四年抗战”和“八年抗战”两种说法？}
+        options: [一种从1931年算起，一种从1937年算起, 一种是中国的说法，一种是日本的说法, 一种算的是农历，一种算的是公历]
+        answer: 0
+      - id: l2-q2
+        type: multiple_choice
+        prompt: {zh: “满洲国”真正的权力在谁手里？}
+        options: [日本人, 溥仪, 国民党]
+        answer: 0
+      - id: l2-q3
+        type: true_false
+        statement: {zh: 关于南京大屠杀是否发生过，学者们有很大的争议。}
+        answer: false
+      - id: l2-q4
+        type: multiple_choice
+        prompt: {zh: 方博士怎么说国民党和共产党在战争中的作用？}
+        options: [国民党主要在正面战场，共产党主要在后方打游击战，两岸的说法仍不完全一样, 只有共产党的军队打了仗, 只有国民党的军队打了仗]
+        answer: 0
+      - id: l2-q5
+        type: multiple_choice
+        prompt: {zh: 西南联合大学是怎么成立的？}
+        options: [北大、清华、南开一起搬到昆明成立的, 美国人在云南办的, 战争结束以后成立的]
+        answer: 0
+      - id: l2-q6
+        type: multiple_choice
+        prompt: {zh: 日本是哪一天宣布投降的？}
+        options: [1945年8月15日, 1941年12月7日, 1949年10月1日]
+        answer: 0

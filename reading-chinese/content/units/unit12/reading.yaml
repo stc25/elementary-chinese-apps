@@ -1,0 +1,481 @@
+texts:
+  - id: r1
+    kind: article
+    genre: "A journal article (1): title, abstract, introduction and literature review"
+    title: {zh: 新市民的社区融入与归属感（一）, en: "New urban residents, integration and belonging (1)"}
+    source: "Written for the course in the style of a Chinese social-science journal. The author, the journals, the book 《城市社会学导论》 and 临江 are fictional. The works by 费孝通 and Putnam are real; the population figure is from China's 2020 census."
+    before: |
+      This is the first of three parts of one article. Here you read the head of the article (title,
+      author, abstract, keywords), Section 1 (引言, introduction) and Section 2 (文献回顾, literature
+      review), with the footnotes for this part.
+
+      Before you read, look at the title and the last paragraph of the introduction (「本文分为⋯⋯」).
+      What are the article's three research questions, and where in the article will you find the
+      answers?
+    pre_exercises:
+      - id: r1-pre
+        type: multiple_choice
+        prompt: {en: "Read only the title and the keywords. What kind of study is this?"}
+        options: ["a fieldwork study of two neighbourhoods in one city", "a national survey of migrant workers' incomes", "a history of migration to Linjiang"]
+        answer: 0
+    lines:
+      - {zh: 新市民的社区融入与归属感——基于临江市两个社区的田野调查, heading: true}
+      - zh: 刘静（临江大学　社会学系）
+      - zh: 摘要：改革开放以来，大批外来人口进入城市工作和居住，其中越来越多的人在城市长期居住下来，成为“新市民”。本文基于2024年至2025年在临江市两个社区开展的田野调查，结合问卷调查（N=426）和对38位受访者的深度访谈，探讨新市民社区融入的过程及其与归属感的关联。研究发现：第一，新市民的归属感与居住时间、是否拥有住房有关，但与参与社区活动的程度关联更为明显；第二，子女上学、社区食堂和志愿服务等日常场景为新老居民的互动提供了机会；第三，在老城区的老旧小区和新建的商品房小区，融入的路径并不相同。本文认为，社区融入并不是新市民单方面适应城市的过程，而是新老居民在日常互动中相互认识、相互接纳的过程。
+      - zh: 关键词：新市民；社区融入；归属感；社会资本；田野调查
+      - {zh: 一、引言, heading: true}
+      - zh: 自改革开放以来，中国经历了人类历史上规模最大的人口流动。根据第七次全国人口普查，2020年全国流动人口达到3.76亿人。过去，许多外来务工人员只在城市工作几年，然后回到家乡；而近年来，越来越多的人带着家人在城市长期居住，子女在城市上学，有的已经在城市买了房。在一些城市的政策文件中，这一群体被称为“新市民”。
+      - zh: 新市民在城市居住下来以后，面临的问题已经不只是工作和收入，还包括子女教育、住房和社会保障，以及能否被当地居民接受、能否在城市找到“家”的感觉。从已有研究来看，学界对前几类问题讨论较多，而对后者，即新市民的社区生活和归属感，关注相对较少。
+      - zh: 社区是城市居民日常生活的基本单位。新市民在哪里买菜、孩子在哪里上学、遇到困难向谁求助，大多发生在社区之中。因此，笔者认为，研究新市民的城市融入，不能只看就业和户籍等制度因素，也要看他们在社区中的日常互动。本文以临江市两个社区为例，试图回答以下三个问题：新市民在社区中的归属感受哪些因素影响？他们在哪些场景中与本地居民发生互动？在不同类型的社区中，融入的路径有何不同？
+      - zh: 本文分为六个部分：第二部分回顾相关文献；第三部分介绍研究设计；第四部分报告研究发现；第五部分对研究发现进行讨论；最后是结语。
+      - {zh: 二、文献回顾, heading: true}
+      - {zh: （一）从“流动”到“融入”, heading: true}
+      - zh: 国外关于移民城市融入的研究已有一百多年的历史。美国芝加哥学派的帕克早在20世纪20年代就提出，移民进入城市以后，会经历接触、竞争、适应和同化四个阶段。① 这一“同化”模式后来受到不少学者的质疑：移民并不一定放弃原有的文化和身份，融入也不一定是单向的过程。②
+      - zh: 国内的相关研究起步于20世纪90年代。早期研究多关注“农民工”的就业和收入。一般认为，户籍制度是外来人口融入城市的主要障碍。21世纪以来，研究的重点逐步从经济层面转向社会和文化层面。杨帆提出，城市融入包括经济、社会、文化和心理四个维度，四者之间存在一定的先后顺序：经济融入是前提，心理融入则是最后的阶段。③ 这一观点在学界影响较大，但也有学者指出，四个维度并不是依次发展的，而是相互影响的。④
+      - {zh: （二）社区、社会资本与归属感, heading: true}
+      - zh: 另一类研究从社区的角度讨论融入问题。帕特南认为，人们在邻里交往和社团活动中形成的信任和关系网络是一种“社会资本”，它对个人和社会都有重要作用。⑤ 国内学者将这一概念用于新市民研究，发现与本地居民交往越多，新市民对城市的认同感越强。⑥ 不过，这类研究大多采用问卷调查，主要说明了“交往多少”与“认同高低”之间的相关关系，至于交往如何发生、在哪些场景中发生，则讨论不多。
+      - zh: 费孝通曾用“差序格局”描述中国乡土社会中以自己为中心、由近及远的人际关系。⑦ 有学者据此认为，新市民进入城市以后，仍旧依赖亲戚和老乡构成的关系网络，与本地居民的交往较少。⑧ 这种看法不无道理，但它在一定程度上忽视了城市社区本身的变化：近年来，许多社区通过食堂、志愿服务和“邻里节”等活动，为新老居民的接触创造了条件。这些变化对新市民的归属感有何影响，有待进一步研究。本文正是在这一背景下展开的。
+      - {zh: 注释, heading: true}
+      - zh: ①　转引自陈立新：《城市社会学导论》，临江：临江大学出版社，2021年，第87页。
+      - zh: ②　同上，第90—92页。
+      - zh: ③　杨帆：《新市民城市融入的四个维度》，《临江社会科学》2015年第4期。
+      - zh: ④　何晓红：《再论城市融入的维度及其关系》，《临江城市研究》2019年第2期。
+      - zh: ⑤　Robert D. Putnam, Bowling Alone：The Collapse and Revival of American Community, New York：Simon & Schuster, 2000.
+      - zh: ⑥　孙丽：《社会资本与新市民的城市认同》，《临江行政学院学报》2021年第3期。
+      - zh: ⑦　费孝通：《乡土中国》，北京：生活·读书·新知三联书店，1985年。
+      - zh: ⑧　赵明：《“老乡”网络与外来人口的城市生活》，《临江社会科学》2018年第6期。
+    glosses:
+      - [研究, "yánjiū", "research; to study"]
+      - [关于, "guānyú", "about, on"]
+      - [提供, "tígōng", "to provide"]
+      - [包括, "bāokuò", "to include"]
+      - [近年来, "jìnnián lái", "in recent years"]
+      - [而是, "ér shì", "(不是⋯⋯而是⋯⋯) not … but …"]
+      - [以, "yǐ", "(以⋯⋯为例 / 为主) taking … as (an example / the main part)"]
+      - [食堂, "shítáng", "canteen"]
+      - [房, "fáng", "(商品房) commercial housing; (租房) to rent a flat"]
+      - [小区, "xiǎoqū", "residential compound"]
+      - [刘, "Liú", "(刘静) Liu Jing, a name"]
+      - [基于, "jīyú", "based on"]
+      - [改革开放, "gǎigé kāifàng", "reform and opening up (from 1978)"]
+      - [大批, "dàpī", "large numbers of"]
+      - [至, "zhì", "to (2024年至2025年: 2024 to 2025)"]
+      - [深度, "shēndù", "in-depth"]
+      - [及其, "jí qí", "and its"]
+      - [是否, "shìfǒu", "whether"]
+      - [单方面, "dānfāngmiàn", "one-sided(ly)"]
+      - [接纳, "jiēnà", "to accept, to take in"]
+      - [自, "zì", "since, from"]
+      - [历史, "lìshǐ", "history"]
+      - [根据, "gēnjù", "according to"]
+      - [务, "wù", "(务工人员) migrant workers"]
+      - [保障, "bǎozhàng", "(社会保障) social security"]
+      - [能否, "néngfǒu", "whether … can"]
+      - [后者, "hòuzhě", "the latter"]
+      - [遇到, "yùdào", "to meet with, to run into"]
+      - [求助, "qiúzhù", "to ask for help"]
+      - [大多, "dàduō", "mostly"]
+      - [之中, "zhī zhōng", "in, among"]
+      - [例, "lì", "example (为例: as cases)"]
+      - [试图, "shìtú", "to try to"]
+      - [何, "hé", "what (有何不同: how … differ)"]
+      - [回顾, "huígù", "to review, to look back on"]
+      - [多年, "duō nián", "many years"]
+      - [芝, "zhī", "(芝加哥学派) the Chicago School (of sociology)"]
+      - [哥, "gē", "(芝加哥) Chicago"]
+      - [帕, "pà", "(帕克) Park; (帕特南) Putnam"]
+      - [特, "tè", "(帕特南) Putnam"]
+      - [接触, "jiēchù", "contact"]
+      - [同, "tóng", "(同化) assimilation"]
+      - [放弃, "fàngqì", "to give up"]
+      - [原有, "yuányǒu", "original, existing"]
+      - [单, "dān", "(单向) one-way"]
+      - [起步, "qǐbù", "to start"]
+      - [于, "yú", "in, at (起步于: began in)"]
+      - [农民工, "nóngmíngōng", "migrant worker (from the countryside)"]
+      - [障碍, "zhàng'ài", "obstacle, barrier"]
+      - [转向, "zhuǎnxiàng", "to turn to"]
+      - [杨, "Yáng", "(杨帆) Yang Fan, a name"]
+      - [帆, "Fān", "(杨帆) Yang Fan, a name"]
+      - [之间, "zhījiān", "between"]
+      - [顺序, "shùnxù", "order, sequence"]
+      - [依次, "yīcì", "in order, one after another"]
+      - [另, "lìng", "another"]
+      - [社团, "shètuán", "association, club"]
+      - [一概, "yīgài", "(这一概念) 这一 + 概念 (this concept)"]
+      - [用于, "yòngyú", "to use for"]
+      - [感, "gǎn", "(认同感) sense of identification"]
+      - [高低, "gāodī", "high or low, level"]
+      - [至于, "zhìyú", "as for"]
+      - [孝, "xiào", "(费孝通) Fei Xiaotong (1910–2005), sociologist"]
+      - [曾, "céng", "once, formerly"]
+      - [序, "xù", "(差序格局) \"differential mode of association\": relationships in widening circles"]
+      - [格局, "géjú", "pattern, structure"]
+      - [际, "jì", "(人际关系) interpersonal relationships"]
+      - [据此, "jùcǐ", "on this basis"]
+      - [亲戚, "qīnqi", "relatives"]
+      - [老乡, "lǎoxiāng", "person from one's home town"]
+      - [忽视, "hūshì", "to overlook, to neglect"]
+      - [陈, "Chén", "(陈立新) Chen Lixin, a name"]
+      - [立, "lì", "(陈立新) Chen Lixin, a name"]
+      - [导论, "dǎolùn", "introduction (to a subject)"]
+      - [出版社, "chūbǎnshè", "publisher"]
+      - [何晓, "Hé Xiǎo", "(何晓红) He Xiaohong, a name"]
+      - [论, "lùn", "(再论) a further discussion of"]
+      - [孙丽, "Sūn Lì", "Sun Li, a name"]
+      - [知, "zhī", "(新知) new knowledge (三联书店: a publisher)"]
+      - [联, "lián", "(三联书店) Sanlian, a publisher"]
+      - [赵明, "Zhào Míng", "Zhao Ming, a name"]
+    exercises:
+      - id: r1-q1
+        type: matching
+        prompt: {en: "The abstract: match each part with its content."}
+        pairs:
+          - ["data", "a questionnaire (426) and 38 in-depth interviews"]
+          - ["finding 1", "belonging is linked most clearly to taking part in activities"]
+          - ["finding 2", "everyday settings give old and new residents chances to meet"]
+          - ["finding 3", "integration follows different paths in different neighbourhoods"]
+          - ["conclusion", "integration is a two-way process"]
+      - id: r1-q2
+        type: multiple_choice
+        prompt: {en: "Introduction, paragraph 2: what gap in research does the author identify?"}
+        options: ["Little attention has been paid to new residents' neighbourhood life and sense of belonging.", "Little is known about new residents' jobs and incomes.", "No one has studied migration in China before."]
+        answer: 0
+        explanation: {en: "「学界对前几类问题讨论较多，而对后者，即新市民的社区生活和归属感，关注相对较少」: 「而」 sets the well-studied questions against the neglected one."}
+      - id: r1-q3
+        type: matching
+        prompt: {en: "Literature review: match each scholar with the idea the article reports."}
+        pairs:
+          - [帕克, "four stages ending in assimilation"]
+          - [杨帆, "four dimensions, with economic integration first"]
+          - [帕特南, "social capital"]
+          - [费孝通, "差序格局: relationships in widening circles"]
+        checked: [帕克, 帕特南, 杨帆, 费孝通, 差序格局]
+      - id: r1-q4
+        type: multiple_choice
+        prompt: {en: "「这种看法不无道理，但它在一定程度上忽视了城市社区本身的变化」 What is the author's attitude to the view that new residents rely on networks of relatives and people from home?"}
+        options: ["It has some truth, but it overlooks changes in city neighbourhoods.", "It is completely wrong.", "It is the main finding of this article."]
+        answer: 0
+      - id: r1-q5
+        type: true_false
+        statement: {en: "The author read Park's work directly."}
+        answer: false
+        explanation: {en: "Note ① says 「转引自」: the author quotes Park from Chen Lixin's textbook, not from Park's own work."}
+      - id: r1-q6
+        type: multiple_choice
+        prompt: {en: "Note ② says 「同上，第90—92页」. Which work does it refer to?"}
+        options: ["陈立新《城市社会学导论》", "杨帆《新市民城市融入的四个维度》", "a work by Park"]
+        answer: 0
+        checked: [陈立新, 导论, 杨帆]
+      - id: r1-q7
+        type: multiple_choice
+        prompt: {en: "According to the literature review, what do the questionnaire studies of social capital leave unexplained?"}
+        options: ["how and where contact between new and local residents happens", "whether contact and identification are related", "how many new residents there are"]
+        answer: 0
+      - id: r1-q8
+        type: select_word
+        prompt: {en: "In this sentence, who says that the four dimensions affect each other? Select the subject of 指出."}
+        tokens: [这一观点, 在学界, 影响较大，, 但, 也有学者, 指出，, 四个维度, 并不是, 依次发展的]
+        answer: 4
+        checked: [观点, 学界, 学者, 维度, 依次]
+
+  - id: r2
+    kind: article
+    genre: "A journal article (2): research design and findings"
+    title: {zh: 新市民的社区融入与归属感（二）, en: "New urban residents, integration and belonging (2)"}
+    source: "Written for the course in the style of a Chinese social-science journal. The neighbourhoods, the data and the interviewees are fictional."
+    before: |
+      Sections 3 (研究设计, research design) and 4 (研究发现, findings). As you read the design, note the
+      two neighbourhoods and how they differ, and what data were collected. In the findings, separate
+      what comes from the **questionnaire** (figures, Table 1) from what comes from the **interviews**
+      (quotations). Which kind of evidence supports which finding?
+    lines:
+      - {zh: 三、研究设计, heading: true}
+      - {zh: （一）研究地点, heading: true}
+      - zh: 本研究选择了临江市的两个社区：桥西社区和景苑社区。桥西社区位于运河边的老城区，以20世纪80年代建成的老旧小区为主，房租相对较低，外来人口约占常住人口的45%。近年来，社区开办了“邻里食堂”，并组织了多支志愿者队伍。景苑社区位于城市东部的新区，是2015年以来建成的商品房小区，居民大多是近十年来到临江工作的人，其中不少人已经在这里买了房。两个社区的情形很不相同，便于比较。
+      - {zh: （二）资料收集, heading: true}
+      - zh: 本研究采用定量与定性相结合的方法。2024年10月至2025年6月，笔者和两名研究生在两个社区开展田野调查。首先，在两个社区随机发放问卷500份，收回有效问卷426份（桥西社区218份，景苑社区208份），其中新市民255人，本地居民171人。问卷包括居住时间、住房情况、参加社区活动的频率、与邻里交往的情况以及归属感等内容。归属感用五个问题测量，如“我觉得自己是这个社区的一员”“如果搬走，我会舍不得这里”，每题1—5分。
+      - zh: 其次，笔者对38位受访者进行了半结构式访谈，其中新市民26人，本地居民8人，社区工作人员4人。每次访谈一到两个小时。此外，笔者还参加了社区的议事会、志愿活动和邻里节，并做了观察记录。为保护受访者，文中所有人名均为化名。
+      - {zh: 四、研究发现, heading: true}
+      - {zh: （一）归属感的影响因素, heading: true}
+      - zh: 从问卷结果来看，新市民的归属感平均为3.21分，低于本地居民的3.86分。表1显示，居住时间越长，归属感越高；拥有住房的新市民，归属感也高于租房的新市民。不过，归属感与参加社区活动的程度之间的关联更为明显：经常参加社区活动的新市民，归属感平均为3.85分，与本地居民相差不大；而从不参加的，只有2.64分。
+      - figure:
+          type: table
+          title: 表1　新市民的归属感得分
+          columns: [分组, 人数, 平均分]
+          rows:
+            - [居住不满3年, 98, 2.87]
+            - [居住3—10年, 105, 3.25]
+            - [居住10年以上, 52, 3.78]
+            - [租房, 147, 3.02]
+            - [拥有住房, 108, 3.47]
+            - [经常参加社区活动, 61, 3.85]
+            - [偶尔参加社区活动, 112, 3.27]
+            - [从不参加社区活动, 82, 2.64]
+          note: 得分为1—5分，分数越高，表示归属感越强。
+      - zh: 需要指出的是，这里只是相关关系：可能是参加活动提高了归属感，也可能是归属感本来较强的人更愿意参加活动。访谈资料在一定程度上支持前一种解释，下文将进一步说明。
+      - {zh: （二）日常互动的场景, heading: true}
+      - zh: 访谈资料显示，新老居民的互动主要发生在三类场景中。
+      - zh: 第一是子女上学。来自安徽的张女士说：“刚来的时候一个人都不认识。孩子上了小学以后，我在家长群里认识了好几个本地妈妈，现在周末常常一起带孩子出去玩。”对很多新市民来说，孩子是他们与本地居民交往的“桥”。
+      - zh: 第二是社区食堂。桥西社区的邻里食堂每天中午为老人提供午饭，后来也向附近的上班族开放。一位外卖员说：“在这里吃饭，跟老人们聊聊天，觉得这个地方跟自己有关系了。”一位本地老人则说：“以前觉得外地人都是来来去去的，现在天天见面，就熟了。”
+      - zh: 第三是志愿服务。两个社区都有新市民成为志愿者。在景苑社区，来自河南的程序员小李组织了“周末修理队”，帮邻居修电脑和小家电。他说：“以前觉得自己只是在这里住，现在觉得是在这里生活。”在访谈中，有11位新市民表示，参加志愿服务以后，自己对社区的看法发生了变化。
+      - {zh: （三）两类社区的不同路径, heading: true}
+      - zh: 两个社区的融入路径并不相同。在桥西社区，本地居民多为老年人，邻里关系较为紧密，新市民主要通过食堂和志愿服务等由社区组织的活动，逐渐进入原有的邻里网络。在景苑社区，几乎所有居民都是“新人”，不存在一个原有的“本地”群体；居民主要通过业主微信群和兴趣小组相互认识，归属感更多来自共同解决小区问题的经历，如2024年夏天小区居民一起推动解决了停车难的问题。可以说，前者是“进入”一个已有的社区，后者则是“共同建立”一个新的社区。
+      - {zh: （四）互动中的障碍, heading: true}
+      - zh: 当然，新老居民的互动并不是没有障碍的。在访谈中，一些新市民提到，自己工作时间长、经常加班，很难参加社区活动；也有人表示，社区活动大多安排在工作日的白天，主要面向老人和孩子，“想参加也没有时间”。此外，语言也是一个因素：桥西社区的不少老人习惯说临江话，一些新市民刚来时“听不懂，也不好意思插话”。一位社区工作人员承认，以前社区工作主要围绕户籍居民展开，对新市民的需要了解不多，近两年才开始在晚上和周末组织活动。从这些情形来看，参与的机会在不同群体之间并不平均，这在一定程度上也说明了为什么有约三分之一的新市民从不参加社区活动。
+    glosses:
+      - [研究, "yánjiū", "research; to study"]
+      - [提供, "tígōng", "to provide"]
+      - [包括, "bāokuò", "to include"]
+      - [近年来, "jìnnián lái", "in recent years"]
+      - [以, "yǐ", "(以⋯⋯为例 / 为主) taking … as (an example / the main part)"]
+      - [食堂, "shítáng", "canteen"]
+      - [房, "fáng", "(商品房) commercial housing; (租房) to rent a flat"]
+      - [小区, "xiǎoqū", "residential compound"]
+      - [选择, "xuǎnzé", "to choose"]
+      - [景, "jǐng", "(景苑社区) Jingyuan, a neighbourhood"]
+      - [苑, "yuàn", "(景苑社区) Jingyuan, a neighbourhood"]
+      - [为主, "wéizhǔ", "mainly (以⋯⋯为主: consisting mainly of)"]
+      - [开办, "kāibàn", "to open, to set up"]
+      - [组织, "zǔzhī", "to organise; organisation"]
+      - [队伍, "duìwu", "team, group"]
+      - [大多, "dàduō", "mostly"]
+      - [便于, "biànyú", "easy to, convenient for"]
+      - [相, "xiāng", "(相结合) to combine"]
+      - [至, "zhì", "to (2024年10月至2025年6月)"]
+      - [随机, "suíjī", "random(ly)"]
+      - [发放, "fāfàng", "to give out"]
+      - [收回, "shōuhuí", "to get back"]
+      - [频率, "pínlǜ", "frequency"]
+      - [如, "rú", "such as"]
+      - [舍不得, "shěbude", "to be sorry to leave"]
+      - [式, "shì", "(半结构式访谈) semi-structured interview"]
+      - [议, "yì", "(议事会) residents' council"]
+      - [文, "wén", "(文中) in the article"]
+      - [之间, "zhījiān", "between"]
+      - [相差, "xiāngchà", "to differ"]
+      - [从不, "cóngbù", "never"]
+      - [偶尔, "ǒu'ěr", "occasionally"]
+      - [解释, "jiěshì", "explanation"]
+      - [安, "ān", "(安徽) Anhui, a province"]
+      - [徽, "huī", "(安徽) Anhui, a province"]
+      - [女士, "nǚshì", "Ms"]
+      - [玩, "wán", "to play, to have fun"]
+      - [附近, "fùjìn", "nearby"]
+      - [族, "zú", "(上班族) office workers, commuters"]
+      - [聊, "liáo", "to chat"]
+      - [李, "Lǐ", "(小李) Xiao Li, a name"]
+      - [修理, "xiūlǐ", "to repair"]
+      - [邻居, "línjū", "neighbour"]
+      - [家电, "jiādiàn", "household appliance"]
+      - [紧密, "jǐnmì", "close"]
+      - [原有, "yuányǒu", "existing"]
+      - [几乎, "jīhū", "almost"]
+      - [新人, "xīnrén", "newcomer"]
+      - [业, "yè", "(业主) owner (of a flat)"]
+      - [主, "zhǔ", "(业主) owner (of a flat)"]
+      - [微信, "Wēixìn", "WeChat"]
+      - [兴趣, "xìngqù", "interest (兴趣小组: hobby group)"]
+      - [前者, "qiánzhě", "the former"]
+      - [后者, "hòuzhě", "the latter"]
+      - [障碍, "zhàng'ài", "obstacle"]
+      - [工作日, "gōngzuòrì", "working day"]
+      - [面向, "miànxiàng", "aimed at"]
+      - [插, "chā", "(插话) to cut in (on a conversation)"]
+      - [围绕, "wéirào", "around, centred on"]
+      - [了解, "liǎojiě", "to understand, to know"]
+      - [不平, "bù píng", "(不平均) unequal"]
+      - [之一, "zhī yī", "(三分之一) one third"]
+    exercises:
+      - id: r2-q1
+        type: matching
+        prompt: {en: "Match each neighbourhood with its description."}
+        pairs:
+          - ["old compounds by the canal, low rents", 桥西社区]
+          - ["commodity housing built since 2015", 景苑社区]
+        checked: [桥西, 景苑]
+      - id: r2-q2
+        type: multiple_choice
+        prompt: {en: "How many of the questionnaire respondents were new urban residents?"}
+        options: ["255", "426", "26"]
+        answer: 0
+      - id: r2-q3
+        type: multiple_choice
+        prompt: {en: "Table 1: which group of new residents has the lowest sense of belonging?"}
+        options: ["those who never take part in neighbourhood activities", "those who have lived there for less than three years", "those who rent"]
+        answer: 0
+      - id: r2-q4
+        type: true_false
+        statement: {en: "New residents who often take part in activities feel almost as much at home as local residents."}
+        answer: true
+        explanation: {en: "3.85 points, 「与本地居民相差不大」: local residents average 3.86."}
+      - id: r2-q5
+        type: multiple_choice
+        prompt: {en: "「需要指出的是，这里只是相关关系」 Why does the author add this sentence?"}
+        options: ["The questionnaire cannot show whether activities raise belonging or people who already belong take part more.", "The questionnaire results are wrong.", "Only a few people answered the questionnaire."]
+        answer: 0
+      - id: r2-q6
+        type: matching
+        prompt: {en: "Match each setting with the person quoted about it."}
+        pairs:
+          - ["children's school", "Ms Zhang from Anhui"]
+          - ["the canteen", "a delivery rider"]
+          - ["volunteering", "Xiao Li, a programmer from Henan"]
+        checked: [张, 安徽, 李, 河南]
+      - id: r2-q7
+        type: multiple_choice
+        prompt: {en: "In Jingyuan, where nearly everyone is new, where does residents' sense of belonging mainly come from?"}
+        options: ["solving problems in the compound together", "the canteen for older people", "joining an existing network of local neighbours"]
+        answer: 0
+      - id: r2-q8
+        type: true_false
+        statement: {en: "The real names of the interviewees are given in the article."}
+        answer: false
+        explanation: {en: "「文中所有人名均为化名」: all names in the article are pseudonyms."}
+      - id: r2-q9
+        type: multiple_choice
+        prompt: {en: "Section 4.4: which of these is NOT given as an obstacle to taking part?"}
+        options: ["high rents", "long working hours", "activities held on weekday daytimes", "the local dialect"]
+        answer: 0
+
+  - id: r3
+    kind: article
+    genre: "A journal article (3): discussion, conclusion, notes and references"
+    title: {zh: 新市民的社区融入与归属感（三）, en: "New urban residents, integration and belonging (3)"}
+    source: "Written for the course in the style of a Chinese social-science journal. All Chinese works in the reference list except 费孝通《乡土中国》 are fictional."
+    before: |
+      Section 5 (讨论, discussion), Section 6 (结语, conclusion), the notes for this part and the reference
+      list. In the discussion, the author puts the findings back into the debates of the literature review.
+      As you read, look for three things: where the findings **support** earlier work, where they
+      **challenge** it, and what the author admits the study **cannot** show (局限).
+    lines:
+      - {zh: 五、讨论, heading: true}
+      - zh: 本文的发现在一定程度上支持了社会资本理论：与邻里的互动越多，新市民的归属感越强。但与以往的研究不同，本文发现，互动并不是自然发生的，而是需要一定的场景和组织。在桥西社区，食堂和志愿服务为新老居民提供了见面的理由；在景苑社区，共同的生活问题则把原本互不认识的居民联系在一起。
+      - zh: 本文的发现也对“四个维度”的观点提出了一定的挑战。⑨ 一般认为，经济融入是心理融入的前提。然而，从访谈资料来看，一些收入不高、仍在租房的新市民，同样表现出较强的归属感；而一些已经买房的居民，却表示自己“只是在这里睡觉”。这说明，心理上的融入并不完全依赖经济条件，日常的互动和参与同样十分重要。当然，这一点还需要更多数据的检验。
+      - zh: 有学者认为，新市民依然依赖老乡网络，难以摆脱“熟人圈子”。⑩ 本研究的受访者中，确实有一部分人的交往主要限于老乡和同事。但值得注意的是，老乡网络和社区网络并不一定相互排斥：不少受访者在保持老乡关系的同时，也与邻居建立了新的联系。显然，新市民的社会关系正处于变动之中，用“乡土”或“城市”某一种模式来概括，都不够准确。
+      - zh: 从实践的角度来看，本文的发现对社区工作也有一定的意义。近年来，各地普遍开展了“新市民服务”，但不少服务仍以办理证件、介绍工作为主，把新市民看作需要帮助的对象。本研究的受访者则更看重自己能否“被当作邻居”。小李说：“我们不只是需要服务，也可以为社区做事。”这提醒我们，新市民不仅是社区服务的对象，也可以是社区建设的参与者。如何把新市民的意愿和能力转化为社区的力量，是社区工作面临的新课题。
+      - zh: 本研究也存在一定的局限。第一，研究只涉及临江市的两个社区，其结论能否推广到其他城市，有待进一步研究。第二，问卷调查只进行了一次，只能说明相关关系，无法确定因果关系。第三，愿意接受访谈的新市民多数参加过社区活动，访谈资料可能在一定程度上高估了社区活动的作用。第四，本研究主要从新市民的角度出发，对本地居民的看法关注不够，而融入既然是双向的过程，本地居民的态度同样值得研究。
+      - {zh: 六、结语, heading: true}
+      - zh: 城市化不仅是人口从农村进入城市的过程，也是新老居民在同一个空间里学习共同生活的过程。本文认为，新市民的社区融入不是单方面的“适应”，而是双向的互动；归属感不是住够了年头就会自然产生的，而是在一次次具体的交往和参与中逐渐形成的。对于社区工作而言，与其把新市民看作需要“管理”的对象，不如为新老居民创造更多相互认识的机会。未来的研究可以跟踪同一批新市民，观察他们的归属感如何随时间演变；也可以比较不同城市、不同阶层的新市民，考察融入路径的差异。
+      - zh: 作者简介：刘静，临江大学社会学系副教授，主要研究方向为城市社会学、社区研究。
+      - {zh: 注释, heading: true}
+      - zh: ⑨　杨帆：前引文。
+      - zh: ⑩　赵明：前引文。
+      - {zh: 参考文献, heading: true}
+      - zh: ［1］陈立新．城市社会学导论［M］．临江：临江大学出版社，2021．
+      - zh: ［2］费孝通．乡土中国［M］．北京：生活·读书·新知三联书店，1985．
+      - zh: ［3］何晓红．再论城市融入的维度及其关系［J］．临江城市研究，2019（2）：15-24．
+      - zh: ［4］孙丽．社会资本与新市民的城市认同［J］．临江行政学院学报，2021（3）：40-48．
+      - zh: ［5］杨帆．新市民城市融入的四个维度［J］．临江社会科学，2015（4）：66-73．
+      - zh: ［6］赵明．“老乡”网络与外来人口的城市生活［J］．临江社会科学，2018（6）：88-95．
+      - zh: ［7］PUTNAM R D．Bowling alone：the collapse and revival of American community［M］．New York：Simon & Schuster，2000．
+    glosses:
+      - [研究, "yánjiū", "research; to study"]
+      - [提供, "tígōng", "to provide"]
+      - [近年来, "jìnnián lái", "in recent years"]
+      - [而是, "ér shì", "(不是⋯⋯而是⋯⋯) not … but …"]
+      - [以, "yǐ", "(以⋯⋯为例 / 为主) taking … as (an example / the main part)"]
+      - [食堂, "shítáng", "canteen"]
+      - [房, "fáng", "(商品房) commercial housing; (租房) to rent a flat"]
+      - [刘, "Liú", "(刘静) Liu Jing, a name"]
+      - [以往, "yǐwǎng", "previous, earlier"]
+      - [组织, "zǔzhī", "organisation"]
+      - [景, "jǐng", "(景苑社区) Jingyuan, a neighbourhood"]
+      - [苑, "yuàn", "(景苑社区) Jingyuan, a neighbourhood"]
+      - [原本, "yuánběn", "originally"]
+      - [互, "hù", "(互不认识) not knowing each other"]
+      - [却, "què", "but, yet"]
+      - [老乡, "lǎoxiāng", "person from one's home town"]
+      - [圈子, "quānzi", "circle (熟人圈子: circle of acquaintances)"]
+      - [限于, "xiànyú", "to be limited to"]
+      - [排斥, "páichì", "to exclude"]
+      - [邻居, "línjū", "neighbour"]
+      - [之中, "zhī zhōng", "in, amid"]
+      - [为主, "wéizhǔ", "mainly"]
+      - [看作, "kànzuò", "to regard as"]
+      - [看重, "kànzhòng", "to value"]
+      - [能否, "néngfǒu", "whether … can"]
+      - [当作, "dàngzuò", "to treat as"]
+      - [李, "Lǐ", "(小李) Xiao Li, a name"]
+      - [提醒, "tíxǐng", "to remind"]
+      - [其, "qí", "its"]
+      - [无法, "wúfǎ", "cannot"]
+      - [因, "yīn", "(因果关系) cause and effect"]
+      - [果, "guǒ", "(因果关系) cause and effect"]
+      - [估, "gū", "(高估) to overestimate"]
+      - [既然, "jìrán", "since, given that"]
+      - [双向, "shuāngxiàng", "two-way"]
+      - [同一, "tóngyī", "the same"]
+      - [空间, "kōngjiān", "space"]
+      - [单方面, "dānfāngmiàn", "one-sided"]
+      - [对于, "duìyú", "for, as for"]
+      - [言, "yán", "(而言) as far as … is concerned"]
+      - [未来, "wèilái", "future"]
+      - [跟踪, "gēnzōng", "to follow (over time)"]
+      - [批, "pī", "batch, group (同一批: the same group)"]
+      - [简介, "jiǎnjiè", "brief introduction"]
+      - [副, "fù", "(副教授) associate professor"]
+      - [杨, "Yáng", "(杨帆) Yang Fan, a name"]
+      - [帆, "Fān", "(杨帆) Yang Fan, a name"]
+      - [赵明, "Zhào Míng", "Zhao Ming, a name"]
+      - [陈, "Chén", "(陈立新) Chen Lixin, a name"]
+      - [立, "lì", "(陈立新) Chen Lixin, a name"]
+      - [导论, "dǎolùn", "introduction (to a subject)"]
+      - [出版社, "chūbǎnshè", "publisher"]
+      - [孝, "xiào", "(费孝通) Fei Xiaotong, sociologist"]
+      - [知, "zhī", "(新知) new knowledge (三联书店: a publisher)"]
+      - [联, "lián", "(三联书店) Sanlian, a publisher"]
+      - [何晓, "Hé Xiǎo", "(何晓红) He Xiaohong, a name"]
+      - [论, "lùn", "(再论) a further discussion of"]
+      - [及其, "jí qí", "and its"]
+      - [孙丽, "Sūn Lì", "Sun Li, a name"]
+    exercises:
+      - id: r3-q1
+        type: matching
+        prompt: {en: "Discussion: how does each finding relate to earlier work?"}
+        pairs:
+          - ["social capital theory", "supported, with a new point: contact needs settings and organisation"]
+          - ["the four dimensions (economic integration first)", "challenged: some low-income renters feel they belong"]
+          - ["the view that new residents rely on networks from home", "partly accepted: the two kinds of network can coexist"]
+      - id: r3-q2
+        type: multiple_choice
+        prompt: {en: "What evidence does the author give against the idea that economic integration must come first?"}
+        options: ["interviews: some renters on low incomes feel they belong, while some owners say they only sleep there", "Table 1: owners have a higher score than renters", "national census figures"]
+        answer: 0
+      - id: r3-q3
+        type: multiple_choice
+        prompt: {en: "「当然，这一点还需要更多数据的检验」 How strongly is this claim made?"}
+        options: ["cautiously: the author says it still needs to be tested", "very strongly: the author says it is proven", "not at all: the author rejects it"]
+        answer: 0
+      - id: r3-q4
+        type: matching
+        prompt: {en: "Match the limitations with what they mean for the findings."}
+        pairs:
+          - ["only two neighbourhoods in one city", "the results may not apply elsewhere"]
+          - ["a survey at one point in time", "it shows correlation, not cause"]
+          - ["interviewees mostly took part in activities", "the role of activities may be overestimated"]
+          - ["the focus on new residents", "local residents' views are under-studied"]
+      - id: r3-q5
+        type: multiple_choice
+        prompt: {en: "Conclusion: what does the author recommend for neighbourhood work?"}
+        options: ["create more chances for old and new residents to get to know each other", "manage new residents more closely", "help new residents buy homes"]
+        answer: 0
+        explanation: {en: "「与其⋯⋯不如⋯⋯」: rather than treating new residents as people to be managed, create more chances for them to meet."}
+      - id: r3-q6
+        type: multiple_choice
+        prompt: {en: "Note ⑨ says 「杨帆：前引文」. What does 前引文 tell you?"}
+        options: ["The work was cited in full in an earlier note (note ③).", "This is the previous page of the same work.", "Yang Fan's work has not been published."]
+        answer: 0
+        checked: [杨帆, 前引文]
+      - id: r3-q7
+        type: matching
+        prompt: {en: "In the reference list, what do the labels mean?"}
+        pairs:
+          - ["［M］", "a book (monograph)"]
+          - ["［J］", "a journal article"]
+          - ["2019（2）：15-24", "year, issue, pages"]
+      - id: r3-q8
+        type: sentence_order
+        prompt: {en: "Put the sections of the article in order."}
+        sentences: [引言, 文献回顾, 研究设计, 研究发现, 讨论, 结语]
+        checked: [回顾, 设计]
