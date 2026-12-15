@@ -61,7 +61,7 @@ def client():
 def identity_from_claims(claims, tenant):
     """The person's identity from the ID token's claims, or SSOError. The claims have been signed by
     Microsoft and checked by Authlib (signature, audience, expiry, nonce); the tenant and issuer are checked here."""
-    if tenant and (claims.get("tid") != tenant or claims.get("iss") != f"https://login.microsoftonline.com/{tenant}/v2.0"):
+    if not tenant or claims.get("tid") != tenant or claims.get("iss") != f"https://login.microsoftonline.com/{tenant}/v2.0":
         raise SSOError("That Microsoft account is not in the University of Cambridge directory.")
     email = (claims.get("email") or claims.get("preferred_username") or claims.get("upn") or "").strip().lower()
     if "@" not in email:

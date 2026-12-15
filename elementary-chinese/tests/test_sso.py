@@ -197,3 +197,10 @@ def test_allow_commands(app):
     assert "abc123\tDr A" in runner.invoke(args=["allow", "list"]).output
     assert "Removed" in runner.invoke(args=["allow", "remove", "abc123"]).output
     assert runner.invoke(args=["allow", "remove", "abc123"]).exit_code != 0
+
+
+def test_an_empty_tenant_setting_refuses_everyone():
+    """No configured tenant must never mean "any tenant"."""
+    with pytest.raises(sso.SSOError):
+        sso.identity_from_claims({"tid": TENANT, "iss": f"https://login.microsoftonline.com/{TENANT}/v2.0",
+                                  "oid": "x", "email": "a@cam.ac.uk"}, "")

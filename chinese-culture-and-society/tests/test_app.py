@@ -55,6 +55,25 @@ def test_login_ignores_offsite_next(client):
     assert r.headers["Location"].endswith("/dashboard")
 
 
+@pytest.mark.parametrize("target", ["//evil.example", "///evil.example", "/\\evil.example", "/\\/evil.example",
+                                    "\\\\evil.example", "/\t/evil.example", "/\n/evil.example",
+                                    "/ /evil.example", "http:evil.example", "javascript:alert(1)"])
+def test_login_refuses_every_offsite_next_trick(client, target):
+    register(client)
+    client.post("/logout")
+    r = client.post("/login", query_string={"next": target}, data={"email": "alex@example.org",
+                                                                      "password": "correct horse battery"})
+    assert r.headers["Location"].endswith("/dashboard")
+
+
+def test_login_follows_an_onsite_next(client):
+    register(client)
+    client.post("/logout")
+    r = client.post("/login?next=/dashboard%3Fx=1", data={"email": "alex@example.org",
+                                                          "password": "correct horse battery"})
+    assert r.headers["Location"].endswith("/dashboard?x=1")
+
+
 # --- Pages -----------------------------------------------------------------------------------
 
 def test_dashboard_lists_units(signed_in):

@@ -12,10 +12,17 @@ from .providers import current_provider
 EMAIL = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 
 
+UNSAFE_NEXT = re.compile(r"[\\\x00-\x20\x7f]")   # backslash, spaces and control characters
+
+
 def safe_next(target):
-    """Only follow ?next= links that stay on this site."""
-    if target and not urlsplit(target).netloc and target.startswith("/"):
-        return target
+    """Only follow ?next= links that stay on this site: a single-slash path. Browsers read "//host",
+    "///host" and "/\\host" as another site, and ignore tabs and newlines inside a URL, so all of those
+    are refused along with anything that has a scheme or host."""
+    if target and target.startswith("/") and not target.startswith("//") and not UNSAFE_NEXT.search(target):
+        parts = urlsplit(target)
+        if not parts.scheme and not parts.netloc:
+            return target
     return url_for("main.dashboard")
 
 
