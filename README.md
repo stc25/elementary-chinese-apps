@@ -1,6 +1,6 @@
-# Language Centre Chinese course apps
+# Language Centre Elementary Chinese course apps
 
-Three web courses in Mandarin Chinese for Cambridge staff and students, from the Language Centre, University
+Three web courses in Mandarin Chinese for Cambridge staff and students at elementary level and just beyond, from the Language Centre, University
 of Cambridge. Each is a separate Flask app with its own content, database, accounts and cookies, deployed as a
 Docker container behind a Caddy reverse proxy.
 
