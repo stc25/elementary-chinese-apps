@@ -129,7 +129,7 @@ gunicorn's `--timeout` is 180.
 
 Production uses `AUTH_PROVIDER=entra` (set in `docker-compose.yml`): **Microsoft Entra ID, OpenID Connect**
 against the University tenant, through Authlib (`app/auth/sso.py`). It is not Raven or SAML. Learners click
-"Sign in with your University account", authenticate at Microsoft (password and MFA are Microsoft's business,
+"Sign in with your University of Cambridge account", authenticate at Microsoft (password and MFA are Microsoft's business,
 the apps never see them) and return to `/auth/sso/complete/azuread-tenant-oauth2/`. Password login and `/register` are off; the dev stack keeps `AUTH_PROVIDER=local`.
 
 **Who may sign in.** Any account in the Cambridge tenant. The app checks the ID token's signature, audience,

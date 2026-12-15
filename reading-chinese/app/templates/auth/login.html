@@ -13,7 +13,7 @@
   <div class="login-action">
   {% if provider.sso %}
   {% if provider.configured() %}
-  <p><a class="button button--large" href="{{ url_for('auth.sso_begin', next=request.args.get('next')) }}"><img class="button__icon" src="{{ url_for('static', filename='img/microsoft-logo.png') }}" alt="" width="28" height="28">Sign in with your University account</a></p>
+  <p><a class="button button--large" href="{{ url_for('auth.sso_begin', next=request.args.get('next')) }}"><img class="button__icon" src="{{ url_for('static', filename='img/microsoft-logo.png') }}" alt="" width="28" height="28"><span>Sign in with your University of Cambridge account</span></a></p>
   {% else %}
   <p class="flash flash--error" role="alert">University sign-in is not set up yet. Please try again later.</p>
   {% endif %}
