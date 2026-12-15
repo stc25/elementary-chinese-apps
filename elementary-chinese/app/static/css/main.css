@@ -112,6 +112,7 @@ html { scroll-padding-top: 6rem; }
   color: #fff; background: var(--link); border: 0; border-radius: var(--radius); text-decoration: none;
 }
 .button:hover { background: var(--link-hover); color: #fff; }
+.button__icon { display: inline-block; vertical-align: -0.3em; margin-right: 0.6rem; padding: 3px; box-sizing: content-box; background: #fff; border-radius: 3px; }
 
 .tag { font-size: 0.8rem; color: var(--ink-soft); background: #eef1f0; padding: 0.1rem 0.5rem; border-radius: 999px; }
 
