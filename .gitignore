@@ -33,5 +33,5 @@ branding/hero-originals/
 images_prompts/
 ZH_reader/
 
-# The Academic Reading server handover: a different project, and it names internal server addresses
-/README.md
+# Local-only notes, such as the Academic Reading server handover (another project; names internal server addresses)
+*.local.md
