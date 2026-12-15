@@ -1,7 +1,7 @@
 """Sign in with a University of Cambridge account: Microsoft Entra ID, OpenID Connect (authorization code
 flow), through Authlib. Not Raven and not SAML. The browser goes to login.microsoftonline.com for the
 University tenant, the person signs in there (password and MFA are Microsoft's business, the app never
-sees them), and Microsoft sends them back to /auth/sso/complete with a signed ID token.
+sees them), and Microsoft sends them back to /auth/sso/complete/azuread-tenant-oauth2/ with a signed ID token.
 
 Who gets in: anyone who signs in to the Cambridge tenant. With SSO_REQUIRE_ALLOWLIST=true the email must
 also match an AllowedLogin entry (see models.AllowedLogin and `flask allow`). The allowlist is off by default.

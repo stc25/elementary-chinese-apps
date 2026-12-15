@@ -8,6 +8,8 @@ from app.extensions import db
 from app.models import AllowedLogin, User
 
 TENANT = sso.CAMBRIDGE_TENANT
+# The redirect URI registered in Entra: this path (with its trailing slash) under the app's public prefix.
+SSO_COMPLETE = "/auth/sso/complete/azuread-tenant-oauth2/"
 
 
 @pytest.fixture(autouse=True)
@@ -40,7 +42,7 @@ def complete(monkeypatch, client, token_claims, query=""):
         def authorize_access_token(self):
             return {"userinfo": token_claims}
     monkeypatch.setattr(sso, "client", lambda: Fake())
-    return client.get("/auth/sso/complete" + query)
+    return client.get(SSO_COMPLETE + query)
 
 
 def test_login_page_offers_microsoft_and_no_password_form(sso_client):
@@ -62,6 +64,18 @@ def test_begin_goes_to_the_cambridge_tenant(sso_client):
     assert r.status_code == 302
     assert loc.startswith(f"https://login.microsoftonline.com/{TENANT}/oauth2/v2.0/authorize?")
     assert "client_id=id" in loc and "state=" in loc and "nonce=" in loc and "redirect_uri=" in loc
+
+
+def test_begin_sends_the_registered_redirect_uri(sso_client):
+    """Microsoft compares the redirect URI to the registered one exactly: scheme, host, path, trailing slash."""
+    from urllib.parse import parse_qs, urlsplit
+    r = sso_client.get("/auth/sso/begin", base_url="https://lcapps.example.org")
+    sent = parse_qs(urlsplit(r.headers["Location"]).query)["redirect_uri"][0]
+    assert sent == "https://lcapps.example.org/auth/sso/complete/azuread-tenant-oauth2/"
+
+
+def test_the_old_unsuffixed_return_address_is_gone(sso_client):
+    assert sso_client.get("/auth/sso/complete").status_code == 404
 
 
 def test_first_sign_in_creates_an_account_and_signs_in(sso_client, monkeypatch):
@@ -120,12 +134,12 @@ def test_failures_between_us_and_microsoft_return_to_the_login_page(sso_client, 
         def authorize_access_token(self):
             raise error
     monkeypatch.setattr(sso, "client", lambda: Fake())
-    r = sso_client.get("/auth/sso/complete")
+    r = sso_client.get(SSO_COMPLETE)
     assert r.status_code == 302 and "/login" in r.headers["Location"] and User.query.count() == 0
 
 
 def test_microsoft_error_returns_to_the_login_page(sso_client):
-    r = sso_client.get("/auth/sso/complete?error=access_denied&error_description=no")
+    r = sso_client.get(SSO_COMPLETE + "?error=access_denied&error_description=no")
     assert r.status_code == 302 and "/login" in r.headers["Location"]
 
 

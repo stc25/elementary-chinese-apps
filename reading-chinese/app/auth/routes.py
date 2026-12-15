@@ -100,7 +100,13 @@ def sso_begin():
     return sso.client().authorize_redirect(url_for("auth.sso_complete", _external=True))
 
 
-@bp.route("/auth/sso/complete")
+# The redirect URI registered in Microsoft Entra ID (platform Web) for each app, one per registration:
+#   https://lcapps.langcen.cam.ac.uk/<this app's path>/auth/sso/complete/azuread-tenant-oauth2/
+# The trailing slash and the suffix are part of the registered string, and Microsoft compares it exactly.
+SSO_COMPLETE_PATH = "/auth/sso/complete/azuread-tenant-oauth2/"
+
+
+@bp.route(SSO_COMPLETE_PATH)
 def sso_complete():
     """Microsoft sends the person back here. The state, nonce, token and signature are checked by Authlib,
     the tenant and the optional allowlist by app/auth/sso.py."""

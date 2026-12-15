@@ -130,7 +130,7 @@ gunicorn's `--timeout` is 180.
 Production uses `AUTH_PROVIDER=entra` (set in `docker-compose.yml`): **Microsoft Entra ID, OpenID Connect**
 against the University tenant, through Authlib (`app/auth/sso.py`). It is not Raven or SAML. Learners click
 "Sign in with your University account", authenticate at Microsoft (password and MFA are Microsoft's business,
-the apps never see them) and return to `/auth/sso/complete`. Password login and `/register` are off; the dev stack keeps `AUTH_PROVIDER=local`.
+the apps never see them) and return to `/auth/sso/complete/azuread-tenant-oauth2/`. Password login and `/register` are off; the dev stack keeps `AUTH_PROVIDER=local`.
 
 **Who may sign in.** Any account in the Cambridge tenant. The app checks the ID token's signature, audience,
 expiry and nonce (Authlib) and that the issuer and `tid` are the University's. An optional **allowlist** is built
@@ -156,16 +156,16 @@ Each app needs its own **Web** registration in the University tenant, made by a 
 
 | App | Redirect URI (exact) |
 |---|---|
-| Elementary Chinese | `https://lcapps.langcen.cam.ac.uk/elementary-chinese/auth/sso/complete` |
-| Reading Chinese | `https://lcapps.langcen.cam.ac.uk/reading-chinese/auth/sso/complete` |
-| Chinese Culture and Society | `https://lcapps.langcen.cam.ac.uk/chinese-culture-and-society/auth/sso/complete` |
+| Elementary Chinese | `https://lcapps.langcen.cam.ac.uk/elementary-chinese/auth/sso/complete/azuread-tenant-oauth2/` |
+| Reading Chinese | `https://lcapps.langcen.cam.ac.uk/reading-chinese/auth/sso/complete/azuread-tenant-oauth2/` |
+| Chinese Culture and Society | `https://lcapps.langcen.cam.ac.uk/chinese-culture-and-society/auth/sso/complete/azuread-tenant-oauth2/` |
 
 - Delegated permissions `openid`, `profile`, `email` only; no admin consent beyond that should be needed.
 - Put each client id and secret in `deploy/.env` (`ELEMENTARY_AZURE_CLIENT_ID`, `..._AZURE_CLIENT_SECRET`, and so on),
   then `docker compose up -d`. Until they are set, `/login` shows "University sign-in is not set up yet" (HTTP 503).
 - **The client secret expires** (Entra caps its lifetime). When it lapses, sign-in fails with an error from
   Microsoft on return. Record the expiry date, create a new secret, update `.env`, and `docker compose up -d`.
-- The redirect URI must be `https` with the right host and prefix. The apps build it from `X-Forwarded-Proto`,
+- The redirect URI must be `https` with the right host and prefix, and end in `/auth/sso/complete/azuread-tenant-oauth2/` (trailing slash included; Microsoft compares it exactly). The apps build it from `X-Forwarded-Proto`,
   `-Host` and `-Prefix` (section 3), which Caddy sends; `AADSTS50011` means one of these differs from the registration.
 
 ### Implementation notes
@@ -183,7 +183,7 @@ Each app needs its own **Web** registration in the University tenant, made by a 
 | Symptom | Likely cause |
 |---|---|
 | "University sign-in is not set up yet", HTTP 503 | `*_AZURE_CLIENT_ID`/`_SECRET` empty, or the container wasn't recreated after editing `.env` |
-| Microsoft `AADSTS50011` (reply URL mismatch) | redirect URI differs: http vs https, host, or missing prefix (see above) |
+| Microsoft `AADSTS50011` (reply URL mismatch) | redirect URI differs: http vs https, host, missing prefix, or not ending in `/auth/sso/complete/azuread-tenant-oauth2/` (see above) |
 | Microsoft `AADSTS7000215` / `7000222` | client secret wrong or expired |
 | Back on the login page with "Signing in ... did not complete" | see `docker compose logs <app>` for `Microsoft sign-in failed: <reason>` |
 | "not yet enabled for this course" | allowlist is on and the email returned by Microsoft isn't on it (it may be an alias, not the CRSid address) |
