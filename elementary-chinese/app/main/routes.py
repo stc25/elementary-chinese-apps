@@ -80,7 +80,11 @@ def render_part(key, n, unit, **context):
 
 @bp.route("/")
 def index():
-    return redirect(url_for("main.dashboard"))
+    if current_user.is_authenticated:
+        return redirect(url_for("main.dashboard"))
+    # Show the sign-in page right here, so the address bar stays on the bare course URL.
+    from ..auth.routes import login
+    return login()
 
 
 @bp.route("/dashboard")

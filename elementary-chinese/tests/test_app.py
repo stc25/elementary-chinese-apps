@@ -17,6 +17,11 @@ def test_pages_need_sign_in(client):
     assert r.status_code == 302 and "/login" in r.headers["Location"]
 
 
+def test_root_shows_sign_in_without_redirecting(client):
+    r = client.get("/")
+    assert r.status_code == 200 and "Sign in" in r.get_data(as_text=True)
+
+
 def test_register_and_sign_in(client):
     r = register(client)
     assert b"Welcome, Alex" in r.data

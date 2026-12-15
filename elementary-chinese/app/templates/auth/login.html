@@ -15,7 +15,7 @@
   <p class="flash flash--error" role="alert">University sign-in is not set up yet. Please try again later.</p>
   {% endif %}
   {% else %}
-  <form method="post" class="form">
+  <form method="post" action="{{ url_for('auth.login', next=request.args.get('next')) }}" class="form">
     <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
     <label for="email">Email address</label>
     <input id="email" name="email" type="email" autocomplete="email" required autofocus>
