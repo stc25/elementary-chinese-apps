@@ -25,8 +25,7 @@ redirected to `/elementary-chinese/`).
 
 **Target:** the lcapps server (`lcapps.langcen.cam.ac.uk`), any Linux host with Docker and the Compose plugin
 (written for Ubuntu 24.04), installed in a directory of your choice. Throughout, `<install-dir>` is that
-directory (for example `/var/www/chinese-apps`). It sits next to the other stacks on the server (Academic
-Reading, German Intermediate). The **independent Caddy project** lives in `/var/www/caddy-reverse-proxy`
+directory (for example `/var/www/chinese-apps`). It sits next to any other stacks on the server. The **independent Caddy project** lives in `/var/www/caddy-reverse-proxy`
 and is the only thing that owns ports 80/443; this stack does not start a Caddy of its own.
 
 This is the **deployment README**. For what each app does, see `elementary-chinese/README.md`,
@@ -38,7 +37,6 @@ Files here:
 docker-compose.yml        production stack (the three apps; joins the external `reverse-proxy` network)
 Caddyfile.lcapps          the routes to add to the lcapps site block in the Caddy project
 env.example               secrets template -> .env (keys, Ollama, Entra client ids and secrets)
-SSO_HANDOVER.md           how sign-in works in the Academic Reading apps (the model for section 4)
 docker-compose.dev.yml    local dev stack (Flask debug server + a local Caddy on :8080)
 Caddyfile.dev             the local Caddy's config
 ```
@@ -47,7 +45,7 @@ the audio tools and pytest stay in `requirements.txt` for development).
 
 ## 1. What to install on the server
 
-Only Docker; no Python on the host. Same as the other lcapps stacks:
+Only Docker; no Python on the host:
 
 ```bash
 sudo apt update
@@ -57,8 +55,9 @@ docker compose version             # verify
 ```
 (Or Docker's official repository: `docker-ce docker-ce-cli containerd.io docker-buildx-plugin
 docker-compose-plugin`. Do not install both sets.) Rootless Docker or Podman also work for the apps
-themselves; the caveats (ports below 1024, volumes under `~/.local/share/docker`, lingering) are the same as for
-the Academic Reading stack. Never run `docker compose down -v` unless you mean to delete the databases.
+themselves; the caveats are that a normal user cannot bind ports below 1024 (the Caddy project needs 80/443), images and
+volumes then live under `~/.local/share/docker` and need backing up, and containers survive a reboot only with
+lingering enabled (`loginctl enable-linger`). Never run `docker compose down -v` unless you mean to delete the databases.
 
 Outbound HTTPS is needed to `ollama.com` and, for the first build, to Docker Hub and PyPI. Resources are
 modest: about 1 GB RAM for the three apps and about 2 GB disk for images (the Elementary Chinese image
@@ -73,7 +72,7 @@ cp env.example .env                 # fill in the three SECRET_KEYs and OLLAMA_A
 chmod 600 .env
 #   python3 -c "import secrets; print(secrets.token_hex(32))"   makes a key; use a different one per app
 
-docker network create reverse-proxy # once per server; the other lcapps stacks already created it
+docker network create reverse-proxy # once per server; other stacks on the server may already have created it
 docker compose up -d --build
 docker compose ps                   # all three "healthy"
 curl -s -o /dev/null -w '%{http_code}\n' http://127.0.0.1:8011/login   # Elementary Chinese -> 200
@@ -131,9 +130,7 @@ gunicorn's `--timeout` is 180.
 Production uses `AUTH_PROVIDER=entra` (set in `docker-compose.yml`): **Microsoft Entra ID, OpenID Connect**
 against the University tenant, through Authlib (`app/auth/sso.py`). It is not Raven or SAML. Learners click
 "Sign in with your University account", authenticate at Microsoft (password and MFA are Microsoft's business,
-the apps never see them) and return to `/auth/sso/complete`. Same pattern as the Academic Reading apps, written
-up in `SSO_HANDOVER.md` (that one is Django and `social-auth`; the differences are listed below).
-Password login and `/register` are off; the dev stack keeps `AUTH_PROVIDER=local`.
+the apps never see them) and return to `/auth/sso/complete`. Password login and `/register` are off; the dev stack keeps `AUTH_PROVIDER=local`.
 
 **Who may sign in.** Any account in the Cambridge tenant. The app checks the ID token's signature, audience,
 expiry and nonce (Authlib) and that the issuer and `tid` are the University's. An optional **allowlist** is built
@@ -146,8 +143,7 @@ docker compose exec elementary-chinese flask --app wsgi allow add @ling.cam.ac.u
 docker compose exec elementary-chinese flask --app wsgi allow list
 docker compose exec elementary-chinese flask --app wsgi allow remove abc123
 ```
-Each app has its own list. Removing an entry ends that person's session at their next request, unlike the
-Django apps; a person who has no account yet gets one at first sign-in.
+Each app has its own list. Removing an entry ends that person's session at their next request; a person who has no account yet gets one at first sign-in.
 
 **Accounts.** Made at first sign-in (name and email from Microsoft, id = Entra `oid`). An existing account
 with the same email, such as a local one, is adopted rather than duplicated. Sessions are kept for 30 days
@@ -172,13 +168,13 @@ Each app needs its own **Web** registration in the University tenant, made by a 
 - The redirect URI must be `https` with the right host and prefix. The apps build it from `X-Forwarded-Proto`,
   `-Host` and `-Prefix` (section 3), which Caddy sends; `AADSTS50011` means one of these differs from the registration.
 
-### What differs from `SSO_HANDOVER.md`
-- Flask and Authlib, not Django and social-auth; the Cambridge tenant id is the same default (`AZURE_TENANT_ID` overrides it).
+### Implementation notes
+- Flask and Authlib. The default tenant is the University of Cambridge's; `AZURE_TENANT_ID` overrides it.
 - The sign-in button is a **link** to `/auth/sso/begin`, not a POST form, because each app's Content-Security-Policy
   `form-action 'self'` would block a form that redirects to Microsoft. `state` and `nonce` protect the return.
 - The allowlist is off by default, managed with `flask allow` (there is no admin site), and re-checked on every request.
 - No email-and-password fallback and no groups; each app is one role.
-- Like the handover: no test does a real Microsoft round trip. `tests/test_sso.py` covers the app's handling, and a
+- No test does a real Microsoft round trip. `tests/test_sso.py` covers the app's handling, and a
   one-off check drove Authlib's real code with a signed fake ID token (wrong nonce, audience, issuer, expiry and
   tenant are all refused), but **do a manual sign-in on lcapps after any change to the registration, proxy or settings.**
 
@@ -286,6 +282,6 @@ Tests run outside the containers, as in each app's README (`.venv/bin/python -m 
   workers fork). Threads matter because a feedback request waits on the LLM.
 - The production containers run as a non-root user with a read-only root filesystem; only `/app/instance`
   and `/tmp` are writable.
-- Because the apps share a hostname with the other lcapps stacks, cookie names differ and each is scoped to
+- Because the apps share a hostname, cookie names differ and each is scoped to
   its own path. Moving to a new host signs learners out once, which is harmless.
 - The Content-Security-Policy is set by the apps themselves, so Caddy needs no header rules.

@@ -21,7 +21,6 @@ mark. Marked exercises, spaced-repetition vocabulary review, and LLM feedback on
 |---|---|
 | What each app is and how it is built | `README.md` and `CLAUDE.md` in each app folder |
 | **Deploying to the lcapps server** (Docker, Caddy, University sign-in, backups) | [`deploy/README.md`](deploy/README.md) |
-| How University SSO works in the sibling Academic Reading apps (the model for ours) | [`deploy/SSO_HANDOVER.md`](deploy/SSO_HANDOVER.md) |
 | Course plan, syllabus, content format | `docs/` in each app |
 
 ## Try it locally

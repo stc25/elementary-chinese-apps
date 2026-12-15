@@ -1,5 +1,5 @@
 # Add these routes inside the existing lcapps.langcen.cam.ac.uk site block of
-# /var/www/caddy-reverse-proxy/Caddyfile (next to the academic-reading and german-intermediate routes;
+# /var/www/caddy-reverse-proxy/Caddyfile (next to any routes already there;
 # the block already has `tls internal`, see README). handle_path strips the prefix; the app learns it
 # from X-Forwarded-Prefix. Caddy sets X-Forwarded-For/-Proto/-Host itself.
 
