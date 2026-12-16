@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}{% endblock %}{% if self.title() %} · {% endif %}{{ course_title }}</title>
-  <link rel="icon" href="{{ url_for('static', filename='img/lc-mark.png') }}">
+  <link rel="icon" href="{{ url_for('static', filename='img/favicon.ico') }}" sizes="any">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
   {% if csrf_token is defined %}<meta name="csrf-token" content="{{ csrf_token() }}"><meta name="csrf-url" content="{{ url_for('csrf_token_refresh') }}">{% endif %}
   <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
